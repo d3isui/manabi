@@ -1,20 +1,45 @@
 # Manabi
 
-A language study app for Linux, with 16 courses built in. Each one has
-vocabulary, grammar, reading or listening practice with recorded speech, spaced
-repetition, and a timed mock exam in the shape of the real test.
+**Learn Japanese, Spanish or Korean on Linux, from your first word to exam level.**
 
-- **Japanese:** JLPT N5 to N1, starting from kana ([plan](docs/JAPANESE.md))
-- **Spanish (Mexico):** CEFR A1 to C1, with DELE-style exams ([plan](docs/SPANISH.md))
-- **Korean:** TOPIK 1 to 6, starting from Hangul ([plan](docs/KOREAN.md))
+Manabi is a free desktop app that teaches you in short lessons, brings each
+word back just before you'd forget it, and lets you sit a timed mock exam when
+you think you're ready. Everything runs on your own computer: no account, no
+ads, no subscription, no internet needed.
 
-The courses were written with Claude, and all speech is synthetic. They have
-been checked by machine and proofread in part, not reviewed by native speakers,
-so expect the odd mistake. Manabi is not affiliated with the organisations
-behind the JLPT, DELE or TOPIK.
+**[Download the latest release](https://github.com/d3isui/manabi/releases/latest)** (AppImage or .deb)
 
-Built with Tauri 2 (Rust) and Svelte 5. Everything runs offline and your
-progress stays in one SQLite file on your machine.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/today-dark.png">
+  <img src="docs/images/today-light.png" alt="The Today screen, partway through Japanese N5: 42 cards ready to review, the next lesson, a 25-day streak and progress bars for kana, vocabulary, kanji, grammar and listening">
+</picture>
+
+## What you get
+
+- **Three languages, start to finish.** Japanese from kana to JLPT N1, Mexican
+  Spanish from A1 to C1, and Korean from Hangul to TOPIK 6.
+- **16 full courses.** About 12,600 words and 1,900 lessons covering vocabulary,
+  grammar, reading and listening.
+- **Sound throughout.** More than 29,000 recordings of words, sentences and
+  conversations.
+- **A mock exam in every course.** Sit a timed paper in the shape of the JLPT,
+  DELE or TOPIK and get your score when you hand it in. (Writing and speaking
+  sections are left out, since the app can't mark them.)
+- **Kanji, stroke by stroke.** All 1,560 kanji in the Japanese courses are drawn
+  for you in the right order, with their readings.
+- **Your data stays yours.** Progress is one file on your computer, and the code
+  is open source.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/kanji-dark.png">
+  <img src="docs/images/kanji-light.png" alt="A kanji lesson showing how to write 食 (eat, food), with its readings, stroke count and three words that use it">
+</picture>
+
+**Good to know:** the courses were written with Claude, and all speech is
+synthetic. They have been checked by machine and proofread in part, not reviewed
+by native speakers. If you spot a mistake, please
+[open an issue](https://github.com/d3isui/manabi/issues). Manabi is not
+affiliated with the organisations behind the JLPT, DELE or TOPIK.
 
 ## Install it
 
@@ -27,7 +52,8 @@ downloads for 64-bit Intel and AMD PCs, with every course and recording inside:
 
 ## Build it
 
-You need Rust, Node 20+ and the Tauri system libraries. On Arch / CachyOS:
+Manabi is built with Tauri 2 (Rust) and Svelte 5. You need Rust, Node 20+ and
+the Tauri system libraries. On Arch / CachyOS:
 
 ```sh
 sudo pacman -S --needed webkit2gtk-4.1 base-devel curl wget file openssl \
@@ -187,6 +213,13 @@ a speech class in `tools/jtts.py`.
 ## Where your data lives
 
 `~/.local/share/app.manabi.study/progress.sqlite3`. Copy the file to back it up.
+
+## How the courses are planned
+
+- [Japanese](docs/JAPANESE.md), [Spanish](docs/SPANISH.md) and [Korean](docs/KOREAN.md):
+  what each level covers
+- [Writing a course](docs/AUTHORING.md) and the [pack format](docs/PACK_FORMAT.md):
+  how to add or change one
 
 ## Credits
 
