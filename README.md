@@ -16,7 +16,16 @@ behind the JLPT, DELE or TOPIK.
 Built with Tauri 2 (Rust) and Svelte 5. Everything runs offline and your
 progress stays in one SQLite file on your machine.
 
-## Run it
+## Install it
+
+The [Releases page](https://github.com/d3isui/manabi/releases) has ready-built
+downloads for 64-bit Intel and AMD PCs, with every course and recording inside:
+
+- **AppImage** for most distros from 2024 on (glibc 2.38 or later):
+  `chmod +x Manabi_*.AppImage`, then run it.
+- **.deb** for Debian and Ubuntu: `sudo apt install ./Manabi_*.deb`.
+
+## Build it
 
 You need Rust, Node 20+ and the Tauri system libraries. On Arch / CachyOS:
 
@@ -31,6 +40,7 @@ sudo pacman -S --needed webkit2gtk-4.1 base-devel curl wget file openssl \
 npm install
 npm run tauri dev        # run with live reload
 ./scripts/install.sh     # build a release binary and add it to your app launcher
+./scripts/package.sh     # build the release downloads (on Ubuntu or Debian)
 ```
 
 If the window opens blank on a Wayland + NVIDIA setup, start it with

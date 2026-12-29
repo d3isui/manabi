@@ -38,7 +38,8 @@
     }
   ],
   "credits": [
-    "Stroke order data: KanjiVG, © Ulrich Apel, CC BY-SA 3.0 (kanjivg.tagaini.net)."
+    "Stroke order data: KanjiVG, © Ulrich Apel, CC BY-SA 3.0 (kanjivg.tagaini.net).",
+    "Speech: Kokoro-82M by hexgrad, Apache-2.0 (voices jf_alpha, jf_gongitsune, jm_kumo). Two of the voices are built on readings by TNC from the Koniwa corpus, CC BY 3.0 (github.com/koniwa/koniwa)."
   ],
   "exam": {
     "title": "JLPT N1 mock exam",
