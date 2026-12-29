@@ -1,0 +1,728 @@
+# JLPT N1 grammar. Format: see docs/AUTHORING.md ("grammar.txt").
+# Written plainly; tools/furigana.py fills in the readings.
+# Practical patterns only: those you meet in news, essays, business and speeches.
+
+## o-motte | ～をもって | By means of; as of
+p: Noun + をもって ／ Noun + をもちまして (very polite)
+> をもって is a formal "with" or "by means of": {書面|しょめん}をもって "in writing".
+> With a time or event it marks a formal cut-off: {本日|ほんじつ}をもって "as of today", common in announcements.
+= {本日|ほんじつ}をもって{閉店|へいてん}いたします。 | We are closing as of today.
+= {結果|けっか}は{書面|しょめん}をもってお{知|し}らせします。 | We will notify you of the results in writing.
+= {彼|かれ}の{実力|じつりょく}をもってすれば、{優勝|ゆうしょう}も{夢|ゆめ}ではない。 | With his ability, winning is not just a dream.
+? {以上|いじょう}＿＿、{説明|せつめい}を{終|お}わります。 | をもって | によって;において;にとって | That concludes my explanation.
+? {今月|こんげつ}{末|まつ}＿＿、この{店|みせ}は{閉店|へいてん}します。 | をもって | にあって;に{際|さい}して;に{至|いた}って | This shop will close at the end of this month.
+? {誠意|せいい}＿＿{対応|たいおう}いたします。 | をもって | をめぐって;をよそに;を{問|と}わず | We will respond in good faith.
+? {本日|ほんじつ}をもち＿＿、{受付|うけつけ}を{終了|しゅうりょう}いたしました。 | まして | ました;ましょう;ません | Applications closed as of today.
+
+## o-kawakiri-ni | ～を皮切りに | Starting with
+p: Noun + を{皮切|かわき}りに(して) ／ を{皮切|かわき}りとして
+> を{皮切|かわき}りに names the first in a series of events that then spread or continue: "beginning with…".
+= {東京|とうきょう}を{皮切|かわき}りに、{全国|ぜんこく}でコンサートが{行|おこな}われる。 | Starting in Tokyo, the concerts will be held all over the country.
+= {彼|かれ}の{発言|はつげん}を{皮切|かわき}りに、{次々|つぎつぎ}と{意見|いけん}が{出|で}た。 | His remark started a flood of opinions.
+= {来月|らいげつ}の{大阪|おおさか}{公演|こうえん}を{皮切|かわき}りとして、ツアーが{始|はじ}まる。 | The tour kicks off with next month's Osaka show.
+? {北海道|ほっかいどう}を＿＿、{各地|かくち}で{雪|ゆき}が{降|ふ}り{始|はじ}めた。 | {皮切|かわき}りに | {機|き}に;よそに;もって | Snow started falling across the country, beginning with Hokkaido.
+? この{店|みせ}を{皮切|かわき}り＿＿、{次々|つぎつぎ}と{新|あたら}しい{店|みせ}ができた。 | に | で;を;が | Starting with this shop, new shops opened one after another.
+? {一人|ひとり}の{質問|しつもん}を{皮切|かわき}りに、{会場|かいじょう}から{質問|しつもん}が＿＿。 | {相次|あいつ}いだ | {相次|あいつ}ごう;{相次|あいつ}ぐな;{相次|あいつ}がせる | Starting with one person's question, questions poured in from the floor.
+? {新|しん}{商品|しょうひん}の{発売|はつばい}を＿＿、{売|う}り{上|あ}げが{伸|の}び{始|はじ}めた。 | {皮切|かわき}りに | めぐって;よそに;{問|と}わず | Sales started to rise with the launch of the new product.
+
+## o-ki-ni | ～を機に | Taking the opportunity of
+p: Noun + を{機|き}に ／ Plain form + のを{機|き}に
+> を{機|き}に means a change was made because of an event: "on the occasion of", "taking … as a chance". It's like をきっかけに but more formal and usually about a deliberate decision.
+= {結婚|けっこん}を{機|き}に、{仕事|しごと}を{辞|や}めた。 | I quit my job when I got married.
+= {定年|ていねん}を{機|き}に、{田舎|いなか}に{引|ひ}っ{越|こ}した。 | We moved to the countryside when I retired.
+= {入院|にゅういん}したのを{機|き}に、たばこをやめた。 | I took my stay in hospital as the chance to quit smoking.
+? {転勤|てんきん}を＿＿、{車|くるま}を{買|か}い{替|か}えた。 | {機|き}に | もとに;よそに;こめて | I replaced my car when I was transferred.
+? {子供|こども}が{生|う}まれたの＿＿{機|き}に、{家|いえ}を{建|た}てた。 | を | に;が;で | We built a house when our child was born.
+? {四十歳|よんじゅっさい}を{機|き}に、＿＿。 | ジョギングを{始|はじ}めた | ジョギングを{始|はじ}めよう;ジョギングを{始|はじ}めたい;ジョギングを{始|はじ}めるな | I started jogging when I turned forty.
+? {創立|そうりつ}{五十|ごじゅう}{周年|しゅうねん}を＿＿、{新|あたら}しい{制服|せいふく}を{作|つく}った。 | {機|き}に | よそに;おいて;もって | We made new uniforms for our fiftieth anniversary.
+
+## o-yoso-ni | ～をよそに | Ignoring; despite
+p: Noun + をよそに
+> をよそに means acting without regard for something that should concern you: worries, protests, other people's feelings.
+= {親|おや}の{心配|しんぱい}をよそに、{彼|かれ}は{一人|ひとり}で{海外|かいがい}へ{行|い}った。 | Despite his parents' worries, he went abroad on his own.
+= {住民|じゅうみん}の{反対|はんたい}をよそに、{工事|こうじ}が{始|はじ}まった。 | Construction began regardless of residents' objections.
+= {周|まわ}りの{騒|さわ}ぎをよそに、{赤|あか}ちゃんはぐっすり{眠|ねむ}っている。 | The baby is sleeping soundly, oblivious to the noise around it.
+? {家族|かぞく}の{反対|はんたい}を＿＿、{彼|かれ}は{会社|かいしゃ}を{辞|や}めた。 | よそに | {機|き}に;もとに;{込|こ}めて | He quit his job despite his family's objections.
+? {医者|いしゃ}の{忠告|ちゅうこく}を＿＿、{父|ちち}はお{酒|さけ}をやめない。 | よそに | めぐって;もって;{通|とお}して | My father won't give up drinking, despite the doctor's advice.
+? {世間|せけん}の{批判|ひはん}をよそに、{大臣|だいじん}は＿＿。 | {辞任|じにん}しなかった | {辞任|じにん}しよう;{辞任|じにん}してください;{辞任|じにん}したらいい | The minister didn't resign, despite public criticism.
+? {期待|きたい}を＿＿、チームは{初戦|しょせん}で{負|ま}けた。 | よそに | {込|こ}めて;{機|き}に;{皮切|かわき}りに | Against all expectations, the team lost its first match.
+
+## o-monotomo-sezu | ～をものともせずに | Undaunted by
+p: Noun + をものともせずに
+> をものともせずに praises someone for carrying on despite a difficulty: "undaunted by", "in the face of". It's used about others, not yourself.
+= {彼|かれ}は{足|あし}のけがをものともせずに、{最後|さいご}まで{走|はし}った。 | Undaunted by his leg injury, he ran to the end.
+= {救助|きゅうじょ}{隊|たい}は{大雨|おおあめ}をものともせずに、{作業|さぎょう}を{続|つづ}けた。 | The rescue team kept working despite the heavy rain.
+= {彼女|かのじょ}は{周|まわ}りの{反対|はんたい}をものともせず、{夢|ゆめ}を{追|お}い{続|つづ}けた。 | She kept chasing her dream in the face of everyone's opposition.
+? {選手|せんしゅ}たちは{暑|あつ}さを＿＿、{練習|れんしゅう}を{続|つづ}けた。 | ものともせずに | ものなら;ものの;ものか | The players kept training, undaunted by the heat.
+? {彼|かれ}は{失敗|しっぱい}をものとも＿＿、{何|なん}{度|ど}も{挑戦|ちょうせん}した。 | せず | しない;して;する | Undeterred by failure, he tried again and again.
+? {嵐|あらし}をものともせずに、{漁師|りょうし}たちは{海|うみ}へ＿＿。 | {出|で}て{行|い}った | {出|で}て{行|い}こう;{出|で}て{行|い}け;{出|で}て{行|い}きたい | The fishermen headed out to sea, undaunted by the storm.
+? {年齢|ねんれい}を＿＿、{祖父|そふ}はマラソンを{完走|かんそう}した。 | ものともせずに | ものとして;ものだから;もので | My grandfather finished the marathon, his age no obstacle.
+
+## o-yoginaku | ～を余儀なくされる | Be forced to
+p: Noun + を{余儀|よぎ}なくされる ／ ～を{余儀|よぎ}なくさせる (cause someone to)
+> を{余儀|よぎ}なくされる means circumstances left no choice: "be forced to", "be compelled to". The noun is usually a する-noun: {中止|ちゅうし}, {変更|へんこう}, {入院|にゅういん}, {撤退|てったい}.
+= {台風|たいふう}のため、イベントは{中止|ちゅうし}を{余儀|よぎ}なくされた。 | Because of the typhoon, the event had to be cancelled.
+= {彼|かれ}はけがで{引退|いんたい}を{余儀|よぎ}なくされた。 | He was forced to retire through injury.
+= {不況|ふきょう}が{会社|かいしゃ}に{撤退|てったい}を{余儀|よぎ}なくさせた。 | The recession forced the company to pull out.
+? {大雪|おおゆき}で、{電車|でんしゃ}は{運休|うんきゅう}を＿＿。 | {余儀|よぎ}なくされた | {余儀|よぎ}なくした;{余儀|よぎ}ない;{余儀|よぎ}なくさせられた | The trains had to be suspended because of heavy snow.
+? {資金|しきん}{不足|ふそく}で、{計画|けいかく}は{変更|へんこう}を{余儀|よぎ}なく＿＿。 | された | した;する;させた | Lack of funds forced a change of plan.
+? {病気|びょうき}のため、{彼|かれ}は{長|なが}い{入院|にゅういん}を＿＿された。 | {余儀|よぎ}なく | やむを{得|え}ず;{仕方|しかた}なく;{思|おも}わず | Illness forced him into a long stay in hospital.
+? {赤字|あかじ}が{続|つづ}き、{店|みせ}は{閉店|へいてん}を＿＿。 | {余儀|よぎ}なくされた | {余儀|よぎ}なくさせた;{余儀|よぎ}ないことだった;{余儀|よぎ}なかった | With continuing losses, the shop was forced to close.
+
+## ni-atte | ～にあって | In (a situation)
+p: Noun + にあって ／ にあっても
+> にあって is a formal "in", stressing a special situation or position: この{不況|ふきょう}にあって "in this recession", {社長|しゃちょう}という{立場|たちば}にあって.
+= この{厳|きび}しい{状況|じょうきょう}にあって、{彼|かれ}は{冷静|れいせい}だった。 | He stayed calm in this difficult situation.
+= {異国|いこく}にあって、{家族|かぞく}の{大切|たいせつ}さを{知|し}った。 | Living abroad, I learned how precious family is.
+= どんな{困難|こんなん}にあっても、{希望|きぼう}を{捨|す}ててはいけない。 | Whatever the hardship, you must not give up hope.
+? {情報|じょうほう}{化|か}{社会|しゃかい}＿＿、{個人|こじん}{情報|じょうほう}の{管理|かんり}は{重要|じゅうよう}だ。 | にあって | にとって;について;に{対|たい}して | In an information society, managing personal data is important.
+? {責任|せきにん}ある{立場|たちば}に＿＿、{軽率|けいそつ}な{発言|はつげん}は{許|ゆる}されない。 | あって | ついて;よって;とって | In a position of responsibility, careless remarks are unacceptable.
+? {戦争|せんそう}の{時代|じだい}にあって＿＿、{人々|ひとびと}は{笑顔|えがお}を{忘|わす}れなかった。 | も | を;が;に | Even in a time of war, people didn't forget how to smile.
+? この{不況|ふきょう}＿＿、{売|う}り{上|あ}げを{伸|の}ばしているのはすごい。 | にあって | に{限|かぎ}らず;にひきかえ;に{足|た}る | It's impressive to grow sales in this recession.
+
+## ni-itaru | ～に至る・～に至るまで・～に至っては | Reach; even
+p: Noun / Dictionary form + に{至|いた}る ／ に{至|いた}るまで ／ に{至|いた}っては ／ に{至|いた}って({初|はじ}めて)
+> に{至|いた}る means "reach (a stage)": {結論|けつろん}に{至|いた}る. に{至|いた}るまで means "right down to": {細|こま}かい{点|てん}に{至|いた}るまで.
+> に{至|いた}っては picks an extreme case: "as for…, it's even worse".
+= {長|なが}い{話|はな}し{合|あ}いの{末|すえ}、{合意|ごうい}に{至|いた}った。 | After long talks, they reached an agreement.
+= {彼|かれ}は{服|ふく}から{靴|くつ}に{至|いた}るまで、ブランド{品|ひん}ばかりだ。 | From his clothes right down to his shoes, it's all designer labels.
+= {兄|あに}も{弟|おとうと}も{成績|せいせき}が{悪|わる}い。{弟|おとうと}に{至|いた}っては、{零|れい}{点|てん}だった。 | Both brothers have bad grades. The younger one even got zero.
+? {事故|じこ}の{原因|げんいん}から{対策|たいさく}＿＿、{詳|くわ}しく{報告|ほうこく}した。 | に{至|いた}るまで | に{至|いた}っては;に{至|いた}らず;に{至|いた}った | I reported in detail, from the cause of the accident right through to the countermeasures.
+? {小|ちい}さなミスが{大事故|だいじこ}に＿＿こともある。 | {至|いた}る | {至|いた}って;{至|いた}り;{至|いた}れ | Small mistakes can lead to major accidents.
+? みんな{遅|おく}れた。{田中|たなか}さん＿＿、{二時間|にじかん}も{遅刻|ちこく}した。 | に{至|いた}っては | に{至|いた}るまで;にあって;に{足|た}る | Everyone was late. Tanaka was as much as two hours late.
+? {病気|びょうき}が{悪化|あっか}して＿＿、{初|はじ}めて{事|こと}の{重大|じゅうだい}さに{気|き}づいた。 | に{至|いた}って | に{至|いた}っては;に{至|いた}るまで;に{至|いた}る | It was only when the illness got worse that he realised how serious it was.
+
+## ni-sokushite | ～に即して | In line with; based on
+p: Noun + に{即|そく}して ／ Noun + に{即|そく}した + Noun
+> に{即|そく}して means acting according to facts, reality, rules or an actual situation: {事実|じじつ}に{即|そく}して "in line with the facts".
+= {事実|じじつ}に{即|そく}して{記事|きじ}を{書|か}く。 | Write the article in line with the facts.
+= {現場|げんば}の{状況|じょうきょう}に{即|そく}した{判断|はんだん}が{必要|ひつよう}だ。 | Decisions must suit the situation on the ground.
+= {法律|ほうりつ}に{即|そく}して{処理|しょり}します。 | We will handle it according to the law.
+? {実態|じったい}に＿＿{政策|せいさく}を{考|かんが}えるべきだ。 | {即|そく}した | {即|そく}せ;{即|そく}そう;{即|そく}さない | We should devise policies that fit the actual situation.
+? {経験|けいけん}に{即|そく}して＿＿。 | {話|はな}してください | {話|はな}してくださったか;{話|はな}しませんでした;{話|はな}すことはない | Please talk based on your experience.
+? {時代|じだい}の{変化|へんか}に＿＿、{規則|きそく}を{改|あらた}めた。 | {即|そく}して | ひきかえ;{先駆|さきが}けて;{至|いた}っては | They revised the rules in line with the changing times.
+? {現実|げんじつ}に{即|そく}＿＿{計画|けいかく}を{立|た}てよう。 | した | せ;そう;さない | Let's make a realistic plan.
+
+## ni-sakigakete | ～に先駆けて | Ahead of
+p: Noun + に{先駆|さきが}けて
+> に{先駆|さきが}けて means doing something before others do: "ahead of", "leading the way". It's often used for companies, countries or products.
+= その{会社|かいしゃ}は{他社|たしゃ}に{先駆|さきが}けて{新|あたら}しい{技術|ぎじゅつ}を{開発|かいはつ}した。 | The company developed the new technology ahead of its rivals.
+= {日本|にほん}での{発売|はつばい}に{先駆|さきが}けて、{海外|かいがい}で{新|しん}{商品|しょうひん}が{発表|はっぴょう}された。 | The new product was unveiled abroad ahead of its Japanese release.
+= この{町|まち}は{全国|ぜんこく}に{先駆|さきが}けて、ごみの{分別|ぶんべつ}を{始|はじ}めた。 | This town led the country in sorting rubbish.
+? {世界|せかい}に＿＿、{新|あたら}しい{薬|くすり}が{承認|しょうにん}された。 | {先駆|さきが}けて | {先立|さきだ}って;{沿|そ}って;{即|そく}して | The new drug was approved first in the world.
+? {一般|いっぱん}{公開|こうかい}に＿＿、{記者|きしゃ}{向|む}けの{説明|せつめい}{会|かい}が{開|ひら}かれた。 | {先駆|さきが}けて | ひきかえ;{至|いた}って;あって | A briefing for the press was held ahead of the public opening.
+? {他社|たしゃ}に{先駆|さきが}けて、ネット{販売|はんばい}を＿＿。 | {始|はじ}めた | {始|はじ}めよう;{始|はじ}めたい;{始|はじ}めるな | They started online sales ahead of other companies.
+? {春|はる}の{新|しん}{商品|しょうひん}を、どこよりも＿＿{紹介|しょうかい}します。 | {先駆|さきが}けて | {先立|さきだ}ちで;{即|そく}して;もって | We introduce the spring products before anyone else.
+
+## ni-taenai | ～にたえない・～にたえる | Unbearable to; worth
+p: Dictionary form / Noun + にたえない ／ Noun / Dictionary form + にたえる
+> にたえない means something is too bad to bear: {見|み}るにたえない "too awful to watch". With feelings like {感謝|かんしゃ} or {喜|よろこ}び, it means "I can't express how…": {感謝|かんしゃ}にたえない.
+> にたえる means "worth (doing)": {読|よ}むにたえる{作品|さくひん}.
+= その{映画|えいが}は{暴力|ぼうりょく}{的|てき}で、{見|み}るにたえなかった。 | The film was so violent it was unbearable to watch.
+= ご{協力|きょうりょく}に{感謝|かんしゃ}にたえません。 | I cannot thank you enough for your cooperation.
+= これは{大人|おとな}の{鑑賞|かんしょう}にたえる{絵本|えほん}だ。 | This picture book is worth reading even for adults.
+? {彼|かれ}の{言葉|ことば}は{聞|き}くに＿＿ほどひどかった。 | たえない | {足|た}らない;{至|いた}らない;{即|そく}さない | What he said was too awful to listen to.
+? {皆様|みなさま}の{温|あたた}かい{励|はげ}ましに、{感謝|かんしゃ}に＿＿。 | たえません | {足|た}りません;{至|いた}りません;およびません | I can't thank you enough for your warm encouragement.
+? この{作品|さくひん}は{専門家|せんもんか}の{評価|ひょうか}に＿＿ものだ。 | たえる | {足|た}りる;{至|いた}る;{即|そく}する | This work holds up to expert scrutiny.
+? {最近|さいきん}のテレビ{番組|ばんぐみ}は{見|み}る＿＿たえないものが{多|おお}い。 | に | を;が;で | Many TV programmes these days are unbearable to watch.
+
+## ni-taru | ～に足る・～に足りない | Worth; not worth
+p: Dictionary form / Noun + に{足|た}る ／ に{足|た}りない ／ に{足|た}らない
+> に{足|た}る means "sufficient to", "worthy of": {信頼|しんらい}に{足|た}る{人|ひと} "a trustworthy person". に{足|た}りない means "not worth": {取|と}るに{足|た}りない "trivial".
+= {彼|かれ}は{信頼|しんらい}に{足|た}る{人物|じんぶつ}だ。 | He's a person worthy of trust.
+= それは{取|と}るに{足|た}りない{問題|もんだい}だ。 | That's a trivial problem.
+= {満足|まんぞく}するに{足|た}る{結果|けっか}が{出|で}た。 | We got results we can be satisfied with.
+? {彼女|かのじょ}の{話|はなし}は{信|しん}じる＿＿ものだった。 | に{足|た}る | にたえない;に{至|いた}る;に{即|そく}した | What she said was believable.
+? そんな{取|と}るに＿＿ことで{悩|なや}むな。 | {足|た}らない | たえない;{至|いた}らない;{即|そく}さない | Don't worry about such trivial things.
+? {尊敬|そんけい}に＿＿{先輩|せんぱい}に{出会|であ}えた。 | {足|た}る | {至|いた}る;{即|そく}する;あたる | I met a senior colleague truly worthy of respect.
+? {恐|おそ}れる＿＿{足|た}りない{相手|あいて}だ。 | に | を;が;で | They're not an opponent worth fearing.
+
+## ni-hikikae | ～にひきかえ | In contrast to
+p: Noun / Plain form + の + にひきかえ
+> にひきかえ contrasts two things, usually with a judgement: one is good, the other disappointing. "Compared with…, by contrast…".
+= {兄|あに}にひきかえ、{弟|おとうと}はとてもまじめだ。 | Unlike his older brother, the younger one is very conscientious.
+= {去年|きょねん}の{猛暑|もうしょ}にひきかえ、{今年|ことし}の{夏|なつ}は{涼|すず}しい。 | In contrast to last year's heat wave, this summer is cool.
+= {前|まえ}の{部屋|へや}が{広|ひろ}かったのにひきかえ、{今|いま}の{部屋|へや}は{狭|せま}い。 | My old room was spacious, whereas the one I have now is cramped.
+? {姉|あね}が{社交|しゃこう}{的|てき}なの＿＿、{妹|いもうと}はおとなしい。 | にひきかえ | に{先駆|さきが}けて;に{即|そく}して;をよそに | The older sister is outgoing; the younger one, by contrast, is quiet.
+? {先月|せんげつ}の{売|う}り{上|あ}げ＿＿、{今月|こんげつ}は{好調|こうちょう}だ。 | にひきかえ | をもって;に{足|た}る;に{至|いた}る | Compared with last month's sales, this month is going well.
+? {都会|とかい}の{騒|さわ}がしさにひきかえ、この{村|むら}は＿＿。 | {静|しず}かだ | {静|しず}かではない;{静|しず}かだろうか;{静|しず}かにしなさい | Unlike the bustle of the city, this village is quiet.
+? {昨日|きのう}の{雨|あめ}に＿＿、{今日|きょう}はいい{天気|てんき}だ。 | ひきかえ | {先駆|さきが}けて;たえない;{足|た}る | In contrast to yesterday's rain, it's a lovely day today.
+
+## ni-mo-mashite | ～にもまして | Even more than
+p: Noun + にもまして ／ {何|なに}にもまして ／ {以前|いぜん}にもまして
+> にもまして means "more than (something already notable)": {去年|きょねん}にもまして{暑|あつ}い "even hotter than last year". {何|なに}にもまして means "above all".
+= {今年|ことし}は{去年|きょねん}にもまして{雪|ゆき}が{多|おお}い。 | There's even more snow this year than last.
+= {何|なに}にもまして{健康|けんこう}が{大切|たいせつ}だ。 | Health matters above all else.
+= {彼|かれ}は{以前|いぜん}にもまして{練習|れんしゅう}に{励|はげ}んでいる。 | He's practising harder than ever.
+? {今日|きょう}は{昨日|きのう}＿＿{寒|さむ}い。 | にもまして | にひきかえ;に{至|いた}って;をもって | Today is even colder than yesterday.
+? {何|なに}＿＿{家族|かぞく}が{大事|だいじ}だ。 | にもまして | にもかかわらず;にひきかえ;に{即|そく}して | Family matters more than anything.
+? {結果|けっか}にもまして、{努力|どりょく}したことが＿＿。 | {素晴|すば}らしい | {素晴|すば}らしくない;{素晴|すば}らしかったろう;{素晴|すば}らしくしよう | Even more than the result, the effort was wonderful.
+? {前回|ぜんかい}にもまして＿＿な{大会|たいかい}になった。 | {盛大|せいだい} | {盛大|せいだい}さ;{盛大|せいだい}に;{盛大|せいだい}で | It was an even grander event than last time.
+
+## naradewa | ～ならでは | Unique to
+p: Noun + ならではの + Noun ／ Noun + ならでは(だ)
+> ならでは praises something only that person, place or thing can offer: {京都|きょうと}ならではの{料理|りょうり} "dishes you can only get in Kyoto".
+= {旅行|りょこう}{先|さき}で、その{土地|とち}ならではの{料理|りょうり}を{味|あじ}わった。 | I enjoyed local dishes unique to the place I visited.
+= これはプロならではの{技術|ぎじゅつ}だ。 | This is a skill only a professional has.
+= {手作|てづく}りならではの{温|あたた}かさがある。 | It has a warmth only handmade things have.
+? {北海道|ほっかいどう}＿＿の{新鮮|しんせん}な{魚|さかな}を{食|た}べた。 | ならでは | ばかり;だけに;さえ | I ate fresh fish you can only get in Hokkaido.
+? {子供|こども}ならではの＿＿な{発想|はっそう}だ。 | {自由|じゆう} | {自由|じゆう}さ;{自由|じゆう}に;{自由|じゆう}だ | It's the kind of free thinking only children have.
+? {老舗|しにせ}ならでは＿＿{味|あじ}を{楽|たの}しんだ。 | の | な;が;を | We enjoyed a taste that only a long-established shop could offer.
+? この{景色|けしき}はこの{季節|きせつ}＿＿だ。 | ならでは | ばかり;ほど;くらい | You can only see this view at this time of year.
+
+## nagara-ni | ～ながらに(して) | While; since
+p: Noun / Verb stem + ながらに(して) ／ ながらの + Noun
+> ながらに is a set expression meaning "while still in that state": {涙|なみだ}ながらに "in tears", {生|う}まれながらに "from birth", {居|い}ながらにして "without leaving home".
+= {彼女|かのじょ}は{涙|なみだ}ながらに{事故|じこ}の{様子|ようす}を{語|かた}った。 | In tears, she described the accident.
+= {彼|かれ}は{生|う}まれながらの{才能|さいのう}を{持|も}っている。 | He has a natural-born talent.
+= インターネットで、{家|いえ}に{居|い}ながらにして{買|か}い{物|もの}ができる。 | With the internet you can shop without leaving home.
+? {彼|かれ}は{涙|なみだ}＿＿{謝|あやま}った。 | ながらに | ばかりに;ついでに;がてら | He apologised in tears.
+? {昔|むかし}＿＿の{製法|せいほう}でみそを{作|つく}っている。 | ながら | ばかり;ついで;ほど | They make miso the traditional way.
+? {生|う}まれ＿＿にして{目|め}が{見|み}えない。 | ながら | ついで;かけ;たて | He's been blind from birth.
+? {家|いえ}に{居|い}ながらにして、{世界中|せかいじゅう}の＿＿が{見|み}られる。 | ニュース | ニュースに;ニュースで;ニュースを{見|み}る | You can see news from all over the world without leaving home.
+
+## nari-ni | ～なりに | In one's own way
+p: Noun / Plain form + なりに ／ なりの + Noun
+> なりに means doing something in one's own way, within one's limits: {私|わたし}なりに "in my own way", {子供|こども}なりに "as a child can".
+= {私|わたし}なりに{一生懸命|いっしょうけんめい}{頑張|がんば}った。 | I tried my best in my own way.
+= {子供|こども}は{子供|こども}なりに{悩|なや}みがある。 | Children have their own worries.
+= {安|やす}いなりに、{使|つか}える{品物|しなもの}だ。 | It's cheap, but it does the job.
+? {彼|かれ}＿＿に{考|かんが}えて{出|だ}した{答|こた}えだ。 | なり | ほど;だけ;ばかり | It's the answer he came up with after thinking it through his own way.
+? {若|わか}い{人|ひと}には{若|わか}い{人|ひと}＿＿の{考|かんが}えがある。 | なり | ばかり;ほど;くらい | Young people have their own ideas.
+? {自分|じぶん}なりに＿＿。 | {工夫|くふう}してみた | {工夫|くふう}してみよう;{工夫|くふう}しなさい;{工夫|くふう}しないで | I tried to find my own way of doing it.
+? {狭|せま}い＿＿、{住|す}みやすい{部屋|へや}だ。 | なりに | ほどに;ばかりに;ことに | It's small, but it's easy to live in.
+
+## nari | ～なり・～や否や | As soon as
+p: Dictionary form + なり ／ Dictionary form + や{否|いな}や ／ や
+> なり means "as soon as (someone did something), they immediately…", often a surprising reaction. It's used about others, not yourself.
+> や{否|いな}や is more formal and written: "no sooner…than".
+= {彼|かれ}は{家|いえ}に{帰|かえ}るなり、{部屋|へや}に{閉|と}じこもった。 | As soon as he got home, he shut himself in his room.
+= {彼女|かのじょ}はその{知|し}らせを{聞|き}くなり、{泣|な}き{出|だ}した。 | The moment she heard the news, she burst into tears.
+= ベルが{鳴|な}るや{否|いな}や、{学生|がくせい}たちは{教室|きょうしつ}を{飛|と}び{出|だ}した。 | No sooner had the bell rung than the students rushed out of the classroom.
+? {父|ちち}は{椅子|いす}に{座|すわ}る＿＿、{寝|ね}てしまった。 | なり | なりに;ながら;ついでに | Dad fell asleep the moment he sat down.
+? {店|みせ}が{開|ひら}く＿＿、{客|きゃく}が{押|お}し{寄|よ}せた。 | や{否|いな}や | なりに;ながらに;うちに | The moment the shop opened, customers flooded in.
+? {彼|かれ}は{私|わたし}の{顔|かお}を＿＿なり、{逃|に}げ{出|だ}した。 | {見|み}る | {見|み}た;{見|み}て;{見|み}よう | He ran off the moment he saw my face.
+? {発売|はつばい}される＿＿{否|いな}や、{売|う}り{切|き}れた。 | や | か;が;に | It sold out the moment it went on sale.
+
+## sobakara | ～そばから | No sooner…than (again and again)
+p: Dictionary form / た-form + そばから
+> そばから describes something that keeps being undone as soon as it's done: "as soon as I…, it…, again and again".
+= {片付|かたづ}けるそばから、{子供|こども}が{散|ち}らかす。 | The moment I tidy up, the kids make a mess again.
+= {覚|おぼ}えたそばから{忘|わす}れてしまう。 | I forget things as soon as I learn them.
+= {雪|ゆき}をかくそばから、また{積|つ}もっていく。 | As soon as I clear the snow, it piles up again.
+? {洗濯|せんたく}する＿＿、また{汚|よご}す。 | そばから | なりに;ながら;ついで | As soon as I wash things, they get dirty again.
+? {作|つく}った＿＿、{食|た}べられてしまう。 | そばから | なりに;ばかりか;うえに | It gets eaten as soon as I make it.
+? {注意|ちゅうい}するそばから、また{同|おな}じミスを＿＿。 | する | した;しよう;しろ | As soon as I warn him, he makes the same mistake again.
+? お{金|かね}は{入|はい}る＿＿{出|で}ていく。 | そばから | なりに;ながらに;うえで | Money goes out as soon as it comes in.
+
+## te-kara-to-iu-mono | ～てからというもの | Ever since
+p: て-form + からというもの
+> てからというもの means a big change happened after an event and has continued ever since: "ever since…, (things have been different)".
+= {子供|こども}が{生|う}まれてからというもの、{生活|せいかつ}が{大|おお}きく{変|か}わった。 | Ever since our child was born, life has changed completely.
+= {彼女|かのじょ}に{会|あ}ってからというもの、{彼|かれ}は{毎日|まいにち}{楽|たの}しそうだ。 | Ever since he met her, he's looked happy every day.
+= {日本|にほん}に{来|き}てからというもの、{毎日|まいにち}{新|あたら}しい{発見|はっけん}がある。 | Ever since I came to Japan, I've discovered something new every day.
+? {犬|いぬ}を{飼|か}い{始|はじ}めて＿＿、{毎朝|まいあさ}{散歩|さんぽ}している。 | からというもの | からには;からこそ;からして | Ever since we got a dog, I've been walking every morning.
+? たばこをやめて＿＿というもの、{体|からだ}の{調子|ちょうし}がいい。 | から | まで;ほど;だけ | Ever since I quit smoking, I've felt great.
+? {引|ひ}っ{越|こ}してからというもの、＿＿。 | {毎日|まいにち}が{楽|たの}しい | {毎日|まいにち}が{楽|たの}しかろう;{毎日|まいにち}を{楽|たの}しもう;{毎日|まいにち}{楽|たの}しみなさい | Ever since I moved, every day has been fun.
+? {祖母|そぼ}は{入院|にゅういん}して＿＿、{元気|げんき}がない。 | からというもの | からといって;からには;からして | My grandmother hasn't been herself since she went into hospital.
+
+## o-sakai-ni | ～を境に | Since; from…on
+p: Noun + を{境|さかい}に(して)
+> を{境|さかい}に marks the point where things changed: "from that point on", "since". It's a little more formal than から.
+= あの{事故|じこ}を{境|さかい}に、{彼|かれ}は{車|くるま}を{運転|うんてん}しなくなった。 | Since that accident, he hasn't driven.
+= {三十歳|さんじゅっさい}を{境|さかい}に、{体力|たいりょく}が{落|お}ちてきた。 | My stamina has been dropping since I turned thirty.
+= {昨日|きのう}を{境|さかい}に、{急|きゅう}に{寒|さむ}くなった。 | It's suddenly got cold from yesterday on.
+? {入社|にゅうしゃ}を＿＿、{生活|せいかつ}が{規則正|きそくただ}しくなった。 | {境|さかい}に | よそに;もって;めぐって | My life became more regular once I joined the company.
+? その{事件|じけん}を{境|さかい}に、{二人|ふたり}は{口|くち}を＿＿なった。 | きかなく | きかない;きいて;きかないで | After that incident, the two stopped speaking to each other.
+? {結婚|けっこん}を{境|さかい}に、{彼|かれ}は＿＿。 | {変|か}わった | {変|か}わろう;{変|か}わりたい;{変|か}わるな | He changed after he got married.
+? {今日|きょう}を＿＿、たばこをやめる。 | {境|さかい}に | よそに;もとに;{皮切|かわき}り | I'm giving up smoking from today.
+
+## o-oite | ～をおいて(ほかに)ない | No one but
+p: Noun + をおいて(ほかに)～ない
+> をおいてほかにない means "there is no one/nothing else but…": {彼|かれ}をおいてほかにいない "he's the only one".
+= この{仕事|しごと}を{任|まか}せられるのは、{彼|かれ}をおいてほかにいない。 | He's the only person we can trust with this job.
+= {話|はな}し{合|あ}うなら、{今|いま}をおいてほかにない。 | If we're going to talk, it has to be now.
+= {日本|にほん}で{桜|さくら}を{見|み}るなら、{京都|きょうと}をおいてない。 | If you want to see cherry blossoms in Japan, there's nowhere like Kyoto.
+? {社長|しゃちょう}にふさわしいのは{彼女|かのじょ}を＿＿ほかにいない。 | おいて | もって;よそに;{機|き}に | She's the only one fit to be president.
+? チャンスは{今|いま}をおいて＿＿ない。 | ほかに | ほどに;まで;より | This is our only chance.
+? この{問題|もんだい}を{解決|かいけつ}できるのは、あの{人|ひと}を＿＿いない。 | おいて | もって;{通|とお}して;めぐって | That person is the only one who can solve this problem.
+? {旅行|りょこう}するなら、{春|はる}をおいてほかに＿＿。 | ない | ある;いい;いる | If you're going to travel, spring is the only time.
+
+## to-atte | ～とあって | Because (it's a special case)
+p: Plain form / Noun + とあって
+> とあって gives a special reason that naturally leads to a result: "since it's…, (naturally)…". It's common in news reports.
+= {連休|れんきゅう}とあって、{観光|かんこう}{地|ち}はどこも{込|こ}んでいる。 | It's a long weekend, so tourist spots are packed everywhere.
+= {人気|にんき}{歌手|かしゅ}が{来|く}るとあって、{会場|かいじょう}は{若者|わかもの}でいっぱいだ。 | With a popular singer coming, the venue is full of young people.
+= {初|はじ}めての{海外|かいがい}{旅行|りょこう}とあって、{娘|むすめ}は{興奮|こうふん}している。 | It's her first trip abroad, so my daughter is excited.
+? {夏休|なつやす}み＿＿、{遊園|ゆうえん}{地|ち}は{家族|かぞく}{連|づ}れでにぎわっている。 | とあって | とあれば;ともなると;といえども | It's the summer holidays, so the amusement park is busy with families.
+? {年|ねん}に{一度|いちど}のセール＿＿、{朝|あさ}から{行列|ぎょうれつ}ができた。 | とあって | とはいえ;といっても;としても | It was the once-a-year sale, so a queue formed in the morning.
+? {久|ひさ}しぶりの{晴|は}れとあって、{公園|こうえん}には{人|ひと}が＿＿。 | {多|おお}い | {少|すく}なかろう;{多|おお}くしよう;{多|おお}いかい | It's the first fine day in ages, so the park is crowded.
+? {有名|ゆうめい}な{先生|せんせい}の{講演|こうえん}＿＿、{会場|かいじょう}は{満員|まんいん}だった。 | とあって | とあれ;ときたら;とばかりに | Since it was a lecture by a famous professor, the hall was full.
+
+## to-areba | ～とあれば | If it's for
+p: Plain form / Noun + とあれば
+> とあれば means "if it's (for) that, (I'll do anything)": {子供|こども}のためとあれば "if it's for my children". It shows willingness.
+= {家族|かぞく}のためとあれば、どんなことでもする。 | If it's for my family, I'll do anything.
+= {社長|しゃちょう}の{命令|めいれい}とあれば、{従|したが}うしかない。 | If it's the president's order, we have to obey.
+= {必要|ひつよう}とあれば、すぐに{参|まい}ります。 | If necessary, I'll come at once.
+? {子供|こども}の{夢|ゆめ}のため＿＿、{協力|きょうりょく}を{惜|お}しまない。 | とあれば | とあって;ともなると;といえども | If it's for my child's dream, I'll help in any way.
+? {君|きみ}の{頼|たの}み＿＿、{断|ことわ}れないよ。 | とあれば | とあって;としては;としたら | If it's you asking, I can't say no.
+? お{客様|きゃくさま}のご{要望|ようぼう}とあれば、＿＿。 | {対応|たいおう}いたします | {対応|たいおう}しかねました;{対応|たいおう}しないでしょう;{対応|たいおう}したかった | If that's what the customer wants, we'll accommodate it.
+? {必要|ひつよう}＿＿、{資料|しりょう}をお{送|おく}りします。 | とあれば | とあって;といえども;とばかりに | If needed, I'll send you the materials.
+
+## tomo-naru-to | ～ともなると・～ともなれば | Once one becomes
+p: Noun + ともなると ／ ともなれば
+> ともなると means "when it comes to (a higher level or a certain stage), naturally things are different": {大学生|だいがくせい}ともなると, {十二月|じゅうにがつ}ともなれば.
+= {社長|しゃちょう}ともなると、{毎日|まいにち}{忙|いそが}しい。 | When you're company president, you're busy every day.
+= {十二月|じゅうにがつ}ともなれば、{町|まち}はクリスマスの{飾|かざ}りでいっぱいだ。 | By December the town is full of Christmas decorations.
+= プロともなると、{練習|れんしゅう}の{量|りょう}が{違|ちが}う。 | When you're a pro, the amount of practice is on another level.
+? {高校生|こうこうせい}＿＿、{自分|じぶん}のことは{自分|じぶん}でするべきだ。 | ともなると | とあれば;とばかりに;とあって | By high school you should do things for yourself.
+? {週末|しゅうまつ}＿＿、この{店|みせ}は{客|きゃく}でいっぱいになる。 | ともなれば | と{思|おも}いきや;といえども;とばかりに | At weekends this shop gets packed.
+? {大|だい}{企業|きぎょう}ともなると、{社員|しゃいん}の{数|かず}も＿＿。 | {多|おお}い | {少|すく}ない;{多|おお}くない;{多|おお}かろう | A big company naturally has a lot of employees.
+? {夜中|よなか}＿＿、この{辺|あた}りは{真|ま}っ{暗|くら}になる。 | ともなると | としても;としたら;とすれば | By the middle of the night it's pitch dark around here.
+
+## to-iedomo | ～といえども | Even though; even
+p: Plain form / Noun + といえども
+> といえども is a formal "even though", "even if": {子供|こども}といえども "even a child", {専門家|せんもんか}といえども.
+= {子供|こども}といえども、ルールは{守|まも}らなければならない。 | Even children have to follow the rules.
+= {専門家|せんもんか}といえども、すべてを{知|し}っているわけではない。 | Even experts don't know everything.
+= いかなる{理由|りゆう}があるといえども、{暴力|ぼうりょく}は{許|ゆる}されない。 | Whatever the reason, violence is not acceptable.
+? {社長|しゃちょう}＿＿、{法律|ほうりつ}を{破|やぶ}ることはできない。 | といえども | とばかりに;とあって;とあれば | Even the company president can't break the law.
+? {小|ちい}さな{会社|かいしゃ}といえども、＿＿。 | {技術|ぎじゅつ}は{一流|いちりゅう}だ | {技術|ぎじゅつ}も{小|ちい}さい;{技術|ぎじゅつ}はないだろう;{技術|ぎじゅつ}を{学|まな}ぼう | It may be a small company, but its technology is first-rate.
+? プロ＿＿、{失敗|しっぱい}することはある。 | といえども | とあって;ともなれば;とばかりに | Even pros make mistakes.
+? {冗談|じょうだん}＿＿、{言|い}っていいことと{悪|わる}いことがある。 | といえども | とあって;とあれば;ともなると | Even as a joke, there are things you shouldn't say.
+
+## to-omoikiya | ～と思いきや | Contrary to what I thought
+p: Plain form + と{思|おも}いきや
+> と{思|おも}いきや means "I thought…, but actually…": the result was the opposite of what was expected. It's a little playful.
+= {晴|は}れると{思|おも}いきや、{雨|あめ}が{降|ふ}ってきた。 | I thought it would be sunny, but it started raining.
+= {簡単|かんたん}に{勝|か}てると{思|おも}いきや、{試合|しあい}は{延長|えんちょう}になった。 | We thought we'd win easily, but the match went into extra time.
+= もう{帰|かえ}ったかと{思|おも}いきや、{彼|かれ}はまだ{会社|かいしゃ}にいた。 | I thought he'd gone home, but he was still at the office.
+? {高|たか}いと＿＿、{意外|いがい}に{安|やす}かった。 | {思|おも}いきや | {思|おも}いつつ;{思|おも}うなり;{思|おも}えばこそ | I thought it'd be expensive, but it was surprisingly cheap.
+? {怒|おこ}られる＿＿、ほめられた。 | と{思|おも}いきや | とあって;とあれば;ともなると | I thought I'd get told off, but I was praised.
+? {試験|しけん}は{難|むずか}しいと{思|おも}いきや、＿＿。 | {簡単|かんたん}だった | {難|むずか}しかった;{難|むずか}しいだろう;{簡単|かんたん}にしよう | I thought the exam would be hard, but it was easy.
+? {彼|かれ}は{来|こ}ないと{思|おも}いきや、{一番|いちばん}に＿＿。 | {来|き}た | {来|こ}なかった;{来|く}るまい;{来|き}たがる | I thought he wouldn't come, but he was the first to arrive.
+
+## tokoro-o | ～ところを | Although (you are…) (polite)
+p: Plain form / Noun + の + ところを
+> ところを is used in polite apologies and thanks: お{忙|いそが}しいところを "although you are busy". The verb after it is often {申|もう}し{訳|わけ}ない, ありがとう or すみません.
+= お{忙|いそが}しいところを、ありがとうございました。 | Thank you for taking time out of your busy schedule.
+= お{休|やす}みのところを、{申|もう}し{訳|わけ}ありません。 | I'm sorry to disturb you on your day off.
+= {危|あぶ}ないところを{助|たす}けていただきました。 | You saved me when I was in danger.
+? お{疲|つか}れの＿＿、すみません。 | ところを | ところに;ところで;ところだ | I'm sorry to bother you when you're tired.
+? お{食事|しょくじ}{中|ちゅう}の＿＿、{失礼|しつれい}いたします。 | ところを | ばかりに;ついでに;うちに | Excuse me for interrupting your meal.
+? {寒|さむ}い＿＿、お{越|こ}しいただきありがとうございます。 | ところを | ところに;ところだ;ところで | Thank you for coming out in the cold.
+? {本来|ほんらい}ならこちらから{伺|うかが}う＿＿、わざわざ{来|き}ていただいて{恐縮|きょうしゅく}です。 | ところを | ところで;ところに;ところへ | I should have come to you; I'm sorry you came all this way.
+
+## mono-o | ～ものを | If only; when
+p: Plain form + ものを
+> ものを expresses regret or frustration: "if only you had…", "when (you could have)…". The speaker feels something could easily have been avoided.
+= {言|い}ってくれれば{手伝|てつだ}ったものを。 | I'd have helped if only you'd told me.
+= {早|はや}く{病院|びょういん}に{行|い}けばよかったものを、{我慢|がまん}したから{悪|わる}くなった。 | You should have gone to hospital sooner, but you put up with it and it got worse.
+= {謝|あやま}ればすむものを、{彼|かれ}は{意地|いじ}を{張|は}っている。 | An apology would settle it, but he's being stubborn.
+? {一言|ひとこと}{相談|そうだん}してくれれば{良|よ}かった＿＿。 | ものを | ものか;ものの;もので | If only you'd talked to me about it.
+? {気|き}をつけていれば{事故|じこ}は{防|ふせ}げた＿＿。 | ものを | ものだ;ものがある;ものなら | The accident could have been avoided if they'd been careful.
+? {黙|だま}っていればいいものを、また＿＿。 | {余計|よけい}なことを{言|い}った | {余計|よけい}なことを{言|い}わない;{余計|よけい}なことを{言|い}おう;{余計|よけい}なことを{言|い}うまい | He could've just kept quiet, but he said something unnecessary again.
+? {傘|かさ}を{持|も}って{行|い}けば{濡|ぬ}れずに{済|す}んだ＿＿。 | ものを | ものだから;ものなら;もので | I wouldn't have got wet if I'd taken an umbrella.
+
+## made-mo-nai | ～までもない・～までもなく | No need to
+p: Dictionary form + までもない ／ までもなく
+> までもない means something is so obvious that there's no need to do it: {言|い}うまでもない "needless to say".
+= {言|い}うまでもなく、{健康|けんこう}は{大切|たいせつ}だ。 | Needless to say, health is important.
+= そんな{簡単|かんたん}なことは、{調|しら}べるまでもない。 | There's no need to look up something that simple.
+= {電話|でんわ}するまでもないから、メールで{知|し}らせよう。 | There's no need to call; let's tell them by email.
+? {彼|かれ}の{実力|じつりょく}は、{説明|せつめい}する＿＿。 | までもない | ばかりだ;ものがある;わけがない | There's no need to explain how good he is.
+? {言|い}う＿＿、{遅刻|ちこく}はいけない。 | までもなく | までもない;までして;までに | Needless to say, being late is not allowed.
+? その{程度|ていど}のけがなら、{病院|びょういん}に{行|い}く＿＿。 | までもない | までだ;まで;までに | For a small injury like that, there's no need to go to hospital.
+? {答|こた}えは＿＿までもなく{明|あき}らかだ。 | {考|かんが}える | {考|かんが}えた;{考|かんが}えて;{考|かんが}えよう | The answer is obvious without even thinking about it.
+
+## made-da | ～までだ・～までのことだ | Simply; all that's left is
+p: Dictionary form + までだ ／ までのことだ ／ た-form + までだ
+> Dictionary form + までだ shows determination: "if…, then I'll simply…": だめなら、もう{一度|いちど}やるまでだ.
+> た-form + までだ means "I only did it because…, nothing more": {聞|き}かれたから{答|こた}えたまでだ.
+= {電車|でんしゃ}が{止|と}まったら、{歩|ある}いて{帰|かえ}るまでだ。 | If the trains stop, I'll just walk home.
+= {失敗|しっぱい}したら、またやり{直|なお}すまでのことだ。 | If I fail, I'll simply start again.
+= {私|わたし}は{思|おも}ったことを{言|い}ったまでだ。 | I only said what I thought.
+? だめなら、ほかの{店|みせ}を{探|さが}す＿＿。 | までだ | までもない;ものか;ことか | If it's no good, I'll just look for another shop.
+? {頼|たの}まれたからやった＿＿だ。 | まで | ほど;さえ;こそ | I only did it because I was asked.
+? {誰|だれ}も{手伝|てつだ}ってくれないなら、{一人|ひとり}でやる＿＿のことだ。 | まで | ほど;くらい;ばかり | If no one will help, I'll just do it myself.
+? {試験|しけん}に{落|お}ちたら、{来年|らいねん}＿＿までだ。 | {受|う}ける | {受|う}けた;{受|う}けよう;{受|う}けて | If I fail the exam, I'll just take it next year.
+
+## niwa-oyobanai | ～には及ばない | There's no need to
+p: Dictionary form / Noun + には{及|およ}ばない ／ ～に{及|およ}ばず
+> には{及|およ}ばない is a polite "there's no need to": ご{心配|しんぱい}には{及|およ}びません "please don't worry".
+> {足元|あしもと}にも{及|およ}ばない means "can't compare with", "is nowhere near as good as".
+= わざわざ{来|き}ていただくには{及|およ}びません。 | There's no need for you to come all this way.
+= ご{心配|しんぱい}には{及|およ}びません。 | Please don't worry.
+= {私|わたし}の{料理|りょうり}は{母|はは}の{料理|りょうり}の{足元|あしもと}にも{及|およ}ばない。 | My cooking is nowhere near as good as my mother's.
+? お{礼|れい}＿＿{及|およ}びません。 | には | では;とは;をも | There's no need to thank me.
+? {迎|むか}えに{来|く}る＿＿{及|およ}ばないよ。 | には | では;のは;とは | There's no need to come and pick me up.
+? {私|わたし}の{英語|えいご}は{彼|かれ}の{足元|あしもと}にも＿＿。 | {及|およ}ばない | {及|およ}ぶ;{及|およ}んだ;{及|およ}ぼう | My English is nowhere near as good as his.
+? ご{返信|へんしん}＿＿。 | には{及|およ}びません | にはなりません;にはいきません;にはありません | There's no need to reply.
+
+## beku | ～べく | In order to
+p: Dictionary form + べく ／ する → するべく / すべく
+> べく is a formal "in order to", used in writing and speeches: {夢|ゆめ}を{実現|じつげん}すべく "in order to realise my dream".
+= {医者|いしゃ}になるべく、{毎日|まいにち}{勉強|べんきょう}している。 | I study every day in order to become a doctor.
+= {問題|もんだい}を{解決|かいけつ}すべく、{会議|かいぎ}が{開|ひら}かれた。 | A meeting was held to solve the problem.
+= {期待|きたい}に{応|こた}えるべく、{全力|ぜんりょく}を{尽|つ}くします。 | I'll do my very best to live up to your expectations.
+? {優勝|ゆうしょう}す＿＿、{厳|きび}しい{練習|れんしゅう}を{続|つづ}けている。 | べく | べき;べからず;ように | They're training hard in order to win the title.
+? {事故|じこ}の{原因|げんいん}を{調|しら}べる＿＿、{専門家|せんもんか}が{集|あつ}められた。 | べく | べき;ほど;ばかりに | Experts were gathered to investigate the cause of the accident.
+? {留学|りゅうがく}の{夢|ゆめ}を＿＿べく、アルバイトでお{金|かね}をためた。 | かなえる | かなえた;かなえて;かなえよう | I saved money from my part-time job to fulfil my dream of studying abroad.
+? {新|しん}{記録|きろく}を{出|だ}す＿＿、{彼|かれ}は{練習|れんしゅう}を{重|かさ}ねた。 | べく | べき;べからず;べし | He practised again and again to set a new record.
+
+## zu-niwa-okanai | ～ずにはおかない・～ずにはすまない | Is bound to; must
+p: ない-form (～ない → ～ず) + にはおかない ／ にはすまない ／ ないではすまない
+> ずにはおかない means something will inevitably cause a feeling or result: {人|ひと}を{感動|かんどう}させずにはおかない "is bound to move people".
+> ずにはすまない means it won't be settled unless you do something: {謝|あやま}らずにはすまない "you'll have to apologise".
+= {彼|かれ}の{演技|えんぎ}は{観客|かんきゃく}を{感動|かんどう}させずにはおかない。 | His performance is bound to move the audience.
+= {大切|たいせつ}な{物|もの}を{壊|こわ}したのだから、{弁償|べんしょう}せずにはすまない。 | You broke something precious, so you'll have to pay for it.
+= この{事件|じけん}は{社会|しゃかい}に{影響|えいきょう}を{与|あた}えずにはおかないだろう。 | This case is bound to have an impact on society.
+? その{映画|えいが}は{見|み}る{人|ひと}を{泣|な}かせ＿＿。 | ずにはおかない | ずにすむ;ずじまいだ;ないではいられない | That film is bound to make people cry.
+? {迷惑|めいわく}をかけたのだから、{謝|あやま}ら＿＿すまない。 | ずには | ないで;なくて;ずも | You caused trouble, so you'll have to apologise.
+? {彼|かれ}の{発言|はつげん}は、{議論|ぎろん}を＿＿ずにはおかないだろう。 | {呼|よ}ば | {呼|よ}ぶ;{呼|よ}んで;{呼|よ}び | His remark is bound to provoke debate.
+? {嘘|うそ}がばれたら、{説明|せつめい}せず＿＿すまないだろう。 | には | とも;では;まで | If the lie comes out, you'll have to explain.
+
+## te-yamanai | ～てやまない | Never stop (wishing)
+p: て-form + やまない
+> てやまない expresses a strong, lasting feeling, mostly with {願|ねが}う, {祈|いの}る, {期待|きたい}する, {愛|あい}する: "I sincerely hope…".
+= {皆様|みなさま}のご{健康|けんこう}を{願|ねが}ってやみません。 | I sincerely wish you all good health.
+= {彼|かれ}は{故郷|こきょう}を{愛|あい}してやまなかった。 | He loved his hometown deeply all his life.
+= {子供|こども}たちの{成功|せいこう}を{期待|きたい}してやまない。 | I truly hope the children will succeed.
+? {平和|へいわ}を{願|ねが}って＿＿。 | やまない | ならない;たまらない;しかたがない | I sincerely pray for peace.
+? {卒業生|そつぎょうせい}の{活躍|かつやく}を{期待|きたい}して＿＿。 | やみません | なりません;いけません;おりません | I truly hope our graduates will do well.
+? {彼女|かのじょ}は{音楽|おんがく}を{愛|あい}して＿＿{人|ひと}だった。 | やまない | ばかりの;たまらない;しかたない | She was someone who loved music deeply.
+? ご{成功|せいこう}を＿＿やみません。 | {祈|いの}って | {祈|いの}る;{祈|いの}った;{祈|いの}り | I sincerely pray for your success.
+
+## kiwamaru | ～極まる・～極まりない | Extremely
+p: な-adj stem + {極|きわ}まる ／ {極|きわ}まりない
+> {極|きわ}まる and {極|きわ}まりない mean "extremely", usually with negative words: {失礼|しつれい}{極|きわ}まりない "extremely rude", {危険|きけん}{極|きわ}まる.
+= {彼|かれ}の{態度|たいど}は{失礼|しつれい}{極|きわ}まりない。 | His attitude is extremely rude.
+= {夜中|よなか}に{大声|おおごえ}で{歌|うた}うなんて、{迷惑|めいわく}{極|きわ}まる。 | Singing loudly in the middle of the night is a terrible nuisance.
+= この{道|みち}は{危険|きけん}{極|きわ}まりない。 | This road is extremely dangerous.
+? {連絡|れんらく}もなしに{休|やす}むとは、{無責任|むせきにん}＿＿。 | {極|きわ}まりない | {極|きわ}まった;{極|きわ}めない;{極|きわ}まらない | Taking a day off without telling anyone is utterly irresponsible.
+? その{計画|けいかく}は{無謀|むぼう}＿＿ものだった。 | {極|きわ}まる | {極|きわ}めた;{極|きわ}まらない;{極|きわ}めよう | The plan was utterly reckless.
+? {彼|かれ}の{運転|うんてん}は{乱暴|らんぼう}＿＿ない。 | {極|きわ}まり | {極|きわ}め;{極|きわ}まら;{極|きわ}まる | His driving is extremely reckless.
+? このやり{方|かた}は{非|ひ}{効率|こうりつ}＿＿。 | {極|きわ}まりない | {極|きわ}まった;{極|きわ}まらない;{極|きわ}めない | This way of doing things is extremely inefficient.
+
+## shimatsu | ～始末だ | End up (badly)
+p: Dictionary form / ない-form + {始末|しまつ}だ
+> {始末|しまつ}だ describes a bad result that came at the end of a series of bad things: "and in the end, he even…". It shows the speaker's criticism.
+= {彼|かれ}は{遅刻|ちこく}ばかりして、ついに{会社|かいしゃ}をクビになる{始末|しまつ}だ。 | He was always late, and in the end he got fired.
+= {弟|おとうと}は{勉強|べんきょう}もせず{遊|あそ}んでばかりで、とうとう{留年|りゅうねん}する{始末|しまつ}だ。 | My brother did nothing but play and ended up repeating a year.
+= {何|なん}{度|ど}{注意|ちゅうい}しても{聞|き}かず、{最後|さいご}には{逆|ぎゃく}に{怒|おこ}り{出|だ}す{始末|しまつ}だ。 | However often I warn him he won't listen, and in the end he even gets angry at me.
+? お{金|かね}を{使|つか}いすぎて、{友達|ともだち}に{借金|しゃっきん}する＿＿だ。 | {始末|しまつ} | {以上|いじょう};{結果|けっか};{最後|さいご} | He spent too much and ended up borrowing from friends.
+? {夜更|よふ}かしを{続|つづ}けて、{授業|じゅぎょう}{中|ちゅう}に{寝|ね}る＿＿。 | {始末|しまつ}だ | {以上|いじょう}だ;{限|かぎ}りだ;せいだ | He kept staying up late and ended up falling asleep in class.
+? {彼女|かのじょ}は{約束|やくそく}を{何|なん}{度|ど}も{忘|わす}れ、とうとう＿＿{始末|しまつ}だ。 | {結婚式|けっこんしき}にも{遅|おく}れる | {結婚式|けっこんしき}に{遅|おく}れない;{結婚式|けっこんしき}に{遅|おく}れよう;{結婚式|けっこんしき}に{遅|おく}れたい | She kept forgetting things, and in the end she was even late for the wedding.
+? {何|なに}を{言|い}っても{聞|き}かず、ついには{家|いえ}を＿＿{始末|しまつ}だ。 | {出|で}て{行|い}く | {出|で}て{行|い}った;{出|で}て{行|い}こう;{出|で}て{行|い}かせ | He wouldn't listen to anything, and in the end he walked out of the house.
+
+## no-itari | ～の至り | Utmost; extremely
+p: Noun + の{至|いた}り(です)
+> の{至|いた}り is a formal set phrase for strong feelings: {光栄|こうえい}の{至|いた}り "a great honour", {恐縮|きょうしゅく}の{至|いた}り "extremely sorry", {若気|わかげ}の{至|いた}り "youthful folly".
+= このような{賞|しょう}をいただき、{光栄|こうえい}の{至|いた}りです。 | It's a great honour to receive such an award.
+= ご{迷惑|めいわく}をおかけして、{恐縮|きょうしゅく}の{至|いた}りです。 | I'm terribly sorry to have caused you trouble.
+= あれは{若気|わかげ}の{至|いた}りだった。 | That was the folly of youth.
+? {皆様|みなさま}にお{集|あつ}まりいただき、{感激|かんげき}の＿＿です。 | {至|いた}り | {始末|しまつ};{限|かぎ}り;{次第|しだい} | I'm deeply moved that you've all gathered here.
+? お{褒|ほ}めの{言葉|ことば}をいただき、{光栄|こうえい}の＿＿です。 | {至|いた}り | {始末|しまつ};{次第|しだい};ところ | I'm deeply honoured by your kind words.
+? {若|わか}い{時|とき}の{失敗|しっぱい}は、{若気|わかげ}の＿＿だ。 | {至|いた}り | {始末|しまつ};{次第|しだい};{限|かぎ}り | My early mistakes were just youthful folly.
+? {大変|たいへん}なご{迷惑|めいわく}をおかけし、＿＿の{至|いた}りです。 | {恐縮|きょうしゅく} | {光栄|こうえい};{感激|かんげき};{残念|ざんねん}に | I'm extremely sorry for the great inconvenience.
+
+## zukume | ～ずくめ・～まみれ・～ぐるみ | Full of; covered in; whole
+p: Noun + ずくめ ／ Noun + まみれ ／ Noun + ぐるみ
+> ずくめ means "nothing but (good things)": いいことずくめ. まみれ means "covered in (something unpleasant)": {泥|どろ}まみれ, {汗|あせ}まみれ.
+> ぐるみ means "including everyone": {家族|かぞく}ぐるみの{付|つ}き{合|あ}い "a friendship between whole families".
+= {今年|ことし}はいいことずくめの{一年|いちねん}だった。 | This year was full of good things.
+= {子供|こども}たちは{泥|どろ}まみれになって{遊|あそ}んでいる。 | The kids are playing, covered in mud.
+= {隣|となり}の{家|いえ}とは{家族|かぞく}ぐるみの{付|つ}き{合|あ}いだ。 | Our whole family is friends with the family next door.
+? {会社|かいしゃ}は{借金|しゃっきん}＿＿で、{倒産|とうさん}{寸前|すんぜん}だ。 | まみれ | ずくめ;ぐるみ;だらけに | The company is drowning in debt and on the verge of bankruptcy.
+? {合格|ごうかく}、{結婚|けっこん}と、{今年|ことし}はおめでたいこと＿＿だ。 | ずくめ | まみれ;ぐるみ;っぽい | With exams passed and a wedding, this year has been one celebration after another.
+? {町|まち}＿＿で{祭|まつ}りの{準備|じゅんび}をしている。 | ぐるみ | ずくめ;まみれ;がち | The whole town is getting ready for the festival.
+? {汗|あせ}＿＿になって{働|はたら}いた。 | まみれ | ずくめ;ぐるみ;{気味|きみ} | I worked until I was drenched in sweat.
+
+## meku | ～めく | Show signs of
+p: Noun + めく ／ めいた + Noun
+> めく means "to take on the feel of": {春|はる}めく "to feel like spring", {冗談|じょうだん}めいた "joking", {皮肉|ひにく}めいた "sarcastic-sounding".
+= {三月|さんがつ}になって、だんだん{春|はる}めいてきた。 | It's March and it's gradually starting to feel like spring.
+= {彼|かれ}は{冗談|じょうだん}めいた{口調|くちょう}で{言|い}った。 | He said it in a joking tone.
+= {謎|なぞ}めいた{手紙|てがみ}が{届|とど}いた。 | A mysterious letter arrived.
+? {日差|ひざ}しが{暖|あたた}かくなり、{春|はる}＿＿きた。 | めいて | じみて;ぶって;がちに | The sun is warmer, and it's starting to feel like spring.
+? {彼|かれ}の{言葉|ことば}には{皮肉|ひにく}＿＿{響|ひび}きがあった。 | めいた | ずくめの;ぶった;がちな | There was a sarcastic ring to his words.
+? {秋|あき}＿＿{風|かぜ}が{吹|ふ}いている。 | めいた | ぶった;がちの;っぽく | An autumnal wind is blowing.
+? {彼女|かのじょ}は{謎|なぞ}＿＿{笑顔|えがお}を{見|み}せた。 | めいた | ぶった;じみる;っぽさ | She gave a mysterious smile.
+
+## jimiru | ～じみる・～ぶる | Smack of; pretend to be
+p: Noun + じみる ／ じみた ／ Noun / い-adj stem + ぶる ／ ぶった
+> じみる means "to look like (something unpleasant)": {子供|こども}じみた "childish", {年寄|としよ}りじみた.
+> ぶる means "to act as if": {偉|えら}ぶる "to act important", {上品|じょうひん}ぶる.
+= そんな{子供|こども}じみたことはやめなさい。 | Stop being so childish.
+= {彼|かれ}は{先輩|せんぱい}ぶって、{新人|しんじん}に{命令|めいれい}している。 | He's acting the senior and ordering the newcomers about.
+= {上品|じょうひん}ぶって{話|はな}すのは{疲|つか}れる。 | Trying to sound refined is tiring.
+? いい{大人|おとな}が{子供|こども}＿＿ことを{言|い}うな。 | じみた | めいた;ぶった;っぽさ | Grown adults shouldn't say such childish things.
+? {彼|かれ}は{何|なん}でも{知|し}っている＿＿をする。 | ふり | ぶり;じみ;めき | He acts as if he knows everything.
+? {偉|えら}＿＿{態度|たいど}が{嫌|きら}われている。 | ぶった | じみた;めいた;がちな | People dislike his self-important attitude.
+? {彼|かれ}の{考|かんが}え{方|かた}は{年寄|としよ}り＿＿いる。 | じみて | めいて;ぶって;がちで | His way of thinking is like an old man's.
+
+## sura | ～すら・～ですら | Even
+p: Noun (+ particle) + すら ／ Noun + ですら
+> すら means "even (something basic)", stressing a surprising extreme, usually with a negative: {名前|なまえ}すら{書|か}けない "can't even write their name". It's like さえ but more written.
+= {忙|いそが}しくて、{食事|しょくじ}をする{時間|じかん}すらない。 | I'm so busy I don't even have time to eat.
+= {専門家|せんもんか}ですら{分|わ}からない{問題|もんだい}だ。 | It's a problem even experts don't understand.
+= {彼|かれ}は{自分|じぶん}の{名前|なまえ}すら{書|か}けなかった。 | He couldn't even write his own name.
+? {疲|つか}れて、{立|た}つこと＿＿できなかった。 | すら | こそ;ばかり;だけ | I was so tired I couldn't even stand.
+? {子供|こども}＿＿{知|し}っていることだ。 | ですら | ばかり;だけで;ほどに | Even a child knows that.
+? {彼|かれ}とは{連絡|れんらく}＿＿{取|と}れない。 | すら | こそ;ほど;まで | I can't even get in touch with him.
+? {当時|とうじ}は{電話|でんわ}＿＿なかった。 | すら | こそ;ほど;だけ | Back then there wasn't even a telephone.
+
+## wa-oroka | ～はおろか | Let alone
+p: Noun + はおろか ～も / ～さえ / ～すら
+> はおろか means "not only (the obvious thing), but not even…": {漢字|かんじ}はおろか、ひらがなも{書|か}けない. The second half usually stresses something more basic.
+= {彼|かれ}は{漢字|かんじ}はおろか、ひらがなも{読|よ}めない。 | He can't read hiragana, let alone kanji.
+= {忙|いそが}しくて、{旅行|りょこう}はおろか、{休|やす}みもない。 | I'm so busy I don't even get days off, let alone holidays.
+= {骨折|こっせつ}して、{走|はし}ることはおろか、{歩|ある}くこともできない。 | I broke a bone and can't even walk, let alone run.
+? {貯金|ちょきん}＿＿、{今月|こんげつ}の{家賃|やちん}も{払|はら}えない。 | はおろか | をよそに;ならでは;にひきかえ | I can't even pay this month's rent, let alone save.
+? {海外|かいがい}{旅行|りょこう}はおろか、{国内|こくない}{旅行|りょこう}＿＿したことがない。 | も | を;が;に | I've never even travelled in my own country, let alone abroad.
+? {声|こえ}をかけるのはおろか、＿＿もできなかった。 | {目|め}を{合|あ}わせること | {目|め}を{合|あ}わせた;{目|め}を{合|あ}わせよう;{目|め}を{合|あ}わせる | I couldn't even make eye contact, let alone speak to her.
+? {料理|りょうり}＿＿、お{湯|ゆ}も{沸|わ}かせない。 | はおろか | はさておき;はともかく;ならでは | He can't even boil water, let alone cook.
+
+## mo-saru-koto-nagara | ～もさることながら | Not only…but also
+p: Noun + もさることながら
+> もさることながら means "(A) is of course good, but (B) is even more so". It's a polished way to praise two things.
+= この{店|みせ}は{味|あじ}もさることながら、サービスも{素晴|すば}らしい。 | The food here is great, but the service is even better.
+= {彼女|かのじょ}は{歌|うた}もさることながら、{演技|えんぎ}も{上手|じょうず}だ。 | She's a fine singer, and an excellent actress too.
+= {試験|しけん}の{結果|けっか}もさることながら、{毎日|まいにち}の{努力|どりょく}が{大切|たいせつ}だ。 | The exam result matters, but daily effort matters even more.
+? この{映画|えいが}はストーリー＿＿、{音楽|おんがく}も{素晴|すば}らしい。 | もさることながら | はおろか;にひきかえ;をよそに | The story of this film is great, and so is the music.
+? {景色|けしき}もさることながら、＿＿。 | {料理|りょうり}もおいしかった | {料理|りょうり}はおいしくなかった;{料理|りょうり}を{食|た}べよう;{料理|りょうり}を{作|つく}りたい | The scenery was lovely, and the food was delicious too.
+? {能力|のうりょく}もさることながら、{人柄|ひとがら}＿＿{大事|だいじ}だ。 | も | を;が;に | Ability matters, but character matters too.
+? {値段|ねだん}＿＿、デザインがいい。 | もさることながら | をよそに;ならでは;はおろか | The price is good, and the design is even better.
+
+## de-are | ～であれ | Whether; even if
+p: Noun + であれ ／ ～であれ～であれ ／ {疑問|ぎもん}{詞|し} + であれ
+> であれ means "whatever / whoever it is", "even if it's…": {誰|だれ}であれ "whoever it is". With two nouns, "whether A or B".
+= {理由|りゆう}が{何|なん}であれ、{遅刻|ちこく}はいけない。 | Whatever the reason, being late isn't acceptable.
+= {子供|こども}であれ{大人|おとな}であれ、ルールは{守|まも}るべきだ。 | Whether child or adult, everyone should follow the rules.
+= どんな{仕事|しごと}であれ、{責任|せきにん}を{持|も}ってやりなさい。 | Whatever the job, do it responsibly.
+? {相手|あいて}が{誰|だれ}＿＿、{失礼|しつれい}なことを{言|い}ってはいけない。 | であれ | とあれば;として;にしては | Whoever you're talking to, you mustn't be rude.
+? {雨|あめ}であれ{雪|ゆき}＿＿、{試合|しあい}は{行|おこな}われる。 | であれ | として;ゆえ;ならば | Rain or snow, the match will go ahead.
+? どんな{小|ちい}さなこと＿＿、{報告|ほうこく}してください。 | であれ | ゆえに;として;にして | However small, please report it.
+? {結果|けっか}がどう＿＿、{最後|さいご}まで{頑張|がんば}ろう。 | であれ | とあれば;としたら;とあって | Whatever the result, let's keep going to the end.
+
+## ikan | ～いかんによって・～いかんにかかわらず | Depending on; regardless of
+p: Noun + (の)いかんによって ／ いかんでは ／ いかんにかかわらず ／ いかんを{問|と}わず
+> いかん is a formal word for "how something turns out". いかんによって means "depending on"; いかんにかかわらず and いかんを{問|と}わず mean "regardless of".
+= {結果|けっか}のいかんによって、{次|つぎ}の{計画|けいかく}を{決|き}める。 | We'll decide the next plan depending on the result.
+= {理由|りゆう}のいかんにかかわらず、{返品|へんぴん}はできません。 | Returns are not accepted, regardless of the reason.
+= {成績|せいせき}いかんでは、{奨学|しょうがく}{金|きん}がもらえる。 | Depending on your grades, you may get a scholarship.
+? {天候|てんこう}の＿＿によっては、{中止|ちゅうし}になることもある。 | いかん | {次第|しだい};{以上|いじょう};{限|かぎ}り | Depending on the weather, it may be cancelled.
+? {年齢|ねんれい}のいかんを＿＿、{誰|だれ}でも{参加|さんか}できる。 | {問|と}わず | よそに;もって;{機|き}に | Anyone can take part, regardless of age.
+? {本人|ほんにん}の{努力|どりょく}＿＿で、{結果|けっか}は{変|か}わる。 | いかん | ならでは;すら;ゆえ | The result depends on the person's effort.
+? {理由|りゆう}のいかんに＿＿、{無断|むだん}{欠勤|けっきん}は{認|みと}められない。 | かかわらず | {即|そく}して;{先駆|さきが}けて;{至|いた}って | Unauthorised absence is not permitted, whatever the reason.
+
+## koto-nashi-ni | ～ことなしに・～なくして(は) | Without
+p: Dictionary form + ことなしに ／ Noun + なくして(は) ／ なくしては～ない
+> ことなしに means "without doing". なくしては means "without (something essential), (it can't happen)": {努力|どりょく}なくして{成功|せいこう}はない "there's no success without effort".
+= {努力|どりょく}なくして{成功|せいこう}はない。 | There's no success without effort.
+= {皆|みな}さんの{協力|きょうりょく}なくしては、この{仕事|しごと}は{完成|かんせい}しなかった。 | Without your help, this work would never have been finished.
+= {人|ひと}は{誰|だれ}かに{頼|たよ}ることなしに{生|い}きていけない。 | No one can live without relying on someone.
+? {愛|あい}＿＿、{子育|こそだ}てはできない。 | なくして | ながらに;ならでは;すら | You can't raise children without love.
+? {失敗|しっぱい}する＿＿、{成長|せいちょう}はない。 | ことなしに | ことだし;ことに;ことか | There's no growth without failure.
+? {健康|けんこう}なくしては、＿＿。 | {何|なに}もできない | {何|なん}でもできる;{何|なに}かしよう;{何|なに}もしなかった | Without your health, you can't do anything.
+? {本人|ほんにん}の{同意|どうい}＿＿、{手術|しゅじゅつ}はできない。 | なくして | ながら;どころか;ばかりに | Surgery can't be done without the patient's consent.
+
+## nai-made-mo | ～ないまでも | Even if not
+p: ない-form + までも
+> ないまでも means "even if not (the full thing), at least…": {毎日|まいにち}とは{言|い}わないまでも "if not every day, at least…".
+= {毎日|まいにち}とは{言|い}わないまでも、{週|しゅう}に{一度|いちど}は{運動|うんどう}したほうがいい。 | If not every day, you should at least exercise once a week.
+= {優勝|ゆうしょう}できないまでも、{決勝|けっしょう}には{進|すす}みたい。 | Even if we can't win, I'd like to reach the final.
+= {手伝|てつだ}わないまでも、{邪魔|じゃま}はしないでほしい。 | Even if you won't help, at least don't get in the way.
+? {完璧|かんぺき}とは{言|い}わ＿＿、もう{少|すこ}し{丁寧|ていねい}に{書|か}いてほしい。 | ないまでも | ないことには;ないうちに;ないばかりか | It doesn't have to be perfect, but I'd like it written a bit more carefully.
+? {毎日|まいにち}とは{言|い}わないまでも、＿＿{電話|でんわ}してね。 | たまには | {毎日|まいにち};いつも;{絶対|ぜったい}に | If not every day, call me now and then.
+? {全部|ぜんぶ}は{覚|おぼ}えられないまでも、＿＿は{覚|おぼ}えよう。 | {半分|はんぶん} | {全部|ぜんぶ};{一|ひと}つも;{何|なに}も | Even if you can't learn them all, learn at least half.
+? {謝|あやま}らない＿＿、{説明|せつめい}くらいはするべきだ。 | までも | ばかりか;うちに;ことには | Even if he won't apologise, he should at least explain.
+
+## ga-saigo | ～が最後・～たら最後 | Once (something happens), that's it
+p: た-form + が{最後|さいご} ／ た-form + ら{最後|さいご}
+> が{最後|さいご} means "once (you do X), there's no stopping/going back": {寝|ね}たが{最後|さいご}、{朝|あさ}まで{起|お}きない. It warns of an unstoppable result.
+= {彼|かれ}は{寝|ね}たが{最後|さいご}、{何|なに}があっても{起|お}きない。 | Once he's asleep, nothing will wake him.
+= このゲームは{始|はじ}めたら{最後|さいご}、やめられなくなる。 | Once you start this game, you can't stop.
+= {秘密|ひみつ}を{話|はな}したが{最後|さいご}、すぐにみんなに{広|ひろ}まる。 | Once you tell a secret, everyone knows straight away.
+? お{酒|さけ}を{飲|の}んだ＿＿、{彼|かれ}は{朝|あさ}まで{帰|かえ}らない。 | が{最後|さいご} | からには;{以上|いじょう};ばかりに | Once he starts drinking, he doesn't come home till morning.
+? {彼女|かのじょ}に{話|はな}したら＿＿、{町中|まちじゅう}に{広|ひろ}まる。 | {最後|さいご} | {最初|さいしょ};{最高|さいこう};{最近|さいきん} | Tell her, and the whole town will know.
+? この{本|ほん}は{読|よ}み＿＿たが{最後|さいご}、{止|と}まらない。 | {始|はじ}め | {始|はじ}まり;{始|はじ}めて;{始|はじ}まっ | Once you start reading this book, you can't put it down.
+? {一度|いちど}うそをついた＿＿、{信用|しんよう}されなくなる。 | が{最後|さいご} | ところで;ものの;どころか | Once you've lied, people won't trust you.
+
+## ba-soremade | ～ばそれまでだ | That's the end of it
+p: ば-form + それまでだ
+> ばそれまでだ means "if that happens, it's all over / all for nothing": {壊|こわ}れればそれまでだ.
+= いくら{準備|じゅんび}しても、{雨|あめ}が{降|ふ}ればそれまでだ。 | However much we prepare, if it rains that's the end of it.
+= {高|たか}いカメラでも、{使|つか}わなければそれまでだ。 | Even an expensive camera is wasted if you don't use it.
+= {一生懸命|いっしょうけんめい}{勉強|べんきょう}しても、{試験|しけん}の{日|ひ}に{病気|びょうき}になればそれまでだ。 | Study as hard as you like; if you're ill on exam day, it's all for nothing.
+? どんなにいい{計画|けいかく}でも、{実行|じっこう}しなければ＿＿。 | それまでだ | それからだ;それほどだ;そればかりだ | However good a plan is, it's worthless if you don't carry it out.
+? 「{仕方|しかた}がない」と{言|い}ってしまえば＿＿だが、もう{少|すこ}し{考|かんが}えよう。 | それまで | それほど;それから;そのうえ | Saying "it can't be helped" would end it, but let's think a bit more.
+? {鍵|かぎ}をかけ{忘|わす}れれば＿＿だ。 | それまで | それほど;それだけ;それくらい | If you forget to lock it, that's that.
+? どんなに{才能|さいのう}があっても、{努力|どりょく}しなければ＿＿。 | それまでだ | それからだ;それだけだ;それほどだ | However talented you are, without effort it comes to nothing.
+
+## katagata | ～かたがた・～かたわら・～がてら | While; also as
+p: Noun + かたがた ／ Dictionary form / Noun + の + かたわら ／ Verb stem / Noun + がてら
+> These three join two purposes. かたがた is formal: お{礼|れい}かたがた "also to thank you". かたわら means doing something on the side over a long time: {仕事|しごと}のかたわら. がてら is casual: {散歩|さんぽ}がてら "while out for a walk".
+= お{礼|れい}かたがた、ご{挨拶|あいさつ}に{伺|うかが}いました。 | I've come to say hello and to thank you.
+= {彼|かれ}は{会社|かいしゃ}に{勤|つと}めるかたわら、{小説|しょうせつ}を{書|か}いている。 | He writes novels on the side while working at a company.
+= {散歩|さんぽ}がてら、{本屋|ほんや}に{寄|よ}った。 | I dropped in at a bookshop while I was out for a walk.
+? {報告|ほうこく}＿＿、{先生|せんせい}のお{宅|たく}を{訪|たず}ねた。 | かたがた | ながらに;かたわら;ついでで | I visited my teacher's house to give my report and pay my respects.
+? {子育|こそだ}ての＿＿、ボランティアをしている。 | かたわら | かたがた;がてら;ばかり | I volunteer alongside raising my children.
+? {買|か}い{物|もの}＿＿、{駅|えき}まで{歩|ある}いた。 | がてら | かたわら;ついでで;ながらに | I walked to the station, doing some shopping on the way.
+? {彼女|かのじょ}は{大学|だいがく}に{通|かよ}う＿＿、カフェで{働|はたら}いている。 | かたわら | がてら;かたがた;ついで | She works at a café alongside going to university.
+
+## tokitara | ～ときたら | When it comes to (complaint)
+p: Noun + ときたら
+> ときたら introduces a topic the speaker is fed up with or critical of: "as for…, honestly…". It's conversational.
+= うちの{息子|むすこ}ときたら、{毎日|まいにち}ゲームばかりしている。 | As for my son, honestly, all he does is play games.
+= この{店|みせ}の{店員|てんいん}ときたら、{本当|ほんとう}に{愛想|あいそ}が{悪|わる}い。 | The staff in this shop are really unfriendly.
+= {最近|さいきん}の{天気|てんき}ときたら、{暑|あつ}かったり{寒|さむ}かったりで{困|こま}る。 | The weather lately is a pain, hot one day and cold the next.
+? {部長|ぶちょう}＿＿、いつも{話|はなし}が{長|なが}い。 | ときたら | とあれば;としては;とあって | Our manager always goes on and on.
+? うちの{犬|いぬ}ときたら、＿＿。 | {何|なん}でもかじってしまう | とてもおとなしくていい;{何|なに}も{食|た}べないでしょう;もっとかじろう | As for our dog, he chews absolutely everything.
+? あの{人|ひと}＿＿、{約束|やくそく}を{守|まも}ったことがない。 | ときたら | といえども;にひきかえ;ならでは | That person has never once kept a promise.
+? この{町|まち}のバス＿＿、{時間|じかん}{通|どお}りに{来|き}たためしがない。 | ときたら | としたら;とすれば;といえども | The buses in this town never come on time.
+
+## to-bakari-ni | ～とばかりに・～んばかりに | As if to say
+p: Plain form / imperative / quote + とばかりに ／ ない-form (～ない → ～ん) + ばかりに (する → せん)
+> とばかりに means acting as if saying something: 「{早|はや}く{帰|かえ}れ」とばかりに "as if to say 'go home'".
+> んばかりに means "almost to the point of": {泣|な}かんばかり "almost in tears", あふれんばかり "almost overflowing".
+= {店員|てんいん}は「{早|はや}く{帰|かえ}れ」とばかりに{片付|かたづ}けを{始|はじ}めた。 | The staff started tidying up, as if to say "go home".
+= {彼女|かのじょ}は{泣|な}かんばかりに{頼|たの}んできた。 | She begged me, almost in tears.
+= {会場|かいじょう}はあふれんばかりの{人|ひと}だった。 | The hall was almost overflowing with people.
+? {彼|かれ}は「{待|ま}ってました」＿＿、{立|た}ち{上|あ}がった。 | とばかりに | とあれば;ときたら;といえども | He stood up as if to say "at last".
+? {犬|いぬ}は{遊|あそ}んでほしいと{言|い}わ＿＿ばかりに、しっぽを{振|ふ}った。 | ん | ない;なく;ず | The dog wagged its tail, as if begging to play.
+? {彼女|かのじょ}はあふれ＿＿ばかりの{笑顔|えがお}で{迎|むか}えてくれた。 | ん | ない;た;ず | She welcomed us with a beaming smile.
+? {子供|こども}は「いやだ」とばかりに、{首|くび}を＿＿。 | {振|ふ}った | {振|ふ}ろう;{振|ふ}るな;{振|ふ}らせた | The child shook his head, as if to say "no".
+
+## taru-mono | ～たるもの | As a (proper)…
+p: Noun + たるもの(は) ／ Noun + たる + Noun
+> たるもの means "anyone who is (a proper)…, should…". It states what a role requires and sounds formal or old-fashioned.
+= {教師|きょうし}たるもの、{生徒|せいと}の{手本|てほん}でなければならない。 | A teacher must be a model for students.
+= {社会|しゃかい}{人|じん}たるもの、{時間|じかん}を{守|まも}るべきだ。 | A working adult should be punctual.
+= {医者|いしゃ}たる{者|もの}、{患者|かんじゃ}の{気持|きも}ちを{考|かんが}えるべきだ。 | A doctor should think about how patients feel.
+? {親|おや}＿＿、{子供|こども}を{守|まも}らなければならない。 | たるもの | ともなると;とあれば;ときたら | Parents must protect their children.
+? リーダーたるもの、{責任|せきにん}から＿＿べきではない。 | {逃|に}げる | {逃|に}げた;{逃|に}げよう;{逃|に}げて | A leader should not run from responsibility.
+? プロ＿＿、{言|い}い{訳|わけ}をしてはいけない。 | たるもの | といえど;とばかり;ときたら | A professional mustn't make excuses.
+? {政治家|せいじか}＿＿{者|もの}、{国民|こくみん}の{声|こえ}を{聞|き}くべきだ。 | たる | なる;ある;する | A politician should listen to the people.
+
+## ni-iwasereba | ～に言わせれば | According to (someone's view)
+p: Noun + に{言|い}わせれば ／ に{言|い}わせると
+> に{言|い}わせれば gives one person's strong or unusual opinion: "if you ask…, (they'd say)…".
+= {母|はは}に{言|い}わせれば、{私|わたし}はまだ{子供|こども}だそうだ。 | If you ask my mother, I'm still a child.
+= {専門家|せんもんか}に{言|い}わせると、この{地震|じしん}は{前|まえ}から{予想|よそう}されていた。 | According to experts, this earthquake had been predicted.
+= {私|わたし}に{言|い}わせれば、その{計画|けいかく}は{無理|むり}だ。 | If you ask me, that plan is impossible.
+? {祖父|そふ}に＿＿、{昔|むかし}の{方|ほう}が{良|よ}かったらしい。 | {言|い}わせれば | {言|い}われれば;{言|い}っては;{言|い}うなら | If you ask my grandfather, things were better in the old days.
+? {彼女|かのじょ}に{言|い}わせると、この{店|みせ}が＿＿だそうだ。 | {一番|いちばん}おいしい | {一番|いちばん}おいしかろう;{一番|いちばん}おいしくしよう;{一番|いちばん}おいしいか | She says this is the best restaurant.
+? {私|わたし}に{言|い}わせれば、あれは＿＿だ。 | {失敗|しっぱい} | {失敗|しっぱい}させよう;{失敗|しっぱい}しない;{失敗|しっぱい}しろ | If you ask me, that was a failure.
+? {父|ちち}＿＿{言|い}わせれば、{若者|わかもの}は{努力|どりょく}が{足|た}りないそうだ。 | に | が;を;で | My father says young people don't try hard enough.
+
+## kara-aru | ～からある・～からの | As much as
+p: Number + からある ／ からする ／ からの
+> からある stresses a large amount: {十|じゅう}キロからある "weighing as much as ten kilos". からする is for prices; からの is for numbers of people.
+= {彼|かれ}は{二十|にじゅう}キロからある{荷物|にもつ}を{一人|ひとり}で{運|はこ}んだ。 | He carried a load of as much as twenty kilos on his own.
+= {百万円|ひゃくまんえん}からする{時計|とけい}を{買|か}った。 | He bought a watch costing a million yen or more.
+= {会場|かいじょう}には{一万人|いちまんにん}からの{人|ひと}が{集|あつ}まった。 | Upwards of ten thousand people gathered at the venue.
+? {三|さん}メートル＿＿{雪|ゆき}が{積|つ}もった。 | からある | からには;からこそ;からして | Snow piled up as deep as three metres.
+? {五十万円|ごじゅうまんえん}から＿＿バッグを{買|か}った。 | する | ある;いる;なる | She bought a bag costing five hundred thousand yen or more.
+? {千人|せんにん}＿＿ファンが{空港|くうこう}に{集|あつ}まった。 | からの | からには;からして;からといって | Over a thousand fans gathered at the airport.
+? {彼|かれ}は{百|ひゃく}キロ＿＿{重|おも}さの{石|いし}を{持|も}ち{上|あ}げた。 | からある | からといって;からこそ;からには | He lifted a stone weighing as much as a hundred kilos.
+
+## ni-katakunai | ～に難くない | It's easy to (imagine)
+p: Noun / Dictionary form + に{難|かた}くない
+> に{難|かた}くない means "it's not hard to…", almost always with {想像|そうぞう} or {理解|りかい}: {想像|そうぞう}に{難|かた}くない "it's easy to imagine".
+= {彼女|かのじょ}がどれほど{悲|かな}しんだかは、{想像|そうぞう}に{難|かた}くない。 | It's easy to imagine how sad she was.
+= {彼|かれ}が{怒|おこ}った{理由|りゆう}は、{理解|りかい}に{難|かた}くない。 | It's not hard to understand why he got angry.
+= {優勝|ゆうしょう}した{選手|せんしゅ}の{喜|よろこ}びは{察|さっ}するに{難|かた}くない。 | It's easy to guess how happy the winning athlete was.
+? {被害|ひがい}の{大|おお}きさは{想像|そうぞう}に＿＿。 | {難|かた}くない | {足|た}らない;たえない;{及|およ}ばない | It's not hard to imagine the scale of the damage.
+? {親|おや}の{気持|きも}ちを{察|さっ}する＿＿{難|かた}くない。 | に | を;が;で | It's easy to understand how the parents feel.
+? {彼|かれ}が{努力|どりょく}したことは{想像|そうぞう}＿＿{難|かた}くない。 | に | を;が;と | It's easy to imagine how hard he worked.
+? {事故|じこ}の{後|あと}、{町|まち}が{混乱|こんらん}したことは＿＿に{難|かた}くない。 | {想像|そうぞう} | {想像|そうぞう}した;{想像|そうぞう}する;{想像|そうぞう}して | It's easy to imagine the town in chaos after the accident.
+
+## wa-sateoki | ～はさておき | Setting aside
+p: Noun + はさておき
+> はさておき sets one topic aside to move to a more important one: {冗談|じょうだん}はさておき "joking aside", {値段|ねだん}はさておき "never mind the price".
+= {冗談|じょうだん}はさておき、{本題|ほんだい}に{入|はい}りましょう。 | Joking aside, let's get down to business.
+= {費用|ひよう}の{問題|もんだい}はさておき、まず{計画|けいかく}を{立|た}てよう。 | Let's put the cost question aside and make a plan first.
+= {結果|けっか}はさておき、よく{頑張|がんば}った。 | Never mind the result, you did well.
+? {細|こま}かい{点|てん}＿＿、{全体|ぜんたい}の{方針|ほうしん}を{決|き}めよう。 | はさておき | はおろか;ならでは;もさることながら | Let's set the details aside and decide the overall policy.
+? {何|なに}は＿＿、まず{食事|しょくじ}にしましょう。 | さておき | おろか;もとより;さることながら | First things first, let's eat.
+? {見|み}た{目|め}はさておき、＿＿。 | {味|あじ}は{最高|さいこう}だ | {味|あじ}は{最悪|さいあく}だろうか;{味|あじ}も{見|み}よう;{味|あじ}がしない | Never mind how it looks, it tastes great.
+? {冗談|じょうだん}は＿＿、{真面目|まじめ}に{話|はな}そう。 | さておき | おろか;もとより;さることながら | Joking aside, let's talk seriously.
+
+## made-shite | ～までして | Go as far as
+p: Noun + までして ／ て-form + まで
+> までして means going to great or extreme lengths: {借金|しゃっきん}までして "even going into debt". It often carries criticism.
+= {借金|しゃっきん}までして、{高|たか}い{車|くるま}を{買|か}う{必要|ひつよう}はない。 | There's no need to go into debt to buy an expensive car.
+= {徹夜|てつや}までして{準備|じゅんび}したのに、{会議|かいぎ}は{中止|ちゅうし}になった。 | I even stayed up all night preparing, and the meeting was cancelled.
+= {人|ひと}をだましてまで、お{金|かね}を{手|て}に{入|い}れたくない。 | I don't want money if it means cheating people.
+? {仕事|しごと}を{休|やす}んで＿＿、コンサートに{行|い}った。 | まで | ほど;だけ;ばかり | I even took time off work to go to the concert.
+? {嘘|うそ}＿＿、{勝|か}ちたいとは{思|おも}わない。 | をついてまで | をついたまで;をつくまでもなく;をついたばかりに | I don't want to win if I have to lie.
+? {並|なら}んでまで＿＿とは{思|おも}わない。 | {食|た}べたい | {食|た}べた;{食|た}べよう;{食|た}べて | I don't want it badly enough to queue.
+? {彼|かれ}は{家族|かぞく}を{犠牲|ぎせい}に＿＿、{仕事|しごと}を{優先|ゆうせん}した。 | してまで | するまで;したまで;しまで | He put work first, even at his family's expense.
+
+## ba-koso | ～ばこそ | Precisely because
+p: ば-form + こそ
+> ばこそ stresses that a reason is the real one, often a loving or positive motive behind something harsh: {子供|こども}を{思|おも}えばこそ{叱|しか}る.
+= {君|きみ}のことを{思|おも}えばこそ、{厳|きび}しく{言|い}うのだ。 | It's precisely because I care about you that I'm being strict.
+= {健康|けんこう}であればこそ、{好|す}きな{仕事|しごと}ができる。 | It's only because I'm healthy that I can do the work I love.
+= {信頼|しんらい}していればこそ、この{仕事|しごと}を{任|まか}せたのだ。 | I gave you this job precisely because I trust you.
+? {家族|かぞく}がいれ＿＿、{頑張|がんば}れる。 | ばこそ | ばかり;ばこそか;ばそれまで | I can keep going precisely because I have my family.
+? {子供|こども}の{将来|しょうらい}を{考|かんが}えればこそ、＿＿。 | {留学|りゅうがく}させた | {留学|りゅうがく}させない{人|ひと};{留学|りゅうがく}させようか;{留学|りゅうがく}させるな | We sent our child abroad precisely because we were thinking of their future.
+? {練習|れんしゅう}を{続|つづ}けた＿＿こそ、{今|いま}の{成功|せいこう}がある。 | から | ので;のに;けど | My success today is precisely because I kept practising.
+? {愛|あい}していれ＿＿、{別|わか}れを{選|えら}んだ。 | ばこそ | ばかり;ばよかった;ばいい | It was precisely because I loved her that I chose to part.
+
+## yue-ni | ～ゆえ(に) | Because of (formal)
+p: Noun (の) / Plain form + ゆえ(に) ／ ～がゆえに
+> ゆえに is a written, formal "because": {若|わか}さゆえの{過|あやま}ち "a mistake born of youth", {貧|まず}しいがゆえに "because they were poor".
+= {若|わか}さゆえの{失敗|しっぱい}は{誰|だれ}にでもある。 | Everyone makes mistakes born of youth.
+= {彼|かれ}は{正直|しょうじき}であるがゆえに、{損|そん}をすることもある。 | Because he's honest, he sometimes loses out.
+= {経験|けいけん}{不足|ふそく}ゆえに、{判断|はんだん}を{誤|あやま}った。 | Through lack of experience, I made the wrong call.
+? {貧|まず}しさ＿＿、{学校|がっこう}に{通|かよ}えない{子供|こども}がいる。 | ゆえに | ばかりに;ことに;だけに | Some children can't go to school because of poverty.
+? {有名|ゆうめい}であるが＿＿、{自由|じゆう}に{外出|がいしゅつ}できない。 | ゆえに | ごとく;せいで;からに | Because she's famous, she can't go out freely.
+? {愛|あい}する＿＿の{嘘|うそ}だった。 | ゆえ | ほど;せい;こと | It was a lie told out of love.
+? {子供|こども}＿＿、{許|ゆる}してください。 | ゆえ | ばかり;まで;こそ | Please forgive him; he's only a child.
+
+## to-mieru | ～とみえる | Apparently; it seems
+p: Plain form + とみえる ／ とみえて
+> とみえる is an inference from what you can see: "it seems (from the look of things)". It's written or formal.
+= {彼|かれ}は{疲|つか}れているとみえて、{電車|でんしゃ}で{寝|ね}ていた。 | He seemed tired; he was asleep on the train.
+= {雨|あめ}が{降|ふ}ったとみえて、{道|みち}がぬれている。 | It seems to have rained; the road is wet.
+= {犬|いぬ}はおなかがすいているとみえる。 | The dog seems to be hungry.
+? {彼女|かのじょ}は{機嫌|きげん}がいい＿＿、{歌|うた}を{歌|うた}っている。 | とみえて | とあれば;ときたら;といえど | She seems to be in a good mood; she's singing.
+? {店|みせ}は{人気|にんき}がある＿＿、いつも{行列|ぎょうれつ}ができている。 | とみえて | とばかりに;としては;とみると | The shop seems popular; there's always a queue.
+? {子供|こども}たちは{遊|あそ}び{疲|つか}れた＿＿、ぐっすり{眠|ねむ}っている。 | とみえて | とあれば;ときたら;とばかり | The children seem worn out from playing; they're fast asleep.
+? どうやら{彼|かれ}は＿＿とみえる。 | {知|し}らない | {知|し}らなかろう;{知|し}るまい;{知|し}りたい | It seems he doesn't know.
+
+## to-aimatte | ～と相まって | Combined with
+p: Noun + と{相|あい}まって ／ Noun + も{相|あい}まって
+> と{相|あい}まって means two factors work together to produce a result: "together with", "combined with".
+= {景気|けいき}の{回復|かいふく}と{相|あい}まって、{売|う}り{上|あ}げが{伸|の}びた。 | Combined with the economic recovery, sales rose.
+= {美|うつく}しい{景色|けしき}も{相|あい}まって、{楽|たの}しい{旅行|りょこう}になった。 | The beautiful scenery helped make it a wonderful trip.
+= {彼|かれ}の{努力|どりょく}が{才能|さいのう}と{相|あい}まって、{大|おお}きな{成功|せいこう}を{生|う}んだ。 | His hard work combined with his talent brought great success.
+? {好天|こうてん}＿＿、{会場|かいじょう}には{大勢|おおぜい}の{人|ひと}が{集|あつ}まった。 | と{相|あい}まって | とあいにく;をよそに;にひきかえ | With the fine weather helping, large crowds gathered at the venue.
+? {音楽|おんがく}が{映像|えいぞう}＿＿{相|あい}まって、{感動|かんどう}{的|てき}な{作品|さくひん}になった。 | と | を;に;で | The music and the images combined to make a moving work.
+? {寒|さむ}さ＿＿{相|あい}まって、{客|きゃく}が{少|すく}なかった。 | も | を;が;に | The cold weather also contributed to the small turnout.
+? {低|ひく}い{金利|きんり}と{相|あい}まって、{家|いえ}を{買|か}う{人|ひと}が＿＿。 | {増|ふ}えた | {増|ふ}えよう;{増|ふ}えるな;{増|ふ}えさせた | Helped by low interest rates, more people bought homes.
+
+## tari-tomo | ～たりとも | Not even (one)
+p: {一|いち} + counter + たりとも ～ない
+> たりとも means "not even one (unit)": {一円|いちえん}たりとも "not a single yen", {一日|いちにち}たりとも "not even one day". It's strong and formal.
+= {一日|いちにち}たりとも{練習|れんしゅう}を{休|やす}んだことはない。 | I've never missed a single day of practice.
+= {一円|いちえん}たりとも{無駄|むだ}にはできない。 | We can't waste a single yen.
+= {一瞬|いっしゅん}たりとも{油断|ゆだん}してはいけない。 | You mustn't let your guard down for a second.
+? {試験|しけん}{中|ちゅう}は{一分|いっぷん}＿＿{気|き}を{抜|ぬ}けない。 | たりとも | ばかりも;ほども;だけも | During the exam you can't relax for even a minute.
+? {一人|ひとり}＿＿けが{人|にん}を{出|だ}してはいけない。 | たりとも | として;ともなく;だに | Not a single person must be injured.
+? {一|いち}{秒|びょう}たりとも＿＿。 | {無駄|むだ}にできない | {無駄|むだ}にしよう;{無駄|むだ}だった;{無駄|むだ}にしたい | Not a second can be wasted.
+? {一度|いちど}＿＿、{約束|やくそく}を{破|やぶ}ったことはない。 | たりとも | ばかり;くらい;として | I've never once broken a promise.
+
+## n-ga-tame | ～んがため(に) | In order to
+p: ない-form (～ない → ～ん) + がため(に) ／ する → せんがため
+> んがため is a very formal "in order to", with a strong sense of purpose: {勝|か}たんがために "in order to win".
+= {勝|か}たんがために、{彼|かれ}らは{毎日|まいにち}{厳|きび}しい{練習|れんしゅう}を{続|つづ}けた。 | In order to win, they trained hard every day.
+= {夢|ゆめ}を{実現|じつげん}せんがため、{彼|かれ}は{海外|かいがい}へ{渡|わた}った。 | He went abroad in order to make his dream come true.
+= {生|い}きんがために、{必死|ひっし}で{働|はたら}いた。 | He worked desperately just to survive.
+? {真実|しんじつ}を{知|し}ら＿＿がために、{彼|かれ}は{調査|ちょうさ}を{続|つづ}けた。 | ん | ない;ず;なく | He continued investigating in order to learn the truth.
+? {合格|ごうかく}せ＿＿がため、{毎晩|まいばん}{遅|おそ}くまで{勉強|べんきょう}した。 | ん | ず;ない;なく | I studied late every night in order to pass.
+? {家族|かぞく}を{守|まも}らんが＿＿、{彼|かれ}は{戦|たたか}った。 | ために | ほどに;うちに;ばかりに | He fought to protect his family.
+? {目標|もくひょう}を{達成|たっせい}せんがため、{全員|ぜんいん}が＿＿。 | {力|ちから}を{合|あ}わせた | {力|ちから}を{合|あ}わせよう;{力|ちから}を{合|あ}わせるな;{力|ちから}を{合|あ}わせたい | Everyone joined forces to achieve the goal.

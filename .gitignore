@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.dev-data/
+src-tauri/gen/
+tools/cache/
+tools/.venv/
+voice-samples/
+__pycache__/
+.manabi-md5.txt

@@ -1,0 +1,626 @@
+# Spanish (Mexico) A2 listening. Format: docs/AUTHORING.md ("listening.txt").
+# Same four kinds as A1, with longer conversations, past tenses and plans that change.
+# Numbers are written as words, so the recording says what the script says.
+
+# lesson | listen2-reply | Quick replies | One line, then three replies. Pick the one that fits. Nothing is printed.
+# lesson | listen2-say | What do you say? | A situation is described, then three things you could say. Pick the one that suits it.
+# lesson | listen2-point | Conversations | The question comes first; listen for that piece of information. The wrong answers are usually mentioned too.
+# lesson | listen2-task | Messages and plans | Work out what someone has to do or will do. Plans change, so wait for the end.
+
+## a2-r01 | reply | listen2-reply
+F: ¿Qué hiciste el fin de semana?
+1: Fui a la playa con mis primos.
+2: Voy a ir a la playa.
+3: Hago la tarea los sábados.
+e: The question is in the past, so the answer is too.
+
+## a2-r02 | reply | listen2-reply
+M: ¿Alguna vez has estado en Guanajuato?
+1: Sí, fui el año pasado. Me encantó.
+2: Sí, estoy en Guanajuato.
+3: No, voy a Guanajuato ayer.
+e: ¿Alguna vez has…? asks about experience: sí, fui… or no, nunca.
+
+## a2-r03 | reply | listen2-reply
+F: ¿Me prestas tu cargador?
+1: Claro, aquí está.
+2: Sí, te lo presté ayer.
+3: No, gracias, ya tengo.
+e: A request to borrow: claro, aquí está.
+
+## a2-r04 | reply | listen2-reply
+M: Me duele mucho la cabeza.
+1: ¿Quieres una pastilla?
+2: ¡Qué bueno!
+3: A mí también me gusta.
+e: Someone in pain: offer help, not ¡qué bueno!
+
+## a2-r05 | reply | exam
+F: ¿Cuánto tiempo hace que vives aquí?
+1: Unos cinco años.
+2: Hace calor.
+3: Viví ahí dos años.
+e: ¿Cuánto tiempo hace que…? asks how long, up to now.
+
+## a2-r06 | reply | exam
+M: ¡Me dieron el trabajo!
+1: ¡Felicidades! ¡Qué buena noticia!
+2: Lo siento mucho.
+3: No te preocupes.
+e: Good news gets ¡felicidades!
+
+## a2-r07 | reply | exam
+F: ¿Te gustaría venir a cenar el sábado?
+1: Me encantaría. ¿A qué hora?
+2: Sí, cené el sábado.
+3: Me gustaron mucho.
+e: An invitation: me encantaría, or a polite no.
+
+## a2-r08 | reply | exam
+M: Perdón, ¿está ocupado este asiento?
+1: No, está libre. Siéntese.
+2: Sí, estoy muy ocupado hoy.
+3: No, no tengo asiento.
+e: Asking about a seat: está libre, or está ocupado.
+
+## a2-r09 | reply | exam
+F: ¿Ya terminaste el reporte?
+1: Todavía no, me falta la última parte.
+2: Sí, lo voy a terminar.
+3: No, ya lo terminé.
+e: Todavía no answers "not yet". The other two contradict themselves.
+
+## a2-r10 | reply | exam
+M: Se me olvidó tu cumpleaños, perdóname.
+1: No pasa nada.
+2: Igualmente.
+3: Gracias, igual a ti.
+e: To accept an apology: no pasa nada or no te preocupes.
+
+## a2-r11 | reply | exam
+F: ¿Qué te pareció la película?
+1: Buenísima, me encantó.
+2: La vi en el cine.
+3: Dura dos horas.
+e: ¿Qué te pareció? asks for an opinion.
+
+## a2-r12 | reply | exam
+M: ¿Vas a ir a la boda de Lupita?
+1: Sí, ya compré el regalo.
+2: Sí, fui a la boda.
+3: Sí, se casaron.
+e: A question about a future plan: sí, voy… or ya compré el regalo.
+
+## a2-r13 | reply | exam
+F: ¿Cómo te fue en el examen?
+1: Muy bien, creo que lo aprobé.
+2: Fui en metro.
+3: Es mañana a las nueve.
+e: ¿Cómo te fue? asks how it went.
+
+## a2-r14 | reply | exam
+M: ¿Me puede traer otra servilleta, por favor?
+1: Ahorita se la traigo.
+2: Ahorita me la trae.
+3: Sí, la servilleta está sucia.
+e: The waiter promises to bring it to you: se la traigo.
+
+## a2-r15 | reply | exam
+F: ¿De qué talla es?
+1: Mediana.
+2: De algodón.
+3: Roja.
+e: Talla is the size.
+
+## a2-r16 | reply | exam
+M: ¿Desde cuándo estudias español?
+1: Desde hace un año.
+2: Hasta el próximo año.
+3: Hace un año que no.
+e: ¿Desde cuándo? asks when it started: desde hace…
+
+## a2-r17 | reply | exam
+F: Mañana es el último día para pagar la renta.
+1: Ah, gracias por avisarme.
+2: Sí, la pagué mañana.
+3: ¡Felicidades!
+e: Thanks for the reminder; "la pagué mañana" mixes tenses.
+
+## a2-r18 | reply | exam
+M: ¿Qué vas a pedir?
+1: Unas enchiladas verdes.
+2: Las pedí ayer.
+3: Te lo pido, por favor.
+e: Pedir in a restaurant is to order.
+
+## a2-s01 | say | listen2-say
+s: A friend tells you her father is in hospital.
+n: Su amiga le cuenta que su papá está en el hospital. ¿Qué le dice usted?
+v: F
+1: ¡Qué pena! Espero que se mejore pronto.
+2: ¡Qué bien! Me alegro mucho.
+3: ¡Felicidades a tu papá!
+e: Bad news calls for sympathy: ¡qué pena!
+
+## a2-s02 | say | listen2-say
+s: You want to book a table at a restaurant.
+n: Usted llama a un restaurante para el sábado. ¿Qué dice?
+v: M
+1: Quisiera reservar una mesa para cuatro personas.
+2: Quisiera la cuenta, por favor.
+3: Quisiera trabajar aquí.
+e: To book: quisiera reservar una mesa.
+
+## a2-s03 | say | listen2-say
+s: You arrive late to a meeting.
+n: Usted llega tarde a una junta de trabajo. ¿Qué dice al entrar?
+v: F
+1: Perdón por llegar tarde; había mucho tráfico.
+2: ¡Felicidades a todos!
+3: Buen provecho.
+e: Apologise and give a reason.
+
+## a2-s04 | say | listen2-say
+s: You want to know where your friend bought her jacket.
+n: A usted le gusta mucho la chamarra de su amiga. ¿Qué le pregunta?
+v: M
+1: ¿Dónde la compraste?
+2: ¿Dónde la compras mañana?
+3: ¿Cuándo la vas a comprar?
+e: She already has it, so you ask in the past: ¿dónde la compraste?
+
+## a2-s05 | say | exam
+s: You want to return a shirt that is too small.
+n: Usted compró una camisa, pero le queda chica. Regresa a la tienda. ¿Qué dice?
+v: F
+1: Quisiera cambiar esta camisa; me queda chica.
+2: Quisiera una camisa más chica.
+3: Esta camisa me queda muy bien.
+e: Too small, so you want to change it.
+
+## a2-s06 | say | exam
+s: Your friend has passed her driving test.
+n: Su amiga le cuenta que aprobó el examen de manejo. ¿Qué le dice?
+v: M
+1: ¡Felicidades! Te lo mereces.
+2: Lo siento mucho.
+3: ¡Que te mejores!
+e: Good news: ¡felicidades!
+
+## a2-s07 | say | exam
+s: You need directions to the train station.
+n: Usted está perdido y busca la estación de tren. Le pregunta a un señor. ¿Qué dice?
+v: F
+1: Disculpe, ¿cómo llego a la estación de tren?
+2: Disculpe, ¿a qué hora sale el tren?
+3: Disculpe, ¿cuánto cuesta el tren?
+e: Directions: ¿cómo llego a…?
+
+## a2-s08 | say | exam
+s: You want to invite a colleague to lunch.
+n: Usted quiere comer con un compañero de trabajo. ¿Qué le dice?
+v: M
+1: ¿Te gustaría comer conmigo hoy?
+2: ¿Te gustó la comida de ayer?
+3: ¿Qué comiste hoy?
+e: An invitation: ¿te gustaría…?
+
+## a2-s09 | say | exam
+s: In a shop, you want to try on some shoes.
+n: Usted está en una zapatería y le gustan unos zapatos. ¿Qué le dice al vendedor?
+v: F
+1: ¿Me los puedo probar en el treinta y ocho?
+2: ¿Me los puede regalar?
+3: ¿Los vende en la farmacia?
+e: To try on: ¿me los puedo probar?
+
+## a2-s10 | say | exam
+s: Your neighbour's music is too loud late at night.
+n: Son las doce de la noche y la música de su vecino está muy fuerte. ¿Qué le dice?
+v: M
+1: Disculpe, ¿podría bajarle un poco a la música?
+2: ¿Podría subirle a la música?
+3: Me encanta su música, ¡súbale!
+e: Mexican Spanish: bajarle (a la música) is to turn it down.
+
+## a2-s11 | say | exam
+s: You can't go to a friend's party.
+n: Su amigo lo invita a su fiesta, pero usted ya tiene otro plan. ¿Qué le dice?
+v: F
+1: Muchas gracias, pero ese día no puedo.
+2: Sí, claro, ahí estaré.
+3: Gracias por venir.
+e: A polite no: gracias, pero no puedo.
+
+## a2-s12 | say | exam
+s: Your hotel room is very noisy.
+n: Usted está en un hotel y su habitación tiene mucho ruido. Va a la recepción. ¿Qué dice?
+v: M
+1: ¿Me podría cambiar de habitación? La mía tiene mucho ruido.
+2: ¿Me podría dar más ruido?
+3: Mi habitación es muy tranquila, gracias.
+e: Ask to change rooms and say why.
+
+## a2-s13 | say | exam
+s: Someone asks you to repeat your surname.
+n: La recepcionista no entiende su apellido. ¿Qué dice usted?
+v: F
+1: Se lo deletreo: R, U, I, Z.
+2: Mi apellido es muy bonito.
+3: No tengo apellido.
+e: Deletrear is to spell out, letter by letter.
+
+## a2-s14 | say | exam
+s: Your friend looks worried.
+n: Su amigo está muy callado y preocupado. ¿Qué le pregunta?
+v: M
+1: ¿Qué te pasa? ¿Estás bien?
+2: ¿Qué te pasó ayer en la fiesta?
+3: ¿Qué vas a comer?
+e: ¿Qué te pasa? asks what's wrong now.
+
+## a2-s15 | say | exam
+s: You want the waiter to bring the bill and pay by card.
+n: Usted termina de cenar y quiere pagar con tarjeta. ¿Qué le dice al mesero?
+v: F
+1: ¿Me trae la cuenta? Voy a pagar con tarjeta.
+2: ¿Me trae el menú? Voy a pagar en efectivo.
+3: ¿Aceptan efectivo? No tengo tarjeta.
+e: Bill and card, both.
+
+## a2-s16 | say | exam
+s: You want to know if a friend has ever tried mole.
+n: Usted quiere saber si su amigo extranjero conoce el mole. ¿Qué le pregunta?
+v: M
+1: ¿Alguna vez has probado el mole?
+2: ¿Vas a probar el mole ayer?
+3: ¿Por qué no te gusta el mole?
+e: Experience: ¿alguna vez has…?
+
+## a2-p01 | point | listen2-point
+i: Escuche la conversación entre dos amigos.
+q: ¿Adónde fue la mujer de vacaciones?
+M: ¿Qué tal tus vacaciones? ¿Fuiste a Cancún, como querías?
+F: No, al final fuimos a Puerto Vallarta, porque los boletos a Cancún estaban carísimos.
+1: A Puerto Vallarta.
+2: A Cancún.
+3: A Acapulco.
+4: No fue a ningún lado.
+e: Al final fuimos a Puerto Vallarta; Cancún was too expensive.
+
+## a2-p02 | point | listen2-point
+i: Escuche la conversación en una tienda de ropa.
+q: ¿Qué problema tiene la mujer con el vestido?
+F: Me gusta mucho el color, pero me queda un poco largo.
+M: Podemos arreglarlo. Está listo el viernes.
+1: Le queda largo.
+2: No le gusta el color.
+3: Le queda chico.
+4: Es muy caro.
+e: Me queda un poco largo; she likes the colour.
+
+## a2-p03 | point | listen2-point
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Por qué llegó tarde el hombre?
+F: ¿Qué pasó? Te estuvimos esperando una hora.
+M: Perdón. Salí a tiempo, pero el camión se descompuso en Insurgentes y tuve que caminar.
+1: Se descompuso el camión.
+2: Salió tarde de casa.
+3: Había mucho tráfico.
+4: Se perdió.
+e: El camión se descompuso: the bus broke down.
+
+## a2-p04 | point | listen2-point
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Cuándo es la junta?
+M: ¿La junta sigue siendo el martes?
+F: No, la movieron al miércoles, pero a la misma hora, a las diez.
+1: El miércoles a las diez.
+2: El martes a las diez.
+3: El miércoles a las nueve.
+4: El jueves a las diez.
+e: Moved to Wednesday, same time: ten.
+
+## a2-p05 | point | exam
+i: Escuche la conversación en el consultorio.
+q: ¿Desde cuándo tiene tos la mujer?
+M: ¿Cuánto tiempo hace que tiene tos?
+F: Desde el domingo. Y la fiebre empezó ayer en la noche.
+1: Desde el domingo.
+2: Desde ayer en la noche.
+3: Desde hace un mes.
+4: Desde el lunes.
+e: The cough since Sunday; the fever since last night.
+
+## a2-p06 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué le regaló Pablo a la mujer?
+F: Mira, me regalaron estos aretes de plata.
+M: ¡Qué bonitos! ¿Te los dio Pablo?
+F: No, me los dio mi suegra. Pablo me regaló un libro.
+1: Un libro.
+2: Unos aretes.
+3: Un collar.
+4: Nada.
+e: The earrings came from her mother-in-law; Pablo gave her a book.
+
+## a2-p07 | point | exam
+i: Escuche la conversación en el aeropuerto.
+q: ¿Cuántas maletas documenta el hombre?
+F: ¿Cuántas maletas va a documentar?
+M: Traigo tres, pero esta pequeña la llevo conmigo en el avión.
+1: Dos.
+2: Tres.
+3: Una.
+4: Ninguna.
+e: Three bags, one carried on: he checks two.
+
+## a2-p08 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Dónde vivía el hombre de niño?
+F: ¿Siempre has vivido en Guadalajara?
+M: No, nací en Morelia, pero de niño vivía en Zacatecas. Llegué a Guadalajara para estudiar.
+1: En Zacatecas.
+2: En Morelia.
+3: En Guadalajara.
+4: En la Ciudad de México.
+e: Born in Morelia, grew up in Zacatecas, came to Guadalajara to study.
+
+## a2-p09 | point | exam
+i: Escuche la conversación en un restaurante.
+q: ¿Qué pide el hombre al final?
+M: ¿Tiene sopa de tortilla?
+F: Se nos acabó, pero hay caldo de pollo y crema de elote.
+M: Entonces una crema de elote.
+1: Crema de elote.
+2: Sopa de tortilla.
+3: Caldo de pollo.
+4: Enchiladas.
+e: The tortilla soup has run out; he takes the corn soup.
+
+## a2-p10 | point | exam
+i: Escuche la conversación entre dos amigos.
+q: ¿Qué hizo el hombre el sábado?
+F: ¿Fuiste al partido el sábado?
+M: No, se canceló por la lluvia. Me quedé en casa viendo series.
+1: Vio series en casa.
+2: Fue al partido.
+3: Jugó fútbol bajo la lluvia.
+4: Fue al cine.
+e: The match was cancelled; he stayed home watching series.
+
+## a2-p11 | point | exam
+i: Escuche la conversación en un hotel.
+q: ¿Qué está incluido en el precio?
+M: ¿El precio incluye el desayuno?
+F: Sí, el desayuno sí. El estacionamiento y la alberca techada se pagan aparte.
+1: El desayuno.
+2: El estacionamiento.
+3: La alberca techada.
+4: Todo.
+e: Breakfast is included; parking and the indoor pool are extra.
+
+## a2-p12 | point | exam
+i: Escuche la conversación entre dos compañeros.
+q: ¿Cuánto tiempo lleva la mujer en la empresa?
+M: ¿Eres nueva aquí?
+F: No tanto. Llevo seis meses. Antes trabajé tres años en un banco.
+1: Seis meses.
+2: Tres años.
+3: Un año.
+4: Una semana.
+e: Llevo seis meses: six months here; three years was the bank.
+
+## a2-p13 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué se rompió?
+F: ¿Por qué no me contestaste?
+M: Se me cayó el celular en el metro y se rompió la pantalla. Ya lo llevé a arreglar.
+1: La pantalla del celular.
+2: Su computadora.
+3: El cargador.
+4: Sus lentes.
+e: Se rompió la pantalla: the phone screen.
+
+## a2-p14 | point | exam
+i: Escuche la conversación entre dos primos.
+q: ¿Cómo era la casa de los abuelos?
+M: Fui a ver la casa de los abuelos. ¿Te acuerdas de ella?
+F: Claro. Era una casa vieja, enorme, con un patio lleno de plantas.
+1: Vieja y grande, con un patio.
+2: Pequeña y moderna.
+3: Nueva, con alberca.
+4: Grande, pero sin patio.
+e: Una casa vieja, enorme, con un patio lleno de plantas.
+
+## a2-p15 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué deporte practica la mujer ahora?
+M: ¿Sigues corriendo en las mañanas?
+F: Ya no; me lastimé la rodilla. Ahora nado tres veces por semana.
+1: Natación.
+2: Correr.
+3: Fútbol.
+4: Ninguno.
+e: Ya no corre; ahora nada.
+
+## a2-p16 | point | exam
+i: Escuche la conversación en una farmacia.
+q: ¿Cada cuánto tiene que tomar el jarabe el niño?
+F: ¿Cómo se lo doy?
+M: Una cucharada cada ocho horas, durante cinco días. Y las pastillas, solo si tiene fiebre.
+1: Cada ocho horas.
+2: Cada cinco horas.
+3: Solo si tiene fiebre.
+4: Una vez al día.
+e: The syrup every eight hours; the tablets only for a fever.
+
+## a2-t01 | task | listen2-task
+i: Escuche el mensaje.
+q: ¿Qué tiene que hacer Raúl?
+F: Raúl, soy tu mamá. Se me olvidó comprar el pastel para la fiesta de tu hermana. ¿Puedes pasar a la panadería antes de venir? Ya lo pagué; solo tienes que recogerlo.
+1: Recoger un pastel.
+2: Pagar un pastel.
+3: Hacer un pastel.
+4: Comprar pan dulce.
+e: It's already paid: he only has to pick it up.
+
+## a2-t02 | task | listen2-task
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué van a hacer el domingo?
+M: ¿Vamos a Teotihuacán el domingo?
+F: Va a hacer muchísimo calor. ¿Qué tal si vamos al Museo de Antropología? Y a Teotihuacán, en noviembre.
+M: Me parece bien.
+1: Ir a un museo.
+2: Ir a Teotihuacán.
+3: Quedarse en casa.
+4: Ir a la playa.
+e: Too hot for the pyramids: they go to the museum.
+
+## a2-t03 | task | listen2-task
+i: Escuche el mensaje en el teléfono.
+q: ¿Qué tiene que llevar la señora Méndez al consultorio?
+M: Buenas tardes, señora Méndez. Le hablamos del consultorio del doctor Salas para confirmar su cita del jueves a las cinco. Por favor, traiga los análisis de sangre que le pidió el doctor.
+1: Sus análisis de sangre.
+2: Su credencial.
+3: Una receta.
+4: Su seguro médico.
+e: Traiga los análisis de sangre.
+
+## a2-t04 | task | listen2-task
+i: Escuche la conversación entre dos compañeros de departamento.
+q: ¿Qué va a hacer la mujer?
+M: Me toca lavar los trastes, pero tengo que salir. ¿Me ayudas?
+F: Bueno, yo lavo los trastes y tú sacas la basura cuando regreses.
+M: Trato hecho.
+1: Lavar los trastes.
+2: Sacar la basura.
+3: Salir con el hombre.
+4: Trapear la cocina.
+e: Yo lavo los trastes: she does the dishes; he takes out the rubbish later.
+
+## a2-t05 | task | exam
+i: Escuche el anuncio en la central de autobuses.
+q: ¿Qué tienen que hacer los pasajeros a Querétaro?
+M: Atención, pasajeros con destino a Querétaro: por una falla mecánica, su autobús saldrá del andén doce y no del andén cinco. La hora de salida no cambia.
+1: Ir a otro andén.
+2: Esperar una hora más.
+3: Cambiar su boleto.
+4: Tomar otro autobús mañana.
+e: Platform twelve instead of five; the time stays the same.
+
+## a2-t06 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué tiene que comprar Ana?
+F: Ana, soy Mariana. Para la cena de hoy ya tenemos tortillas y queso. Mi hermano trae las cervezas. ¿Puedes comprar los aguacates y unos limones? Gracias.
+1: Aguacates y limones.
+2: Tortillas y queso.
+3: Cervezas.
+4: Aguacates y cervezas.
+e: Tortillas, cheese and beer are covered; she buys avocados and limes.
+
+## a2-t07 | task | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué va a hacer el hombre este fin de semana?
+F: ¿Vas a ir al concierto con Diego?
+M: Quería ir, pero tengo que terminar un proyecto para el lunes. Me voy a quedar trabajando en casa.
+1: Trabajar en casa.
+2: Ir al concierto.
+3: Visitar a Diego.
+4: Descansar.
+e: He wanted to go, but he has to finish a project.
+
+## a2-t08 | task | exam
+i: Escuche el mensaje del banco.
+q: ¿Qué tiene que hacer el cliente?
+M: Estimado cliente: su tarjeta de débito vence este mes. Para recibir la nueva, por favor actualice su domicilio en nuestra aplicación antes del día veinte.
+1: Actualizar su domicilio.
+2: Pagar su tarjeta.
+3: Ir al banco el día veinte.
+4: Cambiar su contraseña.
+e: Actualice su domicilio en la aplicación.
+
+## a2-t09 | task | exam
+i: Escuche la conversación entre dos amigos.
+q: ¿Dónde se van a ver?
+M: ¿Nos vemos en la entrada del cine?
+F: Mejor en el café de enfrente; ahí podemos esperar sentados si llegas tarde.
+M: Ja, ja. Está bien.
+1: En el café de enfrente del cine.
+2: En la entrada del cine.
+3: En la casa del hombre.
+4: En la estación del metro.
+e: Mejor en el café de enfrente.
+
+## a2-t10 | task | exam
+i: Escuche el mensaje de la escuela.
+q: ¿Qué tienen que hacer los papás el viernes?
+F: Estimados papás: les recordamos que este viernes no hay clases por la junta de maestros. El lunes los niños tienen que traer el uniforme de educación física.
+1: Dejar a los niños en casa.
+2: Ir a una junta de maestros.
+3: Llevar el uniforme el viernes.
+4: Recoger a los niños temprano.
+e: No classes on Friday: the children stay home. The uniform is for Monday.
+
+## a2-t11 | task | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué va a hacer la mujer con la chamarra?
+M: ¿Te gustó la chamarra que te regalé?
+F: Me encanta, pero me queda grande. ¿Tienes el ticket? Voy a cambiarla por una talla más chica.
+1: Cambiarla por otra talla.
+2: Devolverla y pedir el dinero.
+3: Regalársela a su hermana.
+4: Arreglarla.
+e: Cambiarla por una talla más chica.
+
+## a2-t12 | task | exam
+i: Escuche el mensaje.
+q: ¿A qué hora tiene que estar Luis en el aeropuerto?
+M: Luis, soy papá. Nuestro vuelo sale a las nueve de la noche, pero hay que estar en el aeropuerto dos horas antes. Te espero en la entrada de la terminal dos a las siete en punto.
+1: A las siete.
+2: A las nueve.
+3: A las dos.
+4: A las once.
+e: Two hours before a nine o'clock flight: seven.
+
+## a2-t13 | task | exam
+i: Escuche la conversación en una oficina.
+q: ¿Qué tiene que hacer el hombre primero?
+F: Para el trámite necesita una copia de su pasaporte, una foto y llenar este formulario. Primero llene el formulario y después le saco las copias.
+M: Muy bien.
+1: Llenar el formulario.
+2: Sacar copias del pasaporte.
+3: Tomarse una foto.
+4: Pagar el trámite.
+e: Primero llene el formulario.
+
+## a2-t14 | task | exam
+i: Escuche la conversación entre dos amigos.
+q: ¿Qué le recomienda la mujer a su amigo?
+M: No duermo bien desde hace semanas.
+F: ¿Sigues tomando café en la noche? Yo dejé de tomarlo después de las cuatro y ahora duermo muchísimo mejor.
+1: No tomar café en la tarde.
+2: Hacer ejercicio en la noche.
+3: Ir al doctor.
+4: Tomar una pastilla.
+e: She stopped drinking coffee after four and sleeps better.
+
+## a2-t15 | task | exam
+i: Escuche la conversación en un taller.
+q: ¿Cuándo puede recoger su carro la mujer?
+M: Ya revisamos su carro, señora. Hay que cambiar los frenos. Necesitamos la pieza; llega mañana. Puede recogerlo pasado mañana en la tarde.
+1: Pasado mañana en la tarde.
+2: Mañana.
+3: Hoy en la tarde.
+4: La próxima semana.
+e: The part arrives tomorrow; the car is ready the day after.
+
+## a2-t16 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué tiene que hacer Carmen?
+F: Carmen, soy Sofía. ¿Te acuerdas de que te presté mi libro de cocina? Mi mamá lo necesita el domingo para hacer el mole. ¿Me lo puedes devolver el sábado? Gracias.
+1: Devolver un libro.
+2: Hacer mole.
+3: Comprar un libro.
+4: Ir a casa de la mamá de Sofía.
+e: Devolver el libro el sábado.

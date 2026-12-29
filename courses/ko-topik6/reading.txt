@@ -1,0 +1,64 @@
+# Korean TOPIK 6 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Korean, as in the TOPIK; the explanations (!) are in English.
+# TOPIK II question words: 글의 내용과 같은 것 (what matches), 중심 생각 (main idea),
+# 필자의 태도 (the writer's attitude), 글을 쓴 목적 (purpose), ( )에 들어갈 말 (the gap).
+
+## read-editorial-6 | Editorials | Weighing a policy on both sides
+@ editorial-basic-income | 모든 국민에게 조건 없이 일정한 금액을 지급하는 '기본 소득'에 대한 논의가 활발하다. 찬성하는 쪽은 인공지능과 자동화로 일자리가 줄어드는 시대에 최소한의 생활을 보장하는 안전망이 될 수 있다고 주장한다. 반면 반대하는 쪽은 막대한 재원을 어떻게 마련할 것인지, 일할 의욕을 떨어뜨리지는 않을지 우려한다. 어느 쪽의 주장에도 일리가 있는 만큼, 성급하게 결론을 내리기보다는 일부 지역에서 시범적으로 시행해 보고 그 결과를 바탕으로 판단하는 것이 바람직하다.
+? 필자의 태도로 가장 알맞은 것을 고르십시오. | 시범 시행 결과를 바탕으로 신중하게 판단하자고 한다. | 기본 소득을 당장 전국에 도입하자고 한다.;기본 소득에 강하게 반대하고 있다.;기본 소득 논의에 관심이 없다.
+! The last sentence: try it in some areas first and decide from the results.
+? 기본 소득에 반대하는 쪽의 우려로 알맞은 것을 고르십시오. | 일할 의욕이 떨어질 수 있다. | 일자리가 너무 많아질 것이다.;자동화가 늦어질 것이다.;생활이 너무 안정될 것이다.
+! "일할 의욕을 떨어뜨리지는 않을지 우려한다."
+t: There is lively debate about a "basic income", a set amount paid to every citizen without conditions. Supporters argue that in an era when AI and automation are reducing jobs, it could be a safety net guaranteeing a minimum standard of living. Opponents, on the other hand, worry how the enormous funding would be raised and whether it might sap the will to work. Since both sides have a point, rather than jumping to a conclusion it would be better to trial it in some regions and judge on the basis of the results.
+
+@ editorial-tourism | 관광객이 몰려드는 유명 관광지에서는 주민들이 고통을 호소하는 경우가 늘고 있다. 밤늦게까지 이어지는 소음, 쓰레기, 치솟는 집값 때문에 오래 살던 주민들이 동네를 떠나기도 한다. 이른바 '과잉 관광'의 문제이다. 관광 수입이 지역 경제에 도움이 되는 것은 사실이지만, 주민의 삶이 무너진다면 관광지로서의 매력도 결국 사라질 수밖에 없다. 방문객 수를 제한하거나 관광세를 걷어 주민을 위해 쓰는 등 관광과 주민의 삶이 함께 갈 수 있는 방안을 찾아야 한다.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 관광과 주민의 삶이 공존할 수 있는 방안이 필요하다. | 관광객을 더 많이 유치해야 한다.;관광 수입은 지역 경제에 도움이 안 된다.;주민들은 관광지를 떠나야 한다.
+! The final sentence asks for ways for tourism and residents' lives to go together.
+? 이 글의 내용과 같은 것을 고르십시오. | 과잉 관광으로 동네를 떠나는 주민도 있다. | 관광지의 집값이 내려가고 있다.;관광객 때문에 생기는 문제는 없다.;관광세는 관광객을 위해 쓰인다.
+! "오래 살던 주민들이 동네를 떠나기도 한다."
+t: In famous tourist spots crowded with visitors, more and more residents are complaining of hardship. Noise late into the night, rubbish and soaring house prices drive some long-time residents out of their neighbourhoods: the so-called problem of "overtourism". Tourist income does help the local economy, but if residents' lives fall apart, the place's appeal as a destination will inevitably vanish too. We must find ways for tourism and residents' lives to go together, such as limiting visitor numbers or collecting a tourist tax and spending it on residents.
+
+## read-academic-6 | Research articles | Findings, methods and limits
+@ academic-gratitude | 감사하는 마음이 행복에 어떤 영향을 미치는지에 대한 연구가 있다. 연구진은 참가자를 두 집단으로 나누어 한 집단에게는 매일 감사한 일 세 가지를, 다른 집단에게는 그날 있었던 일 세 가지를 기록하게 했다. 열 주 후, 감사한 일을 기록한 집단은 다른 집단에 비해 삶의 만족도가 높고 병원을 찾는 횟수도 적은 것으로 나타났다. 다만 연구진은 참가자 수가 많지 않아 결과를 일반화하기에는 한계가 있다고 밝혔다.
+? 이 글의 내용과 같은 것을 고르십시오. | 감사한 일을 기록한 집단의 삶의 만족도가 더 높았다. | 두 집단 모두 감사한 일을 기록했다.;감사한 일을 기록한 집단이 병원에 더 자주 갔다.;이 연구 결과는 모든 사람에게 적용할 수 있다.
+! "삶의 만족도가 높고 병원을 찾는 횟수도 적은 것으로 나타났다."
+? 연구진이 밝힌 이 연구의 한계는 무엇입니까? | 참가자 수가 많지 않았다. | 연구 기간이 너무 길었다.;집단을 나누지 않았다.;기록을 하지 않은 사람이 많았다.
+! "참가자 수가 많지 않아 결과를 일반화하기에는 한계가 있다."
+t: There is a study on how gratitude affects happiness. The researchers split participants into two groups: one recorded three things they were grateful for each day, the other three things that had happened that day. After ten weeks, the gratitude group showed higher life satisfaction and fewer visits to the doctor than the other group. The researchers noted, however, that the number of participants was small, which limits how far the results can be generalised.
+
+@ academic-language-death | 전 세계에는 칠천여 개의 언어가 있지만 그중 절반 가까이가 이번 세기 안에 사라질 위기에 놓여 있다. 언어가 사라지는 주된 원인은 젊은 세대가 경제적인 이유로 더 널리 쓰이는 언어를 선택하기 때문이다. 하나의 언어가 사라진다는 것은 단순히 단어가 없어지는 것이 아니라, 그 언어에 담긴 지식과 세계관이 함께 사라진다는 것을 의미한다. 예를 들어 어떤 원주민 언어에는 그 지역의 약초를 구별하는 수십 개의 단어가 있다. 이에 학자들은 사라져 가는 언어를 기록하고 교육하는 작업에 힘쓰고 있다.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 언어가 사라지면 그 안에 담긴 지식과 세계관도 함께 사라진다. | 언어는 적을수록 좋다.;사라지는 언어는 기록할 필요가 없다.;젊은 세대는 원주민 언어를 더 많이 쓴다.
+! The core claim is the third sentence.
+? 언어가 사라지는 주된 원인으로 알맞은 것을 고르십시오. | 젊은 세대가 경제적 이유로 널리 쓰이는 언어를 택해서 | 학자들이 언어를 기록하지 않아서;단어의 수가 너무 많아서;약초가 사라져서
+! "젊은 세대가 경제적인 이유로 더 널리 쓰이는 언어를 선택하기 때문이다."
+t: There are some seven thousand languages in the world, but nearly half of them are at risk of disappearing within this century. The main reason is that young people choose more widely spoken languages for economic reasons. A language disappearing means not simply that words vanish, but that the knowledge and worldview contained in it vanish too. For example, one indigenous language has dozens of words for telling apart the region's medicinal herbs. Scholars are therefore working to record endangered languages and teach them.
+
+## read-review-6 | Reviews and commentary | Judging a performance or exhibition
+@ review-play | 이번 연극은 치매에 걸린 아버지와 그를 돌보는 딸의 이야기를 다룬다. 무거운 주제이지만 작품은 결코 눈물을 강요하지 않는다. 오히려 두 사람이 나누는 엉뚱한 대화 속에서 관객은 여러 번 웃음을 터뜨리게 된다. 아버지 역을 맡은 배우의 연기는 더할 나위 없이 자연스럽다. 다만 후반부에 새로운 인물이 갑자기 등장하면서 이야기의 흐름이 다소 흐트러지는 점은 아쉽다. 그럼에도 불구하고 가족의 의미를 다시 생각해 보게 하는 작품이다.
+? 이 글을 쓴 사람의 태도로 가장 알맞은 것을 고르십시오. | 작품을 높이 평가하면서 아쉬운 점도 지적하고 있다. | 작품을 전혀 추천하지 않고 있다.;배우의 연기를 비판하고 있다.;작품의 주제가 너무 가볍다고 보고 있다.
+! Strong praise (acting, humour) with one criticism (the late new character).
+? 이 글의 내용과 같은 것을 고르십시오. | 무거운 주제지만 관객이 웃게 되는 장면이 있다. | 이 연극은 관객에게 눈물을 강요한다.;아버지 역 배우의 연기가 어색하다.;새로운 인물이 처음부터 등장한다.
+! "관객은 여러 번 웃음을 터뜨리게 된다."
+t: This play tells the story of a father with dementia and the daughter who cares for him. The subject is heavy, but the work never forces tears. On the contrary, the audience bursts out laughing several times at the pair's offbeat conversations. The actor playing the father couldn't be more natural. It's a pity, though, that the story loses its thread somewhat when a new character suddenly appears in the second half. Even so, it is a work that makes you think again about what family means.
+
+@ review-photo | 이번 사진전은 지난 반세기 동안 사라져 간 서울의 골목 풍경을 담았다. 작가는 사십 년 넘게 같은 골목을 반복해서 찍었는데, 같은 장소가 시간에 따라 변해 가는 모습을 나란히 놓아 보는 이에게 묘한 감정을 불러일으킨다. 화려한 기술 없이 담담하게 찍은 사진들이지만 그 안에 담긴 사람들의 표정은 어떤 설명보다 많은 것을 말해 준다. 도시 개발의 의미를 되묻게 하는, 오랜 여운이 남는 전시이다.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 이 사진전은 도시의 변화를 담담하게 보여 주며 깊은 여운을 남긴다. | 이 사진전은 화려한 기술이 돋보인다.;작가는 다양한 도시를 여행하며 찍었다.;이 사진전은 도시 개발을 홍보한다.
+! The last sentence sums up the reviewer's judgment.
+? 이 글의 내용과 같은 것을 고르십시오. | 작가는 같은 골목을 오랫동안 반복해서 찍었다. | 작가는 골목을 한 번만 찍었다.;사진에는 사람이 등장하지 않는다.;사진들은 화려한 기술로 찍었다.
+! "사십 년 넘게 같은 골목을 반복해서 찍었는데".
+t: This photography exhibition captures the alleyway scenes of Seoul that have vanished over the past half-century. The photographer shot the same alleys again and again for more than forty years, and by placing views of one spot over time side by side, the show stirs a strange feeling in the viewer. The photos are plain, taken without flashy technique, but the faces of the people in them say more than any explanation could. It is an exhibition that leaves a long afterglow, making you ask again what urban development means.
+
+## read-essay-6 | Essays | A personal view, argued carefully
+@ essay-slow-reply | 메시지를 받으면 바로 답장을 해야 한다는 압박을 느낄 때가 많다. 답이 늦으면 무례하다고 생각할까 봐 걱정이 되기 때문이다. 하지만 언제부터인가 나는 급하지 않은 메시지에는 일부러 조금 늦게 답한다. 바로 답하면 생각이 정리되지 않은 말을 보내기 일쑤였기 때문이다. 시간을 두고 쓴 답장은 짧더라도 훨씬 정성이 담긴다. 빠른 답장이 상대를 배려하는 것이라고 생각했지만, 진심이 담긴 답장이야말로 진짜 배려가 아닐까.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 빠른 답장보다 진심이 담긴 답장이 더 큰 배려이다. | 메시지에는 항상 바로 답해야 한다.;답장을 늦게 하는 것은 무례하다.;답장은 길게 쓸수록 좋다.
+! The closing rhetorical question gives the main idea.
+? 필자가 답장을 늦게 하게 된 이유는 무엇입니까? | 바로 답하면 정리되지 않은 말을 보내기 쉬워서 | 메시지를 읽기 싫어서;상대를 무시하고 싶어서;휴대폰을 자주 잃어버려서
+! "바로 답하면 생각이 정리되지 않은 말을 보내기 일쑤였기 때문이다."
+t: I often feel pressure to reply to a message straight away, because I worry people will think me rude if I'm slow. But at some point I began deliberately replying a little late to messages that aren't urgent, because when I replied immediately I'd often send something half-thought-out. A reply written after some time, however short, carries much more care. I used to think a fast reply was considerate, but isn't a reply with real feeling in it the true consideration?
+
+@ essay-boredom | 요즘 우리는 잠시도 심심할 틈이 없다. 버스를 기다리는 몇 분 동안에도 휴대폰을 꺼내 영상을 본다. 그런데 어린 시절을 돌아보면 가장 재미있는 놀이는 대개 심심함 속에서 탄생했다. 할 일이 없으니 막대기 하나로 칼싸움을 하고, 구름의 모양을 보며 이야기를 지어냈다. 심심함은 뇌가 스스로 무언가를 만들어 내게 하는 시간이다. 그러니 가끔은 휴대폰을 내려놓고 일부러 심심해 보는 것은 어떨까. 그 빈 시간이 생각보다 많은 것을 채워 줄지도 모른다.
+? 필자가 이 글을 쓴 목적으로 알맞은 것을 고르십시오. | 일부러 심심한 시간을 가져 보라고 권하려고 | 휴대폰의 새로운 기능을 소개하려고;어린 시절의 놀이 방법을 설명하려고;영상 시청의 장점을 알리려고
+! "가끔은 휴대폰을 내려놓고 일부러 심심해 보는 것은 어떨까."
+? 이 글의 내용과 같은 것을 고르십시오. | 필자는 어릴 때 심심함 속에서 놀이를 만들어 냈다. | 필자는 버스를 기다릴 때 휴대폰을 보지 않는다.;심심함은 뇌에 나쁜 영향을 준다.;요즘 사람들은 심심한 시간이 많다.
+! "가장 재미있는 놀이는 대개 심심함 속에서 탄생했다."
+t: These days we're never bored, even for a moment. Even during a few minutes waiting for the bus we take out our phones and watch videos. Yet looking back on childhood, the most fun games were usually born out of boredom. With nothing to do, we'd sword-fight with a stick or make up stories from the shapes of clouds. Boredom is time in which the brain makes something by itself. So how about sometimes putting the phone down and deliberately being bored? That empty time might fill you with more than you'd think.

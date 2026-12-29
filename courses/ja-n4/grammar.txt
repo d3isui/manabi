@@ -1,0 +1,738 @@
+# JLPT N4 grammar. Format: see docs/AUTHORING.md ("grammar.txt").
+
+## potential | Potential form | Saying what you can do
+p: る-verbs: る → られる   ·   う-verbs: last sound → え row + る   ·   する → できる, {来|く}る → {来|こ}られる
+> The potential form says that someone is able to do something. The thing you can do usually takes が in place of を.
+> A potential verb is itself a る-verb: {読|よ}める → {読|よ}めます, {読|よ}めない.
+= {漢字|かんじ}が{読|よ}めます。 | I can read kanji.
+= {明日|あした}は{来|こ}られません。 | I cannot come tomorrow.
+= ここで{泳|およ}げますか。 | Can you swim here?
+? {書|か}く → ＿＿ | {書|か}ける | {書|か}きれる;{書|か}くれる;{書|か}こる | potential form of "to write"
+? {食|た}べる → ＿＿ | {食|た}べられる | {食|た}べれられる;{食|た}べえる;{食|た}べらる | potential form of "to eat"
+? する → ＿＿ | できる | しられる;すれる;しえる | potential form of "to do"
+? {私|わたし}は{日本語|にほんご}＿＿{話|はな}せます。 | が | に;で;へ | I can speak Japanese.
+
+## to-omou | と思います | Giving your opinion
+p: Plain form + と{思|おも}います
+> と{思|おも}います after a plain-form sentence means "I think that…". Nouns and な-adjectives need だ before と.
+> To say you think something is not so, make the inner sentence negative: {来|こ}ないと{思|おも}います.
+= {明日|あした}は{雨|あめ}が{降|ふ}ると{思|おも}います。 | I think it will rain tomorrow.
+= この{映画|えいが}は{面白|おもしろ}いと{思|おも}います。 | I think this movie is interesting.
+= {田中|たなか}さんは{学生|がくせい}だと{思|おも}います。 | I think Mr. Tanaka is a student.
+? {山田|やまだ}さんは{来|く}る＿＿{思|おも}います。 | と | を;に;が | I think Ms. Yamada will come.
+? あの{人|ひと}は{先生|せんせい}＿＿と{思|おも}います。 | だ | な;の;で | I think that person is a teacher.
+? この{店|みせ}は{高|たか}＿＿と{思|おも}います。 | い | いだ;な;く | I think this shop is expensive.
+? {明日|あした}は{寒|さむ}くない＿＿{思|おも}います。 | と | を;で;に | I think it will not be cold tomorrow.
+
+## volitional | ～よう・～おう | "Let's" in plain speech, and plans
+p: る-verb: ～る → ～よう ／ う-verb: last u-sound → ō-sound ／ する → しよう ／ {来|く}る → {来|こ}よう
+> The volitional form is the plain version of ましょう: {行|い}こう means "let's go". る-verbs change る to よう ({食|た}べよう). う-verbs change the last u-sound to the matching ō-sound: {行|い}く → {行|い}こう, {飲|の}む → {飲|の}もう.
+> Followed by と{思|おも}っています it describes a plan: {来年|らいねん}{日本|にほん}へ{行|い}こうと{思|おも}っています, "I'm thinking of going to Japan next year."
+= もう{遅|おそ}いから、{帰|かえ}ろう。 | It's late, so let's go home.
+= {一緒|いっしょ}に{昼|ひる}ご{飯|はん}を{食|た}べよう。 | Let's have lunch together.
+= {夏休|なつやす}みに{北海道|ほっかいどう}へ{行|い}こうと{思|おも}っています。 | I'm thinking of going to Hokkaido for the summer holiday.
+? {明日|あした}は{早|はや}く{起|お}き＿＿と{思|おも}います。 | よう | ろう;こう;ます | I intend to get up early tomorrow.
+? {疲|つか}れたね。ちょっと{休|やす}＿＿。 | もう | みよう;むよう;めよう | I'm tired. Let's take a short break.
+? {週末|しゅうまつ}、{一緒|いっしょ}に{映画|えいが}を＿＿よ。 | {見|み}よう | {見|み}ろう;{見|み}おう;{見|み}こう | Let's see a movie together this weekend.
+? {来年|らいねん}、{車|くるま}を{買|か}＿＿と{思|おも}っています。 | おう | よう;こう;ろう | I'm thinking of buying a car next year.
+
+## te-shimau | ～てしまう | Finishing, and things you regret
+p: Verb て-form + しまう (casual: ～ちゃう・～じゃう)
+> てしまう has two uses. It can mean doing something completely: {本|ほん}を{全部|ぜんぶ}{読|よ}んでしまいました.
+> More often it shows that something happened that you regret: {財布|さいふ}を{忘|わす}れてしまいました, "I went and forgot my wallet." In casual speech てしまう becomes ちゃう, and でしまう becomes じゃう.
+= {宿題|しゅくだい}はもう{全部|ぜんぶ}やってしまいました。 | I've already got all my homework done.
+= {電車|でんしゃ}に{傘|かさ}を{忘|わす}れてしまいました。 | I went and left my umbrella on the train.
+= ケーキを{一人|ひとり}で{食|た}べちゃった。 | I ate the whole cake by myself.
+? すみません。{大切|たいせつ}なカップを{割|わ}って＿＿。 | しまいました | しました;しまりました;しまうました | I'm so sorry. I've broken your precious cup.
+? {寝坊|ねぼう}して、バスに{遅|おく}れて＿＿。 | しまいました | しましました;しめました;しないました | I overslept and missed the bus.
+? {疲|つか}れていたので、{電車|でんしゃ}の{中|なか}で{寝|ね}て＿＿。 | しまいました | しまうました;しめました;しまわました | I was so tired I fell asleep on the train.
+? この{本|ほん}は{一日|いちにち}で{読|よ}ん＿＿しまいました。 | で | て;だ;に | I read this whole book in one day.
+
+## te-oku | ～ておく | Doing something in advance
+p: Verb て-form + おく (casual: ～とく)
+> ておく means doing something now so that you are ready later: {旅行|りょこう}の{前|まえ}にホテルを{予約|よやく}しておきます.
+> It can also mean leaving something as it is: {窓|まど}を{開|あ}けておいてください, "Please leave the window open."
+= {旅行|りょこう}の{前|まえ}にホテルを{予約|よやく}しておきます。 | I'll book a hotel before the trip.
+= {会議|かいぎ}の{前|まえ}にこの{資料|しりょう}を{読|よ}んでおいてください。 | Please read these papers before the meeting.
+= {暑|あつ}いので、{窓|まど}を{開|あ}けておきましょう。 | It's hot, so let's leave the window open.
+? パーティーの{前|まえ}に{飲|の}み{物|もの}を{買|か}って＿＿。 | おきます | おくます;おいます;おかます | I'll buy the drinks before the party.
+? {明日|あした}は{早|はや}いから、{今夜|こんや}{準備|じゅんび}して＿＿。 | おこう | おきよう;おくよう;おけよう | I've got an early start tomorrow, so I'll get ready tonight.
+? {使|つか}った{後|あと}は、{元|もと}の{場所|ばしょ}に{戻|もど}して＿＿ください。 | おいて | おって;おきて;おけて | After you use it, please put it back where it was.
+? {試験|しけん}の{前|まえ}に、よく{復習|ふくしゅう}し＿＿おきましょう。 | て | た;で;に | Let's go over everything well before the exam.
+
+## te-aru | ～てある | Done on purpose, and still that way
+p: Verb (that takes を) て-form + ある
+> てある describes the state left behind after someone did something on purpose: {窓|まど}が{開|あ}けてあります, "The window has been opened (and is open now)". The thing takes が.
+> Compare a verb for something that happens by itself, with ている: {窓|まど}が{開|あ}いています only says that the window is open.
+= {壁|かべ}にカレンダーが{掛|か}けてあります。 | A calendar has been hung on the wall.
+= {飲|の}み{物|もの}はもう{買|か}ってあります。 | The drinks have already been bought.
+= {机|つくえ}の{上|うえ}にメモが{置|お}いてあります。 | There's a note left on the desk.
+= {黒板|こくばん}に{名前|なまえ}が{書|か}いてあります。 | Names are written on the blackboard.
+? {部屋|へや}の{電気|でんき}がつけて＿＿。 | あります | います;おきます;みます | The light in the room has been left on.
+? テーブルの{上|うえ}にお{皿|さら}が{並|なら}べて＿＿。 | あります | います;おきます;しまいます | The plates have been set out on the table.
+? {窓|まど}が{開|あ}けて＿＿から、{寒|さむ}いです。 | ある | いる;おく;みる | It's cold because the window has been left open.
+? {封筒|ふうとう}に{切手|きって}が{貼|は}って＿＿か。 | あります | います;おきます;しまいます | Has a stamp been put on the envelope?
+
+## te-miru | ～てみる | Trying something to see
+p: Verb て-form + みる
+> てみる means doing something to see what it is like: {着|き}てみます, "I'll try it on."
+> てみたい is "I'd like to try": {一度|いちど}{着物|きもの}を{着|き}てみたいです.
+= この{服|ふく}を{着|き}てみてもいいですか。 | May I try this on?
+= {日本|にほん}の{料理|りょうり}を{作|つく}ってみました。 | I tried making a Japanese dish.
+= いつか{富士山|ふじさん}に{登|のぼ}ってみたいです。 | One day I'd like to try climbing Mt. Fuji.
+? この{靴|くつ}をはいて＿＿もいいですか。 | みて | みって;みりて;みいて | May I try these shoes on?
+? {一度|いちど}{着物|きもの}を{着|き}て＿＿です。 | みたい | みるたい;みりたい;みてたい | I'd like to try wearing a kimono once.
+? {分|わ}からない{言葉|ことば}は{辞書|じしょ}で{調|しら}べて＿＿。 | みましょう | みりましょう;みるましょう;みてましょう | Let's try looking up the words we don't know.
+? {新|あたら}しいレストランに{行|い}っ＿＿みました。 | て | た;で;たり | I tried the new restaurant.
+
+## te-iku-kuru | ～ていく・～てくる | Going and coming, and change over time
+p: Verb て-form + いく ／ Verb て-form + くる
+> ていく and てくる add a direction. てくる is towards where you are: {買|か}ってきます, "I'll go and buy it (and come back)". ていく is away: {傘|かさ}を{持|も}っていきます, "I'll take an umbrella."
+> With verbs of change they show time. てくる is change up to now: {寒|さむ}くなってきました. ていく is change from now on: これから{人口|じんこう}は{減|へ}っていくでしょう.
+= ちょっとパンを{買|か}ってきます。 | I'll just pop out and buy some bread.
+= {雨|あめ}なので、{傘|かさ}を{持|も}っていきます。 | It's raining, so I'll take an umbrella.
+= だんだん{暖|あたた}かくなってきました。 | It's gradually getting warmer.
+= これから{日本|にほん}に{来|く}る{人|ひと}は{増|ふ}えていくでしょう。 | More and more people will probably come to Japan from now on.
+? ちょっと{飲|の}み{物|もの}を{買|か}って＿＿ます。 | き | こ;く;け | I'll just go and get something to drink.
+? {雨|あめ}なので、{傘|かさ}を{持|も}って＿＿ましょう。 | いき | いく;いけ;いこ | It's raining, so let's take umbrellas.
+? だんだん{寒|さむ}く＿＿きました。 | なって | なりて;なる;なった | It's gradually getting colder.
+? これから{人口|じんこう}は{減|へ}って＿＿でしょう。 | いく | いき;いって;いけ | The population will probably keep falling from now on.
+
+## te-ageru | ～てあげる・～てくれる・～てもらう | Doing things for people
+p: Verb て-form + あげる ／ くれる ／ もらう
+> Add あげる, くれる or もらう to a て-form to say who did a favour for whom. The rules are the same as for the plain verbs: {妹|いもうと}に{本|ほん}を{読|よ}んであげました, "I read a book to my sister."
+> {友達|ともだち}が{手伝|てつだ}ってくれました, "A friend helped me." {友達|ともだち}に{手伝|てつだ}ってもらいました, "I got a friend to help me." With もらう the helper takes に. For someone above you, use くださる and いただく.
+= {妹|いもうと}に{本|ほん}を{読|よ}んであげました。 | I read a book to my younger sister.
+= {友達|ともだち}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれました。 | A friend helped me move house.
+= {兄|あに}に{車|くるま}で{駅|えき}まで{送|おく}ってもらいました。 | My older brother gave me a lift to the station.
+? {田中|たなか}さんが{私|わたし}に{傘|かさ}を{貸|か}して＿＿。 | くれました | あげました;もらいました;ありました | Mr. Tanaka lent me an umbrella.
+? {私|わたし}は{友達|ともだち}＿＿{写真|しゃしん}を{撮|と}ってもらいました。 | に | を;が;で | I got a friend to take my photo.
+? {私|わたし}は{祖母|そぼ}に{手紙|てがみ}を{書|か}いて＿＿。 | あげました | くれました;ありました;くださいました | I wrote a letter for my grandmother.
+? {先生|せんせい}が{作文|さくぶん}を{直|なお}して＿＿。 | くださいました | あげました;さしあげました;いただきました | My teacher kindly corrected my essay.
+
+## te-hoshii | ～てほしい | Wanting someone else to do something
+p: Person に + Verb て-form + ほしい
+> たい is for what you want to do yourself. For what you want someone else to do, use てほしい: {母|はは}に{元気|げんき}でいてほしいです. The person takes に.
+> The negative is ないでほしい: {窓|まど}を{開|あ}けないでほしいです, "I'd rather you didn't open the window."
+= {友達|ともだち}にパーティーに{来|き}てほしいです。 | I want my friends to come to the party.
+= {子|こ}どもには{元気|げんき}に{育|そだ}ってほしいです。 | I want my children to grow up healthy.
+= ここではたばこを{吸|す}わないでほしいです。 | I'd rather people didn't smoke here.
+? {兄|あに}＿＿{早|はや}く{帰|かえ}ってきてほしいです。 | に | を;で;へ | I want my older brother to come home soon.
+? {夫|おっと}に{料理|りょうり}を{手伝|てつだ}って＿＿です。 | ほしい | たい;ほしく;ほしかる | I want my husband to help with the cooking.
+? {夜|よる}は{騒|さわ}が＿＿ほしいです。 | ないで | なくて;ないて;なくで | I'd like people not to make a noise at night.
+? {先生|せんせい}にもっとゆっくり{話|はな}＿＿ほしいです。 | して | す;し;した | I wish the teacher would speak more slowly.
+
+## naide | ～ないで | Without doing; instead of
+p: Verb ない-form + で
+> ないで joins two actions: "do B without doing A": {朝|あさ}ご{飯|はん}を{食|た}べないで{学校|がっこう}へ{行|い}きました.
+> It can also mean "instead of": バスに{乗|の}らないで、{歩|ある}いて{帰|かえ}りました.
+= {朝|あさ}ご{飯|はん}を{食|た}べないで{学校|がっこう}へ{行|い}きました。 | I went to school without eating breakfast.
+= {傘|かさ}を{持|も}たないで{出|で}かけました。 | I went out without an umbrella.
+= バスに{乗|の}らないで、{歩|ある}いて{帰|かえ}りました。 | Instead of taking the bus, I walked home.
+? {辞書|じしょ}を{使|つか}わ＿＿{読|よ}んでください。 | ないで | なくて;ずで;ないて | Please read it without using a dictionary.
+? {昨日|きのう}は{歯|は}を{磨|みが}か＿＿{寝|ね}てしまいました。 | ないで | なくて;ないて;ないと | Last night I went to bed without brushing my teeth.
+? {砂糖|さとう}を{入|い}れ＿＿コーヒーを{飲|の}みます。 | ないで | なくて;ないて;なくで | I drink my coffee without sugar.
+? {誰|だれ}にも{言|い}わ＿＿、{国|くに}へ{帰|かえ}りました。 | ないで | ないて;なくで;ないと | He went back to his country without telling anyone.
+
+## hajimeru-owaru | ～始める・～終わる・～続ける | Starting, finishing and keeping on
+p: Verb-stem + {始|はじ}める ／ {終|お}わる ／ {続|つづ}ける
+> Add {始|はじ}める, {終|お}わる or {続|つづ}ける to a verb's ます-stem: {読|よ}み{始|はじ}める, "start reading"; {読|よ}み{終|お}わる, "finish reading"; {読|よ}み{続|つづ}ける, "keep on reading".
+> The new verb changes form like its second half: {書|か}き{終|お}わりました, {降|ふ}り{始|はじ}めました.
+= {雨|あめ}が{降|ふ}り{始|はじ}めました。 | It has started to rain.
+= この{本|ほん}はもう{読|よ}み{終|お}わりました。 | I've finished reading this book.
+= {三時間|さんじかん}{歩|ある}き{続|つづ}けました。 | I kept walking for three hours.
+? {去年|きょねん}から{日本語|にほんご}を{習|なら}い＿＿。 | {始|はじ}めました | {始|はじ}まりました;{終|お}われました;{続|つづ}きました | I started learning Japanese last year.
+? レポートを{書|か}き＿＿ら、{見|み}せてください。 | {終|お}わった | {終|お}われた;{終|お}わる;{終|お}わって | When you've finished writing your report, please show it to me.
+? {彼|かれ}は{一時間|いちじかん}も{話|はな}し＿＿。 | {続|つづ}けました | {続|つづ}きました;{続|つづ}いました;{続|つづ}けりました | He kept talking for a whole hour.
+? {子|こ}どもが＿＿{始|はじ}めました。 | {泣|な}き | {泣|な}く;{泣|な}いて;{泣|な}いた | The child started to cry.
+
+## yasui-nikui | ～やすい・～にくい | Easy or hard to do
+p: Verb-stem + やすい ／ Verb-stem + にくい
+> やすい after a ます-stem means "easy to do": {読|よ}みやすい, "easy to read". にくい means "hard to do": {食|た}べにくい, "hard to eat".
+> Both work like い-adjectives: {使|つか}いやすくて{便利|べんり}です. They describe the thing, not how skilled the person is.
+= この{辞書|じしょ}は{字|じ}が{大|おお}きくて{読|よ}みやすいです。 | This dictionary has big print and is easy to read.
+= この{肉|にく}は{固|かた}くて{食|た}べにくいです。 | This meat is tough and hard to eat.
+= {先生|せんせい}の{説明|せつめい}は{分|わ}かりやすいです。 | The teacher's explanations are easy to understand.
+? このペンは{軽|かる}くて{書|か}き＿＿です。 | やすい | たい;て;ませ | This pen is light and easy to write with.
+? この{道|みち}は{狭|せま}くて{歩|ある}き＿＿です。 | にくい | やすい;たい;ない | This road is narrow and hard to walk along.
+? この{靴|くつ}は{軽|かる}くて＿＿やすいです。 | {歩|ある}き | {歩|ある}く;{歩|ある}いて;{歩|ある}け | These shoes are light and easy to walk in.
+? {彼|かれ}の{字|じ}は{小|ちい}さくて{読|よ}み＿＿です。 | にくい | やすい;たい;ない | His handwriting is small and hard to read.
+
+## ndesu | ～んです | Explaining, and asking why
+p: Plain form + んです ／ Noun・な-adjective + な んです
+> んです (in writing のです) adds a sense of explaining, or of asking for an explanation: どうしたんですか, "What's wrong?" — {頭|あたま}が{痛|いた}いんです, "I've got a headache, you see."
+> It also leads into a request: {京都|きょうと}へ{行|い}きたいんですが、どの{電車|でんしゃ}に{乗|の}ればいいですか.
+= どうしたんですか。 | What's the matter?
+= {頭|あたま}が{痛|いた}いんです。 | I've got a headache, you see.
+= {明日|あした}は{休|やす}みなんです。 | It's that tomorrow is my day off.
+= {京都|きょうと}へ{行|い}きたいんですが、どの{電車|でんしゃ}に{乗|の}ればいいですか。 | I want to go to Kyoto. Which train should I take?
+? 「どうして{遅|おく}れたんですか。」「バスが{来|こ}なかった＿＿です。」 | ん | な;だ;か | "Why were you late?" "The bus didn't come, you see."
+? {今日|きょう}は{日曜日|にちようび}＿＿んです。 | な | だ;の;で | It's that today is Sunday.
+? 「{元気|げんき}がないですね。」「ちょっと{疲|つか}れている＿＿。」 | んです | んだです;なんです;のだです | "You look down." "I'm just a bit tired."
+? この{漢字|かんじ}の{読|よ}み{方|かた}が{分|わ}からない＿＿が、{教|おし}えてくれませんか。 | んです | なんです;んだです;のなです | I don't know how to read this kanji. Could you tell me?
+
+## irai | ～てくれませんか・～ていただけませんか | Asking a favour politely
+p: Verb て-form + くれませんか ／ くださいませんか ／ いただけませんか
+> These are softer than てください. てくれませんか is for friends and equals. てくださいませんか and ていただけませんか are polite, for strangers and people above you.
+= ちょっと{手伝|てつだ}ってくれませんか。 | Could you give me a hand?
+= もう{一度|いちど}{説明|せつめい}していただけませんか。 | Could you possibly explain it once more?
+= {写真|しゃしん}を{撮|と}ってくださいませんか。 | Would you mind taking our photo?
+? すみません、{窓|まど}を{閉|し}めて＿＿か。 | いただけません | いただきません;もらいません;さしあげません | Excuse me, could you possibly close the window?
+? {先生|せんせい}、この{作文|さくぶん}を{見|み}て＿＿ませんか。 | ください | いただき;もらい;あげ | Sir, would you look at my essay?
+? ちょっとペンを{貸|か}して＿＿？ | くれない | くれなく;くれず;くれないで | Can you lend me a pen?
+? {駅|えき}までの{道|みち}を{教|おし}えて＿＿ませんか。 | いただけ | いただき;いただく;いただか | Could you tell me the way to the station?
+
+## ba | ～ば | If (a condition)
+p: う-verb: last u-sound → e-sound + ば ／ る-verb: ～る → ～れば ／ い-adjective: ～い → ～ければ
+> ば sets a condition: "if A, then B". The verb's last u-sound changes to the matching e-sound and ば is added: {行|い}く → {行|い}けば, {読|よ}む → {読|よ}めば. る-verbs: {食|た}べる → {食|た}べれば. する → すれば, {来|く}る → {来|く}れば.
+> い-adjectives take ければ: {安|やす}い → {安|やす}ければ, and いい becomes よければ. ない becomes なければ. どうすればいいですか asks "What should I do?"
+= {急|いそ}げば、{間|ま}に{合|あ}います。 | If you hurry, you'll make it.
+= {安|やす}ければ、{買|か}います。 | If it's cheap, I'll buy it.
+= {分|わ}からなければ、{聞|き}いてください。 | If you don't understand, please ask.
+= どうすればいいですか。 | What should I do?
+? この{薬|くすり}を{飲|の}＿＿、{熱|ねつ}が{下|さ}がります。 | めば | まば;むば;みば | If you take this medicine, your fever will go down.
+? {天気|てんき}が＿＿、{山|やま}に{登|のぼ}ります。 | よければ | いければ;いいば;よいれば | If the weather is good, I'll climb the mountain.
+? {時間|じかん}が＿＿、{手伝|てつだ}ってください。 | あれば | あるば;あれれば;ありば | If you have time, please help me.
+? よく{見|み}＿＿、{分|わ}かります。 | れば | ば;えば;るば | If you look closely, you'll see.
+
+## tara | ～たら | If, and once
+p: Past form (た・かった・だった) + ら
+> たら is the past form plus ら: {行|い}ったら, {安|やす}かったら, {雨|あめ}だったら. It means "if": {雨|あめ}が{降|ふ}ったら、{行|い}きません.
+> It also means "when" or "once" for something that will surely happen: {駅|えき}に{着|つ}いたら、{電話|でんわ}してください. Unlike と, the second half can be a request, an invitation or a plan.
+= {雨|あめ}が{降|ふ}ったら、{試合|しあい}は{中止|ちゅうし}です。 | If it rains, the match is off.
+= {駅|えき}に{着|つ}いたら、{電話|でんわ}してください。 | Call me when you get to the station.
+= {暇|ひま}だったら、{一緒|いっしょ}に{行|い}きませんか。 | If you're free, would you like to come along?
+= {窓|まど}を{開|あ}けたら、{雪|ゆき}が{降|ふ}っていました。 | When I opened the window, it was snowing.
+? {宿題|しゅくだい}が{終|お}わっ＿＿、{遊|あそ}びに{行|い}きます。 | たら | だら;ては;たり | Once my homework is done, I'll go out to play.
+? {日本|にほん}に{来|き}＿＿、{会|あ}いましょう。 | たら | だら;ると;るたら | Let's meet when you come to Japan.
+? {高|たか}＿＿、{買|か}いません。 | かったら | いたら;くたら;だったら | If it's expensive, I won't buy it.
+? {学生|がくせい}＿＿、{安|やす}くなります。 | だったら | かったら;たら;くたら | If you're a student, it's cheaper.
+
+## tara-dou | ～たらどうですか | Why don't you…?
+p: た-form + ら + どうですか
+> たらどうですか gives advice: {少|すこ}し{休|やす}んだらどうですか, "Why don't you take a break?" In casual speech it is just {休|やす}んだら？
+= {少|すこ}し{休|やす}んだらどうですか。 | Why don't you take a short break?
+= {分|わ}からなかったら、{先生|せんせい}に{聞|き}いたらどうですか。 | If you don't understand, why not ask the teacher?
+= {疲|つか}れているなら、{早|はや}く{寝|ね}たら？ | If you're tired, why not go to bed early?
+? {熱|ねつ}があるなら、{病院|びょういん}へ{行|い}った＿＿どうですか。 | ら | り;て;と | If you have a fever, why not go to the hospital?
+? {毎日|まいにち}{少|すこ}し{運動|うんどう}し＿＿どうですか。 | たら | ても;て;ると | Why don't you get a little exercise every day?
+? {寒|さむ}いなら、コートを＿＿らどうですか。 | {着|き}た | {着|き}る;{着|き}て;{着|き}れ | If you're cold, why not put a coat on?
+? {道|みち}が{分|わ}からないなら、{地図|ちず}を{見|み}たら＿＿ですか。 | どう | なに;どれ;どこ | If you don't know the way, why not look at a map?
+
+## to-jouken | ～と (whenever) | Things that always follow
+p: Verb or adjective (plain, non-past) + と
+> と after a plain non-past form means "whenever A, B" or "do A and B follows": {春|はる}になると、{花|はな}が{咲|さ}きます.
+> Use it for things that always happen, for directions and for how machines work: このボタンを{押|お}すと、{水|みず}が{出|で}ます. The second half cannot be a request, an invitation or something you mean to do; use たら for those.
+= {春|はる}になると、{花|はな}が{咲|さ}きます。 | When spring comes, the flowers bloom.
+= この{道|みち}をまっすぐ{行|い}くと、{駅|えき}があります。 | Go straight along this road and you'll come to the station.
+= このボタンを{押|お}すと、お{湯|ゆ}が{出|で}ます。 | Press this button and hot water comes out.
+? {右|みぎ}に{曲|ま}がる＿＿、{銀行|ぎんこう}が{見|み}えます。 | と | ば;たら;を | Turn right and you'll see the bank.
+? {冬|ふゆ}になる＿＿、{寒|さむ}くなります。 | と | て;に;を | When winter comes, it gets cold.
+? {窓|まど}を{開|あ}ける＿＿、{涼|すず}しい{風|かぜ}が{入|はい}ってきます。 | と | で;を;に | Open the window and a cool breeze comes in.
+? このボタンを＿＿と、{電気|でんき}がつきます。 | {押|お}す | {押|お}した;{押|お}して;{押|お}しましょう | Press this button and the light comes on.
+
+## nara | ～なら | If it's about…
+p: Noun・plain form + なら
+> なら picks up something the other person has just mentioned and gives advice about it: 「{京都|きょうと}へ{行|い}きたいです。」「{京都|きょうと}なら、{秋|あき}がいいですよ。」
+> After a noun or な-adjective it also simply means "if": {暇|ひま}なら、{手伝|てつだ}ってください.
+= {京都|きょうと}へ{行|い}くなら、{秋|あき}がいいですよ。 | If you're going to Kyoto, autumn is the time to go.
+= カメラなら、あの{店|みせ}が{安|やす}いです。 | If it's a camera you want, that shop is cheap.
+= {暇|ひま}なら、{手伝|てつだ}ってください。 | If you're free, please help me.
+? 「{辞書|じしょ}が{欲|ほ}しいんです。」「{辞書|じしょ}＿＿、{駅|えき}の{前|まえ}の{本屋|ほんや}がいいですよ。」 | なら | だら;ば;と | "I want a dictionary." "For dictionaries, the bookshop in front of the station is good."
+? {日本語|にほんご}を{勉強|べんきょう}する＿＿、この{本|ほん}がいいです。 | なら | たら;ば;を | If you're going to study Japanese, this book is good.
+? {雨|あめ}＿＿、{行|い}きません。 | なら | だら;たら;ば | If it's raining, I won't go.
+? {明日|あした}{暇|ひま}＿＿、{映画|えいが}に{行|い}きませんか。 | なら | だら;くて;に | If you're free tomorrow, shall we go to a movie?
+
+## ba-yokatta | ～ばよかった | I wish I had
+p: Verb ば-form + よかった ／ ～なければよかった
+> ばよかった expresses regret, "I should have…, I wish I had…": もっと{勉強|べんきょう}すればよかった.
+> The negative is なければよかった: あんなに{食|た}べなければよかった, "I wish I hadn't eaten so much."
+= もっと{早|はや}く{起|お}きればよかったです。 | I should have got up earlier.
+= {傘|かさ}を{持|も}ってくればよかった。 | I wish I'd brought an umbrella.
+= あんなことを{言|い}わなければよかった。 | I wish I hadn't said that.
+? {試験|しけん}に{落|お}ちました。もっと{勉強|べんきょう}すれ＿＿よかったです。 | ば | て;たら;ても | I failed the exam. I should have studied more.
+? {雨|あめ}だ。{傘|かさ}を{持|も}ってくれば＿＿。 | よかった | よくて;よかったら;よければ | It's raining. I wish I'd brought an umbrella.
+? あんなに{食|た}べ＿＿ばよかった。 | なけれ | ない;なく;なかった | I wish I hadn't eaten so much.
+? {昨日|きのう}、{早|はや}く{寝|ね}＿＿よかったです。 | れば | ば;るば;て | I should have gone to bed early last night.
+
+## temo | ～ても | Even if
+p: Verb て-form + も ／ い-adjective: ～くても ／ な-adjective・noun + でも
+> ても means "even if" or "even though": {雨|あめ}が{降|ふ}っても、{行|い}きます, "I'll go even if it rains."
+> With いくら or どんなに it means "however much": いくら{食|た}べても、{太|ふと}りません, "However much I eat, I don't put on weight."
+= {雨|あめ}が{降|ふ}っても、{試合|しあい}はあります。 | The match will go ahead even if it rains.
+= いくら{勉強|べんきょう}しても、{漢字|かんじ}が{覚|おぼ}えられません。 | However much I study, I can't remember the kanji.
+= {高|たか}くても、このカメラが{欲|ほ}しいです。 | Even if it's expensive, I want this camera.
+= {日曜日|にちようび}でも、{仕事|しごと}があります。 | I have work even on Sundays.
+? {薬|くすり}を{飲|の}んで＿＿、{熱|ねつ}が{下|さ}がりません。 | も | は;て;に | Even though I took the medicine, my fever won't go down.
+? {寒|さむ}＿＿、{毎朝|まいあさ}{走|はし}ります。 | くても | いても;でも;くでも | Even when it's cold, I run every morning.
+? {静|しず}か＿＿、{眠|ねむ}れません。 | でも | くても;ても;だも | Even when it's quiet, I can't sleep.
+? いくら＿＿、{分|わ}かりません。 | {考|かんが}えても | {考|かんが}えて;{考|かんが}えたら;{考|かんが}えると | However much I think about it, I can't work it out.
+
+## te-mo-kamawanai | ～ても構いません | It's all right if
+p: Verb て-form + も + {構|かま}いません
+> ても{構|かま}いません means "it's all right to…, I don't mind if…". It is a slightly more formal てもいいです: ここに{座|すわ}っても{構|かま}いません.
+= ここに{座|すわ}っても{構|かま}いません。 | You're welcome to sit here.
+= {明日|あした}は{来|こ}なくても{構|かま}いません。 | You don't have to come tomorrow.
+= {窓|まど}を{開|あ}けても{構|かま}いませんか。 | Do you mind if I open the window?
+? {鉛筆|えんぴつ}で{書|か}いて＿＿{構|かま}いません。 | も | は;が;を | You may write in pencil.
+? {日曜日|にちようび}は{休|やす}んでも＿＿。 | {構|かま}いません | {構|かま}います;{構|かま}えません;{構|かま}わります | You can take Sundays off.
+? {急|いそ}がなく＿＿{構|かま}いません。 | ても | て;では;でも | There's no need to hurry.
+? ここでたばこを{吸|す}っても{構|かま}いません＿＿。 | か | を;に;で | Do you mind if I smoke here?
+
+## nakucha | ～なきゃ・～なくちゃ | Have to (casual)
+p: Verb ない-form: ～なきゃ（いけない） ／ ～なくちゃ（いけない）
+> In casual speech なければならない and なくてはいけない shrink to なきゃ and なくちゃ. The ending いけない is often left off: もう{帰|かえ}らなきゃ, "I have to go home now."
+= もう{帰|かえ}らなきゃ。 | I've got to head home.
+= {明日|あした}までにレポートを{書|か}かなくちゃ。 | I have to write my report by tomorrow.
+= {薬|くすり}を{飲|の}まなきゃいけない。 | I have to take my medicine.
+? もう{遅|おそ}いから、{寝|ね}＿＿。 | なきゃ | なくて;ないで;なけれ | It's late, so I have to go to bed.
+? {明日|あした}は{試験|しけん}だから、{勉強|べんきょう}し＿＿。 | なくちゃ | なくて;ないで;なけれ | I've got an exam tomorrow, so I have to study.
+? {八時|はちじ}の{電車|でんしゃ}に{乗|の}ら＿＿いけない。 | なきゃ | なくて;ないで;なけれ | I have to catch the eight o'clock train.
+? {牛乳|ぎゅうにゅう}がないから、{買|か}わ＿＿。 | なくちゃ | なくて;ないで;なけれ | We're out of milk, so I have to buy some.
+
+## sou-looks | ～そう (looks) | It looks like…
+p: Verb-stem + そう ／ い-adjective: ～い → ～そう ／ な-adjective + そう
+> そう after a stem says how something looks: おいしそうなケーキ, "a delicious-looking cake"; {雨|あめ}が{降|ふ}りそうです, "It looks like it's going to rain."
+> いい becomes よさそう and ない becomes なさそう. The result works like a な-adjective: {楽|たの}しそうに{話|はな}しています.
+= このケーキはおいしそうですね。 | This cake looks delicious.
+= {空|そら}が{暗|くら}いですね。{雨|あめ}が{降|ふ}りそうです。 | The sky is dark. It looks like rain.
+= {田中|たなか}さんは{元気|げんき}そうでした。 | Mr. Tanaka looked well.
+= {子|こ}どもたちが{楽|たの}しそうに{遊|あそ}んでいます。 | The children are playing happily.
+? {重|おも}＿＿な{荷物|にもつ}ですね。{持|も}ちましょうか。 | そう | いそう;くそう;さそう | That bag looks heavy. Shall I carry it?
+? この{料理|りょうり}は{辛|から}＿＿ですね。 | そう | くそう;さそう;なそう | This food looks spicy.
+? {天気|てんき}が＿＿ですね。{散歩|さんぽ}しましょう。 | よさそう | いさそう;よくそう;いいさそう | The weather looks nice. Let's go for a walk.
+? {今|いま}にも{雨|あめ}が＿＿そうです。 | {降|ふ}り | {降|ふ}って;{降|ふ}った;{降|ふ}れ | It looks as if it could rain any minute.
+
+## sou-hearsay | ～そうです (I hear) | Passing on what you heard
+p: Plain form + そうです
+> そうです after a plain form passes on something you heard or read: {明日|あした}は{雨|あめ}が{降|ふ}るそうです, "I hear it will rain tomorrow." Say where it came from with によると.
+> Do not confuse it with the "looks like" そう, which follows a stem: {降|ふ}りそうです, "It looks like rain"; {降|ふ}るそうです, "I hear it will rain."
+= {天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。 | According to the forecast, it's going to snow tomorrow.
+= {田中|たなか}さんは{来月|らいげつ}{結婚|けっこん}するそうです。 | I hear Mr. Tanaka is getting married next month.
+= あの{店|みせ}のケーキはおいしいそうです。 | I hear the cakes at that shop are good.
+= {山田|やまだ}さんのお{父|とう}さんは{医者|いしゃ}だそうです。 | I hear Ms. Yamada's father is a doctor.
+? {友達|ともだち}の{話|はなし}では、あの{映画|えいが}は{面白|おもしろ}＿＿そうです。 | い | く;くて;な | According to my friend, that movie is interesting.
+? {先生|せんせい}の{話|はなし}によると、{来週|らいしゅう}{試験|しけん}がある＿＿です。 | そう | そうな;そうだ;そうに | The teacher says there's an exam next week.
+? {山田|やまだ}さんのお{父|とう}さんは{医者|いしゃ}＿＿そうです。 | だ | な;の;で | I hear Ms. Yamada's father is a doctor.
+? {田中|たなか}さんは{来月|らいげつ}{国|くに}へ＿＿そうです。 | {帰|かえ}る | {帰|かえ}って;{帰|かえ}れ;{帰|かえ}ろう | I hear Mr. Tanaka is going back to his country next month.
+
+## you-da | ～ようです・～みたいです | It seems
+p: Plain form + ようです ／ Noun + の ようです ／ な-adjective + な ようです ／ casual: Plain form・Noun + みたいです
+> ようです says what seems to be so, judging from what you notice yourself: {誰|だれ}か{来|き}たようです, "It seems someone has come." みたい is the casual version; nouns and な-adjectives take no の or な before it.
+> ような and ように mean "like": {雪|ゆき}のように{白|しろ}い, "as white as snow".
+= {誰|だれ}か{来|き}たようです。 | It seems someone has come.
+= {田中|たなか}さんは{今日|きょう}は{休|やす}みのようです。 | It looks as if Mr. Tanaka is off today.
+= {風邪|かぜ}をひいたみたいです。 | I think I've caught a cold.
+= {雪|ゆき}のように{白|しろ}い{猫|ねこ}です。 | It's a cat as white as snow.
+? {電気|でんき}が{消|き}えています。{山田|やまだ}さんはもう{帰|かえ}った＿＿です。 | よう | ような;ように;ようの | The lights are off. It seems Mr. Yamada has already gone home.
+? あの{人|ひと}は{学生|がくせい}＿＿ようです。 | の | な;だ;で | That person seems to be a student.
+? {田中|たなか}さんは{料理|りょうり}が{上手|じょうず}＿＿ようです。 | な | の;だ;で | Ms. Tanaka seems to be a good cook.
+? {喉|のど}が{痛|いた}いです。{風邪|かぜ}をひいた＿＿です。 | みたい | みたいな;みたいに;みたいの | My throat hurts. I think I've caught a cold.
+
+## rashii | ～らしい | Apparently; truly like
+p: Plain form + らしいです ／ Noun + らしい
+> らしい says something seems to be true, usually from what you have heard: {田中|たなか}さんは{会社|かいしゃ}を{辞|や}めたらしいです.
+> After a noun it can also mean "typical of, a real…": {今日|きょう}は{春|はる}らしい{天気|てんき}です, "It's real spring weather today."
+= {田中|たなか}さんは{会社|かいしゃ}を{辞|や}めたらしいです。 | Apparently Mr. Tanaka has left his company.
+= あのレストランはとても{高|たか}いらしいです。 | Apparently that restaurant is very expensive.
+= {今日|きょう}は{春|はる}らしい{暖|あたた}かい{日|ひ}です。 | Today is a warm, truly spring-like day.
+? {山田|やまだ}さんは{来月|らいげつ}{引|ひ}っ{越|こ}す＿＿です。 | らしい | らしく;らしいな;らしいの | Apparently Ms. Yamada is moving next month.
+? {今日|きょう}は{夏|なつ}＿＿{暑|あつ}い{日|ひ}です。 | らしい | みたい;ような;そうな | It's a hot, real summer day today.
+? {天気予報|てんきよほう}では、{明日|あした}は{雨|あめ}＿＿。 | らしいです | らしくです;らしいだ;らしいな | The forecast says it will rain tomorrow, apparently.
+? {田中|たなか}さんは{病気|びょうき}＿＿、{今日|きょう}は{来|き}ませんでした。 | らしく | らしい;らしいの;らしいで | Mr. Tanaka seems to be ill and didn't come today.
+
+## hazu | ～はずです | Should be, I'm sure
+p: Plain form + はずです ／ Noun + の はずです ／ な-adjective + な はずです
+> はずです says what you expect to be true from what you know: {田中|たなか}さんはもう{着|つ}いたはずです, "Mr. Tanaka should have arrived by now."
+> はずがありません means "it can't be": そんなはずがありません.
+= {田中|たなか}さんは{九時|くじ}に{着|つ}くはずです。 | Mr. Tanaka should arrive at nine.
+= かぎはかばんに{入|い}れたはずですが、ありません。 | I'm sure I put the key in my bag, but it isn't there.
+= {日曜日|にちようび}だから、{銀行|ぎんこう}は{休|やす}みのはずです。 | It's Sunday, so the bank should be closed.
+= あんなに{勉強|べんきょう}したから、{合格|ごうかく}するはずです。 | She studied so hard, she's bound to pass.
+? {昨日|きのう}{送|おく}ったから、{明日|あした}{届|とど}く＿＿です。 | はず | はずの;はずな;はずに | I sent it yesterday, so it should arrive tomorrow.
+? {彼|かれ}は{医者|いしゃ}＿＿はずです。 | の | な;だ;で | He should be a doctor.
+? {田中|たなか}さんは{料理|りょうり}が{上手|じょうず}＿＿はずです。 | な | の;だ;で | Ms. Tanaka should be a good cook.
+? あの{店|みせ}は{今日|きょう}{休|やす}みの＿＿です。 | はず | そう;みたい;らしい | That shop should be closed today.
+
+## kamoshirenai | ～かもしれません | Might
+p: Plain form + かもしれません ／ Noun・な-adjective + かもしれません
+> かもしれません means "might" or "may": {明日|あした}は{雨|あめ}が{降|ふ}るかもしれません. It is less sure than でしょう.
+> Nouns and な-adjectives join directly, with no だ: {病気|びょうき}かもしれません.
+= {明日|あした}は{雨|あめ}が{降|ふ}るかもしれません。 | It might rain tomorrow.
+= {田中|たなか}さんはもう{帰|かえ}ったかもしれません。 | Mr. Tanaka may have gone home already.
+= あの{人|ひと}は{先生|せんせい}かもしれません。 | That person might be a teacher.
+? {道|みち}が{込|こ}んでいるので、{遅|おく}れる＿＿。 | かもしれません | かもしりません;かもしれます;かもしられません | The roads are busy, so I might be late.
+? {彼|かれ}は{病気|びょうき}かも＿＿。 | しれません | しりません;しれます;しられません | He might be ill.
+? {明日|あした}は{寒|さむ}＿＿かもしれません。 | い | く;な;だ | It might be cold tomorrow.
+? {財布|さいふ}は{家|いえ}に{忘|わす}れた＿＿しれません。 | かも | かと;かは;のも | I might have left my wallet at home.
+
+## darou | ～だろう | Probably (plain)
+p: Plain form + だろう ／ Noun・な-adjective + だろう
+> だろう is the plain form of でしょう, "probably": {明日|あした}は{晴|は}れるだろう. You meet it in writing, in men's casual speech and before と{思|おも}います: たぶん{間|ま}に{合|あ}うだろうと{思|おも}います.
+> Said with a rising voice, でしょう？ asks the listener to agree: {疲|つか}れたでしょう？
+= {明日|あした}はたぶん{晴|は}れるだろう。 | It will probably be sunny tomorrow.
+= {彼|かれ}はもう{家|いえ}に{着|つ}いただろうと{思|おも}います。 | I expect he's got home by now.
+= {疲|つか}れたでしょう。{少|すこ}し{休|やす}みましょう。 | You must be tired. Let's take a short break.
+? {彼|かれ}はたぶん{来|こ}ない＿＿。 | だろう | だった;でした;ましょう | He probably won't come.
+? この{問題|もんだい}は{学生|がくせい}には{難|むずか}しい＿＿と{思|おも}います。 | だろう | だった;だ;ましょう | I expect this question will be hard for the students.
+? {彼|かれ}は{今|いま}ごろ{東京|とうきょう}に{着|つ}いた＿＿。 | だろう | だった;だ;ましょう | He'll have arrived in Tokyo by now.
+? たぶん{間|ま}に{合|あ}う＿＿と{思|おも}います。 | だろう | だった;だ;ましょう | I think we'll probably make it.
+
+## ga-suru | ～がする | Sounds, smells, tastes and hunches
+p: {音|おと}・におい・{味|あじ}・{声|こえ}・{気|き} + がします
+> がします describes something you sense: いいにおいがします, "Something smells good"; {変|へん}な{音|おと}がしました, "There was a strange noise."
+> {気|き}がします means "I have a feeling that…": {前|まえ}に{会|あ}ったような{気|き}がします.
+= {台所|だいどころ}からいいにおいがします。 | Something smells good in the kitchen.
+= {外|そと}で{変|へん}な{音|おと}がしました。 | There was a strange noise outside.
+= このスープはレモンの{味|あじ}がします。 | This soup tastes of lemon.
+= {前|まえ}にどこかで{会|あ}ったような{気|き}がします。 | I have a feeling we've met somewhere before.
+? {隣|となり}の{部屋|へや}から{子|こ}どもの{声|こえ}＿＿します。 | が | を;に;で | I can hear children's voices from the next room.
+? このお{茶|ちゃ}は{花|はな}のような{味|あじ}が＿＿。 | します | なります;いきます;きます | This tea tastes like flowers.
+? {明日|あした}はいいことがある{気|き}が＿＿。 | します | あります;なります;できます | I have a feeling something good will happen tomorrow.
+? {窓|まど}の{外|そと}で{変|へん}な{音|おと}が＿＿。 | しました | なりました;きました;いきました | There was a strange noise outside the window.
+
+## to-iu | ～という・～と言う | Called; saying that
+p: Name + という + Noun ／ Plain form + と{言|い}いました
+> という joins a name to what it names: 「さくら」という{店|みせ}, "a shop called Sakura". To ask a name: これは{何|なん}という{花|はな}ですか.
+> と{言|い}いました reports what someone said: {先生|せんせい}は{明日|あした}{休|やす}むと{言|い}いました.
+= 「さくら」という{喫茶店|きっさてん}を{知|し}っていますか。 | Do you know a coffee shop called Sakura?
+= これは{何|なん}という{花|はな}ですか。 | What is this flower called?
+= {田中|たなか}さんは{明日|あした}{来|こ}ないと{言|い}いました。 | Mr. Tanaka said he won't come tomorrow.
+? 「ひまわり」＿＿{花|はな}を{知|し}っていますか。 | という | をいう;にいう;がいう | Do you know the flower called himawari?
+? これは{日本語|にほんご}で{何|なん}と＿＿か。 | {言|い}います | {話|はな}します;{聞|き}きます;{見|み}ます | What do you call this in Japanese?
+? {先生|せんせい}は{明日|あした}{試験|しけん}をする＿＿{言|い}いました。 | と | を;に;が | The teacher said there will be a test tomorrow.
+? {山田|やまだ}さん＿＿{人|ひと}から{電話|でんわ}がありました。 | という | といい;といって;とか | Someone called Yamada phoned.
+
+## ka-douka | ～か・～かどうか | Questions inside sentences
+p: Question word … plain form + か ／ Plain form + かどうか
+> To put a question inside a sentence, end it with か: {駅|えき}はどこか{分|わ}かりません, "I don't know where the station is." The verb before か is in plain form, and だ after a noun is dropped.
+> For a yes-or-no question, use かどうか, "whether or not": {明日|あした}{来|く}るかどうか{教|おし}えてください.
+= {会議|かいぎ}は{何時|なんじ}に{始|はじ}まるか{知|し}っていますか。 | Do you know what time the meeting starts?
+= {田中|たなか}さんが{来|く}るかどうか{分|わ}かりません。 | I don't know whether Mr. Tanaka is coming.
+= おいしいかどうか、{食|た}べてみてください。 | Try it and see whether it's good.
+? {駅|えき}はどこ＿＿{教|おし}えてください。 | か | かどうか;を;が | Please tell me where the station is.
+? {明日|あした}{晴|は}れる＿＿、まだ{分|わ}かりません。 | かどうか | とか;ことか;ほどか | I don't know yet whether it will be sunny tomorrow.
+? {彼|かれ}が{何|なに}を{買|か}った＿＿{知|し}りません。 | か | かどうか;と;を | I don't know what he bought.
+? この{答|こた}えが{正|ただ}しい＿＿{調|しら}べてください。 | かどうか | とか;ことか;ほどか | Please check whether this answer is correct.
+
+## ni-yoru-to | ～によると | According to
+p: Noun + によると … そうです
+> によると names where information comes from: {天気予報|てんきよほう}によると、{明日|あした}は{雨|あめ}だそうです. The sentence usually ends with そうです or らしいです.
+= {天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}だそうです。 | According to the forecast, it will snow tomorrow.
+= ニュースによると、{昨日|きのう}{大|おお}きい{事故|じこ}があったそうです。 | According to the news, there was a big accident yesterday.
+= {先生|せんせい}の{話|はなし}によると、{来週|らいしゅう}{試験|しけん}があるらしいです。 | From what the teacher said, there's an exam next week.
+? {新聞|しんぶん}＿＿、{物|もの}の{値段|ねだん}が{上|あ}がるそうです。 | によると | にとって;について;による | According to the newspaper, prices are going up.
+? {友達|ともだち}の{話|はなし}によると、あの{店|みせ}は{来月|らいげつ}{閉|し}まる＿＿。 | そうです | つもりです;ことです;ましょう | According to my friend, that shop is closing next month.
+? {天気予報|てんきよほう}に＿＿と、{明日|あした}は{晴|は}れるそうです。 | よる | よれ;よっ;より | According to the forecast, it will be sunny tomorrow.
+? ニュース＿＿よると、{電車|でんしゃ}が{止|と}まっているそうです。 | に | で;が;を | According to the news, the trains have stopped.
+
+## you-ni | ～ように | So that; telling someone to
+p: Plain form (non-past) + ように
+> ように after a non-past plain form means "so that": {忘|わす}れないように、メモを{書|か}きます. It goes with things you cannot simply decide to do: potential forms, ない-forms and verbs such as {見|み}える, {分|わ}かる, {間|ま}に{合|あ}う.
+> ように{言|い}う or ように{頼|たの}む reports a request: {先生|せんせい}は{学生|がくせい}に{静|しず}かにするように{言|い}いました.
+= {忘|わす}れないように、メモを{書|か}きます。 | I'll write a note so that I don't forget.
+= {後|うし}ろの{人|ひと}にも{聞|き}こえるように、{大|おお}きい{声|こえ}で{話|はな}してください。 | Please speak up so the people at the back can hear.
+= {先生|せんせい}は{学生|がくせい}に{宿題|しゅくだい}を{出|だ}すように{言|い}いました。 | The teacher told the students to hand in their homework.
+? {風邪|かぜ}をひかない＿＿、{暖|あたた}かい{服|ふく}を{着|き}ます。 | ように | ようで;ような;そうに | I wear warm clothes so I don't catch a cold.
+? {日本語|にほんご}が{話|はな}せる＿＿、{毎日|まいにち}{練習|れんしゅう}しています。 | ように | ような;ようで;ようの | I practise every day so that I can speak Japanese.
+? {医者|いしゃ}は{父|ちち}にたばこをやめる＿＿{言|い}いました。 | ように | ようで;ような;ようだ | The doctor told my father to give up smoking.
+? {電車|でんしゃ}に{間|ま}に{合|あ}う＿＿、{走|はし}りました。 | ように | そうに;ようで;ような | I ran so as to catch the train.
+
+## you-ni-suru-naru | ～ようにする・～ようになる | Making a point of; coming to be able
+p: Plain form + ようにしています ／ Plain form + ようになりました
+> ようにしています means "I make a point of…, I try to…": {毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています.
+> ようになりました describes a change, often in what you can do: {漢字|かんじ}が{読|よ}めるようになりました, "I've become able to read kanji."
+= {毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています。 | I make a point of eating vegetables every day.
+= {夜|よる}{遅|おそ}く{食|た}べないようにしています。 | I try not to eat late at night.
+= {日本語|にほんご}の{新聞|しんぶん}が{読|よ}めるようになりました。 | I've become able to read Japanese newspapers.
+? {毎朝|まいあさ}{運動|うんどう}する＿＿しています。 | ように | ようで;ような;そうに | I make a point of exercising every morning.
+? {自転車|じてんしゃ}に{乗|の}れる＿＿なりました。 | ように | ようで;ような;そうに | I've learned to ride a bicycle.
+? {一年|いちねん}{勉強|べんきょう}して、{日本語|にほんご}が{話|はな}せる＿＿。 | ようになりました | ようにありました;ようでした;ようにいました | After a year of study, I've become able to speak Japanese.
+? {甘|あま}い{物|もの}はあまり{食|た}べ＿＿ようにしています。 | ない | なく;ません;ず | I try not to eat many sweet things.
+
+## koto-ni-suru-naru | ～ことにする・～ことになる | Deciding, and having it decided
+p: Plain form + ことにしました ／ Plain form + ことになりました
+> ことにしました means "I decided to…", a decision you made yourself: {来年|らいねん}{日本|にほん}へ{留学|りゅうがく}することにしました.
+> ことになりました means it was decided, by someone else or by how things turned out: {来月|らいげつ}{大阪|おおさか}で{働|はたら}くことになりました. ことにしています is a rule you keep for yourself.
+= {来年|らいねん}、{日本|にほん}へ{留学|りゅうがく}することにしました。 | I've decided to study in Japan next year.
+= {来月|らいげつ}から{大阪|おおさか}で{働|はたら}くことになりました。 | It's been decided that I'll work in Osaka from next month.
+= {毎朝|まいあさ}{六時|ろくじ}に{起|お}きることにしています。 | I make it a rule to get up at six every morning.
+? {体|からだ}のために、たばこをやめる＿＿にしました。 | こと | もの;の;ところ | For my health, I've decided to give up smoking.
+? {会社|かいしゃ}の{決|き}まりで、{来年|らいねん}{東京|とうきょう}に{行|い}く＿＿。 | ことになりました | ことにしました;ことがありました;ことができました | Under company rules, I'm being sent to Tokyo next year.
+? {毎晩|まいばん}{日記|にっき}を{書|か}くことに＿＿。 | しています | あります;いきます;できます | I make it a rule to write my diary every night.
+? {二人|ふたり}で{相談|そうだん}して、{来年|らいねん}{結婚|けっこん}する＿＿にしました。 | こと | の;もの;ところ | We talked it over and decided to get married next year.
+
+## koto-ga-dekiru | ～ことができる・～ことがある | Can do; sometimes happens
+p: Dictionary form + ことができる ／ Dictionary form + ことがある
+> ことができる means "can", a more formal way of saying the potential form: ここで{写真|しゃしん}を{撮|と}ることができます.
+> ことがある after a dictionary form means "sometimes, there are times when": {朝|あさ}ご{飯|はん}を{食|た}べないことがあります. After a た-form it means "have done before", as you met in N5.
+= {私|わたし}は{泳|およ}ぐことができます。 | I can swim.
+= この{図書館|としょかん}では{本|ほん}を{十冊|じゅっさつ}{借|か}りることができます。 | You can borrow ten books at this library.
+= {忙|いそが}しくて、{昼|ひる}ご{飯|はん}を{食|た}べないことがあります。 | I'm so busy that I sometimes skip lunch.
+? {兄|あに}はピアノを{弾|ひ}く＿＿ができます。 | こと | もの;ところ;ほう | My older brother can play the piano.
+? ここでたばこを{吸|す}う＿＿はできません。 | こと | もの;ところ;ほう | You can't smoke here.
+? {電車|でんしゃ}が{遅|おく}れる＿＿があります。 | こと | もの;ほう;はず | The trains are sometimes late.
+? {日曜日|にちようび}は{仕事|しごと}を＿＿ことがあります。 | する | して;し;しろ | I sometimes work on Sundays.
+
+## tame-ni | ～ために | In order to; because of
+p: Dictionary form・Noun の + ために
+> ために after a dictionary form or "noun + の" gives a purpose: {日本|にほん}の{大学|だいがく}に{入|はい}るために、{日本語|にほんご}を{勉強|べんきょう}しています. The first verb must be something you do on purpose; otherwise use ように.
+> After a noun or a past form it can also give a cause: {事故|じこ}のために、{電車|でんしゃ}が{遅|おく}れました.
+= {日本|にほん}の{大学|だいがく}に{入|はい}るために、{日本語|にほんご}を{勉強|べんきょう}しています。 | I'm studying Japanese to get into a Japanese university.
+= {家族|かぞく}のために{一生懸命|いっしょうけんめい}{働|はたら}いています。 | I work hard for my family.
+= {台風|たいふう}のために、{飛行機|ひこうき}が{飛|と}びませんでした。 | The planes didn't fly because of the typhoon.
+? {車|くるま}を{買|か}う＿＿、お{金|かね}をためています。 | ために | ように;のに;ばかり | I'm saving up to buy a car.
+? {健康|けんこう}＿＿ために、{毎日|まいにち}{歩|ある}いています。 | の | な;が;に | I walk every day for my health.
+? {試験|しけん}に{合格|ごうかく}する＿＿、{毎晩|まいばん}{勉強|べんきょう}しています。 | ために | のに;ほど;まま | I study every night in order to pass the exam.
+? {雪|ゆき}の＿＿、{電車|でんしゃ}が{止|と}まりました。 | ために | ように;ほど;まま | The trains stopped because of the snow.
+
+## node | ～ので | Because (politely)
+p: Plain form + ので ／ Noun・な-adjective + な ので
+> ので gives a reason, like から, but sounds softer and more matter-of-fact. It is the usual choice for polite explanations and excuses: {頭|あたま}が{痛|いた}いので、{早|はや}く{帰|かえ}ってもいいですか.
+> Nouns and な-adjectives take な before ので: {雨|あめ}なので, {静|しず}かなので.
+= {頭|あたま}が{痛|いた}いので、{早|はや}く{帰|かえ}ってもいいですか。 | I have a headache, so may I go home early?
+= {雨|あめ}なので、{試合|しあい}は{中止|ちゅうし}です。 | It's raining, so the match is off.
+= {道|みち}が{込|こ}んでいたので、{遅|おく}れました。 | The roads were busy, so I was late.
+? {今日|きょう}は{日曜日|にちようび}＿＿ので、{銀行|ぎんこう}は{休|やす}みです。 | な | だ;の;で | It's Sunday today, so the bank is closed.
+? この{辺|へん}は{静|しず}か＿＿ので、よく{眠|ねむ}れます。 | な | だ;の;に | It's quiet around here, so I sleep well.
+? {熱|ねつ}がある＿＿、{今日|きょう}は{休|やす}みます。 | ので | のに;ても;のは | I have a fever, so I'm taking today off.
+? {電車|でんしゃ}が{遅|おく}れた＿＿、{会議|かいぎ}に{間|ま}に{合|あ}いませんでした。 | ので | のに;ても;ほど | The train was late, so I missed the start of the meeting.
+
+## noni | ～のに | Even though (and it's a shame)
+p: Plain form + のに ／ Noun・な-adjective + な のに
+> のに means "even though", and usually carries surprise, complaint or disappointment: {薬|くすり}を{飲|の}んだのに、{熱|ねつ}が{下|さ}がりません.
+> Nouns and な-adjectives take な: {日曜日|にちようび}なのに, {静|しず}かなのに.
+= {薬|くすり}を{飲|の}んだのに、{熱|ねつ}が{下|さ}がりません。 | I took the medicine, but my fever still won't go down.
+= {一生懸命|いっしょうけんめい}{勉強|べんきょう}したのに、{試験|しけん}に{落|お}ちました。 | I studied so hard, and still I failed the exam.
+= {日曜日|にちようび}なのに、{会社|かいしゃ}へ{行|い}かなければなりません。 | It's Sunday, yet I have to go to work.
+? {約束|やくそく}した＿＿、{彼|かれ}は{来|き}ませんでした。 | のに | ので;から;ために | He promised, and yet he didn't come.
+? {休|やす}み＿＿のに、{仕事|しごと}をしています。 | な | だ;の;で | It's my day off, and yet I'm working.
+? この{店|みせ}は{高|たか}い＿＿、おいしくないです。 | のに | ので;から;ために | This place is expensive, and yet the food isn't good.
+? {窓|まど}を{閉|し}めた＿＿、{寒|さむ}いです。 | のに | ので;から;ために | I've closed the window, but it's still cold.
+
+## shi | ～し | And what's more (listing reasons)
+p: Plain form + し、Plain form + し…
+> し lists reasons or points, with the sense "and what's more": この{店|みせ}は{安|やす}いし、おいしいし、よく{来|き}ます.
+> Often one reason is said and others are hinted at: {雨|あめ}だし、{今日|きょう}は{出|で}かけません.
+= この{店|みせ}は{安|やす}いし、おいしいし、よく{来|き}ます。 | This place is cheap and the food's good, so I come here a lot.
+= {雨|あめ}だし、{今日|きょう}は{家|いえ}にいます。 | It's raining and all, so I'm staying home today.
+= {彼|かれ}は{頭|あたま}もいいし、{優|やさ}しいです。 | He's clever, and kind too.
+? この{部屋|へや}は{広|ひろ}い＿＿、{明|あか}るいし、{気|き}に{入|い}りました。 | し | て;ので;のに | This room is spacious and bright, so I like it.
+? {熱|ねつ}もある＿＿、{頭|あたま}も{痛|いた}いです。 | し | て;のに;ても | I've got a fever, and a headache too.
+? {今日|きょう}は{日曜日|にちようび}＿＿し、ゆっくり{寝|ね}ます。 | だ | な;の;で | It's Sunday, so I'll have a lie-in.
+? {駅|えき}から{遠|とお}い＿＿、{家賃|やちん}も{高|たか}いし、{引|ひ}っ{越|こ}したいです。 | し | ので;のに;ても | It's far from the station and the rent is high, so I want to move.
+
+## tokoro | ～ところ | About to, in the middle of, just did
+p: Dictionary form + ところです ／ ている + ところです ／ た-form + ところです
+> ところです pins an action to this moment. With the dictionary form, you are about to do it: {今|いま}から{出|で}かけるところです. With ている, you are in the middle of it: {今|いま}ご{飯|はん}を{食|た}べているところです. With the た-form, you have just done it: {今|いま}{帰|かえ}ったところです.
+= {今|いま}から{出|で}かけるところです。 | I'm just about to go out.
+= {今|いま}、{晩|ばん}ご{飯|はん}を{作|つく}っているところです。 | I'm in the middle of making dinner.
+= {今|いま}{駅|えき}に{着|つ}いたところです。 | I've just arrived at the station.
+? 「もう{宿題|しゅくだい}は{終|お}わった？」「{今|いま}、やっている＿＿だよ。」 | ところ | もの;こと;はず | "Finished your homework?" "I'm doing it right now."
+? {電話|でんわ}が{鳴|な}ったとき、ちょうどお{風呂|ふろ}に{入|はい}る＿＿でした。 | ところ | こと;もの;まま | When the phone rang, I was just about to get in the bath.
+? 「もしもし、{今|いま}{大丈夫|だいじょうぶ}？」「ごめん、{今|いま}{出|で}かける＿＿なんだ。」 | ところ | こと;もの;まま | "Hello, is now OK?" "Sorry, I'm just heading out."
+? {今|いま}{起|お}きた＿＿です。 | ところ | こと;もの;ほど | I've just woken up.
+
+## ta-bakari | ～たばかり | Have only just
+p: た-form + ばかり
+> たばかり means something happened only a short while ago, and often explains a situation: {日本|にほん}に{来|き}たばかりなので、まだ{日本語|にほんご}が{分|わ}かりません. Unlike たところ, the time can be days or months, as long as it feels recent.
+= {日本|にほん}に{来|き}たばかりなので、まだ{日本語|にほんご}がよく{分|わ}かりません。 | I've only just come to Japan, so I don't understand much Japanese yet.
+= このパソコンは{先週|せんしゅう}{買|か}ったばかりです。 | I only bought this computer last week.
+= {食|た}べたばかりなので、おなかがいっぱいです。 | I've just eaten, so I'm full.
+? この{車|くるま}は{先月|せんげつ}{買|か}った＿＿です。 | ばかり | ところ;まま;こと | I only bought this car last month.
+? {起|お}きた＿＿なので、まだ{眠|ねむ}いです。 | ばかり | まま;こと;もの | I've only just got up, so I'm still sleepy.
+? {先月|せんげつ}{結婚|けっこん}した＿＿の{二人|ふたり}です。 | ばかり | ところ;まま;こと | They're a couple who only got married last month.
+? {日本語|にほんご}の{勉強|べんきょう}を{始|はじ}めた＿＿です。 | ばかり | まま;こと;もの | I've only just started studying Japanese.
+
+## made-ni | ～までに | By (a deadline)
+p: Time・Dictionary form + までに
+> までに sets a deadline, "by": {金曜日|きんようび}までにレポートを{出|だ}してください.
+> まで without に means "until", for something that goes on up to that time: {五時|ごじ}まで{働|はたら}きます.
+= {金曜日|きんようび}までにレポートを{出|だ}してください。 | Please hand in your report by Friday.
+= {六時|ろくじ}までに{帰|かえ}ってきてください。 | Please be back by six.
+= {夏休|なつやす}みが{終|お}わるまでに、この{本|ほん}を{読|よ}みたいです。 | I want to read this book before the summer holiday ends.
+? {明日|あした}の{朝|あさ}＿＿この{仕事|しごと}を{終|お}わらせてください。 | までに | まで;から;ので | Please get this work finished by tomorrow morning.
+? {毎晩|まいばん}{十一時|じゅういちじ}＿＿{勉強|べんきょう}しています。 | まで | までに;ので;ほど | I study until eleven every night.
+? {会議|かいぎ}が{始|はじ}まる＿＿{資料|しりょう}を{読|よ}んでおいてください。 | までに | まで;ほど;のに | Please read the papers before the meeting starts.
+? {月曜日|げつようび}＿＿{本|ほん}を{返|かえ}してください。 | までに | まで;ほど;だけ | Please return the book by Monday.
+
+## aida | ～間・～間に | While; at some point while
+p: Verb (ている)・Noun の + {間|あいだ} ／ ～{間|あいだ}に
+> {間|あいだ} means "for the whole time while": {子|こ}どもが{寝|ね}ている{間|あいだ}、{本|ほん}を{読|よ}んでいました.
+> {間|あいだ}に means "at some point while": {留守|るす}の{間|あいだ}に、{泥棒|どろぼう}が{入|はい}りました.
+= {子|こ}どもが{寝|ね}ている{間|あいだ}、{本|ほん}を{読|よ}んでいました。 | I read the whole time the children were asleep.
+= {留守|るす}の{間|あいだ}に、{泥棒|どろぼう}が{入|はい}りました。 | A burglar got in while we were out.
+= {夏休|なつやす}みの{間|あいだ}、{国|くに}に{帰|かえ}っていました。 | I was back home for the whole summer holiday.
+? {夏休|なつやす}み＿＿{間|あいだ}、ずっと{国|くに}にいました。 | の | な;に;で | I was back home for the whole summer holiday.
+? {留守|るす}の{間|あいだ}＿＿、{友達|ともだち}が{来|き}たそうです。 | に | を;で;が | I hear a friend came by while I was out.
+? {電車|でんしゃ}を{待|ま}っている＿＿、{本|ほん}を{読|よ}みました。 | {間|あいだ}に | {間|あいだ}が;{間|あいだ}を;{間|あいだ}の | I read a book while I waited for the train.
+? {赤|あか}ちゃんが{寝|ね}て＿＿{間|あいだ}に、{洗濯|せんたく}をしました。 | いる | ある;おく;しまう | I did the laundry while the baby was asleep.
+
+## mama | ～まま | Left as it is
+p: た-form・ない-form・Noun の + まま
+> まま means "as it is, unchanged": {電気|でんき}をつけたまま{寝|ね}てしまいました, "I fell asleep with the light on." It often describes something left in a state it should not be in.
+= {電気|でんき}をつけたまま{寝|ね}てしまいました。 | I fell asleep with the light on.
+= {靴|くつ}をはいたまま{部屋|へや}に{入|はい}らないでください。 | Please don't come into the room with your shoes on.
+= {机|つくえ}の{上|うえ}は{昨日|きのう}のままです。 | The desk is just as it was yesterday.
+? {窓|まど}を{開|あ}けた＿＿{出|で}かけてしまいました。 | まま | ばかり;ところ;ほど | I went out and left the window open.
+? めがねをかけた＿＿{寝|ね}てしまいました。 | まま | ばかり;ところ;ほど | I fell asleep with my glasses on.
+? {部屋|へや}は{子|こ}どもの{頃|ころ}＿＿ままです。 | の | な;が;で | The room is just as it was when I was a child.
+? {帽子|ぼうし}をかぶった＿＿で{失礼|しつれい}します。 | まま | ばかり;ところ;ほど | Excuse me for keeping my hat on.
+
+## ni-tsuite | ～について | About
+p: Noun + について ／ Noun + についての + Noun
+> について means "about": {日本|にほん}の{歴史|れきし}について{調|しら}べています. Before a noun it becomes についての: {経済|けいざい}についての{本|ほん}.
+= {日本|にほん}の{歴史|れきし}について{調|しら}べています。 | I'm researching Japanese history.
+= {将来|しょうらい}について{両親|りょうしん}と{話|はな}しました。 | I talked with my parents about my future.
+= {日本|にほん}の{料理|りょうり}についての{本|ほん}を{読|よ}みました。 | I read a book about Japanese cooking.
+? {日本|にほん}の{文化|ぶんか}＿＿{発表|はっぴょう}しました。 | について | によると;にとって;によって | I gave a presentation about Japanese culture.
+? {試験|しけん}について＿＿{質問|しつもん}はありますか。 | の | な;に;を | Are there any questions about the exam?
+? この{問題|もんだい}に＿＿、どう{思|おも}いますか。 | ついて | よって;とって;よると | What do you think about this problem?
+? {田中|たなか}さんは{日本|にほん}の{経済|けいざい}＿＿{研究|けんきゅう}しています。 | について | にとって;によると;によって | Mr. Tanaka researches the Japanese economy.
+
+## hodo-nai | ～ほど～ない | Not as … as
+p: A は B ほど + negative
+> ほど with a negative makes a comparison: {今日|きょう}は{昨日|きのう}ほど{寒|さむ}くないです, "Today isn't as cold as yesterday."
+> {思|おも}ったほど is "as much as I thought": {思|おも}ったほど{難|むずか}しくなかったです.
+= {今日|きょう}は{昨日|きのう}ほど{寒|さむ}くないです。 | Today isn't as cold as yesterday.
+= {私|わたし}は{兄|あに}ほど{背|せ}が{高|たか}くありません。 | I'm not as tall as my older brother.
+= {日本語|にほんご}は{思|おも}ったほど{難|むずか}しくなかったです。 | Japanese wasn't as hard as I'd thought.
+? この{店|みせ}は{駅|えき}の{前|まえ}の{店|みせ}＿＿{安|やす}くないです。 | ほど | まで;だけ;から | This shop isn't as cheap as the one in front of the station.
+? {東京|とうきょう}は{大阪|おおさか}ほど{暑|あつ}＿＿。 | くないです | いです;かったです;くて | Tokyo isn't as hot as Osaka.
+? {私|わたし}の{部屋|へや}はあなたの{部屋|へや}ほど{広|ひろ}＿＿。 | くありません | いです;いでした;かったです | My room isn't as big as yours.
+? この{映画|えいが}は{思|おも}った＿＿{面白|おもしろ}くなかったです。 | ほど | まで;だけ;から | This movie wasn't as good as I'd thought.
+
+## demo | ～でも | Even; …or something; any…
+p: Noun + でも ／ Question word + でも
+> でも after a noun can mean "even": {子|こ}どもでも{分|わ}かります. It also softens a suggestion, "…or something": お{茶|ちゃ}でも{飲|の}みませんか.
+> After a question word it means "any…": いつでも, どこでも, {何|なん}でも, {誰|だれ}でも.
+= この{問題|もんだい}は{子|こ}どもでも{分|わ}かります。 | Even a child can understand this problem.
+= お{茶|ちゃ}でも{飲|の}みませんか。 | Would you like a cup of tea or something?
+= {何|なん}でも{食|た}べます。 | I'll eat anything.
+= いつでも{遊|あそ}びに{来|き}てください。 | Come and visit any time.
+? {暇|ひま}なときは、いつ＿＿{電話|でんわ}してください。 | でも | にも;まで;だけ | Call me any time you're free.
+? {疲|つか}れましたね。コーヒー＿＿{飲|の}みませんか。 | でも | にも;まで;ほど | You must be tired. Shall we have a coffee or something?
+? この{漢字|かんじ}は{誰|だれ}＿＿{読|よ}めます。 | でも | まで;から;ほど | Anyone can read this kanji.
+? {何|なん}＿＿いいですから、{飲|の}み{物|もの}をください。 | でも | にも;まで;ほど | Anything will do, please give me something to drink.
+
+## ku-suru | ～くする・～にする | Making something so
+p: い-adjective: ～く + する ／ な-adjective・Noun + に + する
+> くする and にする mean changing something on purpose: {部屋|へや}を{明|あか}るくします, "I'll make the room brighter"; {静|しず}かにしてください.
+> Compare なる, for change that just happens: {暗|くら}くなりました.
+= もう{少|すこ}し{音|おと}を{小|ちい}さくしてください。 | Please turn the sound down a little.
+= {部屋|へや}をきれいにしました。 | I tidied the room.
+= {髪|かみ}を{短|みじか}くしました。 | I had my hair cut short.
+? テレビの{音|おと}を{大|おお}き＿＿してください。 | く | に;な;くて | Please turn the TV up.
+? {教室|きょうしつ}では{静|しず}か＿＿してください。 | に | く;な;で | Please be quiet in the classroom.
+? {部屋|へや}が{暗|くら}いので、{電気|でんき}をつけて{明|あか}るく＿＿。 | しました | ありました;いました;おきました | The room was dark, so I turned on the light to brighten it.
+? スープが{熱|あつ}いので、{少|すこ}し{冷|つめ}た＿＿。 | くします | にします;いします;いにします | The soup is hot, so I'll cool it a little.
+
+## bakari | ～てばかりいる | Doing nothing but
+p: Verb て-form + ばかり + いる ／ Noun + ばかり
+> てばかりいる means doing nothing but one thing, usually as a complaint: {弟|おとうと}はゲームをしてばかりいます.
+> After a noun, ばかり means "only, nothing but": {肉|にく}ばかり{食|た}べないで、{野菜|やさい}も{食|た}べなさい.
+= {弟|おとうと}はゲームをしてばかりいます。 | My younger brother does nothing but play games.
+= {彼|かれ}は{文句|もんく}を{言|い}ってばかりいます。 | He does nothing but complain.
+= {肉|にく}ばかり{食|た}べないで、{野菜|やさい}も{食|た}べなさい。 | Don't eat only meat, eat vegetables too.
+? {妹|いもうと}は{毎日|まいにち}テレビを{見|み}て＿＿います。 | ばかり | だけ;ほど;まで | My younger sister does nothing but watch TV every day.
+? {寝|ね}て＿＿いないで、{少|すこ}しは{運動|うんどう}しなさい。 | ばかり | だけ;まで;ほど | Don't just lie around, get some exercise.
+? {甘|あま}い{物|もの}＿＿{食|た}べていると、{太|ふと}りますよ。 | ばかり | しか;ほど;ずつ | If you eat nothing but sweet things, you'll put on weight.
+? {彼|かれ}は{遊|あそ}ん＿＿ばかりいます。 | で | て;だ;に | He does nothing but play.
+
+## tagaru | ～たがる | What someone else wants
+p: Verb-stem + たがる ／ ～ほしがる
+> たい describes your own wishes. To say what someone else wants, use たがる, usually as たがっています: {弟|おとうと}は{新|あたら}しい{自転車|じてんしゃ}を{買|か}いたがっています.
+> ほしい works the same way: {子|こ}どもは{犬|いぬ}をほしがっています.
+= {弟|おとうと}は{新|あたら}しい{自転車|じてんしゃ}を{買|か}いたがっています。 | My younger brother wants to buy a new bicycle.
+= {子|こ}どもは{犬|いぬ}をほしがっています。 | The children want a dog.
+= {母|はは}は{京都|きょうと}へ{行|い}きたがっています。 | My mother wants to go to Kyoto.
+? {妹|いもうと}はピアノを{習|なら}い＿＿います。 | たがって | たくて;たかって;たいて | My younger sister wants to learn the piano.
+? {子|こ}どもたちは{海|うみ}へ{行|い}き＿＿います。 | たがって | たくて;ほしがって;たいて | The children want to go to the sea.
+? {息子|むすこ}は{新|あたら}しいゲームを＿＿います。 | ほしがって | ほしくて;ほしいて;ほしかって | My son wants a new game.
+? {田中|たなか}さんは{日本|にほん}で{働|はたら}＿＿たがっています。 | き | く;いて;け | Mr. Tanaka wants to work in Japan.
+
+## passive | ～られる (passive) | What is done to you
+p: う-verb: last u-sound → a-sound + れる ／ る-verb: ～る → ～られる ／ する → される ／ {来|く}る → {来|こ}られる
+> The passive tells what happens to someone: {先生|せんせい}が{私|わたし}を{褒|ほ}めました → {私|わたし}は{先生|せんせい}に{褒|ほ}められました, "I was praised by the teacher." The one who does it takes に.
+> Japanese also uses the passive for things that happen to you and cause you trouble: {雨|あめ}に{降|ふ}られました, "I got caught in the rain." {財布|さいふ}を{盗|ぬす}まれました, "I had my wallet stolen."
+= {私|わたし}は{先生|せんせい}に{褒|ほ}められました。 | I was praised by the teacher.
+= {電車|でんしゃ}で{足|あし}を{踏|ふ}まれました。 | Someone stepped on my foot on the train.
+= {帰|かえ}りに{雨|あめ}に{降|ふ}られました。 | I got caught in the rain on the way home.
+= この{寺|てら}は{六百年|ろっぴゃくねん}{前|まえ}に{建|た}てられました。 | This temple was built six hundred years ago.
+? {子|こ}どもの{時|とき}、よく{母|はは}に{叱|しか}＿＿。 | られました | りました;させました;ってしました | As a child I was often scolded by my mother.
+? {私|わたし}は{犬|いぬ}に{手|て}を{噛|か}＿＿。 | まれました | みました;んでいました;まりました | I got bitten on the hand by a dog.
+? {昨日|きのう}、{泥棒|どろぼう}に{自転車|じてんしゃ}を＿＿。 | {盗|ぬす}まれました | {盗|ぬす}みました;{盗|ぬす}めました;{盗|ぬす}んでいます | Yesterday a thief stole my bicycle.
+? この{本|ほん}は{世界|せかい}{中|じゅう}で{読|よ}＿＿います。 | まれて | み;ませて;もう | This book is read all over the world.
+
+## causative | ～させる (causative) | Making or letting someone do
+p: う-verb: last u-sound → a-sound + せる ／ る-verb: ～る → ～させる ／ する → させる ／ {来|く}る → {来|こ}させる
+> The causative means "make someone do" or "let someone do": {母|はは}は{弟|おとうと}に{野菜|やさい}を{食|た}べさせました. The one who is made to act takes に, or を with a verb that has no object, such as {行|い}く.
+> With てください it asks politely to be allowed: {少|すこ}し{休|やす}ませてください, "Please let me rest a little."
+= {母|はは}は{弟|おとうと}に{野菜|やさい}を{食|た}べさせました。 | Mother made my brother eat his vegetables.
+= {先生|せんせい}は{学生|がくせい}に{作文|さくぶん}を{書|か}かせました。 | The teacher had the students write an essay.
+= {少|すこ}し{休|やす}ませてください。 | Please let me rest a little.
+? {父|ちち}は{私|わたし}に{部屋|へや}を{掃除|そうじ}＿＿。 | させました | されました;しました;できました | My father made me clean my room.
+? {子|こ}どもに{好|す}きな{物|もの}を{買|か}＿＿あげました。 | わせて | わされて;えて;いて | I let the child buy whatever she liked.
+? すみません、{今日|きょう}は{早|はや}く{帰|かえ}＿＿ください。 | らせて | られて;れて;らされて | Excuse me, please let me go home early today.
+? {社長|しゃちょう}は{田中|たなか}さんを{大阪|おおさか}へ{行|い}＿＿。 | かせました | かれました;きました;けました | The president sent Mr. Tanaka to Osaka.
+
+## causative-passive | ～させられる | Being made to do
+p: Verb-させられる ／ う-verb: last u-sound → a-sound + される ({行|い}かされる)
+> Put the causative into the passive to say you were made to do something you did not want to: {母|はは}に{野菜|やさい}を{食|た}べさせられました, "My mother made me eat vegetables."
+> う-verbs usually shorten せられる to される: {行|い}かせられる → {行|い}かされる, {待|ま}たせられる → {待|ま}たされる.
+= {子|こ}どもの{時|とき}、{母|はは}に{野菜|やさい}を{食|た}べさせられました。 | As a child, my mother made me eat vegetables.
+= {駅|えき}で{一時間|いちじかん}も{待|ま}たされました。 | I was kept waiting at the station for a whole hour.
+= {先輩|せんぱい}にお{酒|さけ}を{飲|の}まされました。 | My seniors made me drink.
+? {部長|ぶちょう}に{遅|おそ}くまで{働|はたら}か＿＿。 | されました | さられました;させれました;しされました | My boss made me work late.
+? {先生|せんせい}に{教室|きょうしつ}の{掃除|そうじ}を＿＿。 | させられました | されさせました;しられました;させれました | The teacher made me clean the classroom.
+? {母|はは}に{嫌|きら}いな{野菜|やさい}を{食|た}べ＿＿。 | させられました | られさせました;させれました;さされました | My mother made me eat vegetables I don't like.
+? {彼女|かのじょ}に{二時間|にじかん}{待|ま}＿＿。 | たされました | たれさせました;ちされました;たさせました | My girlfriend kept me waiting for two hours.
+
+## imperative | 命令形・～な・～なさい | Orders and "don't"
+p: う-verb: last u-sound → e-sound ／ る-verb: ～る → ～ろ ／ する → しろ ／ {来|く}る → {来|こ}い ／ Dictionary form + な ／ Verb-stem + なさい
+> The plain command form is blunt. You meet it on signs, in sport, from parents in a hurry and when reporting what someone said: {止|と}まれ, "Stop!", {頑張|がんば}れ, "Go for it!"
+> Dictionary form + な forbids: {入|はい}るな, "Keep out". Verb-stem + なさい is a firm but kinder order, used by parents and teachers: {早|はや}く{寝|ね}なさい.
+= {早|はや}く{寝|ね}なさい。 | Go to bed now.
+= ここに{車|くるま}を{止|と}めるな。 | Don't park here.
+= {頑張|がんば}れ。 | Go for it!
+= {先生|せんせい}に{静|しず}かにしろと{言|い}われました。 | The teacher told us to be quiet.
+? {危|あぶ}ない！{止|と}ま＿＿！ | れ | ろ;りな;れろ | Look out! Stop!
+? {宿題|しゅくだい}をしてから、テレビを{見|み}＿＿。 | なさい | ろさい;なさる;ませ | Do your homework first, then you can watch TV.
+? ここで{泳|およ}ぐ＿＿。{危険|きけん}です。 | な | なさい;ろ;れ | Don't swim here. It's dangerous.
+? 「{早|はや}く{起|お}き＿＿！」と{父|ちち}が{言|い}いました。 | ろ | れ;け;こ | "Get up!" my father said.
+
+## o-ni-naru | お～になる | Respectful verbs
+p: お + Verb-stem + になる
+> To talk respectfully about what a teacher, a boss or a customer does, put お before the ます-stem and add になる: {先生|せんせい}はもうお{帰|かえ}りになりました, "The teacher has already gone home."
+> The most common verbs have their own special words instead, such as いらっしゃる, {召|め}し{上|あ}がる and おっしゃる, which you met in the vocabulary.
+= {先生|せんせい}はもうお{帰|かえ}りになりました。 | The teacher has already gone home.
+= {社長|しゃちょう}は{新聞|しんぶん}をお{読|よ}みになっています。 | The president is reading the newspaper.
+= この{本|ほん}はもうお{読|よ}みになりましたか。 | Have you read this book yet?
+? {部長|ぶちょう}は{何時|なんじ}にお{帰|かえ}り＿＿か。 | になります | します;なります;にします | What time will the department head be leaving?
+? {先生|せんせい}はもうお＿＿になりましたか。 | {休|やす}み | {休|やす}む;{休|やす}んで;{休|やす}ま | Has the teacher gone to bed already?
+? お{客|きゃく}{様|さま}がお{待|ま}ち＿＿なっています。 | に | を;が;で | A customer is waiting.
+? {先生|せんせい}はこの{辞書|じしょ}をお{使|つか}い＿＿。 | になりました | しました;いたしました;なりました | The teacher used this dictionary.
+
+## o-suru | お～する | Humble verbs
+p: お + Verb-stem + する ／ ご + Noun + する
+> To talk humbly about something you do for a superior or a customer, put お before the ます-stem and add する: お{荷物|にもつ}をお{持|も}ちします, "Let me carry your bags."
+> Use it only for actions that affect the other person. Words made of kanji, such as {説明|せつめい}, take ご: ご{説明|せつめい}します.
+= お{荷物|にもつ}をお{持|も}ちします。 | Let me carry your bags.
+= {駅|えき}までお{送|おく}りします。 | I'll see you to the station.
+= {明日|あした}、お{電話|でんわ}します。 | I'll call you tomorrow.
+= {使|つか}い{方|かた}をご{説明|せつめい}します。 | Let me explain how to use it.
+? {重|おも}そうですね。お{手伝|てつだ}い＿＿。 | します | なります;でます;ます | That looks heavy. Let me help.
+? {先生|せんせい}、その{本|ほん}をお{貸|か}し＿＿ましょうか。 | し | になり;なり;く | Shall I lend you that book, sir?
+? {後|あと}でお{電話|でんわ}＿＿。 | します | なります;でます;ます | I'll call you later.
+? {社長|しゃちょう}、{駅|えき}までお{送|おく}り＿＿。 | します | なります;でます;ます | Sir, I'll see you to the station.
+
+## o-kudasai | お～ください | Polite requests
+p: お + Verb-stem + ください ／ ご + Noun + ください
+> お + ます-stem + ください is a politer way of saying てください. You hear it from shop staff and read it on signs: こちらでお{待|ま}ちください, "Please wait here." Kanji words such as {注意|ちゅうい} take ご: ご{注意|ちゅうい}ください.
+= こちらでお{待|ま}ちください。 | Please wait here.
+= どうぞお{入|はい}りください。 | Please come in.
+= {足元|あしもと}にご{注意|ちゅうい}ください。 | Please watch your step.
+? こちらにお{名前|なまえ}をお{書|か}き＿＿。 | ください | なさい;ます;でした | Please write your name here.
+? どうぞお＿＿ください。 | {座|すわ}り | {座|すわ}る;{座|すわ}って;{座|すわ}れ | Please have a seat.
+? {電車|でんしゃ}とホームの{間|あいだ}に＿＿{注意|ちゅうい}ください。 | ご | お;を;に | Please mind the gap between the train and the platform.
+? {少|すこ}しお{待|ま}ち＿＿。 | ください | ます;でした;ましょう | Please wait a moment.

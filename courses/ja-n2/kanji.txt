@@ -1,0 +1,445 @@
+# JLPT N2 kanji, grouped into lessons. Kanji taught in ja-n5, ja-n4 and ja-n3 are not repeated.
+# Line format:  kanji|meanings (first is primary)|on readings|kun readings ("." marks okurigana)
+# Lesson header:  # lesson-id | Title
+
+# n2-government | Government and administration
+党|party (political)|トウ|
+協|cooperate|キョウ|
+総|general, total|ソウ|
+区|ward, district|ク|
+領|territory, receive|リョウ|
+県|prefecture|ケン|
+府|urban prefecture, office|フ|
+庁|government office|チョウ|
+署|office, signature|ショ|
+委|committee, entrust|イ|ゆだ.ねる
+
+# n2-military | Forces and order
+軍|army|グン|
+兵|soldier|ヘイ ヒョウ|
+武|military, warrior|ブ ム|
+団|group|ダン トン|
+勢|force, momentum|セイ|いきお.い
+暴|violence, outburst|ボウ バク|あば.れる あば.く
+乱|disorder|ラン|みだ.れる みだ.す
+則|rule, law|ソク|
+令|order, command|レイ|
+律|law, rhythm|リツ リチ|
+
+# n2-places | Land and places
+島|island|トウ|しま
+村|village|ソン|むら
+州|state, province|シュウ|す
+境|border|キョウ ケイ|さかい
+域|region, area|イキ|
+辺|surroundings, side|ヘン|あた.り べ
+郊|outskirts|コウ|
+陸|land|リク|
+湾|bay|ワン|
+岸|shore|ガン|きし
+
+# n2-nature | Rivers, woods and hills
+谷|valley|コク|たに
+河|river|カ|かわ
+湖|lake|コ|みずうみ
+池|pond|チ|いけ
+泉|spring|セン|いずみ
+林|grove|リン|はやし
+森|forest|シン|もり
+竹|bamboo|チク|たけ
+岩|rock|ガン|いわ
+坂|slope|ハン|さか
+
+# n2-change | Changing and improving
+改|reform, revise|カイ|あらた.める あらた.まる
+革|leather, reform|カク|かわ
+再|again|サイ サ|ふたた.び
+復|restore, return|フク|
+移|move, shift|イ|うつ.る うつ.す
+換|exchange|カン|か.える か.わる
+替|replace|タイ|か.える か.わる
+減|decrease|ゲン|へ.る へ.らす
+延|extend, postpone|エン|の.びる の.ばす
+伸|stretch, grow|シン|の.びる の.ばす
+
+# n2-measure | Measuring and comparing
+比|compare|ヒ|くら.べる
+量|quantity, measure|リョウ|はか.る
+測|measure|ソク|はか.る
+算|calculate|サン|
+倍|double, times|バイ|
+億|hundred million|オク|
+均|equal, level|キン|
+率|rate|リツ ソツ|ひき.いる
+極|extreme, pole|キョク ゴク|きわ.める
+層|layer, stratum|ソウ|
+
+# n2-industry | Industry and trade
+営|manage, business|エイ|いとな.む
+販|sell|ハン|
+貿|trade|ボウ|
+輸|transport|ユ|
+造|make, build|ゾウ|つく.る
+製|manufacture|セイ|
+材|material, timber|ザイ|
+鉱|mineral, ore|コウ|
+漁|fishing|ギョ リョウ|
+農|agriculture|ノウ|
+
+# n2-money | Taxes and savings
+税|tax|ゼイ|
+額|amount, forehead|ガク|ひたい
+貨|goods, money|カ|
+貯|save|チョ|
+預|deposit|ヨ|あず.ける あず.かる
+損|loss, damage|ソン|そこ.なう
+補|supplement|ホ|おぎな.う
+副|sub-, vice|フク|
+券|ticket|ケン|
+札|bill, tag|サツ|ふだ
+
+# n2-research | Study and research
+査|investigate|サ|
+史|history|シ|
+歴|history, career|レキ|
+講|lecture|コウ|
+課|section, lesson|カ|
+専|specialty|セン|もっぱ.ら
+訓|instruction, Japanese reading|クン|
+練|practise|レン|ね.る
+略|abbreviate|リャク|
+
+# n2-writing | Writing and publishing
+編|edit, knit|ヘン|あ.む
+著|author, notable|チョ|あらわ.す いちじる.しい
+誌|magazine, record|シ|
+刊|publish|カン|
+版|printing plate, edition|ハン|
+刷|print|サツ|す.る
+録|record|ロク|
+章|chapter, badge|ショウ|
+詞|part of speech, lyrics|シ|
+筆|writing brush|ヒツ|ふで
+
+# n2-arts | Arts and entertainment
+芸|art, skill|ゲイ|
+劇|drama|ゲキ|
+賞|prize|ショウ|
+像|statue, image|ゾウ|
+星|star|セイ ショウ|ほし
+玉|ball, jewel|ギョク|たま
+宝|treasure|ホウ|たから
+香|fragrance|コウ キョウ|か かお.り
+祭|festival|サイ|まつ.り
+祝|celebrate|シュク シュウ|いわ.う
+
+# n2-buildings | Buildings and structures
+設|establish|セツ|もう.ける
+築|build|チク|きず.く
+階|storey, floor|カイ|
+門|gate|モン|かど
+戸|door|コ|と
+橋|bridge|キョウ|はし
+柱|pillar|チュウ|はしら
+塔|tower|トウ|
+庫|warehouse|コ ク|
+城|castle|ジョウ|しろ
+
+# n2-body | Body and health
+脳|brain|ノウ|
+臓|internal organ|ゾウ|
+骨|bone|コツ|ほね
+血|blood|ケツ|ち
+胸|chest|キョウ|むね むな
+腕|arm|ワン|うで
+肩|shoulder|ケン|かた
+腰|lower back|ヨウ|こし
+鼻|nose|ビ|はな
+胃|stomach|イ|
+
+# n2-medicine | Illness and treatment
+療|heal, treat|リョウ|
+患|be ill|カン|わずら.う
+症|symptom|ショウ|
+液|fluid|エキ|
+膚|skin|フ|
+肌|skin, texture|キ|はだ
+齢|age|レイ|
+児|child|ジ ニ|
+童|child|ドウ|わらべ
+幼|very young|ヨウ|おさな.い
+
+# n2-feelings | Feelings and character
+悩|worry|ノウ|なや.む なや.ます
+恋|romantic love|レン|こい こい.しい
+憎|hate|ゾウ|にく.む にく.い
+敬|respect|ケイ|うやま.う
+尊|revere|ソン|とうと.い たっと.い
+勇|courage|ユウ|いさ.む
+快|pleasant|カイ|こころよ.い
+賢|wise|ケン|かしこ.い
+純|pure|ジュン|
+清|pure, clean|セイ ショウ|きよ.い きよ.める
+
+# n2-home | Around the house
+床|floor, bed|ショウ|とこ ゆか
+畳|tatami mat, fold|ジョウ|たた.む たたみ
+机|desk|キ|つくえ
+棒|stick|ボウ|
+板|board|ハン バン|いた
+皿|plate||さら
+瓶|bottle|ビン|
+缶|can|カン|
+袋|bag|タイ|ふくろ
+帽|cap, hat|ボウ|
+
+# n2-housework | Chores
+掃|sweep|ソウ|は.く
+濯|wash, rinse|タク|
+干|dry|カン|ほ.す ひ.る
+捨|throw away|シャ|す.てる
+拾|pick up|シュウ ジュウ|ひろ.う
+片|one side, piece|ヘン|かた
+詰|pack, stuff|キツ|つ.める つ.まる
+包|wrap|ホウ|つつ.む
+届|deliver, reach|カイ|とど.ける とど.く
+塗|paint, smear|ト|ぬ.る
+
+# n2-cooking | Food and cooking
+焼|bake, grill|ショウ|や.く や.ける
+蒸|steam|ジョウ|む.す む.れる
+沸|boil|フツ|わ.く わ.かす
+溶|melt, dissolve|ヨウ|と.ける と.かす
+卵|egg|ラン|たまご
+菜|vegetable|サイ|な
+麦|wheat, barley|バク|むぎ
+粉|flour, powder|フン|こ こな
+塩|salt|エン|しお
+菓|sweets|カ|
+
+# n2-taste | Taste and texture
+甘|sweet|カン|あま.い
+辛|spicy|シン|から.い つら.い
+濃|thick, dark|ノウ|こ.い
+薄|thin, weak|ハク|うす.い
+柔|soft|ジュウ ニュウ|やわ.らかい
+軟|soft|ナン|やわ.らかい
+硬|hard|コウ|かた.い
+固|hard, firm|コ|かた.い かた.める
+鈍|dull, slow|ドン|にぶ.い
+鋭|sharp|エイ|するど.い
+
+# n2-weather | Weather and seasons
+雲|cloud|ウン|くも
+曇|cloudy|ドン|くも.る
+震|shake, quake|シン|ふる.える
+湿|damp|シツ|しめ.る しめ.す
+燥|dry up|ソウ|
+乾|dry|カン|かわ.く かわ.かす
+凍|freeze|トウ|こお.る こご.える
+氷|ice|ヒョウ|こおり
+涼|cool|リョウ|すず.しい
+季|season|キ|
+
+# n2-colours | Colours and light
+黄|yellow|コウ オウ|き
+緑|green|リョク ロク|みどり
+紅|crimson|コウ ク|べに くれない
+照|shine, illuminate|ショウ|て.る て.らす
+灯|lamp|トウ|ひ
+燃|burn|ネン|も.える も.やす
+炭|charcoal|タン|すみ
+灰|ash|カイ|はい
+零|zero|レイ|
+
+# n2-actions | Hands at work
+掘|dig|クツ|ほ.る
+埋|bury|マイ|う.める う.まる
+挟|pinch, put between|キョウ|はさ.む はさ.まる
+磨|polish|マ|みが.く
+刺|stab, sting|シ|さ.す さ.さる
+触|touch|ショク|ふ.れる さわ.る
+採|pick, adopt|サイ|と.る
+接|touch, connect|セツ|つ.ぐ
+介|mediate|カイ|
+紹|introduce|ショウ|
+
+# n2-moving | Moving and stopping
+停|stop|テイ|
+駐|stay, park|チュウ|
+航|navigate, sail|コウ|
+泊|stay overnight|ハク|と.まる と.める
+舟|boat|シュウ|ふね
+隻|counter for ships|セキ|
+沈|sink|チン|しず.む しず.める
+昇|rise|ショウ|のぼ.る
+超|exceed|チョウ|こ.える こ.す
+逆|reverse|ギャク|さか さか.らう
+
+# n2-qualities | Good, bad and in between
+普|general|フ|
+般|general, carrier|ハン|
+珍|rare|チン|めずら.しい
+巨|huge|キョ|
+細|thin, detailed|サイ|ほそ.い こま.かい
+短|short|タン|みじか.い
+軽|light|ケイ|かる.い
+弱|weak|ジャク|よわ.い
+低|low|テイ|ひく.い
+厚|thick|コウ|あつ.い
+
+# n2-relations | People together
+仲|relationship|チュウ|なか
+孫|grandchild|ソン|まご
+姓|surname|セイ ショウ|
+籍|register|セキ|
+群|group, flock|グン|む.れ む.れる
+双|pair|ソウ|ふた
+各|each|カク|おのおの
+諸|various|ショ|
+殿|lord, Mr.|デン テン|との どの
+臣|retainer|シン ジン|
+
+# n2-reasons | Conditions and causes
+況|condition|キョウ|
+依|depend on|イ エ|
+承|accept, hear|ショウ|うけたまわ.る
+順|order, obey|ジュン|
+導|guide|ドウ|みちび.く
+効|effect|コウ|き.く
+省|ministry, omit|ショウ セイ|はぶ.く かえり.みる
+準|standard, prepare|ジュン|
+希|hope, rare|キ|
+永|eternal|エイ|なが.い
+
+# n2-paper | Paper, ink and tags
+帯|belt, zone|タイ|お.びる おび
+糸|thread|シ|いと
+綿|cotton|メン|わた
+布|cloth|フ|ぬの
+筒|tube|トウ|つつ
+封|seal|フウ ホウ|
+符|token, sign|フ|
+印|mark, stamp|イン|しるし
+枚|counter for flat things|マイ|
+冊|counter for books|サツ サク|
+防|prevent, defend|ボウ|ふせ.ぐ
+
+# n2-shapes | Shapes and positions
+丸|round|ガン|まる まる.い
+角|angle, corner, horn|カク|かど つの
+線|line|セン|
+周|around|シュウ|まわ.り
+囲|surround|イ|かこ.む かこ.う
+央|centre|オウ|
+底|bottom|テイ|そこ
+裏|back, reverse|リ|うら
+奥|interior, depths|オウ|おく
+隅|corner|グウ|すみ
+
+# n2-animals | Living things
+毛|hair, fur|モウ|け
+皮|skin, hide|ヒ|かわ
+虫|insect|チュウ|むし
+貝|shellfish|バイ|かい
+羽|feather, wing|ウ|は はね
+匹|counter for animals|ヒツ|ひき
+畜|livestock|チク|
+乳|milk, breast|ニュウ|ちち ち
+枝|branch|シ|えだ
+根|root|コン|ね
+
+# n2-farming | Plants and farming
+植|plant|ショク|う.える う.わる
+耕|till, plough|コウ|たがや.す
+咲|bloom||さ.く
+枯|wither|コ|か.れる か.らす
+粒|grain|リュウ|つぶ
+砂|sand|サ シャ|すな
+泥|mud|デイ|どろ
+油|oil|ユ|あぶら
+脂|fat, grease|シ|あぶら
+荒|rough, wild|コウ|あ.れる あら.い
+
+# n2-water | Water and washing
+温|warm|オン|あたた.かい あたた.める
+湯|hot water|トウ|ゆ
+浴|bathe|ヨク|あ.びる あ.びせる
+浅|shallow|セン|あさ.い
+波|wave|ハ|なみ
+滴|drop|テキ|しずく
+汗|sweat|カン|あせ
+涙|tears|ルイ|なみだ
+汚|dirty|オ|よご.れる きたな.い けが.れる
+混|mix|コン|ま.ざる ま.ぜる こ.む
+
+# n2-society2 | Work and achievement
+技|skill|ギ|わざ
+担|carry, be in charge of|タン|かつ.ぐ にな.う
+績|achievement|セキ|
+募|recruit|ボ|つの.る
+雇|employ|コ|やと.う
+将|leader, future|ショウ|
+栄|flourish|エイ|さか.える は.える
+競|compete|キョウ ケイ|きそ.う せ.る
+卒|graduate|ソツ|
+贈|give a gift|ゾウ ソウ|おく.る
+
+# n2-events | Things that happen
+爆|explode|バク|
+被|suffer, cover|ヒ|こうむ.る
+跡|trace, ruins|セキ|あと
+兆|sign, trillion|チョウ|きざ.し
+傾|lean|ケイ|かたむ.く かたむ.ける
+並|line up, ordinary|ヘイ|なら.ぶ なら.べる な.み
+複|multiple|フク|
+簡|simple|カン|
+型|model, mould|ケイ|かた
+象|elephant, phenomenon|ショウ ゾウ|
+
+# n2-words | Saying and asking
+述|state|ジュツ|の.べる
+含|include|ガン|ふく.む ふく.める
+叫|shout|キョウ|さけ.ぶ
+伺|ask, visit (humble)|シ|うかが.う
+召|summon, eat (honorific)|ショウ|め.す
+拝|worship, (humble) see|ハイ|おが.む
+祈|pray|キ|いの.る
+占|occupy, tell fortunes|セン|し.める うらな.う
+捜|search|ソウ|さが.す
+肯|agree|コウ|
+
+# n2-things | Things and places
+鉄|iron|テツ|
+銅|copper|ドウ|
+針|needle|シン|はり
+管|pipe, control|カン|くだ
+械|machine|カイ|
+衣|clothing|イ|ころも
+装|wear, pretend|ソウ ショウ|よそお.う
+巻|roll, volume|カン|ま.く ま.き
+荷|load, luggage|カ|に
+郵|post|ユウ|
+
+# n2-misc | And the rest
+了|finish|リョウ|
+久|long time|キュウ ク|ひさ.しい
+旧|old, former|キュウ|
+秒|second (of time)|ビョウ|
+個|individual|コ|
+圧|pressure|アツ|
+豊|abundant|ホウ|ゆた.か
+蔵|storehouse|ゾウ|くら
+幅|width|フク|はば
+欧|Europe|オウ|
+翌|next, following|ヨク|
+宇|eaves, space|ウ|
+寺|temple|ジ|てら
+仏|Buddha, France|ブツ|ほとけ
+毒|poison|ドク|
+禁|prohibit|キン|
+喫|consume (smoke, drink)|キツ|
+輪|ring, wheel|リン|わ
+絡|entwine, contact|ラク|から.む から.まる
+軒|eaves, counter for houses|ケン|のき
+踊|dance|ヨウ|おど.る おど.り

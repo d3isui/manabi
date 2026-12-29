@@ -1,0 +1,650 @@
+# JLPT N5 grammar lessons.
+# ## id | Title | one-line summary
+# p: pattern
+# > explanation paragraph
+# = example sentence | English         ({漢字|かな} marks furigana)
+# ? sentence with ＿＿ | answer | wrong;wrong;wrong | English
+
+## desu | A は B です | Saying what something is
+p: Noun は Noun です
+> は (written with the kana "ha" but pronounced "wa") marks the topic: the thing you are talking about. です ends the sentence politely and works like "is / am / are".
+> Japanese has no words for "a" or "the", and nouns do not change for plural. Once the topic is clear it is usually dropped.
+= {私|わたし}は{学生|がくせい}です。 | I am a student.
+= これは{本|ほん}です。 | This is a book.
+= {田中|たなか}さんは{先生|せんせい}です。 | Mr. Tanaka is a teacher.
+? {私|わたし}＿＿{学生|がくせい}です。 | は | を;に;で | I am a student.
+? これは{本|ほん}＿＿。 | です | ます;あります;います | This is a book.
+? {山田|やまだ}さん＿＿{医者|いしゃ}です。 | は | の;を;へ | Ms. Yamada is a doctor.
+? あれは{学校|がっこう}＿＿。 | です | します;ます;いきます | That over there is a school.
+
+## desu-neg | じゃありません | Saying what something is not
+p: Noun は Noun じゃありません / ではありません
+> The negative of です is じゃありません. ではありません means the same and sounds more formal; in casual speech you will hear じゃない.
+= {私|わたし}は{先生|せんせい}じゃありません。 | I am not a teacher.
+= これは{水|みず}ではありません。 | This is not water.
+= {今日|きょう}は{休|やす}みじゃありません。 | Today is not a day off.
+? {私|わたし}は{医者|いしゃ}＿＿。 | じゃありません | ません;くないです;ないます | I am not a doctor.
+? それは{私|わたし}のかばん＿＿ありません。 | では | には;でも;とは | That is not my bag.
+? {明日|あした}は{日曜日|にちようび}じゃ＿＿。 | ありません | いません;しません;ないます | Tomorrow is not Sunday.
+? あの{人|ひと}は{学生|がくせい}＿＿ありません。 | じゃ | が;を;に | That person is not a student.
+
+## ka | か | Asking questions
+p: Sentence + か
+> Add か to the end of a polite sentence to turn it into a question. The word order does not change, and no question mark is needed.
+> Question words such as {何|なに}, だれ, どこ and いつ sit where the answer would go.
+= {田中|たなか}さんは{学生|がくせい}ですか。 | Is Mr. Tanaka a student?
+= これは{何|なん}ですか。 | What is this?
+= トイレはどこですか。 | Where is the toilet?
+? これはペンです＿＿。 | か | は;を;の | Is this a pen?
+? あの{人|ひと}は＿＿ですか。 | だれ | どの;いつ;いくら | Who is that person?
+? {駅|えき}は＿＿ですか。 | どこ | だれ;なに;いつ | Where is the station?
+? このかばんは＿＿ですか。{五千円|ごせんえん}です。 | いくら | いくつ;どこ;だれ | How much is this bag? It is 5,000 yen.
+
+## mo | も | "Also" and "too"
+p: Noun も
+> も replaces は, が or を to mean "also / too". In a negative sentence it means "(not) either".
+= {私|わたし}も{学生|がくせい}です。 | I am a student too.
+= これも{私|わたし}の{本|ほん}です。 | This is my book as well.
+= {山田|やまだ}さんも{行|い}きません。 | Ms. Yamada is not going either.
+? {私|わたし}は{日本人|にほんじん}です。{友達|ともだち}＿＿{日本人|にほんじん}です。 | も | を;で;へ | I am Japanese. My friend is Japanese too.
+? コーヒーを{飲|の}みます。お{茶|ちゃ}＿＿{飲|の}みます。 | も | へ;に;で | I drink coffee. I drink tea too.
+? {兄|あに}は{医者|いしゃ}です。{姉|あね}＿＿{医者|いしゃ}です。 | も | の;を;と | My older brother is a doctor. My older sister is a doctor as well.
+? {今日|きょう}は{寒|さむ}いです。{明日|あした}＿＿{寒|さむ}いです。 | も | を;に;へ | Today is cold. Tomorrow will be cold too.
+
+## no | の | Linking nouns
+p: Noun の Noun
+> の joins two nouns. The first one describes the second: owner, origin, type or position.
+> The second noun can be left out when it is obvious: {私|わたし}のです means "It is mine."
+= これは{私|わたし}の{本|ほん}です。 | This is my book.
+= {日本語|にほんご}の{先生|せんせい} | a Japanese-language teacher
+= {机|つくえ}の{上|うえ}にペンがあります。 | There is a pen on the desk.
+? これは{先生|せんせい}＿＿かばんです。 | の | は;を;に | This is the teacher's bag.
+? {私|わたし}は{大学|だいがく}＿＿{学生|がくせい}です。 | の | が;へ;を | I am a university student.
+? このかさはだれ＿＿ですか。 | の | を;も;で | Whose umbrella is this?
+? {猫|ねこ}はいす＿＿{下|した}にいます。 | の | を;が;で | The cat is under the chair.
+
+## kore-sore-are | これ・それ・あれ | Pointing at things
+p: これ / それ / あれ + は …   ·   この / その / あの + Noun
+> こ-words point at things near the speaker, そ-words at things near the listener, and あ-words at things far from both. ど-words ask "which".
+> これ, それ and あれ stand alone as nouns. この, その and あの must be followed by a noun.
+= それは{何|なん}ですか。 | What is that (near you)?
+= この{本|ほん}は{面白|おもしろ}いです。 | This book is interesting.
+= あの{人|ひと}は{田中|たなか}さんです。 | That person over there is Mr. Tanaka.
+? ＿＿{本|ほん}は{私|わたし}のです。 | この | これ;ここ;こちら | This book is mine.
+? ＿＿は{私|わたし}のかさです。 | これ | この;どの;あの | This is my umbrella.
+? あの{山|やま}は{高|たか}いですね。＿＿は{富士山|ふじさん}です。 | あれ | あの;どの;この | That mountain is tall, isn't it. That is Mt. Fuji.
+? ＿＿かばんがあなたのですか。 | どの | どれ;どこ;だれ | Which bag is yours?
+
+## koko | ここ・そこ・あそこ | Talking about places
+p: ここ / そこ / あそこ / どこ
+> The same こ・そ・あ・ど pattern gives the place words: ここ (here), そこ (there, near you), あそこ (over there) and どこ (where).
+> こちら, そちら, あちら and どちら are politer and can also mean "this way" or "which one of two".
+= ここは{教室|きょうしつ}です。 | This is the classroom.
+= トイレはあそこです。 | The toilet is over there.
+= お{国|くに}はどちらですか。 | Where are you from? (polite)
+? すみません、{銀行|ぎんこう}は＿＿ですか。 | どこ | だれ;どれ;なに | Excuse me, where is the bank?
+? ＿＿は{図書館|としょかん}です。{静|しず}かにしてください。 | ここ | こう;この;こんな | This is a library. Please be quiet.
+? {郵便局|ゆうびんきょく}は＿＿です。あの{白|しろ}い{建物|たてもの}です。 | あそこ | あんな;あの;どこ | The post office is over there. It is that white building.
+? {受付|うけつけ}は＿＿です。どうぞ。 | こちら | こんな;この;だれ | The reception is this way. Please come.
+
+## masu | ます・ません | Polite verbs
+p: Verb-stem + ます / ません
+> ます is the polite ending for verbs. It covers both the present habit ("I eat") and the future ("I will eat"). ません is its negative.
+> To make the stem: る-verbs drop る ({食|た}べる → {食|た}べ), う-verbs change the last sound to the い row ({飲|の}む → {飲|の}み, {行|い}く → {行|い}き), and the two irregulars are する → し and {来|く}る → {来|き}.
+= {毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}します。 | I study Japanese every day.
+= {明日|あした}{学校|がっこう}へ{行|い}きます。 | I will go to school tomorrow.
+= {肉|にく}は{食|た}べません。 | I do not eat meat.
+? {毎朝|まいあさ}コーヒーを{飲|の}＿＿。 | みます | むます;ります;めます | I drink coffee every morning.
+? {私|わたし}はたばこを{吸|す}い＿＿。 | ません | ないです;じゃありません;くない | I do not smoke.
+? {明日|あした}{友達|ともだち}が{来|き}＿＿。 | ます | です;り;い | My friend will come tomorrow.
+? {毎晩|まいばん}{十一時|じゅういちじ}に{寝|ね}＿＿。 | ます | ります;います;です | I go to bed at eleven every night.
+
+## wo | を | The object of an action
+p: Noun を Verb
+> を (pronounced "o") marks the thing the action is done to. It also marks the place you move through or leave: {道|みち}を{歩|ある}く, {家|いえ}を{出|で}る.
+= パンを{食|た}べます。 | I eat bread.
+= {映画|えいが}を{見|み}ました。 | I watched a movie.
+= {毎朝|まいあさ}{七時|しちじ}に{家|いえ}を{出|で}ます。 | I leave the house at seven every morning.
+? {水|みず}＿＿{飲|の}みます。 | を | に;へ;と | I drink water.
+? {図書館|としょかん}で{本|ほん}＿＿{読|よ}みます。 | を | で;に;へ | I read books at the library.
+? {毎晩|まいばん}テレビ＿＿{見|み}ます。 | を | に;へ;と | I watch TV every night.
+? {公園|こうえん}＿＿{散歩|さんぽ}します。 | を | へ;と;が | I take a walk through the park.
+
+## ni-e | に・へ | Where you are going
+p: Place に / へ + {行|い}きます / {来|き}ます / {帰|かえ}ります
+> With verbs of movement, に and へ (pronounced "e") mark the destination. They are almost interchangeable; へ stresses the direction, に the arrival point.
+= {来週|らいしゅう}{日本|にほん}へ{行|い}きます。 | I am going to Japan next week.
+= {六時|ろくじ}にうちに{帰|かえ}ります。 | I go home at six.
+= {友達|ともだち}が{私|わたし}のうちへ{来|き}ました。 | A friend came to my place.
+? {明日|あした}{京都|きょうと}＿＿{行|い}きます。 | へ | を;で;が | I will go to Kyoto tomorrow.
+? {毎日|まいにち}{会社|かいしゃ}＿＿{行|い}きます。 | に | を;で;と | I go to the office every day.
+? {先週|せんしゅう}{国|くに}＿＿{帰|かえ}りました。 | へ | を;で;の | I went back to my country last week.
+? {日曜日|にちようび}にどこ＿＿{行|い}きましたか。 | へ | を;が;の | Where did you go on Sunday?
+
+## de | で | Where and how an action happens
+p: Place で Verb   ·   Tool で Verb
+> で marks the place where an action takes place, and also the means: a vehicle, a tool or a language.
+> Compare: {図書館|としょかん}で{勉強|べんきょう}します (action at a place) but {図書館|としょかん}に{行|い}きます (destination).
+= {図書館|としょかん}で{勉強|べんきょう}します。 | I study at the library.
+= バスで{学校|がっこう}へ{行|い}きます。 | I go to school by bus.
+= はしでご{飯|はん}を{食|た}べます。 | I eat rice with chopsticks.
+? レストラン＿＿{晩|ばん}ご{飯|はん}を{食|た}べました。 | で | に;を;へ | I ate dinner at a restaurant.
+? {電車|でんしゃ}＿＿{会社|かいしゃ}へ{行|い}きます。 | で | を;に;が | I go to work by train.
+? {日本語|にほんご}＿＿{話|はな}してください。 | で | を;に;へ | Please speak in Japanese.
+? {毎日|まいにち}うち＿＿{日本語|にほんご}を{勉強|べんきょう}します。 | で | に;を;へ | I study Japanese at home every day.
+
+## ni-time | に | A point in time
+p: Time に Verb
+> に marks a specific time: clock times, dates, days of the week. Relative time words such as {今日|きょう}, {明日|あした}, {毎日|まいにち} and {来週|らいしゅう} take no particle.
+= {七時|しちじ}に{起|お}きます。 | I get up at seven.
+= {日曜日|にちようび}に{友達|ともだち}に{会|あ}います。 | I will meet a friend on Sunday.
+= {明日|あした}{映画|えいが}を{見|み}ます。 | I will watch a movie tomorrow. (no に)
+? {毎朝|まいあさ}{六時|ろくじ}＿＿{起|お}きます。 | に | で;を;へ | I get up at six every morning.
+? {土曜日|どようび}＿＿テニスをします。 | に | を;が;へ | I play tennis on Saturday.
+? {授業|じゅぎょう}は{九時|くじ}＿＿{始|はじ}まります。 | に | を;で;へ | Class starts at nine.
+? {三月|さんがつ}＿＿{日本|にほん}へ{行|い}きます。 | に | を;で;が | I will go to Japan in March.
+
+## to | と | "And" and "with"
+p: Noun と Noun   ·   Person と Verb
+> と joins nouns in a complete list ("A and B, nothing else"). It also marks the person you do something together with.
+> For an incomplete list ("A, B and so on") use や, often with など.
+= パンと{卵|たまご}を{食|た}べました。 | I ate bread and eggs.
+= {友達|ともだち}と{映画|えいが}を{見|み}ます。 | I will watch a movie with a friend.
+= {机|つくえ}の{上|うえ}に{本|ほん}やノートなどがあります。 | There are books, notebooks and so on on the desk.
+? {兄|あに}＿＿{姉|あね}がいます。 | と | を;で;へ | I have an older brother and an older sister.
+? {家族|かぞく}＿＿{旅行|りょこう}しました。 | と | を;が;へ | I travelled with my family.
+? コーヒー＿＿{紅茶|こうちゃ}とどちらが{好|す}きですか。 | と | を;へ;で | Which do you like, coffee or tea?
+? {昨日|きのう}{友達|ともだち}＿＿{買|か}い{物|もの}に{行|い}きました。 | と | を;の;へ | I went shopping with a friend yesterday.
+
+## ya-ka | や・か | Listing a few things; A or B
+p: Noun や Noun (など) ／ Noun か Noun
+> と lists everything: パンと{卵|たまご} means bread and eggs, nothing else. や lists a few examples: パンや{卵|たまご} means bread, eggs and things like that. など, "and so on", often closes a や list.
+> か between two nouns means "or": コーヒーか{紅茶|こうちゃ} is coffee or tea.
+= {机|つくえ}の{上|うえ}に{本|ほん}やノートがあります。 | There are books, notebooks and so on on the desk.
+= {八百屋|やおや}で{野菜|やさい}や{果物|くだもの}などを{買|か}いました。 | At the greengrocer's I bought vegetables, fruit and so on.
+= {毎朝|まいあさ}コーヒーか{紅茶|こうちゃ}を{飲|の}みます。 | Every morning I drink coffee or tea.
+= {土曜日|どようび}か{日曜日|にちようび}に{会|あ}いましょう。 | Let's meet on Saturday or Sunday.
+? {私|わたし}の{家族|かぞく}は{父|ちち}＿＿{母|はは}と{私|わたし}です。 | と | や;か;も | My family is my father, my mother and me.
+? {赤|あか}＿＿{青|あお}のペンで{書|か}いてください。 | か | を;が;に | Please write with a red or a blue pen.
+? {明日|あした}＿＿あさって、{電話|でんわ}します。 | か | へ;を;が | I'll call tomorrow or the day after.
+? {公園|こうえん}には{犬|いぬ}＿＿{猫|ねこ}などがいました。 | や | を;で;へ | In the park there were dogs, cats and so on.
+
+## mashita | ました・ませんでした | The polite past
+p: Verb-stem + ました / ませんでした
+> ました is the past of ます, and ませんでした is the past negative. The past of です is でした.
+= {昨日|きのう}{映画|えいが}を{見|み}ました。 | I watched a movie yesterday.
+= {今朝|けさ}{何|なに}も{食|た}べませんでした。 | I did not eat anything this morning.
+= {昨日|きのう}は{雨|あめ}でした。 | It was rainy yesterday.
+? {昨日|きのう}{友達|ともだち}に{会|あ}い＿＿。 | ました | ます;ません;です | I met a friend yesterday.
+? {先週|せんしゅう}は{学校|がっこう}へ{行|い}き＿＿。 | ませんでした | ません;ないでした;じゃありません | I did not go to school last week.
+? {去年|きょねん}{日本|にほん}へ{来|き}＿＿。 | ました | ます;ましょう;ません | I came to Japan last year.
+? {昨日|きのう}は{休|やす}み＿＿。 | でした | ました;です;ます | Yesterday was a day off.
+
+## aru-iru | あります・います | Saying something exists
+p: Place に Thing が あります   ·   Place に Person が います
+> Both verbs mean "there is" or "to have". あります is for things and plants; います is for people and animals.
+> The place takes に and the thing that exists takes が. To say where a known thing is, use は: {本|ほん}は{机|つくえ}の{上|うえ}にあります.
+= {机|つくえ}の{上|うえ}に{本|ほん}があります。 | There is a book on the desk.
+= {公園|こうえん}に{子|こ}どもがいます。 | There are children in the park.
+= {私|わたし}は{兄|あに}が{二人|ふたり}います。 | I have two older brothers.
+? {教室|きょうしつ}に{学生|がくせい}が＿＿。 | います | あります;です;します | There are students in the classroom.
+? かばんの{中|なか}に{財布|さいふ}が＿＿。 | あります | います;です;します | There is a wallet in the bag.
+? {庭|にわ}＿＿{犬|いぬ}がいます。 | に | で;を;へ | There is a dog in the garden.
+? {今日|きょう}は{時間|じかん}が＿＿。 | ありません | いません;じゃありません;くないです | I do not have time today.
+
+## ga | が | Subject, likes and abilities
+p: Noun が + {好|す}き / {上手|じょうず} / {分|わ}かる / ほしい
+> が marks the subject, especially when it is new information or the answer to a question word: だれが{来|き}ましたか。
+> Words of liking, skill, understanding and wanting take が for the thing liked or understood, where English uses an object.
+= {私|わたし}は{猫|ねこ}が{好|す}きです。 | I like cats.
+= {田中|たなか}さんは{歌|うた}が{上手|じょうず}です。 | Mr. Tanaka is good at singing.
+= だれが{来|き}ましたか。 | Who came?
+? {私|わたし}は{音楽|おんがく}＿＿{好|す}きです。 | が | を;に;で | I like music.
+? {日本語|にほんご}＿＿{少|すこ}し{分|わ}かります。 | が | を;に;へ | I understand a little Japanese.
+? {妹|いもうと}は{料理|りょうり}＿＿{上手|じょうず}です。 | が | を;で;に | My younger sister is good at cooking.
+? だれ＿＿この{絵|え}をかきましたか。 | が | は;を;に | Who drew this picture?
+
+## i-adj | い-adjectives | Describing with い-adjectives
+p: Adj-い + Noun   ·   Adj-い です   ·   Adj-くないです
+> い-adjectives end in い and go straight in front of a noun. Before です they stay as they are.
+> For the negative, change the final い to くない. いい (good) is irregular: its negative is よくない.
+= {新|あたら}しい{車|くるま}を{買|か}いました。 | I bought a new car.
+= この{本|ほん}は{面白|おもしろ}いです。 | This book is interesting.
+= {今日|きょう}は{寒|さむ}くないです。 | It is not cold today.
+? この{部屋|へや}は{広|ひろ}＿＿です。 | くない | じゃない;ではない;いない | This room is not spacious.
+? {昨日|きのう}{高|たか}＿＿かばんを{買|か}いました。 | い | な;の;く | I bought an expensive bag yesterday.
+? この{映画|えいが}は＿＿ないです。 | よく | いく;いいく;いいじゃ | This movie is not good.
+? {日本語|にほんご}は{難|むずか}し＿＿です。 | くない | いじゃない;ではない;いくない | Japanese is not difficult.
+
+## na-adj | な-adjectives | Describing with な-adjectives
+p: Adj + な + Noun   ·   Adj です   ·   Adj じゃありません
+> な-adjectives need な before a noun. Before です they drop the な, and they make their negative like nouns, with じゃありません.
+> Careful: きれい, {嫌|きら}い and {有名|ゆうめい} end in い but are な-adjectives.
+= ここは{静|しず}かな{町|まち}です。 | This is a quiet town.
+= {田中|たなか}さんは{元気|げんき}です。 | Mr. Tanaka is well.
+= この{部屋|へや}はきれいじゃありません。 | This room is not clean.
+? {京都|きょうと}は{有名|ゆうめい}＿＿{町|まち}です。 | な | い;の;く | Kyoto is a famous town.
+? この{公園|こうえん}は{静|しず}か＿＿。 | じゃありません | くないです;くありません;ないます | This park is not quiet.
+? きれい＿＿{花|はな}ですね。 | な | い;の;く | What pretty flowers.
+? {私|わたし}は{魚|さかな}が{好|す}き＿＿。 | じゃありません | くないです;くありません;ません | I do not like fish.
+
+## no-one | の (the one) | の for "the … one" and "mine"
+p: Adjective + の ／ Noun + の
+> When the noun is already clear, の can stand in for it: {赤|あか}いの is "the red one", {私|わたし}の is "mine". It saves saying the noun twice.
+= もっと{大|おお}きいのはありますか。 | Do you have a bigger one?
+= この{傘|かさ}は{私|わたし}のです。 | This umbrella is mine.
+= 「どのかばんですか。」「あの{黒|くろ}いのです。」 | "Which bag?" "That black one."
+? この{本|ほん}は{田中|たなか}さん＿＿です。 | の | が;を;に | This book is Mr. Tanaka's.
+? {赤|あか}い{靴|くつ}は{高|たか}いですから、{黒|くろ}い＿＿を{買|か}います。 | の | が;を;に | The red shoes are expensive, so I'll buy the black ones.
+? 「どれがあなたのかばんですか。」「その{小|ちい}さい＿＿です。」 | の | な;に;で | "Which one is your bag?" "That small one."
+? この{傘|かさ}は{誰|だれ}＿＿ですか。 | の | が;か;に | Whose umbrella is this?
+
+## adj-past | かった・でした | Adjectives in the past
+p: Adj-かったです / Adj-くなかったです   ·   Adj でした / Adj じゃありませんでした
+> い-adjectives carry the tense themselves: drop い and add かった (past) or くなかった (past negative). です is only there for politeness, so never say "いでした".
+> な-adjectives behave like nouns: でした and じゃありませんでした.
+= {昨日|きのう}は{暑|あつ}かったです。 | It was hot yesterday.
+= テストは{難|むずか}しくなかったです。 | The test was not difficult.
+= {海|うみ}はきれいでした。 | The sea was beautiful.
+? {旅行|りょこう}は{楽|たの}し＿＿です。 | かった | いでした;でした;いかった | The trip was fun.
+? {昨日|きのう}のパーティーはにぎやか＿＿。 | でした | かったです;いでした;くなかった | Yesterday's party was lively.
+? {先週|せんしゅう}は{忙|いそが}しく＿＿です。 | なかった | ないでした;ありました;じゃなかった | I was not busy last week.
+? あの{映画|えいが}は＿＿です。 | よかった | いかった;いいでした;よいでした | That movie was good.
+
+## adj-te | くて・で | Joining adjectives and nouns
+p: い-adjective: ～い → ～くて ／ な-adjective and noun: ～で
+> To join two descriptions, put the first in its て-form. An い-adjective drops い and adds くて: {安|やす}い → {安|やす}くて. いい is irregular: よくて.
+> A な-adjective or a noun adds で: {静|しず}かで, {学生|がくせい}で. The last part of the sentence carries the tense and です.
+= この{部屋|へや}は{広|ひろ}くて{明|あか}るいです。 | This room is spacious and bright.
+= {田中|たなか}さんはきれいで{元気|げんき}な{人|ひと}です。 | Ms. Tanaka is a pretty, lively person.
+= {兄|あに}は{医者|いしゃ}で、{姉|あね}は{先生|せんせい}です。 | My older brother is a doctor and my older sister is a teacher.
+= あのレストランは{安|やす}くて、おいしかったです。 | That restaurant was cheap and good.
+? このかばんは{軽|かる}＿＿{丈夫|じょうぶ}です。 | くて | いで;くで;いて | This bag is light and sturdy.
+? この{町|まち}は{静|しず}か＿＿きれいです。 | で | くて;て;に | This town is quiet and pretty.
+? {昨日|きのう}は{天気|てんき}が＿＿{暖|あたた}かかったです。 | よくて | いくて;いいで;よいて | Yesterday the weather was nice and warm.
+? {山田|やまだ}さんは{二十歳|はたち}＿＿、{大学生|だいがくせい}です。 | で | くて;て;に | Mr. Yamada is twenty and a university student.
+
+## adverb | く・に + verb | Saying how something is done
+p: い-adjective: ～い → ～く + verb ／ な-adjective: ～に + verb
+> An い-adjective becomes a word that describes an action when い changes to く: {早|はや}い → {早|はや}く{起|お}きます, "get up early".
+> A な-adjective takes に: きれい → きれいに{書|か}きます, "write neatly". The same forms go before なる: {寒|さむ}くなりました, {元気|げんき}になりました.
+= {毎朝|まいあさ}{早|はや}く{起|お}きます。 | I get up early every morning.
+= {名前|なまえ}をきれいに{書|か}いてください。 | Please write your name neatly.
+= {漢字|かんじ}をもう{少|すこ}し{大|おお}きく{書|か}いてください。 | Please write the kanji a little bigger.
+= {図書館|としょかん}では{静|しず}かにしてください。 | Please be quiet in the library.
+? {明日|あした}は{早|はや}＿＿{来|き}てください。 | く | に;いに;くて | Please come early tomorrow.
+? {部屋|へや}をきれい＿＿{掃除|そうじ}しました。 | に | く;で;な | I cleaned the room thoroughly.
+? {子|こ}どもたちは{元気|げんき}＿＿{遊|あそ}んでいます。 | に | く;な;の | The children are playing happily.
+? {部屋|へや}が{暗|くら}＿＿なりました。 | く | に;いに;くて | The room has got dark.
+
+## kara-made | から・まで | From and until
+p: A から B まで
+> から marks a starting point and まで an end point, in time or in space. Either one can be used alone.
+= {九時|くじ}から{五時|ごじ}まで{働|はたら}きます。 | I work from nine to five.
+= うちから{駅|えき}まで{歩|ある}きます。 | I walk from home to the station.
+= {夏休|なつやす}みは{来週|らいしゅう}からです。 | The summer holiday starts next week.
+? {銀行|ぎんこう}は{九時|くじ}＿＿{三時|さんじ}までです。 | から | まで;に;で | The bank is open from nine until three.
+? {東京|とうきょう}から{大阪|おおさか}＿＿{新幹線|しんかんせん}で{行|い}きます。 | まで | から;を;が | I go from Tokyo to Osaka by bullet train.
+? {昨日|きのう}は{夜|よる}{十時|じゅうじ}＿＿{勉強|べんきょう}しました。 | まで | しか;へ;を | I studied until ten last night.
+? {私|わたし}はアメリカ＿＿{来|き}ました。 | から | が;を;で | I came from America.
+
+## mashou | ましょう・ませんか | Suggesting and inviting
+p: Verb-stem + ましょう / ましょうか / ませんか
+> ましょう means "let's". ませんか ("won't you…?") is a softer invitation that leaves the other person room to decline. ましょうか offers help: "shall I…?"
+= {一緒|いっしょ}に{昼|ひる}ご{飯|はん}を{食|た}べませんか。 | Would you like to have lunch together?
+= そろそろ{帰|かえ}りましょう。 | Let's head home soon.
+= {窓|まど}を{開|あ}けましょうか。 | Shall I open the window?
+? {土曜日|どようび}に{映画|えいが}を{見|み}＿＿か。 | ません | ないです;でした;です | Would you like to see a movie on Saturday?
+? {疲|つか}れましたね。{少|すこ}し{休|やす}み＿＿。 | ましょう | ません;ました;でしょう | We are tired, aren't we. Let's rest a little.
+? {荷物|にもつ}を{持|も}ち＿＿か。 | ましょう | でした;です;たいです | Shall I carry your luggage?
+? {一緒|いっしょ}にコーヒーを{飲|の}みません＿＿。 | か | は;を;と | Won't you have a coffee with me?
+
+## mashouka | ましょうか | Offering to do something
+p: Verb-ましょうか
+> ましょうか offers help: "Shall I…?" {持|も}ちましょうか means "Shall I carry it?". Use the ます-stem, the same as for ましょう.
+> To accept, say お{願|ねが}いします. To turn the offer down politely, say いいえ、{大丈夫|だいじょうぶ}です.
+= {荷物|にもつ}を{持|も}ちましょうか。 | Shall I carry your bags?
+= {窓|まど}を{開|あ}けましょうか。 | Shall I open the window?
+= 「{写真|しゃしん}を{撮|と}りましょうか。」「ありがとうございます。お{願|ねが}いします。」 | "Shall I take a photo for you?" "Thank you. Yes, please."
+? 「{駅|えき}までの{地図|ちず}を{書|か}き＿＿か。」「ええ、お{願|ねが}いします。」 | ましょう | ました;ません;ています | "Shall I draw you a map to the station?" "Yes, please."
+? 「{寒|さむ}いですね。」「ストーブを＿＿ましょうか。」 | つけ | つけて;つける;つけた | "It's cold, isn't it?" "Shall I turn on the heater?"
+? 「{電気|でんき}を{消|け}しましょうか。」「はい、＿＿。」 | お{願|ねが}いします | どういたしまして;いただきます;はじめまして | "Shall I turn off the light?" "Yes, please."
+? 「タクシーを{呼|よ}び＿＿か。」「すみません。お{願|ねが}いします。」 | ましょう | ました;ませんでした;たい | "Shall I call a taxi?" "Thank you, please do."
+
+## tai | たい | Wanting to do something
+p: Verb-stem + たいです
+> Swap ます for たい to say what you want to do. たい then behaves like an い-adjective: たくない, たかった.
+> Use it for your own wishes or to ask about the listener's. The object can take を or が.
+= {日本|にほん}へ{行|い}きたいです。 | I want to go to Japan.
+= {今日|きょう}は{何|なに}も{食|た}べたくないです。 | I do not want to eat anything today.
+= {何|なに}を{飲|の}みたいですか。 | What would you like to drink?
+? {新|あたら}しいカメラを{買|か}い＿＿です。 | たい | ます;ない;ましょう | I want to buy a new camera.
+? {今日|きょう}はどこへも{行|い}き＿＿です。 | たくない | たいじゃない;ません;たいない | I do not want to go anywhere today.
+? {子|こ}どものとき、{医者|いしゃ}になり＿＿です。 | たかった | たいでした;ました;たいかった | When I was a child, I wanted to become a doctor.
+? {将来|しょうらい}、{日本|にほん}で{働|はたら}＿＿です。 | きたい | くたい;いたい;けたい | In the future I want to work in Japan.
+
+## hoshii | がほしい | Wanting a thing
+p: Noun が ほしいです
+> ほしい is an い-adjective meaning "wanted". The thing you want takes が. For wanting to do an action, use the たい form instead.
+= {新|あたら}しい{靴|くつ}がほしいです。 | I want new shoes.
+= {今|いま}は{何|なに}もほしくないです。 | I do not want anything right now.
+= {誕生日|たんじょうび}に{何|なに}がほしいですか。 | What do you want for your birthday?
+? {私|わたし}は{車|くるま}＿＿ほしいです。 | が | に;で;へ | I want a car.
+? お{金|かね}と{時間|じかん}が＿＿です。 | ほしい | たい;ほしな;ほしく | I want money and time.
+? {子|こ}どものとき、{犬|いぬ}がほし＿＿です。 | かった | いでした;でした;くて | When I was a child, I wanted a dog.
+? {今|いま}、{何|なに}＿＿{一番|いちばん}ほしいですか。 | が | に;へ;で | What do you want most right now?
+
+## giving | あげる・もらう・くれる | Giving and receiving
+p: A は B に あげます ／ B は A に・から もらいます ／ A は {私|わたし}に くれます
+> あげる is giving, from you to someone else or between other people: {私|わたし}は{妹|いもうと}に{本|ほん}をあげました.
+> もらう is receiving. The giver takes に or から: {私|わたし}は{父|ちち}に{時計|とけい}をもらいました.
+> くれる is someone giving to you or your family: {友達|ともだち}が{私|わたし}に{花|はな}をくれました. Never use あげる for something given to you.
+= {私|わたし}は{友達|ともだち}に{花|はな}をあげました。 | I gave flowers to my friend.
+= {誕生日|たんじょうび}に{父|ちち}に{時計|とけい}をもらいました。 | I got a watch from my father for my birthday.
+= {姉|あね}が{私|わたし}にかばんをくれました。 | My older sister gave me a bag.
+? {私|わたし}は{母|はは}に{花|はな}を＿＿。 | あげました | くれました;ありました;いました | I gave my mother flowers.
+? {田中|たなか}さんが{私|わたし}に{本|ほん}を＿＿。 | くれました | あげました;もらいました;ありました | Mr. Tanaka gave me a book.
+? {私|わたし}は{兄|あに}＿＿カメラをもらいました。 | に | を;が;で | I got a camera from my older brother.
+? {先週|せんしゅう}、{友達|ともだち}＿＿{手紙|てがみ}をもらいました。 | から | を;で;へ | Last week I got a letter from a friend.
+
+## te-form | The て-form | The form that connects verbs
+p: る-verbs: る → て   ·   う-verbs: sound change   ·   する → して, {来|く}る → {来|き}て
+> The て-form links a verb to whatever comes next. る-verbs simply swap る for て: {食|た}べる → {食|た}べて.
+> う-verbs change by their last kana: う・つ・る → って ({買|か}って, {待|ま}って, {帰|かえ}って); む・ぶ・ぬ → んで ({飲|の}んで, {遊|あそ}んで); く → いて ({書|か}いて); ぐ → いで ({泳|およ}いで); す → して ({話|はな}して).
+> One exception: {行|い}く becomes {行|い}って.
+= {食|た}べる → {食|た}べて | to eat
+= {読|よ}む → {読|よ}んで | to read
+= {行|い}く → {行|い}って | to go (exception)
+? {書|か}く → ＿＿ | {書|か}いて | {書|か}って;{書|か}んで;{書|か}きて | て-form of "to write"
+? {待|ま}つ → ＿＿ | {待|ま}って | {待|ま}ちて;{待|ま}いて;{待|ま}んで | て-form of "to wait"
+? {飲|の}む → ＿＿ | {飲|の}んで | {飲|の}って;{飲|の}みて;{飲|の}いで | て-form of "to drink"
+? {話|はな}す → ＿＿ | {話|はな}して | {話|はな}って;{話|はな}いて;{話|はな}んで | て-form of "to speak"
+? {見|み}る → ＿＿ | {見|み}て | {見|み}って;{見|み}いて;{見|み}んで | て-form of "to see"
+? {泳|およ}ぐ → ＿＿ | {泳|およ}いで | {泳|およ}いて;{泳|およ}んで;{泳|およ}って | て-form of "to swim"
+
+## te-kudasai | てください | Asking someone to do something
+p: Verb-て + ください
+> て-form plus ください is a polite request: "please do…".
+= ここに{名前|なまえ}を{書|か}いてください。 | Please write your name here.
+= ちょっと{待|ま}ってください。 | Please wait a moment.
+= もう{一度|いちど}{言|い}ってください。 | Please say it once more.
+? {窓|まど}を{開|あ}け＿＿ください。 | て | で;る;た | Please open the window.
+? この{漢字|かんじ}を{読|よ}＿＿ください。 | んで | みて;って;いて | Please read this kanji.
+? ゆっくり{話|はな}＿＿ください。 | して | って;いて;んで | Please speak slowly.
+? {明日|あした}{九時|くじ}に{来|き}て＿＿。 | ください | ます;です;あります | Please come at nine tomorrow.
+
+## te-iru | ています | Actions in progress and lasting states
+p: Verb-て + います
+> ています describes something happening right now ("is doing"), or a state that continues after a change: {結婚|けっこん}しています (is married), {住|す}んでいます (lives), {知|し}っています (knows).
+> The negative of {知|し}っています is simply {知|し}りません.
+= {今|いま}、{本|ほん}を{読|よ}んでいます。 | I am reading a book now.
+= {兄|あに}は{東京|とうきょう}に{住|す}んでいます。 | My older brother lives in Tokyo.
+= {雨|あめ}が{降|ふ}っています。 | It is raining.
+? {今|いま}、テレビを{見|み}て＿＿。 | います | あります;です;いです | I am watching TV now.
+? {姉|あね}は{結婚|けっこん}して＿＿。 | います | あります;です;いです | My older sister is married.
+? {父|ちち}は{銀行|ぎんこう}で{働|はたら}＿＿います。 | いて | って;んで;きて | My father works at a bank.
+? {田中|たなか}さんを{知|し}っていますか。いいえ、＿＿。 | {知|し}りません | {知|し}っていません;{知|し}らないます;{知|し}りないです | Do you know Mr. Tanaka? No, I don't.
+
+## mou-mada | もう・まだ | Already, not yet, any more, still
+p: もう Verb-ました ／ まだ Verb-ていません
+> もう with a past verb means "already": もう{食|た}べました. For "not yet", use まだ with the negative ている form: まだ{食|た}べていません. まだ{食|た}べませんでした is wrong.
+> もう with a negative means "not any more": もう{痛|いた}くないです. まだ with a positive means "still": まだ{雨|あめ}が{降|ふ}っています.
+= 「もう{宿題|しゅくだい}をしましたか。」「いいえ、まだしていません。」 | "Have you done your homework yet?" "No, not yet."
+= もう{頭|あたま}は{痛|いた}くないです。 | My head doesn't hurt any more.
+= まだ{雨|あめ}が{降|ふ}っています。 | It's still raining.
+? 「もう{薬|くすり}を{飲|の}みましたか。」「いいえ、まだ＿＿。」 | {飲|の}んでいません | {飲|の}みました;{飲|の}みませんでした;{飲|の}みましょう | "Have you taken your medicine yet?" "No, not yet."
+? もう{十一時|じゅういちじ}ですよ。まだ＿＿いますか。 | {起|お}きて | {起|お}きる;{起|お}き;{起|お}きた | It's already eleven. Are you still up?
+? {足|あし}は＿＿{痛|いた}くないです。 | もう | たくさん;とても;ちょうど | My leg doesn't hurt any more.
+? {朝|あさ}から{雨|あめ}です。{夜|よる}ですが、＿＿{降|ふ}っています。 | まだ | もう;もっと;ちょっと | It has rained since the morning. It's night, but it's still raining.
+
+## te-mo-ii | てもいいです・てはいけません | Permission and prohibition
+p: Verb-て + もいいです   ·   Verb-て + はいけません
+> てもいいです gives or asks permission: "it is OK to…". てはいけません says something is not allowed.
+= ここで{写真|しゃしん}を{撮|と}ってもいいですか。 | May I take photos here?
+= もう{帰|かえ}ってもいいです。 | You may go home now.
+= ここでたばこを{吸|す}ってはいけません。 | You must not smoke here.
+? このペンを{使|つか}って＿＿いいですか。 | も | は;を;に | May I use this pen?
+? {教室|きょうしつ}で{食|た}べては＿＿。 | いけません | いいです;ください;います | You must not eat in the classroom.
+? ここに{座|すわ}っても＿＿ですか。 | いい | いけない;いる;ある | May I sit here?
+? {図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}して＿＿いけません。 | は | も;を;が | You must not talk loudly in the library.
+
+## te-sequence | て・てから | Doing one thing after another
+p: Verb-て, Verb   ·   Verb-て + から
+> A chain of て-forms lists actions in order; the last verb sets the tense for the whole sentence. てから stresses "after doing".
+> Adjectives join the same way: い → くて ({安|やす}くておいしい), な-adjectives and nouns → で ({静|しず}かできれい).
+= {朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}って、ご{飯|はん}を{食|た}べます。 | In the morning I get up, wash my face and eat.
+= {宿題|しゅくだい}をしてから、テレビを{見|み}ます。 | I watch TV after doing my homework.
+= この{店|みせ}は{安|やす}くておいしいです。 | This restaurant is cheap and tasty.
+? {手|て}を{洗|あら}って＿＿、{食|た}べてください。 | から | まで;より;ので | Please eat after washing your hands.
+? {図書館|としょかん}へ{行|い}＿＿、{本|ほん}を{借|か}りました。 | って | いて;きて;んで | I went to the library and borrowed a book.
+? この{部屋|へや}は{広|ひろ}＿＿{明|あか}るいです。 | くて | いて;で;と | This room is spacious and bright.
+? {田中|たなか}さんは{親切|しんせつ}＿＿{元気|げんき}な{人|ひと}です。 | で | くて;て;と | Mr. Tanaka is a kind and lively person.
+
+## nai-form | The ない-form・ないでください | Plain negatives and "please don't"
+p: る-verbs: る → ない   ·   う-verbs: last sound → あ row + ない   ·   Verb-ない + でください
+> The ない-form is the plain negative. る-verbs: {食|た}べる → {食|た}べない. う-verbs move to the あ row: {書|か}く → {書|か}かない, {飲|の}む → {飲|の}まない; verbs ending in う use わ: {買|か}う → {買|か}わない.
+> Irregulars: する → しない, {来|く}る → {来|こ}ない, ある → ない. Add でください to ask someone not to do something.
+= ここで{写真|しゃしん}を{撮|と}らないでください。 | Please do not take photos here.
+= {今日|きょう}は{学校|がっこう}へ{行|い}かない。 | I am not going to school today. (casual)
+= {心配|しんぱい}しないでください。 | Please do not worry.
+? {行|い}く → ＿＿ | {行|い}かない | {行|い}きない;{行|い}くない;{行|い}らない | ない-form of "to go"
+? {買|か}う → ＿＿ | {買|か}わない | {買|か}あない;{買|か}いない;{買|か}うない | ない-form of "to buy"
+? {窓|まど}を{開|あ}け＿＿でください。 | ない | なくて;ません;ないて | Please do not open the window.
+? {来|く}る → ＿＿ | {来|こ}ない | {来|き}ない;{来|く}ない;{来|く}らない | ない-form of "to come"
+? ここに{車|くるま}を{止|と}め＿＿ください。 | ないで | なくて;ない;ません | Please do not park your car here.
+
+## nakereba | なければなりません・なくてもいいです | Must and need not
+p: Verb-ない → なければなりません   ·   Verb-ない → なくてもいいです
+> Drop the い of the ない-form and add ければなりません to say "must". なくてはいけません means the same. なくてもいいです means "you do not have to".
+= {薬|くすり}を{飲|の}まなければなりません。 | I have to take medicine.
+= {明日|あした}は{早|はや}く{起|お}きなくてはいけません。 | I have to get up early tomorrow.
+= {今日|きょう}は{来|こ}なくてもいいです。 | You do not have to come today.
+? {毎日|まいにち}{漢字|かんじ}を{勉強|べんきょう}し＿＿なりません。 | なければ | なくても;ないで;なくて | I have to study kanji every day.
+? {日曜日|にちようび}は{働|はたら}か＿＿いいです。 | なくても | なければ;ないで;なくては | You do not have to work on Sunday.
+? {宿題|しゅくだい}を{出|だ}さなければ＿＿。 | なりません | いいです;ください;あります | I must hand in my homework.
+? {靴|くつ}を{脱|ぬ}が＿＿いけません。 | なくては | なくても;ないで;ないは | You have to take off your shoes.
+
+## plain | Dictionary form and casual speech | The plain style
+p: Verb (dictionary form)   ·   Noun / な-adj + だ
+> The dictionary form is the plain equivalent of ます: {行|い}く = {行|い}きます. Among friends and family, sentences end in plain forms, and です becomes だ or is dropped.
+> Plain forms are also what you need inside longer sentences: before こと, つもり, {前|まえ}に, から and many other patterns.
+= {明日|あした}{映画|えいが}を{見|み}る。 | I will watch a movie tomorrow. (casual)
+= これは{私|わたし}の{本|ほん}だ。 | This is my book. (casual)
+= {毎朝|まいあさ}コーヒーを{飲|の}む。 | I drink coffee every morning. (casual)
+? {食|た}べます → ＿＿ | {食|た}べる | {食|た}ぶ;{食|た}べう;{食|た}る | dictionary form of 食べます
+? {行|い}きます → ＿＿ | {行|い}く | {行|い}きる;{行|い}う;{行|い}る | dictionary form of 行きます
+? します → ＿＿ | する | しる;す;しう | dictionary form of します
+? {来|き}ます → ＿＿ | {来|く}る | {来|き}る;{来|こ}る;{来|く} | dictionary form of 来ます
+? {話|はな}します → ＿＿ | {話|はな}す | {話|はな}しる;{話|はな}する;{話|はな}つ | dictionary form of 話します
+
+## no-nominal | のが・のを | Talking about an action as a thing
+p: Verb (plain form) + の が {好|す}きです・{上手|じょうず}です ／ の を {忘|わす}れました
+> Put の after a plain-form verb to talk about the action as a thing: {泳|およ}ぐの, "swimming". It is used most with {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた} and {忘|わす}れる.
+= {私|わたし}は{泳|およ}ぐのが{好|す}きです。 | I like swimming.
+= {兄|あに}は{料理|りょうり}を{作|つく}るのが{上手|じょうず}です。 | My older brother is good at cooking.
+= {窓|まど}を{閉|し}めるのを{忘|わす}れました。 | I forgot to close the window.
+? {私|わたし}は{歌|うた}を{歌|うた}う＿＿が{好|す}きです。 | の | を;に;で | I like singing.
+? {姉|あね}は{走|はし}る＿＿が{速|はや}いです。 | の | を;に;が | My older sister is a fast runner.
+? {宿題|しゅくだい}を{出|だ}す＿＿{忘|わす}れました。 | のを | のが;のに;のと | I forgot to hand in my homework.
+? {本|ほん}を＿＿のが{好|す}きです。 | {読|よ}む | {読|よ}み;{読|よ}んで;{読|よ}みます | I like reading books.
+
+## toki | とき | When…
+p: Verb (plain) + とき ／ い-adjective + とき ／ な-adjective + な とき ／ Noun + の とき
+> とき means "when" or "at the time". What comes before it is in plain form: {寝|ね}るとき, {寒|さむ}いとき, {暇|ひま}なとき, {子|こ}どものとき.
+= {暇|ひま}なとき、{本|ほん}を{読|よ}みます。 | When I'm free, I read.
+= {子|こ}どものとき、{犬|いぬ}がいました。 | When I was a child, we had a dog.
+= {寒|さむ}いとき、コートを{着|き}ます。 | When it's cold, I wear a coat.
+= {寝|ね}るとき、{電気|でんき}を{消|け}します。 | When I go to bed, I turn off the light.
+? {暇|ひま}＿＿とき、{映画|えいが}を{見|み}ます。 | な | の;に;だ | When I'm free, I watch movies.
+? {学生|がくせい}＿＿とき、{東京|とうきょう}に{住|す}んでいました。 | の | な;に;で | When I was a student, I lived in Tokyo.
+? {頭|あたま}が{痛|いた}＿＿とき、この{薬|くすり}を{飲|の}みます。 | い | な;の;く | When I have a headache, I take this medicine.
+? {天気|てんき}がいい＿＿、{公園|こうえん}を{散歩|さんぽ}します。 | とき | の;な;に | When the weather is nice, I take a walk in the park.
+
+## ta-form | た-form・たことがあります | The plain past and experiences
+p: Verb-た   ·   Verb-た + ことがあります
+> The た-form is the plain past. Make it exactly like the て-form, with た / だ in place of て / で: {食|た}べた, {飲|の}んだ, {行|い}った.
+> た-form + ことがあります says you have had an experience at least once.
+= {日本|にほん}へ{行|い}ったことがあります。 | I have been to Japan.
+= すしを{食|た}べたことがありますか。 | Have you ever eaten sushi?
+= {昨日|きのう}{友達|ともだち}と{映画|えいが}を{見|み}た。 | I watched a movie with a friend yesterday. (casual)
+? {富士山|ふじさん}に{登|のぼ}った＿＿があります。 | こと | もの;とき;の | I have climbed Mt. Fuji.
+? {飲|の}む → ＿＿ | {飲|の}んだ | {飲|の}った;{飲|の}みた;{飲|の}んた | た-form of "to drink"
+? {日本|にほん}の{映画|えいが}を{見|み}＿＿ことがあります。 | た | て;る;ます | I have seen a Japanese movie.
+? {書|か}く → ＿＿ | {書|か}いた | {書|か}った;{書|か}きた;{書|か}んだ | た-form of "to write"
+? {一度|いちど}も{飛行機|ひこうき}に{乗|の}ったことが＿＿。 | ありません | いません;しません;なりません | I have never been on an airplane.
+
+## tari | たり…たりします | Listing example actions
+p: Verb-たり、Verb-たり します
+> Add り to the た-form to list a couple of actions as examples, not a full list or a strict order. The sentence ends with する, which carries the tense.
+= {休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりします。 | On my days off I do things like read books and listen to music.
+= {昨日|きのう}は{買|か}い{物|もの}をしたり、{映画|えいが}を{見|み}たりしました。 | Yesterday I went shopping, watched a movie, and so on.
+= {日曜日|にちようび}は{掃除|そうじ}したり{洗濯|せんたく}したりします。 | On Sundays I clean, do laundry, and the like.
+? {週末|しゅうまつ}は{泳|およ}い＿＿、{走|はし}ったりします。 | だり | たり;だら;だ | At weekends I swim, run, and so on.
+? テレビを{見|み}たり、ゲームをし＿＿します。 | たり | て;た;ても | I watch TV, play games, and so on.
+? {歌|うた}を{歌|うた}ったり、{踊|おど}ったり＿＿。 | しました | ありました;いました;でした | We sang, danced, and so on.
+? {旅行|りょこう}で{写真|しゃしん}を{撮|と}っ＿＿、おいしい{物|もの}を{食|た}べたりしました。 | たり | だり;た;ます | On the trip I took photos, ate tasty food, and so on.
+
+## comparison | より・のほうが・いちばん | Comparing
+p: A は B より …   ·   A のほうが (B より) …   ·   (group) で A が いちばん …
+> より means "than". A のほうが… says A is the more … of two. To ask: A と B と どちらが …ですか。
+> いちばん ("number one") makes a superlative; the group you choose from takes で or の{中|なか}で.
+= {今日|きょう}は{昨日|きのう}より{暑|あつ}いです。 | Today is hotter than yesterday.
+= {肉|にく}より{魚|さかな}のほうが{好|す}きです。 | I like fish more than meat.
+= {果物|くだもの}の{中|なか}でりんごがいちばん{好|す}きです。 | Of all fruits, I like apples best.
+? {東京|とうきょう}は{大阪|おおさか}＿＿{大|おお}きいです。 | より | から;まで;ほど | Tokyo is bigger than Osaka.
+? バスより{電車|でんしゃ}の＿＿が{速|はや}いです。 | ほう | こと;もの;より | The train is faster than the bus.
+? クラスでだれが＿＿{背|せ}が{高|たか}いですか。 | いちばん | より;ほう;もっと | Who is the tallest in the class?
+? {犬|いぬ}と{猫|ねこ}と＿＿が{好|す}きですか。 | どちら | どれ;なに;どこ | Which do you like, dogs or cats?
+
+## shika | しか…ない | Only (and no more)
+p: Noun + しか + negative verb
+> しか means "only", but the verb after it is always negative: {千円|せんえん}しかありません, "I have only 1,000 yen". It stresses that this is not much. だけ also means "only" but sounds neutral and takes a positive verb.
+= {財布|さいふ}に{千円|せんえん}しかありません。 | I have only 1,000 yen in my wallet.
+= {朝|あさ}はコーヒーしか{飲|の}みません。 | In the morning I drink nothing but coffee.
+= {教室|きょうしつ}には{学生|がくせい}が{三人|さんにん}しかいませんでした。 | There were only three students in the classroom.
+? {冷蔵庫|れいぞうこ}に{卵|たまご}が{一|ひと}つ＿＿ありません。 | しか | ぐらい;ずつ;など | There's only one egg in the fridge.
+? {昨日|きのう}は{三時間|さんじかん}しか{寝|ね}＿＿。 | ませんでした | ました;ます;ましょう | I only slept three hours last night.
+? {日曜日|にちようび}は{家|いえ}に{母|はは}＿＿いません。 | しか | を;で;へ | On Sundays only my mother is at home.
+? この{町|まち}にはバスが{一日|いちにち}に{二回|にかい}しか＿＿。 | {来|き}ません | {来|き}ます;{来|き}ました;{来|き}てください | Buses come to this town only twice a day.
+
+## kara-reason | から・が・けど | Reasons and contrast
+p: Reason から、Result   ·   Sentence が、Sentence   ·   Sentence けど、Sentence
+> After a full sentence, から means "because" or "so": the reason comes first. が joins two sentences with "but", and けど is its casual version.
+= {時間|じかん}がありませんから、タクシーで{行|い}きます。 | I have no time, so I will go by taxi.
+= {日本語|にほんご}は{難|むずか}しいですが、{面白|おもしろ}いです。 | Japanese is difficult, but it is interesting.
+= {行|い}きたいけど、お{金|かね}がない。 | I want to go, but I have no money. (casual)
+? {雨|あめ}です＿＿、{出|で}かけません。 | から | より;まで;と | It is raining, so I will not go out.
+? この{店|みせ}は{高|たか}いです＿＿、おいしくないです。 | が | から;ので;と | This restaurant is expensive, but the food is not good.
+? {頭|あたま}が{痛|いた}いです＿＿、{今日|きょう}は{休|やす}みます。 | から | より;でも;まで | I have a headache, so I will take today off.
+? {漢字|かんじ}は{少|すこ}し{分|わ}かります＿＿、まだ{難|むずか}しいです。 | が | から;ので;や | I know a few kanji, but they are still difficult.
+
+## ni-iku | Verb-stem に行きます | Going somewhere to do something
+p: Verb-stem に {行|い}きます / {来|き}ます / {帰|かえ}ります
+> A verb stem (the ます-form without ます) plus に, followed by a verb of movement, gives the purpose of the trip. Action nouns such as {買|か}い{物|もの}, {旅行|りょこう} and {散歩|さんぽ} take に directly.
+= デパートへ{靴|くつ}を{買|か}いに{行|い}きます。 | I am going to the department store to buy shoes.
+= {友達|ともだち}がうちへ{遊|あそ}びに{来|き}ました。 | A friend came over to hang out.
+= {公園|こうえん}へ{散歩|さんぽ}に{行|い}きます。 | I am going to the park for a walk.
+? {映画|えいが}を{見|み}＿＿{行|い}きませんか。 | に | を;で;へ | Would you like to go and see a movie?
+? {図書館|としょかん}へ{本|ほん}を{借|か}り＿＿{行|い}きます。 | に | た;る;を | I am going to the library to borrow a book.
+? {昼|ひる}ご{飯|はん}を{食|た}べ＿＿{帰|かえ}ります。 | に | る;た;を | I am going home to eat lunch.
+? スーパーへ{買|か}い{物|もの}＿＿{行|い}きました。 | に | を;で;が | I went shopping at the supermarket.
+
+## nagara | ながら | Doing two things at once
+p: Verb-stem + ながら
+> ながら joins two actions that one person does at the same time. Use the ます-stem: {聞|き}きます → {聞|き}きながら. The main action comes last.
+= {音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。 | I study while listening to music.
+= {歩|ある}きながら{話|はな}しましょう。 | Let's talk while we walk.
+= テレビを{見|み}ながらご{飯|はん}を{食|た}べます。 | I eat while watching TV.
+? コーヒーを{飲|の}み＿＿{新聞|しんぶん}を{読|よ}みます。 | ながら | ないで;たり;たい | I read the newspaper while drinking coffee.
+? {歌|うた}を{歌|うた}い＿＿{料理|りょうり}をします。 | ながら | て;ので;から | I cook while singing.
+? {地図|ちず}を{見|み}＿＿{歩|ある}きました。 | ながら | たい;ます;ない | I walked while looking at the map.
+? {話|はな}＿＿ながら{歩|ある}きました。 | し | す;して;した | We walked while talking.
+
+## mae-ato | 前に・後で | Before and after
+p: Verb (dictionary) + {前|まえ}に   ·   Verb-た + {後|あと}で   ·   Noun の {前|まえ}に / {後|あと}で
+> Before {前|まえ}に the verb is always in the dictionary form, even when the sentence is about the past. Before {後|あと}で it is always in the た-form.
+= {寝|ね}る{前|まえ}に、{歯|は}を{磨|みが}きます。 | I brush my teeth before going to bed.
+= ご{飯|はん}を{食|た}べた{後|あと}で、{散歩|さんぽ}します。 | I take a walk after eating.
+= {授業|じゅぎょう}の{後|あと}で、{図書館|としょかん}へ{行|い}きます。 | After class I go to the library.
+? {日本|にほん}へ{来|く}る＿＿、{日本語|にほんご}を{勉強|べんきょう}しました。 | {前|まえ}に | {後|あと}で;から;まで | I studied Japanese before coming to Japan.
+? {仕事|しごと}が{終|お}わった＿＿、{飲|の}みに{行|い}きます。 | {後|あと}で | {前|まえ}に;まで;より | After work finishes, I go for a drink.
+? {食|た}べ＿＿{前|まえ}に、{手|て}を{洗|あら}います。 | る | た;て;ます | I wash my hands before eating.
+? {食事|しょくじ}＿＿{後|あと}で、コーヒーを{飲|の}みます。 | の | を;に;が | After the meal I drink coffee.
+
+## naru | くなる・になる | Becoming
+p: Adj-く + なります   ·   な-adj / Noun + に + なります
+> なる means "to become". An い-adjective changes い to く before it; な-adjectives and nouns take に.
+= {寒|さむ}くなりました。 | It has become cold.
+= {日本語|にほんご}が{上手|じょうず}になりました。 | I have become good at Japanese.
+= {来年|らいねん}{二十歳|はたち}になります。 | I will turn twenty next year.
+? {暗|くら}＿＿なりましたね。{帰|かえ}りましょう。 | く | に;い;で | It has become dark. Let's go home.
+? {将来|しょうらい}、{先生|せんせい}＿＿なりたいです。 | に | く;を;が | In the future I want to become a teacher.
+? {部屋|へや}がきれい＿＿なりました。 | に | く;で;な | The room has become clean.
+? {春|はる}になって、{暖|あたた}か＿＿なりました。 | く | に;い;で | Spring has come and it has become warm.
+
+## tsumori | つもりです・ほうがいいです | Plans and advice
+p: Verb (dictionary / ない) + つもりです   ·   Verb-た + ほうがいいです
+> つもり states a firm intention: "I plan to…". For advice, use the た-form before ほうがいい ("you had better…") and the ない-form for "you had better not".
+= {来年|らいねん}{日本|にほん}へ{行|い}くつもりです。 | I plan to go to Japan next year.
+= {今日|きょう}は{出|で}かけないつもりです。 | I do not intend to go out today.
+= {早|はや}く{寝|ね}たほうがいいですよ。 | You had better go to bed early.
+? {夏休|なつやす}みに{国|くに}へ{帰|かえ}る＿＿です。 | つもり | こと;ほう;もの | I plan to go back to my country in the summer holiday.
+? {薬|くすり}を{飲|の}んだ＿＿がいいです。 | ほう | つもり;こと;より | You had better take some medicine.
+? たばこは{吸|す}わない＿＿がいいですよ。 | ほう | つもり;もの;から | You had better not smoke.
+? {医者|いしゃ}に{行|い}っ＿＿ほうがいいです。 | た | て;る;ない | You had better go to the doctor.
+
+## deshou | でしょう | Probably
+p: Plain form + でしょう
+> でしょう after a plain-form sentence means "probably" or "I suppose", and is common in weather forecasts. With rising intonation it asks for agreement: "…, right?"
+> な-adjectives and nouns go in directly, without だ.
+= {明日|あした}は{雨|あめ}が{降|ふ}るでしょう。 | It will probably rain tomorrow.
+= あの{店|みせ}は{高|たか}いでしょう。 | That shop is probably expensive.
+= {田中|たなか}さんは{来|こ}ないでしょう。 | Mr. Tanaka probably will not come.
+? {明日|あした}は{晴|は}れる＿＿。 | でしょう | ましょう;ください;ですか | It will probably be sunny tomorrow.
+? {日曜日|にちようび}は{静|しず}か＿＿。 | でしょう | だでしょう;なでしょう;いでしょう | It will probably be quiet on Sunday.
+? このテストは{難|むずか}しい＿＿。 | でしょう | ましょう;だでしょう;ます | This test is probably difficult.
+? {山田|やまだ}さんはもう{帰|かえ}った＿＿。 | でしょう | ましょう;ます;ください | Ms. Yamada has probably gone home already.
+
+## ne-yo | ね・よ | Sentence endings that add feeling
+p: Sentence + ね / よ
+> ね asks for agreement or shows you share a feeling: "isn't it?". よ tells the listener something they may not know: "you know", "I tell you".
+= {今日|きょう}は{暑|あつ}いですね。 | It is hot today, isn't it?
+= この{映画|えいが}は{面白|おもしろ}いですよ。 | This movie is interesting, you know.
+= {明日|あした}は{休|やす}みですよ。 | Tomorrow is a day off, you know.
+? A: いい{天気|てんき}です＿＿。 B: そうですね。 | ね | や;を;は | A: Nice weather, isn't it? B: It is.
+? A: すみません、{駅|えき}はどこですか。 B: あそこです＿＿。 | よ | か;ね;を | A: Excuse me, where is the station? B: It is over there.
+? A: このケーキ、おいしいです＿＿。 B: ええ、ほんとうに。 | ね | や;が;を | A: This cake is delicious, isn't it? B: Yes, really.
+? あ、{危|あぶ}ないです＿＿！{車|くるま}が{来|き}ます。 | よ | か;ね;と | Hey, watch out! A car is coming.
+
+## nanika-nanimo | 何か・何も | Something, nothing, anywhere
+p: Question word + か   ·   Question word + も + negative
+> A question word plus か means "some-": {何|なに}か (something), だれか (someone), どこか (somewhere). A question word plus も with a negative verb means "no-": {何|なに}も (nothing), だれも (no one), どこへも (nowhere).
+= {何|なに}か{飲|の}みませんか。 | Would you like something to drink?
+= {教室|きょうしつ}にだれもいません。 | There is no one in the classroom.
+= {日曜日|にちようび}はどこへも{行|い}きませんでした。 | I did not go anywhere on Sunday.
+? {今朝|けさ}は{何|なに}＿＿{食|た}べませんでした。 | も | か;を;が | I did not eat anything this morning.
+? {部屋|へや}にだれ＿＿いますか。 | か | も;を;に | Is there someone in the room?
+? {夏休|なつやす}みにどこ＿＿へ{行|い}きましたか。 | か | も;を;が | Did you go somewhere in the summer holiday?
+? {冷蔵庫|れいぞうこ}に{何|なに}も＿＿。 | ありません | あります;います;です | There is nothing in the refrigerator.
+
+## sugiru | すぎます | Too much
+p: Verb-stem + すぎます   ·   Adj-stem + すぎます
+> すぎる means "to exceed". Attach it to a verb stem, or to an adjective without its final い or な, to say "too much" or "too …".
+= {昨日|きのう}、{食|た}べすぎました。 | I ate too much yesterday.
+= この{靴|くつ}は{大|おお}きすぎます。 | These shoes are too big.
+= この{町|まち}は{静|しず}かすぎます。 | This town is too quiet.
+? この{問題|もんだい}は{難|むずか}し＿＿ます。 | すぎ | いすぎ;くすぎ;なすぎ | This problem is too difficult.
+? お{酒|さけ}を{飲|の}み＿＿ました。 | すぎ | たい;ながら;ません | I drank too much.
+? このかばんは{高|たか}＿＿ます。{買|か}いません。 | すぎ | いすぎ;くすぎ;かったすぎ | This bag is too expensive. I will not buy it.
+? {昨日|きのう}は{働|はたら}き＿＿、とても{疲|つか}れました。 | すぎて | すぎる;たくて;ながら | I worked too much yesterday and got very tired.
+
+## noun-clause | Verb + Noun | Describing a noun with a sentence
+p: Plain-form clause + Noun
+> A plain-form verb or short sentence placed directly before a noun describes it, like "who / which / that" in English. Nothing is added in between. Inside the clause the subject takes が (or の), not は.
+= これは{昨日|きのう}{買|か}った{本|ほん}です。 | This is the book I bought yesterday.
+= あそこで{新聞|しんぶん}を{読|よ}んでいる{人|ひと}は{父|ちち}です。 | The person reading a newspaper over there is my father.
+= {母|はは}が{作|つく}る{料理|りょうり}はおいしいです。 | The food my mother makes is delicious.
+? これは{私|わたし}が{撮|と}＿＿{写真|しゃしん}です。 | った | りました;って;ります | This is a photo I took.
+? めがねをかけて＿＿{人|ひと}が{田中|たなか}さんです。 | いる | います;いて;いり | The person wearing glasses is Mr. Tanaka.
+? {明日|あした}{行|い}＿＿{所|ところ}は{京都|きょうと}です。 | く | きます;って;きの | The place I am going to tomorrow is Kyoto.
+? {友達|ともだち}＿＿くれたプレゼントです。 | が | は;を;に | It is a present my friend gave me.

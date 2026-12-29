@@ -1,0 +1,94 @@
+# Korean TOPIK 2 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Korean, as in the TOPIK; the explanations (!) are in English.
+# The TOPIK's question words: 무엇에 대한 내용입니까? (what is it about?), 내용과 같은 것 (what matches),
+# 맞지 않는 것 (what is NOT true), 중심 생각 (the main idea), ㉠에 들어갈 말 (what fills the gap).
+
+## read-travel-2 | Trips | A travel diary and a hotel notice
+@ travel-jeju | 지난주에 친구와 같이 제주도에 다녀왔어요. 비행기로 한 시간밖에 안 걸려서 금요일 저녁에 출발했어요. 토요일에는 차를 빌려서 바닷가를 따라 운전했어요. 경치가 정말 아름다워서 사진을 많이 찍었어요. 일요일에는 한라산에 올라가려고 했는데 비가 많이 와서 못 갔어요. 그래서 박물관을 구경하고 시장에서 기념품을 샀어요. 다음에는 꼭 한라산에 올라가 보고 싶어요.
+? 일요일에 무엇을 했습니까? | 박물관과 시장에 갔습니다. | 한라산에 올라갔습니다.;바닷가에서 운전했습니다.;비행기를 탔습니다.
+! "한라산에 올라가려고 했는데 비가 많이 와서 못 갔어요. 그래서 박물관을 구경하고 시장에서 기념품을 샀어요."
+? 이 글의 내용과 같은 것은 무엇입니까? | 제주도까지 비행기로 한 시간쯤 걸립니다. | 토요일에 비가 많이 왔습니다.;혼자 여행을 갔습니다.;한라산에 올라가 봤습니다.
+! "한 시간밖에 안 걸려서": only an hour. The rain was on Sunday, and the writer went with a friend.
+t: Last week I went to Jeju with a friend. It's only an hour by plane, so we left on Friday evening. On Saturday we hired a car and drove along the coast. The scenery was so beautiful that I took lots of photos. On Sunday we meant to climb Hallasan, but it rained heavily, so we couldn't. So we looked round a museum and bought souvenirs at the market. Next time I really want to climb Hallasan.
+
+@ travel-hotel | 바다 호텔 이용 안내 / 체크인: 오후 3시부터 / 체크아웃: 오전 11시까지 / 아침 식사: 2층 식당, 07:00~10:00 (숙박 요금에 포함) / 수영장: 09:00~20:00, 수영 모자를 꼭 써야 합니다. / 짐은 체크아웃 후에도 1층 안내 데스크에 맡길 수 있습니다. / 객실 안에서는 담배를 피우면 안 됩니다.
+? 맞지 않는 것은 무엇입니까? | 아침 식사는 돈을 더 내야 합니다. | 수영장에서는 모자를 써야 합니다.;체크아웃 후에 짐을 맡길 수 있습니다.;방에서 담배를 피울 수 없습니다.
+! "숙박 요금에 포함": breakfast is included in the room rate.
+? 체크아웃은 몇 시까지 해야 합니까? | 오전 열한 시 | 오후 세 시;오전 열 시;오후 여덟 시
+! "체크아웃: 오전 11시까지".
+t: Sea Hotel guest information. Check-in from 3 p.m.; check-out by 11 a.m. Breakfast in the second-floor restaurant, 7–10 a.m. (included in the room rate). Pool 9 a.m.–8 p.m.; you must wear a swimming cap. Luggage can be left at the front desk on the ground floor after check-out. Smoking is not allowed in the rooms.
+
+## read-health-2 | Health | Advice and a pharmacy label
+@ health-sleep | 요즘 잠을 잘 못 자는 사람이 많습니다. 잠을 잘 자려면 자기 전에 휴대폰을 보지 않는 것이 좋습니다. 휴대폰 화면의 빛 때문에 잠이 잘 오지 않기 때문입니다. 그리고 저녁에는 커피를 마시지 마세요. 매일 같은 시간에 자고 같은 시간에 일어나는 것도 중요합니다. 낮에 조금 걷거나 운동을 하면 밤에 잠이 더 잘 옵니다.
+? 무엇에 대한 내용입니까? | 잠을 잘 자는 방법 | 휴대폰을 고르는 방법;커피를 만드는 방법;운동을 시작하는 방법
+! The whole text gives advice for sleeping well (잠을 잘 자려면…).
+? 이 글의 내용과 같은 것은 무엇입니까? | 낮에 운동을 하면 잠이 잘 옵니다. | 자기 전에 휴대폰을 보면 좋습니다.;저녁에 커피를 마셔도 됩니다.;주말에는 늦게 일어나야 합니다.
+! "낮에 조금 걷거나 운동을 하면 밤에 잠이 더 잘 옵니다."
+t: These days many people can't sleep well. To sleep well, it's best not to look at your phone before bed, because the light from the screen keeps you awake. And don't drink coffee in the evening. It's also important to go to bed and get up at the same time every day. If you walk a little or exercise during the day, you'll sleep better at night.
+
+@ health-medicine | 감기약 / 하루 세 번, 식사 후 30분 안에 드세요. / 한 번에 두 알씩 드세요. / 이 약을 먹으면 졸릴 수 있으니까 운전하지 마세요. / 술과 같이 먹으면 안 됩니다. / 어린이 손이 닿지 않는 곳에 두세요.
+? 맞지 않는 것은 무엇입니까? | 밥을 먹기 전에 먹어야 합니다. | 하루에 여섯 알을 먹습니다.;약을 먹고 운전하면 안 됩니다.;술과 같이 먹으면 안 됩니다.
+! "식사 후 30분 안에": within thirty minutes after a meal, not before. Three times a day, two tablets each time, makes six a day.
+? 이 약을 먹고 왜 운전하면 안 됩니까? | 졸릴 수 있어서 | 배가 아플 수 있어서;술을 마셔서;어린이가 있어서
+! "졸릴 수 있으니까 운전하지 마세요."
+t: Cold medicine. Take three times a day, within thirty minutes after meals. Take two tablets at a time. This medicine may make you drowsy, so don't drive. Don't take it with alcohol. Keep out of the reach of children.
+
+## read-work-2 | Work | A job advert and an email
+@ work-job | 아르바이트 구함 / 행복 빵집에서 주말에 일할 사람을 찾습니다. / 시간: 토요일, 일요일 오전 9시~오후 3시 / 시급: 11,000원 / 하는 일: 빵 판매, 계산, 가게 청소 / 빵집에서 일해 본 경험이 있으면 좋습니다. / 외국인도 신청할 수 있습니다. (간단한 한국어 가능) / 연락처: 010-1234-5678 (김 사장)
+? 맞지 않는 것은 무엇입니까? | 평일에 일해야 합니다. | 빵을 팔고 계산합니다.;외국인도 일할 수 있습니다.;하루에 여섯 시간 일합니다.
+! "토요일, 일요일": weekends only. 9 a.m. to 3 p.m. is six hours.
+? 어떤 사람이 신청할 수 있습니까? | 한국어를 조금 할 수 있는 외국인 | 평일 저녁에 일하고 싶은 학생;빵을 만들 수 있는 요리사;한국어를 전혀 못하는 사람
+! "외국인도 신청할 수 있습니다. (간단한 한국어 가능)": simple Korean is needed.
+t: Part-time help wanted. Happiness Bakery is looking for someone to work at weekends. Hours: Saturday and Sunday, 9 a.m.–3 p.m. Pay: 11,000 won an hour. Duties: selling bread, working the till, cleaning the shop. Bakery experience is a plus. Foreigners may apply (simple Korean needed). Contact: 010-1234-5678 (Mr Kim, owner).
+
+@ work-email | 부장님, 안녕하세요. 영업팀 이수진입니다. 내일 오후 두 시 회의 때문에 메일 드립니다. 제가 내일 오전에 부산에 출장을 가게 됐습니다. 부산에서 일이 늦게 끝나면 회의 시간에 늦을 것 같습니다. 그래서 회의를 네 시로 바꿀 수 있는지 여쭤보고 싶습니다. 회의 자료는 오늘 오후까지 보내 드리겠습니다. 감사합니다. 이수진 드림
+? 이 사람은 왜 메일을 썼습니까? | 회의 시간을 바꾸고 싶어서 | 출장을 가고 싶어서;회의 자료를 받고 싶어서;부산에 같이 가고 싶어서
+! "회의를 네 시로 바꿀 수 있는지 여쭤보고 싶습니다": she wants to move the meeting to four.
+? 이 글의 내용과 같은 것은 무엇입니까? | 이수진 씨는 내일 부산에 갑니다. | 회의는 내일 오전에 있습니다.;부장님이 출장을 갑니다.;회의 자료는 내일 보냅니다.
+! "제가 내일 오전에 부산에 출장을 가게 됐습니다." The meeting is at 2 p.m., and the material goes today.
+t: Good morning, sir. This is Lee Sujin from the sales team. I'm writing about tomorrow's 2 p.m. meeting. I have to go to Busan on business tomorrow morning. If things in Busan finish late, I think I'll be late for the meeting. So I wanted to ask whether we could move it to four. I'll send the meeting material by this afternoon. Thank you. Lee Sujin.
+
+## read-home-2 | Home | A flat to rent and a building notice
+@ home-room | 원룸 있습니다 / 위치: 한국대학교 정문에서 걸어서 5분 / 월세: 45만 원 (관리비 5만 원 따로) / 방 안에 침대, 책상, 냉장고, 세탁기, 에어컨이 있습니다. / 3층, 엘리베이터 없음 / 동물을 키울 수 없습니다. / 3월 1일부터 들어올 수 있습니다.
+? 이 방에 대한 설명으로 맞지 않는 것은 무엇입니까? | 강아지를 키울 수 있습니다. | 학교에서 가깝습니다.;가구가 있습니다.;엘리베이터가 없습니다.
+! "동물을 키울 수 없습니다": no pets.
+? 한 달에 모두 얼마를 내야 합니까? | 오십만 원 | 사십오만 원;오만 원;오십오만 원
+! Rent 450,000 won plus a 50,000-won maintenance fee (관리비 따로) is 500,000 won.
+t: Studio flat available. Location: five minutes' walk from the main gate of Hanguk University. Rent: 450,000 won a month (maintenance fee of 50,000 won extra). The room has a bed, desk, fridge, washing machine and air conditioning. Third floor, no lift. No pets. Available from 1 March.
+
+@ home-notice | 주민 여러분께 알립니다. 다음 주 화요일(15일) 오전 10시부터 오후 4시까지 엘리베이터 수리가 있습니다. 이 시간에는 엘리베이터를 사용할 수 없으니까 계단을 이용해 주십시오. 그리고 요즘 분리수거를 하지 않고 쓰레기를 버리는 분들이 많습니다. 쓰레기는 꼭 분리해서 목요일 저녁에 버려 주십시오. 감사합니다. 관리사무소
+? 무엇에 대한 내용입니까? | 아파트 주민에게 하는 안내 | 엘리베이터를 파는 광고;새 아파트 소개;이사하는 방법
+! A notice to residents (주민 여러분께 알립니다) from the management office.
+? 이 글의 내용과 같은 것은 무엇입니까? | 화요일 오후 두 시에는 계단으로 다녀야 합니다. | 쓰레기는 아무 때나 버려도 됩니다.;엘리베이터 수리는 목요일에 합니다.;화요일 저녁에는 엘리베이터를 쓸 수 없습니다.
+! The lift is out from 10 a.m. to 4 p.m. on Tuesday, so at 2 p.m. you take the stairs. Rubbish goes out on Thursday evening.
+t: Notice to all residents. Next Tuesday (the 15th) the lift will be repaired from 10 a.m. to 4 p.m. You can't use the lift during that time, so please use the stairs. Also, lately many people have been putting out rubbish without sorting the recycling. Please sort your rubbish and put it out on Thursday evening. Thank you. Management office.
+
+## read-messages-2 | Messages | Texts between friends and colleagues
+@ msg-late | 민지야, 미안해. 지금 버스를 탔는데 길이 많이 막혀. 약속 시간보다 이십 분쯤 늦을 것 같아. 먼저 식당에 들어가서 기다려 줄래? 배고프면 먼저 시켜도 돼. 나는 비빔밥 먹을게. 빨리 갈게!
+? 이 사람은 왜 문자를 보냈습니까? | 약속에 늦어서 | 식당을 바꾸고 싶어서;버스를 놓쳐서;약속을 취소하고 싶어서
+! "약속 시간보다 이십 분쯤 늦을 것 같아."
+? 이 글의 내용과 같은 것은 무엇입니까? | 민지 씨는 먼저 음식을 주문해도 됩니다. | 이 사람은 지금 지하철에 있습니다.;민지 씨는 식당 밖에서 기다려야 합니다.;이 사람은 비빔밥을 싫어합니다.
+! "배고프면 먼저 시켜도 돼": she can order first. The writer is on a bus and will have bibimbap.
+t: Minji, sorry. I'm on the bus now, but the traffic's really bad. I think I'll be about twenty minutes late. Could you go into the restaurant and wait? If you're hungry, go ahead and order. I'll have bibimbap. I'll be there as fast as I can!
+
+@ msg-party | 여러분, 다음 주 금요일이 마이클 씨 생일이에요. 마이클 씨 몰래 깜짝 파티를 하기로 했어요. 저녁 일곱 시에 회사 근처 '우리 식당'에서 만나요. 선물은 다 같이 사려고 하니까 한 사람에 만 원씩 저한테 보내 주세요. 마이클 씨한테는 절대 말하지 마세요! — 수진
+? 이 글을 쓴 이유는 무엇입니까? | 생일 파티에 초대하려고 | 선물을 팔려고;식당을 예약하려고;마이클 씨에게 축하하려고
+! The message invites colleagues to a surprise party (깜짝 파티를 하기로 했어요… 만나요).
+? 이 글의 내용과 같은 것은 무엇입니까? | 마이클 씨는 파티에 대해서 모릅니다. | 파티는 마이클 씨 집에서 합니다.;선물은 각자 삽니다.;파티는 이번 주 금요일입니다.
+! "마이클 씨 몰래 깜짝 파티": Michael doesn't know. They buy one present together, next Friday, at a restaurant.
+t: Everyone, next Friday is Michael's birthday. We've decided to throw him a surprise party. Let's meet at seven in the evening at Uri Restaurant near the office. We're going to buy a present together, so please send me 10,000 won each. Don't say a word to Michael! — Sujin
+
+## read-long-2 | Longer texts | Paragraphs with a gap and a main idea, as in the second half of the TOPIK reading paper
+@ long-recycling | 한국에서는 쓰레기를 버릴 때 종이, 플라스틱, 유리병, 캔을 따로 나눠서 버려야 합니다. 음식물 쓰레기도 따로 버립니다. 처음 한국에 온 외국인들에게는 이것이 좀 복잡합니다. 하지만 이렇게 ( ㉠ ) 환경을 지킬 수 있고, 다시 쓸 수 있는 물건도 많아집니다. 그래서 요즘은 많은 외국인들도 분리수거에 익숙해졌습니다.
+? ㉠에 들어갈 말로 알맞은 것은 무엇입니까? | 분리해서 버리면 | 쓰레기를 많이 만들면;음식을 남기면;한 번에 다 버리면
+! Sorting rubbish is what protects the environment, so 분리해서 버리면 (if you sort it) fits.
+? 이 글의 중심 생각은 무엇입니까? | 분리수거는 복잡하지만 환경에 좋습니다. | 외국인은 분리수거를 하지 않아도 됩니다.;음식물 쓰레기는 버리면 안 됩니다.;한국의 쓰레기 문제는 아주 심합니다.
+! The text admits it's complicated but stresses that it protects the environment.
+t: In Korea, when you throw rubbish away you have to separate paper, plastic, glass bottles and cans. Food waste goes out separately too. Foreigners who've just arrived in Korea often find this complicated. But if you sort it like this, you can protect the environment, and more things can be used again. So these days many foreigners have got used to recycling too.
+
+@ long-learning | 저는 한국어를 배운 지 일 년이 됐습니다. 처음에는 한국 드라마를 좋아해서 시작했습니다. 그런데 공부하면서 문법이 점점 어려워져서 그만두고 싶을 때도 있었습니다. 그때 선생님께서 "매일 조금씩 하는 것이 중요해요."라고 하셨습니다. 그래서 저는 하루에 단어를 열 개씩 ( ㉠ ) 한국 친구와 한국어로 이야기했습니다. 지금은 한국 친구와 한국어로 전화도 할 수 있게 됐습니다.
+? ㉠에 들어갈 말로 알맞은 것은 무엇입니까? | 외우고 | 잊어버리고;버리고;팔고
+! The writer learned ten words a day (외우고) and talked with Korean friends.
+? 이 글의 중심 생각은 무엇입니까? | 외국어는 매일 조금씩 공부하는 것이 중요합니다. | 한국 드라마는 재미있습니다.;문법이 어려우면 그만둬야 합니다.;한국 친구를 많이 사귀어야 합니다.
+! The teacher's advice, and the writer's progress, point to studying a little every day.
+t: I've been learning Korean for a year. At first I started because I liked Korean dramas. But as I studied, the grammar got harder and harder, and there were times I wanted to give up. Then my teacher said, "The important thing is to do a little every day." So I learned ten words a day and talked to Korean friends in Korean. Now I can even talk to Korean friends on the phone in Korean.

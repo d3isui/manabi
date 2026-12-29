@@ -1,0 +1,447 @@
+# JLPT N3 kanji, grouped into lessons. Kanji taught in ja-n5 and ja-n4 are not repeated.
+# Line format:  kanji|meanings (first is primary)|on readings|kun readings ("." marks okurigana)
+# Lesson header:  # lesson-id | Title
+
+# politics | Politics and law
+政|politics, government|セイ ショウ|まつりごと
+議|deliberation, discussion|ギ|
+民|people, nation|ミン|たみ
+選|choose, elect|セン|えら.ぶ
+治|govern, cure|ジ チ|おさ.める なお.る なお.す
+権|rights, authority|ケン ゴン|
+制|system, control|セイ|
+官|official, government|カン|
+法|law, method|ホウ ハッ|
+務|duty, work|ム|つと.める
+
+# workplace | Work and organisations
+部|section, department|ブ|
+局|bureau, office|キョク|
+係|person in charge, connection|ケイ|かかり かか.る
+組|group, team|ソ|く.む くみ
+職|job, employment|ショク|
+役|role, duty|ヤク エキ|
+任|responsibility, entrust|ニン|まか.せる
+師|teacher, expert|シ|
+勤|work for, serve|キン|つと.める
+働|work|ドウ|はたら.く
+
+# money | Money
+経|pass through, manage|ケイ キョウ|へ.る
+済|finish, settle|サイ|す.む す.ます
+資|resources, capital|シ|
+財|wealth, property|ザイ サイ|
+費|cost, expense|ヒ|つい.やす
+収|income, obtain|シュウ|おさ.める
+給|salary, supply|キュウ|
+払|pay|フツ|はら.う
+値|price, value|チ|ね あたい
+
+# trade | Trade and wealth
+商|trade, business|ショウ|あきな.う
+産|produce, give birth|サン|う.む う.まれる
+富|wealth, rich|フ フウ|と.む とみ
+貧|poor|ヒン ビン|まず.しい
+利|profit, benefit|リ|き.く
+得|gain, be good at|トク|え.る う.る
+余|too much, surplus|ヨ|あま.る あま.り
+支|support, branch|シ|ささ.える
+
+# crime | Crime and blame
+罪|crime, sin|ザイ|つみ
+犯|crime, commit|ハン|おか.す
+盗|steal|トウ|ぬす.む
+殺|kill|サツ セツ|ころ.す
+捕|catch|ホ|つか.まえる と.る と.らえる
+警|warn, police|ケイ|
+害|harm, damage|ガイ|
+責|blame, responsibility|セキ|せ.める
+判|judge, stamp|ハン バン|
+
+# conflict | Winning and losing
+戦|war, fight|セン|たたか.う いくさ
+争|compete, dispute|ソウ|あらそ.う
+勝|win|ショウ|か.つ
+負|lose, bear|フ|ま.ける お.う
+敗|defeat, failure|ハイ|やぶ.れる
+破|tear, break|ハ|やぶ.る やぶ.れる
+倒|fall over, topple|トウ|たお.れる たお.す
+突|stab, sudden|トツ|つ.く
+守|protect, keep|シュ ス|まも.る
+
+# argument | Saying and arguing
+論|argument, theory|ロン|
+談|talk, discuss|ダン|
+説|explain, theory|セツ ゼイ|と.く
+告|announce, tell|コク|つ.げる
+示|show, indicate|ジ シ|しめ.す
+否|no, deny|ヒ|いな
+賛|approve, praise|サン|
+疑|doubt|ギ|うたが.う
+認|recognise, admit|ニン|みと.める
+
+# wishes | Deciding and wanting
+決|decide|ケツ|き.める き.まる
+定|fix, decide|テイ ジョウ|さだ.める
+予|in advance|ヨ|
+約|promise, about|ヤク|
+規|rule, standard|キ|
+求|ask for, seek|キュウ|もと.める
+望|hope, wish|ボウ モウ|のぞ.む
+願|request, wish|ガン|ねが.う
+欲|desire, want|ヨク|ほ.しい ほっ.する
+
+# relations | Connections
+関|connection, barrier|カン|せき かか.わる
+連|take along, connect|レン|つ.れる つら.なる
+対|opposite, towards|タイ ツイ|
+相|mutual, partner|ソウ ショウ|あい
+互|mutual, each other|ゴ|たが.い
+共|together, both|キョウ|とも
+交|mix, exchange|コウ|まじ.わる か.わす
+合|fit, join|ゴウ ガッ カッ|あ.う あ.わせる
+与|give|ヨ|あた.える
+
+# change | Change and existence
+化|change, -ise|カ ケ|ば.ける
+変|change, strange|ヘン|か.わる か.える
+状|condition, letter|ジョウ|
+現|appear, present|ゲン|あらわ.れる あらわ.す
+在|exist, be in|ザイ|あ.る
+存|exist, know|ソン ゾン|
+実|truth, fruit|ジツ|み みの.る
+成|become, achieve|セイ ジョウ|な.る な.す
+
+# degree | All, none and the limits
+最|most|サイ|もっと.も
+全|whole, all|ゼン|まった.く すべ.て
+両|both|リョウ|
+単|single, simple|タン|
+必|certain, inevitable|ヒツ|かなら.ず
+非|un-, mistake|ヒ|
+未|not yet|ミ|いま.だ
+程|extent, degree|テイ|ほど
+限|limit|ゲン|かぎ.る
+
+# numbers | Counting and amounts
+数|number, count|スウ ス|かず かぞ.える
+増|increase|ゾウ|ふ.える ふ.やす ま.す
+加|add, join|カ|くわ.える くわ.わる
+割|divide, ratio|カツ|わ.る わり わ.れる
+積|pile up, volume|セキ|つ.む つ.もる
+等|equal, and so on|トウ|ひと.しい など
+幾|how many|キ|いく
+杯|cupful|ハイ|さかずき
+号|number, issue|ゴウ|
+番|number, turn|バン|
+
+# time | Time
+期|period, expect|キ ゴ|
+際|occasion, edge|サイ|きわ
+末|end|マツ バツ|すえ
+初|first|ショ|はじ.め はじ.めて はつ
+次|next|ジ シ|つ.ぐ つぎ
+昨|yesterday, previous|サク|
+昔|long ago|セキ シャク|むかし
+刻|engrave, time|コク|きざ.む
+晩|evening|バン|
+暮|live, evening|ボ|く.らす く.れる
+
+# moving | Coming and going
+進|advance|シン|すす.む すす.める
+退|retreat|タイ|しりぞ.く
+追|chase|ツイ|お.う
+逃|escape|トウ|に.げる に.がす のが.す
+迎|welcome, meet|ゲイ|むか.える
+返|return|ヘン|かえ.す かえ.る
+戻|return, go back|レイ|もど.る もど.す
+渡|cross, hand over|ト|わた.る わた.す
+越|cross over, exceed|エツ|こ.す こ.える
+到|arrive|トウ|
+
+# travel | Up, down and away
+降|descend, get off|コウ|お.りる ふ.る
+登|climb|トウ ト|のぼ.る
+乗|ride|ジョウ|の.る の.せる
+飛|fly|ヒ|と.ぶ
+路|road, route|ロ|じ
+港|harbour, port|コウ|みなと
+船|ship|セン|ふね
+宿|inn, lodge|シュク|やど
+途|route, way|ト|
+遠|far|エン|とお.い
+
+# hands | Using your hands
+指|finger, point|シ|ゆび さ.す
+打|hit|ダ|う.つ
+投|throw|トウ|な.げる
+押|push|オウ|お.す
+引|pull|イン|ひ.く
+抜|pull out|バツ|ぬ.く ぬ.ける
+抱|hug, hold|ホウ|だ.く かか.える
+折|fold, break|セツ|お.る お.れる
+掛|hang||か.ける か.かる
+取|take|シュ|と.る
+
+# placing | Putting things somewhere
+置|put, place|チ|お.く
+付|attach|フ|つ.く つ.ける
+込|crowded, put into||こ.む こ.める
+放|release|ホウ|はな.す はな.れる
+留|stay, keep|リュウ ル|と.める と.まる
+除|remove|ジョ|のぞ.く
+束|bundle|ソク|たば
+寄|drop in, come near|キ|よ.る よ.せる
+処|deal with, place|ショ|
+配|distribute, worry|ハイ|くば.る
+
+# mind | The mind
+感|feeling, sense|カン|
+情|emotion, situation|ジョウ|なさ.け
+想|thought, imagine|ソウ|
+念|thought, wish|ネン|
+覚|remember, wake|カク|おぼ.える さ.める
+識|know, discern|シキ|
+精|spirit, refined|セイ|
+神|god, spirit|シン ジン|かみ
+
+# emotions | Feelings
+喜|rejoice|キ|よろこ.ぶ
+悲|sad|ヒ|かな.しい
+怒|angry|ド|おこ.る いか.る
+笑|laugh|ショウ|わら.う え.む
+恐|fear|キョウ|おそ.れる おそ.ろしい
+怖|scary|フ|こわ.い
+恥|shame|チ|は.じる は.ずかしい
+愛|love|アイ|
+好|like|コウ|す.き この.む
+幸|happiness|コウ|しあわ.せ さいわ.い
+
+# hardship | Pain and rest
+苦|suffering, bitter|ク|くる.しい にが.い
+痛|pain|ツウ|いた.い いた.む
+困|be troubled|コン|こま.る
+疲|tired|ヒ|つか.れる
+眠|sleep|ミン|ねむ.る ねむ.い
+息|breath|ソク|いき
+寝|lie down, sleep|シン|ね.る
+忙|busy|ボウ|いそが.しい
+迷|lost, hesitate|メイ|まよ.う
+夢|dream|ム|ゆめ
+
+# body | The body
+首|neck|シュ|くび
+頭|head|トウ ズ|あたま
+顔|face|ガン|かお
+背|back, height|ハイ|せ せい
+腹|belly|フク|はら
+歯|tooth|シ|は
+髪|hair|ハツ|かみ
+声|voice|セイ|こえ
+面|face, surface, mask|メン|おもて
+
+# people | Family and people
+夫|husband|フ フウ|おっと
+妻|wife|サイ|つま
+婦|woman, wife|フ|
+婚|marriage|コン|
+娘|daughter||むすめ
+祖|ancestor|ソ|
+老|old age|ロウ|お.いる
+若|young|ジャク|わか.い
+彼|he, that|ヒ|かれ かの
+皆|everyone|カイ|みな みんな
+
+# manners | Courtesy and visits
+御|honourable|ゴ ギョ|おん
+礼|thanks, bow|レイ|
+偉|great, admirable|イ|えら.い
+申|say (humble)|シン|もう.す
+頂|receive (humble), top|チョウ|いただ.く いただき
+招|invite|ショウ|まね.く
+訪|visit|ホウ|おとず.れる たず.ねる
+客|guest, customer|キャク|
+席|seat|セキ|
+様|Mr. or Ms., way|ヨウ|さま
+
+# support | Help and effort
+助|help|ジョ|たす.ける たす.かる
+頼|rely on, request|ライ|たの.む たよ.る
+信|believe, trust|シン|
+許|allow|キョ|ゆる.す
+努|effort|ド|つと.める
+労|labour|ロウ|
+備|prepare|ビ|そな.える
+供|offer, companion|キョウ ク|そな.える とも
+
+# nature | Nature and weather
+石|stone|セキ シャク|いし
+草|grass|ソウ|くさ
+葉|leaf|ヨウ|は
+雪|snow|セツ|ゆき
+晴|clear up|セイ|は.れる
+陽|sun, positive|ヨウ|
+光|light|コウ|ひか.る ひかり
+景|scenery|ケイ|
+煙|smoke|エン|けむり けむ.い
+候|weather, season|コウ|そうろう
+
+# things | Things and places at home
+箱|box||はこ
+靴|shoes|カ|くつ
+窓|window|ソウ|まど
+絵|picture|カイ エ|
+庭|garden|テイ|にわ
+園|park, garden|エン|その
+宅|home|タク|
+居|be, reside|キョ|い.る
+座|sit, seat|ザ|すわ.る
+具|tool, ingredient|グ|
+
+# danger | Health and danger
+薬|medicine|ヤク|くすり
+険|steep, dangerous|ケン|けわ.しい
+危|dangerous|キ|あぶ.ない あや.うい
+亡|die, deceased|ボウ|な.くなる な.い
+命|life, order|メイ ミョウ|いのち
+冷|cold, cool|レイ|つめ.たい ひ.える さ.める
+熱|heat, fever|ネツ|あつ.い
+寒|cold|カン|さむ.い
+吸|breathe in, suck|キュウ|す.う
+
+# everyday | Everyday actions
+洗|wash|セン|あら.う
+泳|swim|エイ|およ.ぐ
+遊|play|ユウ|あそ.ぶ
+吹|blow|スイ|ふ.く
+鳴|cry, ring|メイ|な.く な.る
+忘|forget|ボウ|わす.れる
+慣|get used to|カン|な.れる
+遅|late, slow|チ|おく.れる おそ.い
+速|fast|ソク|はや.い
+落|fall, drop|ラク|お.ちる お.とす
+
+# reasons | Causes and kinds
+適|suitable|テキ|
+確|certain|カク|たし.か たし.かめる
+果|result, fruit|カ|は.たす は.て
+因|cause|イン|よ.る
+由|reason|ユ ユウ|よし
+例|example|レイ|たと.える
+類|kind, sort|ルイ|
+種|kind, seed|シュ|たね
+格|status, standard|カク|
+
+# shapes | Shapes and positions
+式|style, ceremony|シキ|
+形|shape|ケイ ギョウ|かたち かた
+段|step, grade|ダン|
+位|rank, about|イ|くらい
+横|side, horizontal|オウ|よこ
+側|side|ソク|がわ
+列|row, line|レツ|
+曲|bend, tune|キョク|ま.がる ま.げる
+向|face towards|コウ|む.く む.ける む.かう
+
+# qualities | Good and bad, easy and hard
+良|good|リョウ|よ.い
+美|beautiful|ビ|うつく.しい
+優|gentle, excellent|ユウ|やさ.しい すぐ.れる
+難|difficult|ナン|むずか.しい かた.い
+易|easy, trade|エキ イ|やさ.しい
+雑|miscellaneous, rough|ザツ ゾウ|
+静|quiet|セイ ジョウ|しず.か
+深|deep|シン|ふか.い
+浮|float|フ|う.く う.かぶ
+絶|cut off, absolutely|ゼツ|た.える
+
+# culture | Culture and performance
+王|king|オウ|
+舞|dance|ブ|ま.う まい
+演|perform|エン|
+術|art, technique|ジュツ|
+観|view, look at|カン|
+球|ball, sphere|キュウ|たま
+馬|horse|バ|うま
+猫|cat|ビョウ|ねこ
+福|good fortune|フク|
+酒|alcohol, sake|シュ|さけ さか
+
+# information | News and information
+報|report, news|ホウ|むく.いる
+伝|pass on, convey|デン|つた.える つた.わる
+記|write down|キ|しる.す
+表|surface, express|ヒョウ|おもて あらわ.す
+呼|call|コ|よ.ぶ
+察|guess, inspect|サツ|
+調|investigate, tune|チョウ|しら.べる
+解|solve, untie|カイ ゲ|と.く と.ける
+
+# places | Cities and regions
+市|city, market|シ|いち
+都|capital, metropolis|ト ツ|みやこ
+内|inside|ナイ ダイ|うち
+原|plain, origin|ゲン|はら
+平|flat, peaceful|ヘイ ビョウ|たい.ら ひら
+和|harmony, Japanese|ワ オ|やわ.らぐ なご.む
+米|rice, America|ベイ マイ|こめ
+所|place|ショ|ところ
+科|department, subject|カ|
+徒|on foot, pupil|ト|
+
+# events | Things that happen
+回|times, turn|カイ エ|まわ.る まわ.す
+当|hit, right|トウ|あ.たる あ.てる
+件|matter, case|ケン|
+直|straight, fix|チョク ジキ|なお.す なお.る ただ.ちに
+点|point, dot|テン|
+過|pass, too much|カ|す.ぎる す.ごす あやま.ち
+違|differ|イ|ちが.う ちが.える
+差|difference|サ|さ.す
+誤|mistake|ゴ|あやま.る
+偶|chance, even number|グウ|
+
+# finishing | Starting, continuing, finishing
+続|continue|ゾク|つづ.く つづ.ける
+完|complete|カン|
+達|reach, plural|タツ ダチ|
+満|full|マン|み.ちる み.たす
+残|remain|ザン|のこ.る のこ.す
+断|refuse, cut off|ダン|ことわ.る た.つ
+辞|quit, word|ジ|や.める
+閉|close|ヘイ|し.める と.じる
+欠|lack|ケツ|か.ける か.く
+失|lose|シツ|うしな.う
+
+# abilities | Ability and character
+性|nature, sex|セイ ショウ|
+能|ability|ノウ|
+才|talent, years old|サイ|
+容|contain, appearance|ヨウ|
+構|construct, mind|コウ|かま.う かま.える
+要|need, main point|ヨウ|い.る かなめ
+常|usual|ジョウ|つね
+機|machine, chance|キ|はた
+育|raise, grow up|イク|そだ.つ そだ.てる
+活|lively, active|カツ|
+
+# taking-part | Joining in and looking for
+参|join, visit|サン|まい.る
+受|receive|ジュ|う.ける う.かる
+反|anti-, opposite|ハン ホン タン|そ.る
+探|search|タン|さが.す さぐ.る
+似|resemble|ジ|に.る
+散|scatter|サン|ち.る ち.らかす
+消|erase, turn off|ショウ|け.す き.える
+流|flow|リュウ ル|なが.れる なが.す
+便|convenience, mail|ベン ビン|たよ.り
+緒|together, cord|ショ チョ|お
+
+# odds | People and words in between
+他|other|タ|ほか
+君|you (to a friend), Mr.|クン|きみ
+太|fat, thick|タイ タ|ふと.い ふと.る
+暗|dark|アン|くら.い
+然|so, natural|ゼン ネン|
+更|again, renew|コウ|さら ふ.ける
+歳|age, years|サイ セイ|とし

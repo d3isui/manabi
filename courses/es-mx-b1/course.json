@@ -1,0 +1,175 @@
+{
+  "id": "es-mx-b1",
+  "language": "es",
+  "language_name": "Spanish",
+  "level": "B1",
+  "title": "Spanish (Mexico) B1",
+  "description": "Chapter 3 of 5: the vocabulary, grammar, reading and listening of the CEFR's B1 level, in Mexican Spanish: opinions, feelings, news and stories, and the present subjunctive. A mock exam in the shape of the DELE B1.",
+  "version": "0.1.0",
+  "requires": [
+    "es-mx-a2"
+  ],
+  "kana": false,
+  "tracks": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "The everyday words the B1 level adds, as they are said in Mexico."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "The subjunctive, the conditional, relative clauses, reported speech and more."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Emails, articles, adverts and opinions."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Messages, conversations, news and opinions."
+    }
+  ],
+  "credits": [
+    "Speech: Kokoro-82M by hexgrad, Apache-2.0 (voices ef_dora, em_alex), with espeak-ng's Latin American Spanish."
+  ],
+  "exam": {
+    "title": "Spanish B1 mock exam (DELE B1 style)",
+    "real": "DELE B1",
+    "intro": "The real DELE B1 also has writing (60 minutes) and speaking (15 minutes, plus 15 to prepare); the app can't mark those, so they are left out. Language use is extra practice and does not count toward the result.",
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Reading (Comprensión de lectura)",
+        "minutes": 70,
+        "parts": [
+          {
+            "id": "reading-match",
+            "source": "file",
+            "take": 6,
+            "title": "Which text is for whom?",
+            "instructions": "Read what six people are looking for and the texts. Choose the text that suits each person."
+          },
+          {
+            "id": "reading-long",
+            "source": "file",
+            "take": 6,
+            "title": "A longer text",
+            "instructions": "Read the text and answer the questions."
+          },
+          {
+            "id": "reading-four",
+            "source": "file",
+            "take": 6,
+            "title": "Four people write",
+            "instructions": "Read the four texts. Choose who says each thing."
+          },
+          {
+            "id": "reading-fragments",
+            "source": "file",
+            "take": 6,
+            "title": "Missing sentences",
+            "instructions": "Read the text. Choose the sentence that fills each gap."
+          },
+          {
+            "id": "reading-gaps",
+            "source": "file",
+            "take": 6,
+            "title": "Words in a text",
+            "instructions": "Read the text. Choose the word or words that fill each gap."
+          }
+        ]
+      },
+      {
+        "id": "language",
+        "title": "Language use (practice)",
+        "minutes": 25,
+        "parts": [
+          {
+            "id": "grammar",
+            "source": "generated:grammar",
+            "take": 15,
+            "title": "Grammar",
+            "instructions": "Choose what fits the blank.",
+            "pool": 40
+          },
+          {
+            "id": "context",
+            "source": "file",
+            "take": 10,
+            "title": "Words in context",
+            "instructions": "Choose the word that fits the blank."
+          }
+        ]
+      },
+      {
+        "id": "listening",
+        "title": "Listening (Comprensión auditiva)",
+        "minutes": 40,
+        "parts": [
+          {
+            "id": "task",
+            "source": "listening:task",
+            "take": 6,
+            "title": "Short messages",
+            "instructions": "Listen to each message and answer the question. The audio plays once."
+          },
+          {
+            "id": "talk",
+            "source": "listening:point:talk",
+            "take": 6,
+            "title": "Someone tells a story",
+            "instructions": "Listen to each person and answer the question. The audio plays once."
+          },
+          {
+            "id": "news",
+            "source": "listening:point:news",
+            "take": 6,
+            "title": "The news",
+            "instructions": "Listen to each news item and answer the question. The audio plays once."
+          },
+          {
+            "id": "opinion",
+            "source": "listening:point:opinion",
+            "take": 6,
+            "title": "What do they think?",
+            "instructions": "Listen to each person and choose what they say. The audio plays once."
+          },
+          {
+            "id": "dialogue",
+            "source": "listening:point:dialogue",
+            "take": 6,
+            "title": "Who says it?",
+            "instructions": "Listen to each conversation and choose who says what the question describes. The audio plays once."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 30,
+      "sections": [
+        {
+          "id": "reading",
+          "title": "Reading",
+          "from": [
+            "reading"
+          ],
+          "max": 25,
+          "pass": 15
+        },
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 25,
+          "pass": 15
+        }
+      ]
+    },
+    "note": "Times and question counts follow the DELE B1: reading 70 min, 30 questions in 5 tasks; listening 40 min, 30 questions in 5 tasks. The DELE passes you with 30 of 50 in each group; 15 of 25 here is the same proportion. In the real exam each recording is played twice."
+  }
+}

@@ -1,0 +1,132 @@
+# Spanish (Mexico) C1 mock exam questions. Format: docs/AUTHORING.md ("exam.txt").
+# Reading parts follow the five DELE C1 reading tasks; questions are in Spanish, as in the real exam.
+# Two papers' worth of every part: no text or question is shared between sittings.
+
+# part: context
+? La doctora hizo ＿＿ en la importancia de no automedicarse. | hincapié | énfasis de;alusión;mención de
+? El informe ＿＿ la falta de inversión en el campo. | aborda | arraiga;atañe de;acata
+? La sequía ＿＿ la producción de maíz un treinta por ciento. | mermó | menoscabó de;mitigó;paliativó
+? No hay pruebas ＿＿ de que el funcionario recibiera dinero. | fehacientes | fortuitas;efímeras;nimias
+? El sindicato no ＿＿ a las presiones de la empresa. | cedió | rindió de;sucumbió de;claudicó en de
+? La medida busca ＿＿ los efectos de la inflación en las familias. | paliar | aplazar;acaparar;eludir
+? Su respuesta fue ＿＿: "no habrá más prórrogas". | tajante | somera;latente;incipiente
+? Los vecinos ＿＿ datos sobre los accidentes en la avenida. | recabaron | rebatieron;recalcaron;relegaron
+? Es un problema ＿＿ que exige soluciones inmediatas. | acuciante | efímero;nimio;fortuito
+? El acuerdo se firmó en ＿＿ de la estabilidad de la región. | aras | pos de;miras;virtud de
+? La empresa emitió un ＿＿ para aclarar la situación. | comunicado | desglose;peritaje;finiquito
+? El diputado presentó una ＿＿ de ley sobre el teletrabajo. | iniciativa | instancia;indole;incidencia
+? Tras la renuncia, le pagaron su ＿＿ conforme a la ley. | finiquito | aguinaldo de;arancel;arrendamiento
+? Los rumores ＿＿ su reputación. | menoscabaron | mermaron de;mitigaron;potenciaron
+? Me quedé de a ＿＿ cuando me dijo que se casaba. | seis | cuatro;tres;cinco
+? No le busques tres ＿＿ al gato. | pies | patas;colas;orejas
+? Esa noticia fue la gota que ＿＿ el vaso. | derrama | rebasa;vacía;rompe
+? El ministro se negó a ＿＿ de sus declaraciones. | retractarse | recalcarse;resaltarse;restablecerse
+? La investigación ＿＿ a la luz varios casos de corrupción. | sacó | llevó;puso;echó
+? El nuevo reglamento entra en ＿＿ el próximo lunes. | vigor | vigencia de;valor;vista
+? Se ha ＿＿ un ambiente de desconfianza entre los socios. | gestado | gestionado;agilizado;acatado
+? Hay que ＿＿ los pros y los contras antes de invertir. | sopesar | sobrellevar;sobrepasar;sucumbir
+
+# part: reading-long
+@ CONVOCATORIA: BECAS DE MOVILIDAD INTERNACIONAL / La Universidad convoca a sus estudiantes de licenciatura a participar en el programa de movilidad internacional para el próximo semestre, de acuerdo con las siguientes bases. / Requisitos: Estar inscrito en quinto semestre o posterior; contar con un promedio mínimo de nueve; acreditar el idioma del país de destino con un certificado de nivel B2 o superior, expedido en los últimos dos años. En el caso de destinos de habla hispana, este requisito no aplica. / Apoyos: La beca cubre el boleto de avión de ida y vuelta y una manutención mensual de quince mil pesos. No incluye el seguro médico internacional, que es obligatorio y deberá contratarse por cuenta del estudiante antes de la salida. / Procedimiento: Las solicitudes se recibirán exclusivamente en línea hasta el 30 de septiembre. No se aceptarán documentos incompletos ni entregas extemporáneas. Los resultados se publicarán en la página de la Universidad en la segunda quincena de noviembre. / Obligaciones: Los beneficiarios deberán aprobar todas las materias cursadas en la universidad de destino. En caso de reprobar alguna, deberán reembolsar el monto total de la manutención recibida. Asimismo, al regresar, deberán presentar un informe y participar en una sesión informativa para futuros aspirantes.
+? ¿Quién puede participar? | Estudiantes a partir de quinto semestre con promedio de nueve o más. | Cualquier estudiante de la universidad.;Solo estudiantes de primer semestre.;Estudiantes con cualquier promedio.
+? ¿En qué caso no se exige un certificado de idioma? | Si el destino es un país donde se habla español. | Si el estudiante tiene promedio de diez.;Si el certificado tiene más de dos años.;Si el estudiante va por un mes.
+? ¿Qué gasto debe pagar el estudiante? | El seguro médico internacional. | El boleto de avión.;La manutención.;La inscripción en la universidad.
+? ¿Cómo se entregan las solicitudes? | Solo por internet. | En persona o por internet.;Por correo postal.;En la oficina de becas.
+? ¿Qué ocurre si el estudiante reprueba una materia en el extranjero? | Debe devolver toda la manutención. | Pierde el boleto de regreso.;Debe repetir el semestre en el extranjero.;No pasa nada.
+? ¿Qué deben hacer los estudiantes al volver? | Entregar un informe y compartir su experiencia. | Pagar el boleto de avión.;Trabajar en la universidad.;Volver a solicitar la beca.
+
+@ REGLAMENTO DEL CONDOMINIO "LOS ARCOS" (EXTRACTO) / Artículo 4. Las áreas comunes (jardín, alberca, salón de usos múltiples) podrán utilizarse de las 8:00 a las 22:00 horas. El uso del salón para eventos privados deberá reservarse con al menos quince días de anticipación y requerirá un depósito reembolsable de dos mil pesos. / Artículo 7. Se permite tener mascotas siempre y cuando no representen un peligro ni una molestia para los demás condóminos. Los dueños deberán recoger los desechos de sus animales y mantenerlos con correa en las áreas comunes. / Artículo 9. Queda prohibido realizar obras que modifiquen la fachada o la estructura de los departamentos sin la autorización previa de la asamblea. Las remodelaciones interiores podrán hacerse de lunes a sábado, de 9:00 a 18:00 horas. / Artículo 12. La cuota de mantenimiento deberá cubrirse en los primeros diez días de cada mes. Los condóminos con más de tres meses de adeudo perderán el derecho a usar las áreas comunes y a votar en la asamblea hasta que regularicen su situación.
+? ¿Qué se necesita para usar el salón en una fiesta? | Reservar con quince días y dejar un depósito. | Pagar dos mil pesos sin devolución.;Pedir permiso a la asamblea.;Avisar el mismo día.
+? Según el reglamento, ¿las mascotas están permitidas? | Sí, con algunas condiciones. | No, están prohibidas.;Solo los gatos.;Solo en la alberca.
+? ¿Qué deben hacer los dueños de mascotas en el jardín? | Llevarlas con correa y recoger sus desechos. | Dejarlas sueltas.;Pagar una cuota extra.;Bañarlas en la alberca.
+? ¿Qué obras necesitan autorización de la asamblea? | Las que cambien la fachada o la estructura. | Todas las remodelaciones interiores.;Pintar las paredes interiores.;Cambiar los muebles.
+? ¿Cuándo se pueden hacer remodelaciones interiores? | De lunes a sábado en horario de día. | Todos los días a cualquier hora.;Solo los domingos.;Solo de noche.
+? ¿Qué pasa si alguien debe más de tres meses de mantenimiento? | No puede usar las áreas comunes ni votar. | Lo expulsan del condominio.;Le cortan el agua.;Paga una multa de dos mil pesos.
+
+# part: reading-fragments
+@ El auge de los podcasts en español / Hace apenas una década, pocos sabían qué era un podcast. Hoy, millones de personas en el mundo hispanohablante los escuchan mientras manejan, cocinan o hacen ejercicio. 【1】 / Una de las claves de su éxito es la flexibilidad. A diferencia de la radio tradicional, el oyente decide qué escuchar y cuándo hacerlo. 【2】 / En México, el fenómeno ha dado lugar a una enorme variedad de propuestas: desde programas de historia y ciencia hasta conversaciones informales entre amigos. 【3】 Algunos de ellos han logrado reunir comunidades de cientos de miles de seguidores. / Sin embargo, no todo es tan sencillo como parece. 【4】 La mayoría de los podcasts independientes no genera ingresos suficientes para sostenerse, y muchos desaparecen después de unos cuantos episodios. / Las grandes plataformas han detectado el potencial del formato y compiten por los creadores más populares. 【5】 Para algunos, esto supone una oportunidad de profesionalizarse; para otros, una amenaza a la libertad que caracterizó a los primeros podcasts. / 【6】 Lo que parece claro es que la voz humana, contando historias, sigue teniendo un poder que ninguna tecnología ha logrado sustituir.
+? 【1】 | El formato ha pasado de ser una rareza a un fenómeno de masas. | Por eso la radio ha desaparecido por completo.;Nadie sabe todavía qué es un podcast.;Los podcasts solo se escuchan en inglés.
+? 【2】 | Además, la mayoría de los contenidos son gratuitos y fáciles de encontrar. | Por eso los podcasts son tan caros.;La radio, en cambio, permite elegir el horario.;Ningún oyente puede elegir qué escuchar.
+? 【3】 | Muchos de estos programas nacieron sin presupuesto, grabados en casa con un simple micrófono. | Todos estos programas son producidos por grandes empresas.;Ninguno de ellos tiene seguidores.;La mayoría habla solo de deportes.
+? 【4】 | Producir un podcast de calidad exige tiempo, constancia y, a menudo, dinero. | Hacer un podcast no requiere ningún esfuerzo.;Todos los podcasts ganan mucho dinero.;Los oyentes pagan por cada episodio.
+? 【5】 | Les ofrecen contratos exclusivos a cambio de publicar solo en sus aplicaciones. | Les prohíben hacer nuevos episodios.;Les cobran por usar sus aplicaciones.;No les interesa ningún creador.
+? 【6】 | Es difícil saber hacia dónde evolucionará el formato. | El formato desaparecerá el próximo año.;Los podcasts ya no le interesan a nadie.;Todos los podcasts serán de pago.
+
+@ La siesta, una costumbre en peligro / Durante siglos, en muchas regiones de México, la siesta después de la comida fue parte de la rutina diaria. 【1】 En pueblos del norte y del sureste, donde el calor de la tarde es agobiante, todavía hay comercios que cierran de dos a cuatro. / Sin embargo, la vida en las grandes ciudades ha ido desplazando esta costumbre. 【2】 Con jornadas que empiezan a las ocho de la mañana y terminan a las seis de la tarde, y largos trayectos en transporte público, tomar una siesta se ha convertido en un lujo. / Paradójicamente, la ciencia le da cada vez más la razón a la tradición. 【3】 Diversos estudios muestran que una siesta breve, de veinte a treinta minutos, mejora la concentración y reduce el riesgo de accidentes laborales. / Algunas empresas, sobre todo del sector tecnológico, han empezado a instalar espacios de descanso para sus empleados. 【4】 Para muchos trabajadores, sin embargo, la idea de dormir en la oficina sigue pareciendo impensable. / 【5】 La siesta es vista por algunos como un signo de pereza, una imagen que ha sido difundida incluso fuera del país. / Quizá ha llegado el momento de reivindicarla. 【6】
+? 【1】 | El comercio se detenía y las familias se reunían a comer y descansar. | Nadie descansaba después de comer.;Solo los niños dormían la siesta.;Las tiendas abrían toda la tarde.
+? 【2】 | Los horarios de oficina rara vez dejan tiempo para descansar. | En las ciudades, todos duermen la siesta.;Las empresas obligan a dormir la siesta.;El transporte público es muy rápido.
+? 【3】 | Los especialistas en sueño recomiendan una pausa corta después de comer. | La ciencia ha demostrado que la siesta es dañina.;Ningún estudio ha analizado la siesta.;Dormir de día provoca insomnio en todos los casos.
+? 【4】 | Argumentan que un empleado descansado rinde más. | Las empresas lo hacen para ahorrar dinero en sueldos.;Ninguna empresa lo ha intentado.;Los empleados se han quejado de estos espacios.
+? 【5】 | Además, persiste un estereotipo negativo. | Por eso todos los extranjeros duermen la siesta.;La siesta siempre ha tenido buena fama.;Nadie tiene opiniones sobre la siesta.
+? 【6】 | No como un signo de pereza, sino como una forma inteligente de cuidar la salud. | Prohibiéndola en todas las oficinas.;Como una costumbre exclusiva de los pueblos.;Como un lujo que nadie debería tener.
+
+# part: reading-article
+@ ¿Para qué sirven los museos hoy? / Durante mucho tiempo, los museos se concibieron como templos del saber: espacios solemnes donde el visitante debía guardar silencio y contemplar con respeto obras que otros habían elegido por él. Esa idea, heredera de los museos europeos del siglo diecinueve, empieza a resquebrajarse. / Hoy muchos museos se preguntan para quién existen. Las cifras invitan a la reflexión: una parte importante de la población nunca ha visitado uno, y entre quienes sí lo hacen predominan las personas con estudios universitarios. Para cambiar esta realidad, algunas instituciones han apostado por abrir sus puertas a la comunidad: talleres para niños, exposiciones creadas junto con los vecinos, entrada libre ciertos días o actividades nocturnas con música. / Los críticos de esta tendencia advierten del riesgo de convertir el museo en un parque de diversiones, donde importa más la fotografía para las redes sociales que la obra misma. Los defensores responden que no se trata de rebajar el contenido, sino de cambiar la forma de presentarlo. / En México, el debate tiene matices particulares. Muchos museos guardan piezas arqueológicas de enorme valor, y algunas comunidades indígenas reclaman el derecho a decidir cómo se exhiben los objetos de sus antepasados, o incluso a recuperarlos. / Quizá la pregunta no sea si el museo debe cambiar, sino cómo hacerlo sin perder aquello que lo hace valioso: la posibilidad de detenerse, mirar con calma y encontrarse con algo que nos desafía.
+? ¿Cómo era la concepción tradicional del museo? | Un espacio solemne donde el visitante era un observador pasivo. | Un lugar de diversión para toda la familia.;Un espacio creado por los vecinos.;Un lugar sin reglas.
+? ¿Qué muestran las cifras que menciona el texto? | Que el público de los museos es poco diverso. | Que todo el mundo visita los museos.;Que los niños son el público principal.;Que los museos están siempre llenos.
+? ¿Qué estrategia han adoptado algunos museos? | Abrirse a la comunidad con nuevas actividades. | Cobrar entradas más caras.;Cerrar por las noches.;Prohibir las fotografías.
+? ¿Qué temen los críticos? | Que lo importante sea la foto y no la obra. | Que los museos cierren.;Que nadie visite los museos.;Que los niños rompan las obras.
+? ¿Qué reclaman algunas comunidades indígenas? | Participar en las decisiones sobre los objetos de sus antepasados. | Que se construyan más museos.;Que se cobre la entrada a los extranjeros.;Que se prohíban los talleres.
+? ¿Cuál es la postura final del autor? | El museo debe cambiar sin perder su capacidad de invitar a la reflexión. | El museo no debe cambiar nada.;El museo debe convertirse en un parque de diversiones.;Los museos ya no tienen sentido.
+
+@ La paradoja de la elección / Imagine que entra a un supermercado a comprar mermelada y encuentra veinticuatro variedades. ¿Es más probable que compre? La intuición dice que sí: a más opciones, más posibilidades de encontrar la que nos gusta. Sin embargo, un célebre experimento demostró lo contrario: cuando se ofrecían seis variedades, la proporción de clientes que compraba era mucho mayor que cuando se ofrecían veinticuatro. / El fenómeno, conocido como "la paradoja de la elección", sugiere que el exceso de opciones puede paralizarnos. Comparar exige tiempo y energía mental, y el miedo a equivocarnos aumenta con cada alternativa. Además, cuando finalmente elegimos, solemos quedar menos satisfechos, porque imaginamos que alguna de las opciones descartadas habría sido mejor. / Este hallazgo tiene implicaciones que van mucho más allá del supermercado. Se aplica a la elección de una carrera, de una pareja en una aplicación de citas o de un plan de jubilación. En todos estos casos, tener muchas opciones, que en teoría es una ventaja, puede convertirse en una fuente de ansiedad. / Algunos investigadores han matizado los resultados del experimento original, que no siempre se ha podido replicar. Aun así, la idea central ha calado: más no siempre es mejor. / ¿Qué hacer, entonces? Los especialistas sugieren definir de antemano qué es lo que realmente necesitamos, limitar el número de alternativas que consideramos y aceptar que una buena elección no tiene por qué ser la perfecta.
+? ¿Qué mostró el experimento de la mermelada? | Que se vendía más con menos variedades. | Que se vendía más con más variedades.;Que nadie compraba mermelada.;Que los clientes preferían la mermelada de fresa.
+? Según el texto, ¿por qué el exceso de opciones nos paraliza? | Porque comparar cansa y aumenta el miedo a equivocarse. | Porque las opciones son todas iguales.;Porque los precios son más altos.;Porque nadie sabe leer las etiquetas.
+? ¿Por qué solemos quedar menos satisfechos tras elegir entre muchas opciones? | Porque pensamos que otra opción habría sido mejor. | Porque siempre elegimos la más cara.;Porque no nos gusta comprar.;Porque las opciones son de mala calidad.
+? ¿A qué otros ámbitos se aplica la paradoja? | A decisiones como la carrera o la pareja. | Solo a las compras en el supermercado.;Solo a la comida.;A ningún otro ámbito.
+? ¿Qué se dice sobre el experimento original? | Que algunos investigadores han matizado sus resultados. | Que fue completamente falso.;Que nunca se publicó.;Que se ha repetido siempre con el mismo resultado.
+? ¿Qué recomiendan los especialistas? | Limitar las opciones y aceptar una elección buena, no perfecta. | Considerar todas las opciones posibles.;No elegir nunca.;Elegir siempre la opción más barata.
+
+# part: reading-four
+@ A. Reseña de "Los años de la lluvia", de M. Ríos: La autora vuelve al pueblo de su infancia en esta novela que mezcla recuerdos familiares y la historia de una sequía que transformó la región. La prosa es precisa y contenida, aunque en la segunda mitad el ritmo decae y algunos personajes secundarios quedan apenas esbozados. / B. Reseña de "Ciudad sin sombra", de J. Ortega: Este ensayo sobre la expansión de las ciudades mexicanas combina datos rigurosos con crónicas de vecinos desplazados. Su mayor virtud es la claridad: el autor explica conceptos complejos sin caer en tecnicismos. Se echa de menos, eso sí, alguna propuesta concreta de solución. / C. Reseña de "El último tren", de R. Fuentes: Primer libro de cuentos de un autor joven que demuestra un dominio sorprendente del humor y la ironía. No todos los relatos tienen el mismo nivel, pero los mejores, como el que da título al libro, quedan en la memoria mucho después de cerrar sus páginas. / D. Reseña de "Cocinas de la memoria", de L. Pérez: Más que un libro de recetas, es un homenaje a las cocineras tradicionales de Oaxaca, cuyas voces aparecen en primera persona. Las fotografías son espléndidas, aunque el precio del volumen puede resultar prohibitivo para muchos lectores.
+? ¿Qué reseña critica que no se propongan soluciones? | B | A;C;D
+? ¿Qué reseña señala que el libro es caro? | D | A;B;C
+? ¿Qué reseña dice que la obra pierde fuerza hacia el final? | A | B;C;D
+? ¿Qué reseña habla de un autor que publica por primera vez? | C | A;B;D
+? ¿Qué reseña destaca que se escuchan las voces de los protagonistas? | D | A;B;C
+? ¿Qué reseña elogia la capacidad de explicar con sencillez? | B | A;C;D
+? ¿Qué reseña reconoce que la calidad es desigual? | C | A;B;D
+? ¿Qué reseña menciona que algunos personajes están poco desarrollados? | A | B;C;D
+
+@ A. Laura, ingeniera: Trabajé diez años en una empresa automotriz en Puebla. El sueldo era bueno, pero las jornadas eran interminables y apenas veía a mis hijos. Cuando nació la menor, decidí cambiarme a una empresa más pequeña. Gano menos, pero recuperé mi vida. / B. Iván, programador: Trabajo para una empresa de Estados Unidos desde mi casa en Mérida. Gano en dólares y vivo con un costo de vida bajo, así que no me quejo. Lo difícil es la soledad y que mis horarios dependen de otra zona horaria: a veces tengo juntas a las once de la noche. / C. Marisol, maestra: Doy clases en una secundaria pública desde hace veinte años. Me encanta lo que hago, pero la carga administrativa es agotadora y los recursos, escasos. Muchas veces compro material con mi propio dinero. Aun así, no me imagino haciendo otra cosa. / D. Héctor, emprendedor: Dejé un trabajo estable en un banco para abrir una cervecería artesanal. Los primeros dos años fueron durísimos y estuve a punto de cerrar. Hoy vendemos en tres estados. No se lo recomiendo a cualquiera: hay que tener estómago para la incertidumbre.
+? ¿Quién eligió ganar menos a cambio de más tiempo con su familia? | Laura | Iván;Marisol;Héctor
+? ¿Quién gasta su propio dinero en su trabajo? | Marisol | Laura;Iván;Héctor
+? ¿Quién tiene problemas por la diferencia horaria? | Iván | Laura;Marisol;Héctor
+? ¿Quién estuvo a punto de fracasar? | Héctor | Laura;Iván;Marisol
+? ¿Quién se beneficia de vivir en un lugar barato? | Iván | Laura;Marisol;Héctor
+? ¿Quién advierte que su camino no es para todos? | Héctor | Laura;Iván;Marisol
+? ¿Quién se queja del exceso de trámites? | Marisol | Laura;Iván;Héctor
+? ¿Quién dejó una gran empresa por una más pequeña? | Laura | Iván;Marisol;Héctor
+
+# part: reading-gaps
+@ El regreso del tianguis digital / Durante la pandemia, miles de pequeños comerciantes mexicanos tuvieron que reinventarse 【1】 la noche a la mañana. Con los mercados cerrados, muchos recurrieron a las redes sociales para vender sus productos, 【2】 dio origen a lo que algunos llaman el "tianguis digital". / Lo que empezó como una medida de emergencia se ha convertido en una forma de vida. 【3】 los mercados volvieron a abrir, numerosos vendedores decidieron mantener ambas modalidades. "Por internet llego a clientes que nunca 【4】 pisado mi puesto", explica Rosa, que vende quesos de Chiapas. / No todo han sido ventajas. Vender en línea exige habilidades que muchos comerciantes no tenían: tomar buenas fotos, responder mensajes a toda hora y organizar entregas. 【5】, la confianza sigue siendo un problema: muchos compradores temen 【6】 víctimas de fraude, y los vendedores, a su vez, desconfían de los pagos en línea. / Para 【7】 estos obstáculos, han surgido grupos vecinales que funcionan como mercados de barrio virtuales, 【8】 los miembros se conocen y responden unos por otros. En ellos, la reputación vale más que cualquier sistema de calificaciones. / Los expertos 【9】 que este fenómeno no sustituirá al tianguis tradicional, 【10】 lo complementará. "El mercado no es solo un lugar para comprar, sino también para convivir", señala una antropóloga. "Eso difícilmente 【11】 trasladarse a una pantalla". / Lo cierto es que, 【12】 de la forma que adopte, el comercio de barrio ha demostrado una notable capacidad de adaptación. 【13】 nada, se trata de una cuestión de supervivencia, y 【14】 eso los comerciantes mexicanos tienen mucha experiencia.
+? 【1】 | de | en;por;a
+? 【2】 | lo que | que lo;el cual que;cuyo
+? 【3】 | Cuando | Mientras que;Para que;Aunque si
+? 【4】 | habían | hubieran de;habrían de;han de
+? 【5】 | Además | Sin embargo de;Por lo tanto que;Aunque
+? 【6】 | ser | sean;siendo;fueran
+? 【7】 | superar | superen;superando;superado
+? 【8】 | en los que | en el cual;los cuales;donde que
+? 【9】 | coinciden | coincidan;coincidieran;coincidirían de
+? 【10】 | sino que | sino;pero que;si no que
+? 【11】 | podrá | pueda de;pudo de;podría de
+? 【12】 | independientemente | independiente;independencia;dependiendo
+? 【13】 | Antes que | Después de;En vez que;Más de
+? 【14】 | en | a;para;con
+
+@ Estimados miembros del comité: / Me dirijo a ustedes 【1】 respuesta a la convocatoria publicada el pasado 3 de marzo para el puesto de coordinadora del programa de lectura. / Desde hace ocho años trabajo como bibliotecaria en una comunidad rural de la Sierra Norte de Puebla, 【2】 he impulsado diversos proyectos de fomento a la lectura. 【3】 ellos, destaca un club de lectura para madres de familia que, en sus inicios, contaba con apenas cinco participantes y que hoy reúne a más de cuarenta. / Considero que mi experiencia en contextos con pocos recursos 【4】 resultar especialmente valiosa para el programa, 【5】 que uno de sus objetivos es llegar a comunidades alejadas. Además, hablo náhuatl, 【6】 me ha permitido acercarme a lectores que de otro modo 【7】 quedado al margen. / 【8】 cuenta los lineamientos de la convocatoria, adjunto mi currículum, dos cartas de recomendación y una propuesta de trabajo para el primer año. En ella planteo, 【9】 otras acciones, la creación de una red de mediadores comunitarios. / Quedo a su disposición para ampliar cualquier información que 【10】 necesaria. Les agradecería que me 【11】 saber la fecha de la entrevista con la debida anticipación, ya que el trayecto desde mi comunidad 【12】 de cinco horas. / Sin otro particular, les envío un cordial saludo y les agradezco de antemano la atención 【13】 a la presente. / 【14】, / Mtra. Elena Cruz
+? 【1】 | en | por;de;a
+? 【2】 | donde | que;cual;cuya
+? 【3】 | Entre | De;Sobre;Para
+? 【4】 | podría | pudiera de;podrá de;puede que
+? 【5】 | dado | dada;dando;dé
+? 【6】 | lo cual | el cual;cual;que lo
+? 【7】 | habrían | habían;hayan;habrán de
+? 【8】 | Tomando en | Teniendo de;Tomado en;Contando en
+? 【9】 | entre | sobre;para;de
+? 【10】 | consideren | consideran;considerarán;consideraron
+? 【11】 | hicieran | hagan de;harían;hacen
+? 【12】 | es | sea;fuera;será de
+? 【13】 | prestada | prestado;prestando;prestar
+? 【14】 | Atentamente | Atento de;Atendidamente;Con atenciones

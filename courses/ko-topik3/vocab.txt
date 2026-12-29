@@ -1,0 +1,1527 @@
+# Korean TOPIK 3 vocabulary. Format: docs/AUTHORING.md ("Alphabetic languages") and docs/KOREAN.md.
+# id | word | meaning; meaning | pos | note (optional)
+# = example sentence with the [[word]] marked | English
+# Words from chapters 1 and 2 are not repeated. Examples use the polite 해요 style
+# (news items the formal style) and the grammar of chapters 1 to 3.
+
+# sahoe | Society and news
+
+## sahoe-1 | In the news
+nyuseu | 뉴스 | news (programme) | n
+= 아침마다 [[뉴스]]를 보면서 밥을 먹어요. | I watch the news over breakfast every morning.
+sinmun | 신문 | newspaper | n
+= 요즘은 종이 [[신문]]을 읽는 사람이 적어요. | Few people read paper newspapers these days.
+gisa | 기사 | article (news) | n | Also "driver" in 운전기사.
+= 인터넷에서 재미있는 [[기사]]를 읽었어요. | I read an interesting article online.
+sahoe | 사회 | society | n
+= 한국 [[사회]]는 아주 빨리 변하고 있어요. | Korean society is changing very fast.
+sageon | 사건 | incident; event; case | n
+= 어젯밤 동네에서 이상한 [[사건]]이 있었대요. | Apparently something strange happened in the neighbourhood last night.
+sago | 사고 | accident | n | 교통사고: traffic accident.
+= 출근길에 [[사고]]가 나서 길이 막혔어요. | There was an accident on the way to work, so the road was jammed.
+gyotongsago | 교통사고 | traffic accident | n
+= [[교통사고]]가 나서 다리를 다쳤어요. | I was in a car accident and hurt my leg.
+balsaenghada | 발생하다 | to occur; to break out | v | Formal, in news: 사고가 발생했습니다.
+= 오늘 오후 고속도로에서 사고가 [[발생했습니다]]. | An accident occurred on the motorway this afternoon.
+pihae | 피해 | damage; harm | n | 피해를 입다: to suffer damage.
+= 태풍으로 [[피해]]를 입은 집이 많아요. | Many houses were damaged by the typhoon.
+wonin | 원인 | cause | n
+= 경찰이 사고 [[원인]]을 조사하고 있어요. | The police are investigating the cause of the accident.
+gyeolgwa | 결과 | result | n
+= 시험 [[결과]]는 다음 주에 나와요. | The exam results come out next week.
+josa | 조사 | survey; investigation | n | 조사하다: to investigate, to survey.
+= 이 [[조사]]에 대학생 천 명이 참여했어요. | A thousand university students took part in this survey.
+josahada | 조사하다 | to investigate; to survey | v
+= 사람들이 아침에 뭘 먹는지 [[조사했어요]]. | We surveyed what people eat for breakfast.
+balpyohada | 발표하다 | to announce; to present | v
+= 회사가 새 제품을 [[발표했어요]]. | The company announced a new product.
+ingu | 인구 | population | n
+= 서울의 [[인구]]는 약 천만 명이에요. | Seoul has a population of about ten million.
+jeunggahada | 증가하다 | to rise; to increase (formal) | v | Formal; everyday 늘다.
+= 혼자 사는 사람이 계속 [[증가하고]] 있어요. | The number of people living alone keeps rising.
+gamsohada | 감소하다 | to fall; to decrease (formal) | v | Formal; everyday 줄다.
+= 아이를 낳는 사람이 [[감소했어요]]. | The number of people having children has fallen.
+neuleonada | 늘어나다 | to grow; to increase | v
+= 외국인 관광객이 많이 [[늘어났어요]]. | Foreign tourists have increased a lot.
+juleodeulda | 줄어들다 | to shrink; to decrease | v | ㄹ-stem: 줄어들어요.
+= 비가 안 와서 강물이 [[줄어들었어요]]. | The river has dropped because there's been no rain.
+biyul | 비율 | ratio; proportion | n
+= 여자 직원의 [[비율]]이 높아졌어요. | The proportion of women employees has gone up.
+tonggye | 통계 | statistics | n
+= [[통계]]에 따르면 결혼하는 나이가 늦어지고 있어요. | According to statistics, people are marrying later.
+daesang | 대상 | subject; target (of a survey, a policy) | n
+= 이 수업은 초등학생을 [[대상]]으로 해요. | This class is aimed at primary school pupils.
+simin | 시민 | citizen; resident | n
+= 이 공원은 [[시민]]들이 자주 이용해요. | Local people use this park a lot.
+gukmin | 국민 | the people (of a nation) | n
+= 축구 경기를 [[국민]] 모두가 응원했어요. | The whole nation cheered on the football team.
+jeongbu | 정부 | government | n
+= [[정부]]에서 새로운 교통 규칙을 발표했어요. | The government announced new traffic rules.
+jeongchaek | 정책 | policy | n
+= 이 [[정책]]은 다음 달부터 시작돼요. | This policy starts next month.
+jedo | 제도 | system; scheme | n
+= 회사에 새로운 휴가 [[제도]]가 생겼어요. | The company has a new holiday scheme.
+beop | 법 | law | n
+= 운전하면서 휴대폰을 보는 것은 [[법]]으로 금지되어 있어요. | Using your phone while driving is against the law.
+gyuchik | 규칙 | rule | n
+= 기숙사 [[규칙]]을 지켜야 해요. | You have to follow the dorm rules.
+geumji | 금지 | ban; prohibition | n | 금지되다: to be banned.
+= 여기는 주차 [[금지]]예요. | No parking here.
+
+## sahoe-2 | Problems and solutions
+munjejeom | 문제점 | problem; drawback | n
+= 이 계획의 [[문제점]]이 뭐예요? | What's the problem with this plan?
+haegyeolhada | 해결하다 | to solve; to resolve | v
+= 이 문제를 어떻게 [[해결할까요]]? | How shall we solve this problem?
+haegyeol | 해결 | solution; resolution | n
+= 문제 [[해결]]에 시간이 좀 걸릴 거예요. | It'll take a while to sort out the problem.
+bangbeop | 방법 | method; way | n
+= 한국어를 잘하는 [[방법]]이 있어요? | Is there a way to get good at Korean?
+noryeok | 노력 | effort | n
+= 모두의 [[노력]]으로 행사가 잘 끝났어요. | Thanks to everyone's efforts, the event went well.
+daechaek | 대책 | measure; countermeasure | n
+= 정부가 미세먼지 [[대책]]을 내놓았어요. | The government announced measures against fine dust.
+sanghwang | 상황 | situation | n
+= 지금 [[상황]]이 좀 복잡해요. | The situation is a bit complicated right now.
+gyeongu | 경우 | case; instance | n | ~(으)ㄹ 경우: in case of.
+= 비가 올 [[경우]]에는 행사가 취소됩니다. | If it rains, the event will be cancelled.
+yeonghyang | 영향 | influence; effect | n | 영향을 주다/받다.
+= 날씨가 기분에 [[영향]]을 줘요. | The weather affects your mood.
+hyogwa | 효과 | effect; effectiveness | n
+= 이 약은 [[효과]]가 빨라요. | This medicine works fast.
+chai | 차이 | difference | n
+= 두 사람은 나이 [[차이]]가 많이 나요. | There's a big age gap between them.
+byeonhwa | 변화 | change | n
+= 요즘 날씨 [[변화]]가 심해요. | The weather is changing a lot these days.
+wiheom | 위험 | danger; risk | n
+= 밤늦게 혼자 다니면 [[위험]]할 수 있어요. | Going around alone late at night can be risky.
+anjeon | 안전 | safety | n
+= 아이들의 [[안전]]이 가장 중요해요. | Children's safety comes first.
+bulman | 불만 | complaint; dissatisfaction | n
+= 손님들의 [[불만]]이 많아요. | There are a lot of customer complaints.
+geokjeong | 걱정 | worry | n | 걱정하다 (chapter 1).
+= 시험 [[걱정]] 때문에 잠을 못 잤어요. | I couldn't sleep for worrying about the exam.
+doum | 도움 | help | n | 도움이 되다: to be helpful.
+= 선배의 조언이 큰 [[도움]]이 됐어요. | My senior's advice was a great help.
+jiwon | 지원 | support; application | n | 지원하다: to support; to apply (for a job).
+= 회사에서 학원비를 [[지원]]해 줘요. | The company supports us with academy fees.
+jiwonhada | 지원하다 | to apply (for a job); to support | v
+= 그 회사에 [[지원하려고]] 서류를 준비하고 있어요. | I'm preparing my papers to apply to that company.
+bongsa | 봉사 | volunteering; service | n | 봉사 활동: volunteer work.
+= 주말마다 양로원에서 [[봉사]] 활동을 해요. | I volunteer at a care home every weekend.
+gibuhada | 기부하다 | to donate | v
+= 안 입는 옷을 [[기부했어요]]. | I donated clothes I don't wear.
+chamyeohada | 참여하다 | to take part; to participate | v
+= 많은 학생들이 행사에 [[참여했어요]]. | Lots of students took part in the event.
+hwaldong | 활동 | activity | n
+= 어떤 동아리 [[활동]]을 해요? | What club activities do you do?
+dongari | 동아리 | (student) club | n
+= 대학교 때 사진 [[동아리]]에 들었어요. | I was in the photography club at university.
+
+# gyeongje | Work and the economy
+
+## gyeongje-1 | At the company
+seungjin | 승진 | promotion | n | 승진하다: to be promoted.
+= 김 대리가 과장으로 [[승진]]했어요. | Assistant Manager Kim was promoted to manager.
+daeri | 대리 | assistant manager | n | A rank below 과장.
+= [[대리]]님, 이 서류 좀 확인해 주세요. | Could you check this document, please?
+sawon | 사원 | (junior) employee; staff | n | 신입 사원: new recruit.
+= 올해 새로 들어온 [[사원]]이 열 명이에요. | Ten new staff joined this year.
+sinip | 신입 | newcomer; new recruit | n
+= [[신입]] 사원 교육이 다음 주에 있어요. | There's training for new recruits next week.
+yeonbong | 연봉 | annual salary | n
+= 새 회사는 [[연봉]]이 더 높아요. | The pay at my new company is higher.
+gyeyak | 계약 | contract | n | 계약하다: to sign a contract.
+= 집 [[계약]]을 이 년으로 했어요. | I signed a two-year lease.
+gyeyakhada | 계약하다 | to sign a contract | v
+= 새 아파트를 [[계약했어요]]. | I signed for a new flat.
+gogaek | 고객 | client; customer | n
+= [[고객]]의 의견을 잘 들어야 해요. | You have to listen to customers' opinions.
+georaecheo | 거래처 | client company; business partner | n
+= 오후에 [[거래처]] 사람과 회의가 있어요. | I've got a meeting with a client this afternoon.
+hoesik | 회식 | staff dinner | n
+= 오늘 저녁에 팀 [[회식]]이 있어요. | There's a team dinner tonight.
+iljeong | 일정 | schedule | n
+= 이번 주 [[일정]]이 너무 바빠요. | My schedule's really busy this week.
+magam | 마감 | deadline | n | 마감일: deadline date.
+= 보고서 [[마감]]이 내일이에요. | The report deadline is tomorrow.
+damdang | 담당 | in charge; responsible | n | 담당자: person in charge.
+= 이 일은 제가 [[담당]]하고 있어요. | I'm in charge of this.
+damdangja | 담당자 | person in charge | n
+= [[담당자]]에게 연락해 보세요. | Try contacting the person in charge.
+buseo | 부서 | department | n
+= 어느 [[부서]]에서 일해요? | Which department do you work in?
+hoeuirok | 회의록 | minutes (of a meeting) | n
+= 오늘 [[회의록]]은 제가 쓸게요. | I'll take the minutes today.
+jaryo | 자료 | material; data | n
+= 발표 [[자료]]를 준비했어요. | I prepared the presentation material.
+jechulhada | 제출하다 | to submit; to hand in | v
+= 서류를 금요일까지 [[제출하세요]]. | Submit the documents by Friday.
+bogohada | 보고하다 | to report | v
+= 결과를 부장님께 [[보고했어요]]. | I reported the results to the department head.
+hyeopryeok | 협력 | cooperation | n | 협력하다: to cooperate.
+= 두 회사가 [[협력]]해서 새 제품을 만들었어요. | The two companies worked together on a new product.
+toesahada | 퇴사하다 | to leave a company | v | 입사하다: to join a company.
+= 이 년 일하고 [[퇴사했어요]]. | I left the company after two years.
+ipsahada | 입사하다 | to join a company | v
+= 작년에 이 회사에 [[입사했어요]]. | I joined this company last year.
+jaetaekgeunmu | 재택근무 | working from home | n
+= 금요일에는 [[재택근무]]를 해요. | I work from home on Fridays.
+silsu | 실수 | mistake | n | 실수하다: to make a mistake.
+= 계산을 하다가 [[실수]]를 했어요. | I made a mistake in the calculation.
+chaekim | 책임 | responsibility | n
+= 이건 제 [[책임]]이에요. | This is my responsibility.
+
+## gyeongje-2 | Money and business
+gyeongje | 경제 | economy | n
+= 요즘 [[경제]]가 어려워요. | The economy is struggling these days.
+saeop | 사업 | business | n | 사업하다: to run a business.
+= 아버지는 작은 [[사업]]을 하세요. | My father runs a small business.
+jepum | 제품 | product | n
+= 이 회사 [[제품]]은 품질이 좋아요. | This company's products are good quality.
+saengsan | 생산 | production | n | 생산하다: to produce.
+= 이 공장에서 자동차를 [[생산]]해요. | They make cars at this factory.
+gongjang | 공장 | factory | n
+= 삼촌은 [[공장]]에서 일하세요. | My uncle works in a factory.
+sobi | 소비 | consumption; spending | n | 소비자: consumer.
+= 연말에는 [[소비]]가 늘어나요. | Spending goes up at the end of the year.
+sobija | 소비자 | consumer | n
+= [[소비자]]들은 싸고 좋은 물건을 원해요. | Consumers want things that are cheap and good.
+panmae | 판매 | selling; sale | n | 판매하다: to sell.
+= 이 제품은 온라인에서만 [[판매]]해요. | This product is only sold online.
+gwanggo | 광고 | advertisement | n
+= 텔레비전 [[광고]]를 보고 샀어요. | I bought it after seeing it advertised on TV.
+seobiseu | 서비스 | service | n
+= 이 식당은 [[서비스]]가 좋아요. | The service at this restaurant is good.
+suip | 수입 | income; imports | n
+= 아르바이트로 [[수입]]이 조금 생겼어요. | I've got a bit of income from my part-time job.
+jichul | 지출 | expenditure | n
+= 이번 달 [[지출]]이 너무 많아요. | I've spent too much this month.
+biyong | 비용 | cost; expense | n
+= 수리 [[비용]]이 얼마나 들어요? | How much will the repair cost?
+gagyeoki-oreuda | 가격이 오르다 | prices go up | exp
+= 채소 [[가격이 올랐어요]]. | Vegetable prices have gone up.
+jeochuk | 저축 | savings | n | 저축하다: to save.
+= 월급의 삼십 퍼센트를 [[저축]]해요. | I save thirty per cent of my salary.
+daechul | 대출 | loan | n | 대출을 받다: to take out a loan.
+= 집을 사려고 은행에서 [[대출]]을 받았어요. | I took out a bank loan to buy a house.
+boheom | 보험 | insurance | n
+= 여행자 [[보험]]에 가입했어요? | Did you get travel insurance?
+segeum | 세금 | tax | n
+= 월급에서 [[세금]]을 내요. | Tax comes out of my salary.
+gyeongjaeng | 경쟁 | competition | n
+= 이 일은 [[경쟁]]이 아주 심해요. | Competition for this job is fierce.
+seonggong | 성공 | success | n | 성공하다: to succeed.
+= 사업이 [[성공]]해서 가게를 하나 더 열었어요. | The business was a success, so they opened another shop.
+silpae | 실패 | failure | n | 실패하다: to fail.
+= [[실패]]에서 많은 것을 배웠어요. | I learned a lot from failure.
+seonggonghada | 성공하다 | to succeed | v
+= 열심히 하면 꼭 [[성공할]] 거예요. | If you work hard, you'll definitely succeed.
+silpaehada | 실패하다 | to fail | v
+= 다이어트에 또 [[실패했어요]]. | I failed at my diet again.
+iik | 이익 | profit; benefit | n
+= 올해는 회사의 [[이익]]이 많이 늘었어요. | The company's profits rose a lot this year.
+sonhae | 손해 | loss | n | 손해를 보다: to lose out.
+= 싸게 팔아서 [[손해]]를 봤어요. | I sold it cheap and lost money.
+
+# gyoyuk | Education and skills
+
+## gyoyuk-1 | Learning
+gyoyuk | 교육 | education | n
+= 한국 부모들은 아이 [[교육]]에 관심이 많아요. | Korean parents care a lot about their children's education.
+hakwon | 학원 | private academy; cram school | n
+= 퇴근하고 영어 [[학원]]에 다녀요. | I go to an English academy after work.
+haknyeon | 학년 | school year; grade | n
+= 동생은 중학교 이 [[학년]]이에요. | My sister is in the second year of middle school.
+hakjeom | 학점 | (course) credit; grade | n
+= 이번 학기에 열여덟 [[학점]]을 들어요. | I'm taking eighteen credits this term.
+jagyeokjeung | 자격증 | certificate; qualification | n
+= 요리사 [[자격증]]을 땄어요. | I got my chef's certificate.
+ttada | 따다 | to get (a qualification); to pick | v
+= 올해 운전면허를 [[땄어요]]. | I got my driving licence this year.
+hakwi | 학위 | degree | n
+= 미국에서 석사 [[학위]]를 받았어요. | I got a master's degree in the US.
+jisik | 지식 | knowledge | n
+= 책을 많이 읽으면 [[지식]]이 늘어요. | Reading a lot builds your knowledge.
+gyeongheom | 경험 | experience | n | 경험하다: to experience.
+= 외국에서 일한 [[경험]]이 있어요? | Have you any experience working abroad?
+neungryeok | 능력 | capability; ability | n
+= 그 사람은 일하는 [[능력]]이 뛰어나요. | He's very capable at his job.
+jaeneung | 재능 | talent | n
+= 동생은 음악에 [[재능]]이 있어요. | My brother has a talent for music.
+gisul | 기술 | skill; technology | n
+= 요리 [[기술]]을 배우고 싶어요. | I want to learn cooking skills.
+yeongu | 연구 | research | n | 연구하다: to research.
+= 교수님은 한국 역사를 [[연구]]하세요. | The professor researches Korean history.
+nonmun | 논문 | thesis; (academic) paper | n
+= 졸업 [[논문]]을 쓰고 있어요. | I'm writing my graduation thesis.
+juje | 주제 | topic; subject | n
+= 발표 [[주제]]를 정했어요? | Have you chosen a topic for your presentation?
+naeyong | 내용 | content | n
+= 이 책은 [[내용]]이 어려워요. | This book's content is difficult.
+ihae | 이해 | understanding | n | 이해하다 (chapter 1).
+= 설명을 들으니까 [[이해]]가 잘 돼요. | Now I've heard the explanation, I understand it well.
+jipjunghada | 집중하다 | to concentrate | v
+= 시끄러워서 공부에 [[집중할]] 수 없어요. | It's too noisy to concentrate on studying.
+gieok | 기억 | memory | n
+= 어렸을 때 [[기억]]이 별로 없어요. | I don't remember much from my childhood.
+gyehoekeul-seuda | 계획을 세우다 | to make a plan | exp
+= 방학 [[계획을 세웠어요]]. | I've made my plans for the holidays.
+mokpyo | 목표 | goal; target | n
+= 올해 [[목표]]는 토픽 삼급이에요. | My goal this year is TOPIK level 3.
+hapgyeokhada | 합격하다 | to pass (an exam); to be accepted | v
+= 대학교에 [[합격했어요]]! | I got into university!
+bulhapgyeok | 불합격 | failure (in an exam) | n
+= [[불합격]]이어도 다시 도전할 거예요. | Even if I fail, I'll try again.
+tteoleojida | 떨어지다 | to fall; to fail (an exam) | v
+= 시험에 [[떨어져서]] 속상해요. | I'm upset because I failed the exam.
+dojeonhada | 도전하다 | to challenge oneself; to try | v
+= 새로운 일에 [[도전하고]] 싶어요. | I want to try something new.
+chulseok | 출석 | attendance | n | 결석: absence.
+= 수업 [[출석]]이 성적에 들어가요. | Attendance counts towards your grade.
+gyeolseokhada | 결석하다 | to be absent | v
+= 아파서 수업에 [[결석했어요]]. | I missed class because I was ill.
+haksaengjeung | 학생증 | student card | n
+= 도서관에 들어가려면 [[학생증]]이 필요해요. | You need your student card to get into the library.
+gyogwaseo | 교과서 | textbook | n
+= [[교과서]] 삼십 쪽을 펴세요. | Open your textbooks at page thirty.
+munbeop | 문법 | grammar | n
+= 한국어 [[문법]]은 일본어와 비슷해요. | Korean grammar is similar to Japanese.
+baleum | 발음 | pronunciation | n
+= 한국어 [[발음]]이 정말 좋네요. | Your Korean pronunciation is really good.
+pyohyeon | 표현 | expression | n | 표현하다: to express.
+= 이 [[표현]]은 언제 써요? | When do you use this expression?
+beonyeok | 번역 | translation | n | 번역하다: to translate.
+= 이 문서를 영어로 [[번역]]해 주세요. | Please translate this document into English.
+tongyeok | 통역 | interpreting | n
+= 회의에서 [[통역]]을 했어요. | I interpreted at the meeting.
+
+# geongang3 | Health and the body
+
+## geongang3-1 | Staying healthy
+geongang-geomjin | 건강 검진 | health check-up | n
+= 일 년에 한 번 [[건강 검진]]을 받아요. | I have a check-up once a year.
+hwanja | 환자 | patient | n
+= 병원에 [[환자]]가 많아요. | The hospital is full of patients.
+chiryo | 치료 | treatment | n | 치료하다: to treat; 치료를 받다: to get treatment.
+= 허리 [[치료]]를 받고 있어요. | I'm having treatment for my back.
+yebang | 예방 | prevention | n | 예방하다: to prevent.
+= 감기 [[예방]]을 위해서 손을 자주 씻으세요. | Wash your hands often to prevent colds.
+yebang-jusa | 예방 주사 | vaccination; jab | n
+= 독감 [[예방 주사]]를 맞았어요. | I had my flu jab.
+dokgam | 독감 | flu | n
+= [[독감]]에 걸려서 일주일 동안 누워 있었어요. | I had flu and was in bed for a week.
+yeoli-nada | 열이 나다 | to have a fever | exp
+= 아이가 밤새 [[열이 났어요]]. | My child had a fever all night.
+tongjeung | 통증 | pain | n
+= 무릎에 [[통증]]이 있어요. | I have pain in my knee.
+heori | 허리 | lower back; waist | n
+= 오래 앉아 있어서 [[허리]]가 아파요. | My back hurts from sitting too long.
+eokkae | 어깨 | shoulder | n
+= [[어깨]]가 너무 무거워요. | My shoulders feel really stiff.
+pibu | 피부 | skin | n
+= 겨울에는 [[피부]]가 건조해져요. | Your skin gets dry in winter.
+piro | 피로 | fatigue | n | 피로가 쌓이다: tiredness builds up.
+= 요즘 [[피로]]가 쌓여서 너무 힘들어요. | I'm worn out — the tiredness has really built up lately.
+cheryeok | 체력 | stamina; physical strength | n
+= 운동을 해서 [[체력]]을 길러야 해요. | You need to exercise to build up your stamina.
+yeongyang | 영양 | nutrition | n
+= 아이들에게는 [[영양]]이 많은 음식이 필요해요. | Children need nutritious food.
+seupgwan | 습관 | habit | n
+= 좋은 [[습관]]을 만드는 건 어려워요. | It's hard to build good habits.
+biman | 비만 | obesity | n
+= 어린이 [[비만]]이 늘고 있어요. | Childhood obesity is rising.
+sikseupgwan | 식습관 | eating habits | n
+= [[식습관]]을 바꾸니까 살이 빠졌어요. | I lost weight after changing my eating habits.
+sali-ppajida | 살이 빠지다 | to lose weight (it comes off) | exp
+= 운동을 해서 [[살이 빠졌어요]]. | I lost weight from exercising.
+hoebokhada | 회복하다 | to recover | v
+= 수술 후에 빨리 [[회복했어요]]. | I recovered quickly after the operation.
+eunggeupsil | 응급실 | emergency room; A&E | n
+= 밤에 배가 너무 아파서 [[응급실]]에 갔어요. | My stomach hurt so much in the night that I went to A&E.
+gugeupcha | 구급차 | ambulance | n
+= 사고가 나서 [[구급차]]를 불렀어요. | There was an accident, so we called an ambulance.
+maseukeu | 마스크 | mask | n
+= 감기에 걸리면 [[마스크]]를 쓰세요. | Wear a mask if you have a cold.
+jeongsin | 정신 | mind; spirit | n | 정신 건강: mental health.
+= 몸 건강만큼 [[정신]] 건강도 중요해요. | Mental health is as important as physical health.
+bulmyeonjeung | 불면증 | insomnia | n
+= 스트레스 때문에 [[불면증]]이 생겼어요. | I've developed insomnia from stress.
+jeungse | 증세 | symptoms; condition | n | Close to 증상.
+= 감기 [[증세]]가 좀 나아졌어요. | My cold symptoms are a bit better.
+sseureojida | 쓰러지다 | to collapse; to fall down | v
+= 더위 때문에 길에서 사람이 [[쓰러졌어요]]. | Someone collapsed in the street from the heat.
+ttam | 땀 | sweat | n | 땀이 나다: to sweat.
+= 운동을 하니까 [[땀]]이 많이 나요. | I sweat a lot when I exercise.
+sum | 숨 | breath | n | 숨을 쉬다: to breathe.
+= 계단을 올라가니까 [[숨]]이 차요. | I get out of breath going up the stairs.
+daieoteuhada | 다이어트하다 | to diet | v
+= 결혼식 전에 [[다이어트하고]] 있어요. | I'm dieting before the wedding.
+
+# hwangyeong2 | The environment
+
+## hwangyeong2-1 | Looking after the planet
+jigu | 지구 | the Earth | n
+= [[지구]]를 지키기 위해서 할 수 있는 일이 많아요. | There's a lot we can do to protect the planet.
+gihu | 기후 | climate | n
+= [[기후]]가 변해서 여름이 길어졌어요. | The climate has changed and summers have got longer.
+onnanhwa | 온난화 | (global) warming | n
+= 지구 [[온난화]] 때문에 바닷물이 높아지고 있어요. | Sea levels are rising because of global warming.
+oyeom | 오염 | pollution | n | 오염되다: to be polluted.
+= 공기 [[오염]]이 심해서 창문을 못 열어요. | The air pollution is so bad I can't open the window.
+oyeomdoeda | 오염되다 | to be polluted | v
+= 공장 때문에 강이 [[오염됐어요]]. | The river has been polluted by the factory.
+jaehwalyong | 재활용 | recycling | n | 재활용하다: to recycle.
+= 이 병은 [[재활용]]이 돼요. | This bottle can be recycled.
+ilhoeyong | 일회용 | disposable; single-use | n
+= 카페에서 [[일회용]] 컵을 쓰지 않아요. | Cafés don't use disposable cups here.
+peulraseutik | 플라스틱 | plastic | n
+= [[플라스틱]] 쓰레기를 줄여야 해요. | We have to cut down on plastic waste.
+binilbongji | 비닐봉지 | plastic bag | n
+= 장 볼 때 [[비닐봉지]] 대신 장바구니를 써요. | I use a shopping bag instead of plastic bags when I shop.
+eneoji | 에너지 | energy | n
+= [[에너지]]를 절약하려고 불을 꺼요. | I turn the lights off to save energy.
+jeolyakhada | 절약하다 | to economise; to save | v
+= 물을 [[절약합시다]]. | Let's save water.
+bohohada | 보호하다 | to protect | v
+= 동물을 [[보호하는]] 단체에서 일해요. | I work for an animal protection group.
+jawon | 자원 | resources | n
+= 물은 소중한 [[자원]]이에요. | Water is a precious resource.
+sojunghada | 소중하다 | to be precious | adj
+= 가족이 가장 [[소중해요]]. | Family is the most precious thing.
+gamum | 가뭄 | drought | n
+= [[가뭄]] 때문에 농사가 잘 안 됐어요. | The harvest was poor because of the drought.
+hongsu | 홍수 | flood | n
+= 비가 많이 와서 [[홍수]]가 났어요. | It rained so much there was a flood.
+jijin | 지진 | earthquake | n
+= 어젯밤에 작은 [[지진]]이 있었어요. | There was a small earthquake last night.
+jayeonjaehae | 자연재해 | natural disaster | n
+= [[자연재해]]에 미리 준비해야 해요. | We should prepare for natural disasters in advance.
+daejunggyotong | 대중교통 | public transport | n
+= 차를 타는 대신 [[대중교통]]을 이용해요. | I use public transport instead of driving.
+namureul-simda | 나무를 심다 | to plant a tree | exp
+= 식목일에 아이들과 [[나무를 심었어요]]. | We planted trees with the kids on Arbour Day.
+teombeulreo | 텀블러 | reusable cup; tumbler | n
+= 카페에 [[텀블러]]를 가져가면 할인해 줘요. | Cafés give you a discount if you bring your own cup.
+jangbaguni | 장바구니 | shopping bag (reusable) | n
+= [[장바구니]]를 잊어버리고 안 가져왔어요. | I forgot my shopping bag.
+eumsikmul-sseuregi | 음식물 쓰레기 | food waste | n
+= [[음식물 쓰레기]]는 따로 버려요. | Food waste goes out separately.
+
+# eollon | Media and entertainment
+
+## eollon-1 | TV, films and the internet
+bangsong | 방송 | broadcast; TV programme | n | 방송국: broadcaster.
+= 그 [[방송]]은 매주 토요일에 해요. | That programme is on every Saturday.
+peurogeuraem | 프로그램 | programme; (software) program | n
+= 요즘 요리 [[프로그램]]이 인기가 많아요. | Cookery shows are very popular at the moment.
+chulyeonhada | 출연하다 | to appear (on a show) | v
+= 좋아하는 배우가 이 드라마에 [[출연해요]]. | My favourite actor is in this drama.
+sicheongja | 시청자 | viewer | n
+= [[시청자]]들의 반응이 아주 좋았어요. | Viewers reacted very well.
+gwangaek | 관객 | audience; spectators | n
+= 그 영화는 [[관객]]이 천만 명을 넘었어요. | That film drew over ten million viewers.
+gamdok | 감독 | director; coach | n
+= 이 영화 [[감독]]이 누구예요? | Who directed this film?
+jakga | 작가 | writer; author | n
+= 이 소설 [[작가]]를 만나 봤어요. | I've met the author of this novel.
+jakpum | 작품 | work (of art) | n
+= 이 화가의 [[작품]]을 좋아해요. | I like this painter's work.
+juingong | 주인공 | main character; lead | n
+= 드라마 [[주인공]]이 정말 멋있어요. | The lead in the drama is really cool.
+jangmyeon | 장면 | scene | n
+= 마지막 [[장면]]에서 울었어요. | I cried at the last scene.
+julgeori | 줄거리 | plot; storyline | n
+= 이 영화 [[줄거리]]를 간단하게 말해 줄래요? | Could you sum up the plot of this film?
+gaebonghada | 개봉하다 | to be released (a film) | v
+= 그 영화는 다음 주에 [[개봉해요]]. | That film comes out next week.
+yeonyein | 연예인 | celebrity; entertainer | n
+= 길에서 [[연예인]]을 봤어요. | I saw a celebrity in the street.
+paen | 팬 | fan | n
+= 저는 그 가수의 오랜 [[팬]]이에요. | I've been a fan of that singer for ages.
+inteobyu | 인터뷰 | interview (media) | n
+= 그 배우의 [[인터뷰]] 기사를 읽었어요. | I read an interview with that actor.
+dongyeongsang | 동영상 | video (clip) | n
+= 요리하는 [[동영상]]을 보면서 따라 했어요. | I followed along with a cooking video.
+olrida | 올리다 | to post; to upload; to raise | v
+= 여행 사진을 인터넷에 [[올렸어요]]. | I posted my holiday photos online.
+daetgeul | 댓글 | comment (online) | n
+= 제 글에 [[댓글]]이 많이 달렸어요. | My post got lots of comments.
+gudokhada | 구독하다 | to subscribe | v
+= 이 채널을 [[구독하고]] 있어요. | I'm subscribed to this channel.
+chaeneol | 채널 | channel | n
+= 다른 [[채널]]로 돌려 볼까요? | Shall we try another channel?
+jeongbo | 정보 | information; data | n
+= 인터넷에서 여행 [[정보]]를 찾아봤어요. | I looked up travel information online.
+somun | 소문 | rumour | n
+= 그건 그냥 [[소문]]이에요. | That's just a rumour.
+hwaje | 화제 | topic (of conversation); talk of the town | n
+= 그 드라마가 요즘 [[화제]]예요. | That drama is the talk of the town.
+baneung | 반응 | reaction; response | n
+= 새 노래에 대한 [[반응]]이 좋아요. | The new song is getting a good reaction.
+peojida | 퍼지다 | to spread | v
+= 소문이 금방 [[퍼졌어요]]. | The rumour spread quickly.
+noraebang | 노래방 | karaoke room | n
+= 회식 후에 [[노래방]]에 갔어요. | We went to a karaoke room after the work dinner.
+weptun | 웹툰 | webtoon (online comic) | n
+= 이 드라마는 [[웹툰]]으로 만든 거예요. | This drama is based on a webtoon.
+
+# gwangye | People and communication
+
+## gwangye-1 | Talking it through
+daehwa | 대화 | conversation | n | 대화하다: to talk.
+= 부모님과 [[대화]]를 자주 해요. | I talk with my parents a lot.
+uigyeon | 의견 | opinion | n
+= 제 [[의견]]은 좀 달라요. | My opinion is a bit different.
+saenggak | 생각 | thought; idea | n | 생각하다: to think.
+= 좋은 [[생각]]이에요! | That's a good idea!
+chanseonghada | 찬성하다 | to agree with; to be in favour | v | 반대하다: to oppose.
+= 저는 그 계획에 [[찬성해요]]. | I'm in favour of that plan.
+bandaehada | 반대하다 | to oppose; to be against | v
+= 부모님이 결혼을 [[반대하셨어요]]. | My parents were against the marriage.
+donguihada | 동의하다 | to agree | v
+= 저도 그 말에 [[동의해요]]. | I agree with that too.
+ohae | 오해 | misunderstanding | n | 오해하다: to misunderstand.
+= 그건 [[오해]]예요. 제 말은 그런 뜻이 아니었어요. | That's a misunderstanding. That's not what I meant.
+gomin | 고민 | something on one's mind; worry | n | 고민하다: to agonise over.
+= 요즘 진로 때문에 [[고민]]이 많아요. | I've a lot on my mind about my future at the moment.
+gominhada | 고민하다 | to agonise over; to think hard about | v
+= 어느 회사에 갈지 [[고민하고]] 있어요. | I'm torn about which company to go to.
+sangdam | 상담 | counselling; consultation | n | 상담하다: to consult.
+= 학교 상담실에서 [[상담]]을 받았어요. | I had counselling at the school counselling room.
+joeon | 조언 | advice | n
+= 선배에게 [[조언]]을 구했어요. | I asked a senior for advice.
+chunggo | 충고 | warning; advice | n
+= 친구의 [[충고]]를 들었어야 했어요. | I should have listened to my friend's advice.
+galdeung | 갈등 | conflict | n
+= 세대 간의 [[갈등]]이 심해요. | There's serious conflict between generations.
+baeryeo | 배려 | consideration (for others) | n | 배려하다: to be considerate.
+= 다른 사람을 [[배려]]하는 마음이 중요해요. | It's important to be considerate of others.
+jonjunghada | 존중하다 | to respect | v
+= 서로의 의견을 [[존중해야]] 해요. | We have to respect each other's opinions.
+miteum | 믿음 | trust; faith | n
+= 친구 사이에는 [[믿음]]이 중요해요. | Trust matters between friends.
+yaksokhada | 약속하다 | to promise | v
+= 다시는 늦지 않겠다고 [[약속했어요]]. | I promised I wouldn't be late again.
+geojeolhada | 거절하다 | to refuse; to turn down | v
+= 친구의 부탁을 [[거절하기]]가 어려워요. | I find it hard to say no to my friends.
+geojitmal | 거짓말 | lie | n | 거짓말하다: to lie.
+= [[거짓말]]을 하면 안 돼요. | You mustn't lie.
+sasil | 사실 | fact; truth; actually | n | As an adverb: 사실은 = actually.
+= [[사실]]은 저도 잘 몰라요. | Actually, I don't really know either.
+jinsim | 진심 | sincerity; one's true feelings | n
+= [[진심]]으로 감사드려요. | I'm sincerely grateful.
+pyojeong | 표정 | (facial) expression | n
+= 왜 [[표정]]이 안 좋아요? | Why the long face?
+moksori | 목소리 | voice | n
+= 그 가수는 [[목소리]]가 정말 좋아요. | That singer has a really lovely voice.
+nongdam | 농담 | joke | n | 농담하다: to joke.
+= [[농담]]이에요. 화내지 마세요. | Only joking. Don't be cross.
+insahada | 인사하다 | to greet; to say hello | v
+= 아침에 이웃에게 [[인사했어요]]. | I said good morning to my neighbour.
+gwangye | 관계 | relationship | n
+= 동료들과 [[관계]]가 좋아요. | I get on well with my colleagues.
+saiga-jotda | 사이가 좋다 | to get on well | exp | 사이가 나쁘다: to get on badly.
+= 우리 형제는 [[사이가 좋아요]]. | My brothers and I get on well.
+yeonae | 연애 | dating; romance | n | 연애하다: to go out with someone.
+= 두 사람은 삼 년 동안 [[연애]]하고 결혼했어요. | They dated for three years and then married.
+ibyeol | 이별 | parting; break-up | n
+= [[이별]]은 언제나 슬퍼요. | Parting is always sad.
+cheotinsang | 첫인상 | first impression | n
+= 그 사람의 [[첫인상]]이 좋았어요. | He made a good first impression.
+
+# gisul | Technology
+
+## gisul-1 | Gadgets and the internet
+baljeon | 발전 | development; progress | n | 발전하다: to develop.
+= 과학 기술이 빠르게 [[발전]]하고 있어요. | Science and technology are developing fast.
+baljeonhada | 발전하다 | to develop; to advance | v
+= 이 도시는 십 년 동안 많이 [[발전했어요]]. | This city has developed a lot in ten years.
+gaebalhada | 개발하다 | to develop (a product) | v
+= 새로운 앱을 [[개발하고]] 있어요. | We're developing a new app.
+gineung | 기능 | function; feature | n
+= 이 휴대폰은 [[기능]]이 아주 많아요. | This phone has loads of features.
+seumateupon | 스마트폰 | smartphone | n
+= [[스마트폰]]으로 은행 일을 다 해요. | I do all my banking on my smartphone.
+onrain | 온라인 | online | n
+= 수업을 [[온라인]]으로 들어요. | I take the class online.
+ingongjineung | 인공지능 | artificial intelligence | n
+= 요즘 [[인공지능]]이 번역도 잘해요. | AI translates well these days too.
+robot | 로봇 | robot | n
+= 식당에서 [[로봇]]이 음식을 가져다줬어요. | A robot brought our food at the restaurant.
+seolchihada | 설치하다 | to install; to set up | v
+= 새 프로그램을 [[설치했어요]]. | I installed a new program.
+eopdeiteu | 업데이트 | update | n
+= 휴대폰 [[업데이트]]를 했어요. | I updated my phone.
+yeongyeolhada | 연결하다 | to connect | v
+= 노트북을 텔레비전에 [[연결했어요]]. | I connected my laptop to the TV.
+rogeuin | 로그인 | login | n
+= 비밀번호를 잊어버려서 [[로그인]]을 못 해요. | I forgot my password so I can't log in.
+gyejeong | 계정 | account (online) | n
+= 새 [[계정]]을 만들었어요. | I made a new account.
+gaein-jeongbo | 개인 정보 | personal information | n
+= [[개인 정보]]를 함부로 알려 주면 안 돼요. | Don't give out your personal information carelessly.
+pail | 파일 | file | n
+= 이 [[파일]]을 이메일로 보내 주세요. | Please send this file by email.
+peurinteo | 프린터 | printer | n
+= [[프린터]]에 종이가 없어요. | The printer's out of paper.
+gojang | 고장 | breakdown; fault | n
+= 컴퓨터 [[고장]] 때문에 일을 못 했어요. | I couldn't work because my computer broke.
+jeonja | 전자 | electronic | n | 전자 제품: electronics.
+= 이 매장에서 [[전자]] 제품을 싸게 팔아요. | This shop sells electronics cheaply.
+museon | 무선 | wireless | n
+= [[무선]] 이어폰을 잃어버렸어요. | I lost my wireless earphones.
+ieopon | 이어폰 | earphones | n
+= 지하철에서 [[이어폰]]으로 음악을 들어요. | I listen to music on my earphones on the subway.
+jeonwon | 전원 | power (switch) | n
+= 휴대폰 [[전원]]이 꺼졌어요. | My phone has switched off.
+sayongbeop | 사용법 | how to use; instructions | n
+= 이 기계의 [[사용법]]을 모르겠어요. | I don't know how to use this machine.
+gigye | 기계 | machine | n
+= 이 [[기계]]로 표를 살 수 있어요. | You can buy tickets from this machine.
+
+# haengjeong | Forms and public services
+
+## haengjeong-1 | Getting things done
+sincheongseo | 신청서 | application form | n
+= 이 [[신청서]]를 써서 내세요. | Fill in this application form and hand it in.
+jeopsu | 접수 | reception; registration (of an application) | n | 접수하다: to receive, to register.
+= 서류 [[접수]]는 내일까지예요. | Applications close tomorrow.
+gigan | 기간 | period (of time) | n
+= 신청 [[기간]]이 일주일밖에 안 남았어요. | There's only a week left in the application period.
+yeonjanghada | 연장하다 | to extend | v
+= 비자를 [[연장해야]] 해요. | I need to extend my visa.
+gaengsin | 갱신 | renewal | n
+= 여권 [[갱신]]은 온라인으로도 할 수 있어요. | You can renew your passport online too.
+balgeup | 발급 | issue (of a document) | n | 발급받다: to be issued.
+= 외국인 등록증 [[발급]]에 이 주쯤 걸려요. | It takes about two weeks to issue an alien registration card.
+sinbunjeung | 신분증 | ID card | n
+= [[신분증]]을 보여 주세요. | Please show your ID.
+oegukin-deungrokjeung | 외국인 등록증 | alien registration card | n
+= [[외국인 등록증]]이 있어야 휴대폰을 살 수 있어요. | You need an alien registration card to get a phone.
+juminsenteo | 주민센터 | community service centre | n
+= [[주민센터]]에서 서류를 뗐어요. | I got a document from the community centre.
+chulipguk-gwanri-samuso | 출입국 관리 사무소 | immigration office | n
+= 비자 때문에 [[출입국 관리 사무소]]에 갔어요. | I went to the immigration office about my visa.
+daesagwan | 대사관 | embassy | n
+= 여권을 잃어버려서 [[대사관]]에 연락했어요. | I lost my passport so I contacted the embassy.
+iyonghada | 이용하다 | to use (a service, a facility) | v
+= 도서관을 자주 [[이용해요]]. | I use the library a lot.
+siseol | 시설 | facility | n
+= 이 아파트는 운동 [[시설]]이 좋아요. | This apartment block has good fitness facilities.
+gonggong | 공공 | public | n | 공공장소: public place.
+= [[공공]]장소에서는 조용히 해야 해요. | You should keep quiet in public places.
+yocheonghada | 요청하다 | to request | v
+= 회사에 서류를 [[요청했어요]]. | I asked the company for the documents.
+munui | 문의 | inquiry | n | 문의하다: to inquire.
+= 자세한 내용은 전화로 [[문의]]해 주세요. | Please phone for more details.
+annaemun | 안내문 | notice; information sheet | n
+= 엘리베이터 앞에 [[안내문]]이 붙어 있어요. | There's a notice up by the lift.
+gongji | 공지 | (official) notice | n
+= 학교 홈페이지에 [[공지]]가 올라왔어요. | A notice has gone up on the school website.
+hompeiji | 홈페이지 | homepage; website | n
+= 자세한 내용은 [[홈페이지]]를 보세요. | See the website for details.
+bangmun | 방문 | visit | n | 방문하다 (chapter 2).
+= [[방문]] 전에 예약하세요. | Make an appointment before you visit.
+daegi | 대기 | waiting | n | 대기 번호: queue number.
+= [[대기]] 번호를 뽑고 기다리세요. | Take a number and wait.
+charye | 차례 | turn; order | n
+= 이제 제 [[차례]]예요. | It's my turn now.
+juleul-seoda | 줄을 서다 | to queue; to stand in line | exp
+= 맛집 앞에서 한 시간 동안 [[줄을 섰어요]]. | We queued for an hour outside the popular restaurant.
+seomyeong | 서명 | signature | n | 서명하다: to sign.
+= 여기에 [[서명]]해 주세요. | Please sign here.
+dojang | 도장 | (name) stamp; seal | n
+= 계약서에 [[도장]]을 찍었어요. | I stamped the contract with my seal.
+bunsil | 분실 | loss (of an item) | n | 분실물: lost property.
+= 지갑을 잃어버려서 [[분실]] 신고를 했어요. | I lost my wallet and reported it.
+singohada | 신고하다 | to report (to the authorities) | v
+= 도둑을 맞아서 경찰에 [[신고했어요]]. | I was robbed, so I reported it to the police.
+gyeongchalseo | 경찰서 | police station | n
+= 지갑을 주워서 [[경찰서]]에 가져다줬어요. | I found a wallet and took it to the police station.
+doduk | 도둑 | thief | n
+= 어젯밤에 옆집에 [[도둑]]이 들었대요. | Apparently a burglar broke into next door last night.
+sobangseo | 소방서 | fire station | n
+= [[소방서]]는 일일구로 전화하면 돼요. | Call 119 for the fire service.
+
+# gyotong2 | Getting around
+
+## gyotong2-1 | Roads and transport
+unjeonmyeonheo | 운전면허 | driving licence | n
+= 한국에서 [[운전면허]]를 땄어요. | I got my driving licence in Korea.
+jucha | 주차 | parking | n | 주차하다: to park.
+= 이 건물은 [[주차]]가 무료예요. | Parking in this building is free.
+juchajang | 주차장 | car park | n
+= [[주차장]]에 자리가 없어요. | There are no spaces in the car park.
+sinhodeung | 신호등 | traffic light | n
+= [[신호등]]이 빨간불이에요. 기다리세요. | The light is red. Wait.
+hoengdanbodo | 횡단보도 | pedestrian crossing | n
+= 길은 [[횡단보도]]로 건너세요. | Cross the road at the crossing.
+gosokdoro | 고속도로 | motorway; expressway | n
+= 명절에는 [[고속도로]]가 많이 막혀요. | The motorways get really jammed at holiday time.
+jeongche | 정체 | (traffic) congestion | n
+= 시내에 차량 [[정체]]가 심합니다. | Traffic in the city centre is heavy.
+noseon | 노선 | route; line | n
+= 이 버스 [[노선]]이 바뀌었어요. | This bus route has changed.
+hwanseung | 환승 | transfer (between lines) | n | 환승하다: to transfer.
+= 지하철에서 버스로 [[환승]]하면 요금이 싸요. | It's cheaper if you transfer from subway to bus.
+gyotongkadeu | 교통카드 | transport card | n
+= [[교통카드]]를 충전해야 해요. | I need to top up my transport card.
+makcha | 막차 | last train; last bus | n
+= [[막차]]를 놓쳐서 택시를 탔어요. | I missed the last train, so I took a taxi.
+cheotcha | 첫차 | first train; first bus | n
+= [[첫차]]는 다섯 시 반에 있어요. | The first train is at half past five.
+seunggaek | 승객 | passenger | n
+= 이 버스에는 [[승객]]이 별로 없어요. | There aren't many passengers on this bus.
+gisanim | 기사님 | driver (polite) | n
+= [[기사님]], 여기서 내려 주세요. | Driver, please let me off here.
+sokdo | 속도 | speed | n
+= 학교 앞에서는 [[속도]]를 줄이세요. | Slow down outside schools.
+anjeonbelteu | 안전벨트 | seat belt | n
+= 차를 타면 [[안전벨트]]를 매세요. | Fasten your seat belt when you get in the car.
+jigakhada | 지각하다 | to be late (for school, work) | v
+= 버스가 늦게 와서 [[지각했어요]]. | The bus came late, so I was late for work.
+banghyang | 방향 | direction | n
+= 시청 [[방향]]으로 가는 버스를 타세요. | Take a bus heading towards City Hall.
+bandaepyeon | 반대편 | opposite side | n
+= 길 [[반대편]]에서 버스를 타세요. | Catch the bus on the other side of the road.
+doro | 도로 | roadway; road | n
+= 눈이 와서 [[도로]]가 미끄러워요. | The roads are slippery because of the snow.
+mikkeureopda | 미끄럽다 | to be slippery | adj | ㅂ-irregular: 미끄러워요.
+= 바닥이 [[미끄러우니까]] 조심하세요. | The floor's slippery, so be careful.
+geoleogada | 걸어가다 | to walk (somewhere) | v
+= 회사까지 [[걸어가요]]. | I walk to work.
+jimeul-buchida | 짐을 부치다 | to check in luggage | exp
+= 공항에서 [[짐을 부쳤어요]]. | I checked in my bag at the airport.
+yeonchak | 연착 | delay (of a train or plane) | n | 연착되다: to be delayed.
+= 비행기가 두 시간 [[연착]]됐어요. | The flight was delayed by two hours.
+
+# jip3 | Housing
+
+## jip3-1 | Renting and living
+jeonse | 전세 | jeonse (lump-sum deposit lease) | n | A Korean lease: a large deposit instead of monthly rent.
+= [[전세]]로 아파트를 구했어요. | I found a flat on a jeonse lease.
+bojeunggeum | 보증금 | deposit (on a rental) | n
+= [[보증금]]은 천만 원이에요. | The deposit is ten million won.
+gwanribi | 관리비 | maintenance fee | n
+= 월세에 [[관리비]]가 포함돼 있어요? | Is the maintenance fee included in the rent?
+jipjuin | 집주인 | landlord | n
+= [[집주인]]이 월세를 올렸어요. | The landlord put the rent up.
+budongsan | 부동산 | estate agent's; real estate | n
+= [[부동산]]에 가서 집을 알아봤어요. | I went to an estate agent's and looked at flats.
+gyeyakseo | 계약서 | contract (document) | n
+= [[계약서]]를 잘 읽고 서명하세요. | Read the contract carefully before you sign.
+isatjim | 이삿짐 | belongings (for a move) | n | 이삿짐센터: removal company.
+= [[이삿짐]]을 싸는 데 하루가 걸렸어요. | It took a whole day to pack for the move.
+cheunggan-soeum | 층간 소음 | noise between floors | n | A common complaint in Korean flats.
+= 위층 [[층간 소음]] 때문에 잠을 못 자요. | I can't sleep because of noise from upstairs.
+soeum | 소음 | noise | n
+= 공사 [[소음]]이 너무 심해요. | The construction noise is terrible.
+gongsa | 공사 | construction work | n
+= 집 앞에서 도로 [[공사]]를 하고 있어요. | They're doing roadworks in front of the house.
+nanbang | 난방 | heating | n
+= 겨울에는 [[난방]]비가 많이 나와요. | Heating bills are high in winter.
+gaseu | 가스 | gas | n
+= 나가기 전에 [[가스]]를 꼭 확인하세요. | Make sure to check the gas before going out.
+sudo | 수도 | water supply; tap | n | 수도 요금: water bill.
+= [[수도]]에서 물이 안 나와요. | There's no water coming out of the tap.
+byeok | 벽 | wall | n
+= [[벽]]에 그림을 걸었어요. | I hung a picture on the wall.
+badak | 바닥 | floor (surface); ground | n
+= [[바닥]]에 앉아서 밥을 먹어요. | We sit on the floor to eat.
+cheonjang | 천장 | ceiling | n
+= [[천장]]이 높아서 방이 넓어 보여요. | The high ceiling makes the room look bigger.
+gyedan | 계단 | stairs | n
+= 엘리베이터가 고장 나서 [[계단]]으로 올라갔어요. | The lift was broken, so I took the stairs.
+hyeongwan | 현관 | front door; entrance hall | n
+= 신발은 [[현관]]에서 벗으세요. | Take your shoes off at the door.
+beranda | 베란다 | balcony; veranda | n
+= [[베란다]]에서 빨래를 말려요. | I dry my washing on the balcony.
+malrida | 말리다 | to dry | v
+= 머리를 [[말리고]] 나갈게요. | I'll dry my hair and head out.
+gyeongbisil | 경비실 | security office (in a building) | n
+= 택배는 [[경비실]]에 맡겨 주세요. | Please leave parcels at the security office.
+banryeodongmul | 반려동물 | pet | n
+= 이 아파트는 [[반려동물]]을 키울 수 있어요. | You can keep pets in this flat.
+honja-salda | 혼자 살다 | to live alone | exp
+= [[혼자 산]] 지 오 년 됐어요. | I've lived alone for five years.
+jipdeuli | 집들이 | housewarming | n
+= 이사하고 친구들을 불러서 [[집들이]]를 했어요. | After moving I had friends round for a housewarming.
+
+# maeum | Feelings and attitudes
+
+## maeum-1 | How it felt
+jasingam | 자신감 | confidence | n | 자신이 있다: to be confident.
+= 연습을 많이 해서 [[자신감]]이 생겼어요. | I've gained confidence from lots of practice.
+jasin-itda | 자신 있다 | to be confident | exp
+= 요리는 [[자신 있어요]]. | I'm confident about cooking.
+bulanhada | 불안하다 | to be anxious; to be uneasy | adj
+= 혼자 외국에 가니까 좀 [[불안해요]]. | I'm a bit anxious about going abroad alone.
+danghwanghada | 당황하다 | to be flustered; to be taken aback | v
+= 갑자기 질문을 받아서 [[당황했어요]]. | I was flustered when they suddenly asked me a question.
+eokulhada | 억울하다 | to feel wronged; to be unfair | adj
+= 제 잘못이 아닌데 혼나서 [[억울해요]]. | I got told off for something that wasn't my fault — it's so unfair.
+geuripda | 그립다 | to miss; to long for | adj | ㅂ-irregular: 그리워요.
+= 고향 음식이 [[그리워요]]. | I miss the food from home.
+bogo-sipda | 보고 싶다 | to miss (someone) | exp
+= 가족이 너무 [[보고 싶어요]]. | I really miss my family.
+soksanghada | 속상하다 | to be upset | adj
+= 시험을 잘 못 봐서 [[속상해요]]. | I'm upset that the exam went badly.
+uulhada | 우울하다 | to be depressed; to feel down | adj
+= 비가 오면 기분이 [[우울해요]]. | I feel down when it rains.
+gidae | 기대 | expectation; anticipation | n | 기대하다: to look forward to.
+= 여행을 많이 [[기대]]하고 있어요. | I'm really looking forward to the trip.
+gidaedoeda | 기대되다 | to be looking forward to | v
+= 내일 콘서트가 정말 [[기대돼요]]. | I'm really looking forward to tomorrow's concert.
+seolreda | 설레다 | to have butterflies; to be excited | v
+= 첫 출근이라서 [[설레요]]. | I've got butterflies because it's my first day at work.
+jiruhada | 지루하다 | to be tedious; to be boring; to be bored | adj
+= 회의가 너무 길어서 [[지루했어요]]. | The meeting was so long it was boring.
+gamsa | 감사 | gratitude; thanks | n | 감사하다: to thank.
+= 부모님께 [[감사]]의 편지를 썼어요. | I wrote my parents a thank-you letter.
+mianhada | 미안하다 | to be sorry | adj
+= 약속을 못 지켜서 [[미안해요]]. | I'm sorry I couldn't keep my promise.
+banseonghada | 반성하다 | to reflect on (one's mistake) | v
+= 제 잘못을 [[반성하고]] 있어요. | I'm thinking hard about what I did wrong.
+yongseohada | 용서하다 | to forgive | v
+= 한 번만 [[용서해]] 주세요. | Please forgive me just this once.
+hwareul-naeda | 화를 내다 | to get angry (at someone) | exp | 화가 나다: to be angry.
+= 작은 일에 [[화를 내지]] 마세요. | Don't get angry over little things.
+honnada | 혼나다 | to be told off | v
+= 늦게 들어와서 엄마한테 [[혼났어요]]. | I got told off by Mum for coming home late.
+geop | 겁 | fear | n | 겁이 나다: to be scared; 겁이 많다: to be easily scared.
+= 저는 [[겁]]이 많아서 공포 영화를 못 봐요. | I scare easily, so I can't watch horror films.
+geungjeongjeok | 긍정적 | positive | n | 긍정적이다 / 부정적이다.
+= 그 사람은 항상 [[긍정적]]으로 생각해요. | She always thinks positively.
+bujeongjeok | 부정적 | negative | n
+= 너무 [[부정적]]으로 생각하지 마세요. | Don't be so negative.
+gwansimeul-gatda | 관심을 갖다 | to take an interest | exp
+= 요즘 환경 문제에 [[관심을 갖게]] 됐어요. | I've started taking an interest in environmental issues.
+heungmi | 흥미 | curiosity; interest | n
+= 역사에 [[흥미]]가 생겼어요. | I've become interested in history.
+maeumi-pyeonhada | 마음이 편하다 | to be at ease | exp
+= 집에 오니까 [[마음이 편해요]]. | I feel at ease now I'm home.
+maeumi-apeuda | 마음이 아프다 | to be heartbroken; to feel for | exp
+= 그 뉴스를 보고 [[마음이 아팠어요]]. | That news broke my heart.
+seuteureseureul-pulda | 스트레스를 풀다 | to relieve stress | exp
+= 노래방에서 [[스트레스를 풀어요]]. | I relieve stress at karaoke.
+gibun-jeonhwan | 기분 전환 | a change of mood; refreshing oneself | n
+= [[기분 전환]]으로 머리를 잘랐어요. | I had my hair cut for a change.
+manjok | 만족 | satisfaction | n
+= 손님들의 [[만족]]이 가장 중요해요. | Customer satisfaction comes first.
+
+# gaenyeom | Ideas and abstract words
+
+## gaenyeom-1 | Reasons, purposes and kinds
+iyu | 이유 | reason | n
+= 늦은 [[이유]]가 뭐예요? | What's your reason for being late?
+mokjeok | 목적 | purpose | n
+= 여행 [[목적]]이 뭐예요? | What's the purpose of your trip?
+jangjeom | 장점 | strength; advantage | n
+= 이 집의 [[장점]]은 역에서 가까운 거예요. | This flat's advantage is that it's close to the station.
+danjeom | 단점 | weakness; drawback | n
+= 제 [[단점]]은 성격이 급한 거예요. | My weakness is that I'm impatient.
+teukjing | 특징 | feature; characteristic | n
+= 이 식당의 [[특징]]은 음식이 매운 거예요. | This restaurant's speciality is spicy food.
+jongryu | 종류 | kind; type | n
+= 김치에는 여러 [[종류]]가 있어요. | There are lots of kinds of kimchi.
+gihoe | 기회 | chance; opportunity | n
+= 좋은 [[기회]]를 놓치지 마세요. | Don't miss a good opportunity.
+jogeon | 조건 | condition; terms | n
+= 이 회사는 근무 [[조건]]이 좋아요. | This company has good working conditions.
+gijun | 기준 | standard; criterion | n
+= 집을 고르는 [[기준]]이 뭐예요? | What do you look for when you choose a house?
+gwajeong | 과정 | process; course | n
+= 결과보다 [[과정]]이 중요해요. | The process matters more than the result.
+dangye | 단계 | stage; step | n
+= 첫 번째 [[단계]]는 재료를 준비하는 거예요. | The first step is to get the ingredients ready.
+sujun | 수준 | level; standard | n
+= 제 한국어 [[수준]]에 맞는 책을 찾고 있어요. | I'm looking for a book at my level of Korean.
+gachi-n | 가치 | value; worth | n
+= 이 경험은 돈보다 [[가치]]가 있어요. | This experience is worth more than money.
+uimi | 의미 | significance; meaning | n
+= 이 선물은 저에게 큰 [[의미]]가 있어요. | This present means a lot to me.
+yeokhal | 역할 | role | n
+= 부모의 [[역할]]은 정말 중요해요. | A parent's role is really important.
+ipjang | 입장 | position; standpoint; entry | n
+= 제 [[입장]]도 생각해 주세요. | Please think about it from my side too.
+taedo | 태도 | attitude | n
+= 수업 [[태도]]가 좋은 학생이에요. | He's a student with a good attitude in class.
+haengdong | 행동 | behaviour; action | n
+= 말보다 [[행동]]이 중요해요. | Actions speak louder than words.
+gyeonghyang | 경향 | tendency; trend | n
+= 요즘 혼자 여행하는 [[경향]]이 있어요. | There's a trend towards travelling alone these days.
+bangsik | 방식 | manner; way of doing | n
+= 사람마다 공부하는 [[방식]]이 달라요. | Everyone studies in their own way.
+sangtae | 상태 | state; condition | n
+= 환자의 [[상태]]가 좋아졌어요. | The patient's condition has improved.
+bubun | 부분 | part | n
+= 이 [[부분]]이 잘 이해가 안 돼요. | I don't quite understand this part.
+jeonche | 전체 | the whole; overall | n
+= [[전체]] 학생의 반이 기숙사에 살아요. | Half of all students live in the dorm.
+ilbu | 일부 | a portion; some; part | n
+= 월급의 [[일부]]를 부모님께 드려요. | I give part of my salary to my parents.
+pyeonggyun | 평균 | average | n
+= 반 [[평균]] 점수가 팔십 점이에요. | The class average is eighty points.
+jeomsu | 점수 | score; marks | n
+= 시험에서 좋은 [[점수]]를 받았어요. | I got a good score in the exam.
+sunseo | 순서 | sequence; order | n
+= [[순서]]대로 줄을 서 주세요. | Please queue in order.
+gongtongjeom | 공통점 | something in common | n | 차이점: difference.
+= 우리는 [[공통점]]이 많아요. | We have a lot in common.
+chaijeom | 차이점 | point of difference | n
+= 두 나라 문화의 [[차이점]]이 뭐예요? | What are the differences between the two countries' cultures?
+hyeonsil | 현실 | reality | n
+= 꿈과 [[현실]]은 달라요. | Dreams and reality are different.
+sedae | 세대 | generation | n
+= [[세대]]마다 생각이 달라요. | Every generation thinks differently.
+noin | 노인 | elderly person | n
+= [[노인]] 인구가 늘고 있어요. | The elderly population is growing.
+cheongsonyeon | 청소년 | young people; teenagers | n
+= [[청소년]]들은 스마트폰을 많이 써요. | Teenagers use their smartphones a lot.
+seongin | 성인 | grown-up (legal adult); adult | n
+= 이 영화는 [[성인]]만 볼 수 있어요. | This film is adults only.
+namnyeo | 남녀 | men and women | n
+= [[남녀]] 모두 참여할 수 있어요. | Both men and women can take part.
+gaein | 개인 | individual; personal | n
+= 이건 제 [[개인]] 생각이에요. | That's just my personal opinion.
+danche | 단체 | group; organisation | n | 단체 여행: group tour.
+= [[단체]] 여행은 싸지만 자유 시간이 적어요. | Group tours are cheap, but there's little free time.
+
+# dongsa3 | Verbs for everyday Korean
+
+## dongsa3-1 | Doing and changing
+jegonghada | 제공하다 | to provide; to offer | v
+= 호텔에서 무료로 아침을 [[제공해요]]. | The hotel provides free breakfast.
+pohamhada | 포함하다 | to include | v | 포함되다: to be included.
+= 가격에 세금이 [[포함돼]] 있어요. | Tax is included in the price.
+yujihada | 유지하다 | to maintain; to keep up | v
+= 건강을 [[유지하려면]] 꾸준히 운동해야 해요. | You have to exercise regularly to stay healthy.
+hwalyonghada | 활용하다 | to make use of | v
+= 남은 음식을 [[활용해서]] 요리했어요. | I cooked using up the leftovers.
+seontaekhada | 선택하다 | to select; to choose | v
+= 두 가지 중에서 하나를 [[선택하세요]]. | Choose one of the two.
+silsihada | 실시하다 | to carry out; to hold | v | Formal.
+= 다음 주에 건강 검진을 [[실시합니다]]. | Health check-ups will be held next week.
+gaeseonhada | 개선하다 | to improve | v
+= 서비스를 [[개선하려고]] 노력하고 있어요. | We're working to improve our service.
+jeondalhada | 전달하다 | to pass on; to deliver | v
+= 이 말을 부장님께 [[전달해]] 주세요. | Please pass this on to the department head.
+hwakindoeda | 확인되다 | to be confirmed | v
+= 예약이 [[확인됐습니다]]. | Your booking has been confirmed.
+gyeoljeongdoeda | 결정되다 | to be decided | v
+= 회의 날짜가 [[결정됐어요]]. | The meeting date has been decided.
+sijakdoeda | 시작되다 | to begin | v
+= 공연이 곧 [[시작됩니다]]. | The performance will begin shortly.
+chwisodoeda | 취소되다 | to be cancelled | v
+= 비 때문에 경기가 [[취소됐어요]]. | The match was called off because of rain.
+byeongyeonghada | 변경하다 | to change; to alter | v | Formal 바꾸다.
+= 예약 날짜를 [[변경하고]] 싶어요. | I'd like to change the date of my booking.
+junbidoeda | 준비되다 | to be ready | v
+= 식사가 [[준비됐어요]]. | Dinner's ready.
+haegyeoldoeda | 해결되다 | to be solved | v
+= 문제가 잘 [[해결됐어요]]. | The problem's been sorted out.
+iruda | 이루다 | to achieve; to realise | v
+= 꿈을 [[이루기]] 위해서 열심히 해요. | I work hard to make my dream come true.
+geukbokhada | 극복하다 | to overcome | v
+= 어려움을 [[극복하고]] 성공했어요. | She overcame her difficulties and succeeded.
+gyeokda | 겪다 | to go through; to experience | v
+= 외국 생활에서 어려움을 많이 [[겪었어요]]. | I went through a lot of difficulties living abroad.
+beotida | 버티다 | to hold out; to bear | v
+= 조금만 더 [[버티면]] 방학이에요. | Hang on a bit longer and it's the holidays.
+pogihada | 포기하다 | to give up | v
+= 힘들어도 [[포기하지]] 마세요. | Don't give up even when it's hard.
+gyesokhada | 계속하다 | to continue | v
+= 이야기를 [[계속하세요]]. | Go on with your story.
+meomchuda | 멈추다 | to stop | v
+= 갑자기 버스가 [[멈췄어요]]. | The bus suddenly stopped.
+jupda | 줍다 | to pick up | v | ㅂ-irregular: 주워요.
+= 길에서 지갑을 [[주웠어요]]. | I picked up a wallet in the street.
+tteoleotteurida | 떨어뜨리다 | to drop | v
+= 휴대폰을 바닥에 [[떨어뜨렸어요]]. | I dropped my phone on the floor.
+kkaejida | 깨지다 | to break; to be broken | v
+= 컵이 [[깨졌어요]]. | The cup broke.
+manggajida | 망가지다 | to be broken; to be ruined | v
+= 우산이 바람에 [[망가졌어요]]. | My umbrella was wrecked by the wind.
+ilda | 잃다 | to lose (for good) | v
+= 사고로 가족을 [[잃었어요]]. | He lost his family in an accident.
+eotda | 얻다 | to gain; to get | v
+= 이번 여행에서 많은 것을 [[얻었어요]]. | I gained a lot from this trip.
+ssatda | 쌓다 | to build up; to pile up | v
+= 다양한 경험을 [[쌓고]] 싶어요. | I want to build up all kinds of experience.
+ssatida | 쌓이다 | to pile up; to accumulate | v
+= 일이 너무 많이 [[쌓였어요]]. | My work has really piled up.
+nanuda | 나누다 | to share; to divide | v
+= 케이크를 네 조각으로 [[나눴어요]]. | I cut the cake into four pieces.
+chaeuda | 채우다 | to fill | v
+= 컵에 물을 [[채워]] 주세요. | Please fill the cup with water.
+biuda | 비우다 | to empty | v
+= 쓰레기통 좀 [[비워]] 주세요. | Please empty the bin.
+bida | 비다 | to be empty | v | Usually 비어 있다.
+= 이 자리 [[비었어요]]? | Is this seat free?
+makhida | 막히다 | to be blocked; to be jammed | v
+= 퇴근 시간이라서 길이 [[막혀요]]. | It's rush hour, so the roads are jammed.
+yeolrida | 열리다 | to be opened; to be held | v
+= 이번 주말에 축제가 [[열려요]]. | A festival is being held this weekend.
+dathida | 닫히다 | to be closed; to close | v
+= 바람 때문에 문이 [[닫혔어요]]. | The door blew shut.
+geolda | 걸다 | to hang; to make (a call) | v | ㄹ-stem: 걸어요.
+= 벽에 달력을 [[걸었어요]]. | I hung a calendar on the wall.
+deulrida | 들리다 | to be heard; to sound | v
+= 밖에서 이상한 소리가 [[들려요]]. | I can hear a strange noise outside.
+boida | 보이다 | to be seen; to look | v
+= 여기서 바다가 [[보여요]]. | You can see the sea from here.
+palrida | 팔리다 | to be sold; to sell | v
+= 그 책은 벌써 다 [[팔렸어요]]. | That book has already sold out.
+japda | 잡다 | to catch; to hold; to grab | v
+= 택시를 [[잡기]]가 어려워요. | It's hard to get a taxi.
+japhida | 잡히다 | to be caught | v
+= 도둑이 경찰에게 [[잡혔어요]]. | The thief was caught by the police.
+nolrida | 놀리다 | to tease | v
+= 친구들이 제 발음을 [[놀렸어요]]. | My friends teased me about my pronunciation.
+utgida | 웃기다 | to be funny; to make laugh | adj
+= 그 영화 정말 [[웃겨요]]. | That film's hilarious.
+ulrida | 울리다 | to ring; to make (someone) cry | v
+= 회의 중에 전화가 [[울렸어요]]. | The phone rang during the meeting.
+kkaeda | 깨다 | to wake up; to break | v
+= 시끄러워서 잠이 [[깼어요]]. | The noise woke me up.
+kkaeuda | 깨우다 | to wake (someone) up | v
+= 내일 일곱 시에 [[깨워]] 주세요. | Please wake me at seven tomorrow.
+iphida | 입히다 | to dress (someone) | v
+= 아이에게 따뜻한 옷을 [[입혔어요]]. | I dressed the child in warm clothes.
+meokida | 먹이다 | to feed | v
+= 아기에게 우유를 [[먹였어요]]. | I fed the baby milk.
+taeuda | 태우다 | to give a ride; to burn | v
+= 친구를 차에 [[태워서]] 집까지 데려다줬어요. | I gave my friend a lift home.
+deryeodajuda | 데려다주다 | to take (someone) home; to drop off | v
+= 늦었으니까 집까지 [[데려다줄게요]]. | It's late, so I'll walk you home.
+gajyeodajuda | 가져다주다 | to bring (to someone) | v
+= 물 좀 [[가져다줄래요]]? | Could you bring me some water?
+alaboda | 알아보다 | to look into; to recognise | v
+= 비행기 표 가격을 [[알아봤어요]]. | I looked into plane ticket prices.
+chataoda | 찾아오다 | to come to see; to visit | v
+= 옛날 학생이 학교에 [[찾아왔어요]]. | A former student came to visit the school.
+chatagada | 찾아가다 | to go to see | v
+= 궁금한 게 있으면 선생님을 [[찾아가세요]]. | If you have questions, go and see the teacher.
+dolryeojuda | 돌려주다 | to give back; to return | v
+= 빌린 책을 [[돌려줬어요]]. | I returned the book I borrowed.
+baraboda | 바라보다 | to look at; to gaze | v
+= 창밖을 [[바라보면서]] 커피를 마셨어요. | I drank coffee gazing out of the window.
+salpyeoboda | 살펴보다 | to look over; to examine | v
+= 계약서를 꼼꼼히 [[살펴보세요]]. | Look over the contract carefully.
+neukkyeojida | 느껴지다 | to be felt; to feel | v
+= 바람이 차갑게 [[느껴져요]]. | The wind feels cold.
+jeongridoeda | 정리되다 | to be tidied; to be sorted | v
+= 방이 깨끗하게 [[정리됐어요]]. | The room's been tidied.
+ikhida | 익히다 | to master; to learn; to cook through | v
+= 새로운 기술을 [[익혔어요]]. | I picked up a new skill.
+tteooreuda | 떠오르다 | to spring to mind; to rise | v | 르-irregular: 떠올라요.
+= 좋은 생각이 [[떠올랐어요]]. | A good idea came to me.
+natanada | 나타나다 | to appear | v
+= 갑자기 고양이가 [[나타났어요]]. | A cat suddenly appeared.
+sarajida | 사라지다 | to disappear | v
+= 지갑이 [[사라졌어요]]. | My wallet has disappeared.
+sumda | 숨다 | to hide | v
+= 아이가 문 뒤에 [[숨었어요]]. | The child hid behind the door.
+sumgida | 숨기다 | to hide (something) | v
+= 선물을 옷장 안에 [[숨겼어요]]. | I hid the present in the wardrobe.
+datuda | 다투다 | to quarrel | v
+= 사소한 일로 동생과 [[다퉜어요]]. | I quarrelled with my brother over something trivial.
+ttaragada | 따라가다 | to go along behind; to follow | v
+= 가이드를 [[따라가세요]]. | Follow the guide.
+jinagada | 지나가다 | to pass by | v
+= 버스가 그냥 [[지나갔어요]]. | The bus went straight past.
+
+# hyeongyong3 | Describing and judging
+
+## hyeongyong3-1 | Adjectives
+dayanghada | 다양하다 | to be diverse; to be various | adj
+= 이 시장에는 [[다양한]] 음식이 있어요. | There's all kinds of food at this market.
+jeokdanghada | 적당하다 | to be suitable; to be just right | adj
+= 운동은 [[적당하게]] 하는 게 좋아요. | It's best to exercise in moderation.
+ttwieonada | 뛰어나다 | to be outstanding | adj
+= 그 학생은 수학 실력이 [[뛰어나요]]. | That student is outstanding at maths.
+bulganeunghada | 불가능하다 | to be impossible | adj
+= 하루에 다 하는 건 [[불가능해요]]. | It's impossible to do it all in a day.
+hwaksilhada | 확실하다 | to be certain; to be sure | adj
+= 내일 비가 오는지 [[확실하지]] 않아요. | It's not certain whether it'll rain tomorrow.
+bunmyeonghada | 분명하다 | to be obvious; to be clear | adj
+= 그 사람이 거짓말을 한 게 [[분명해요]]. | It's obvious he lied.
+jeonghwakhada | 정확하다 | to be accurate; to be exact | adj
+= 시간을 [[정확하게]] 알려 주세요. | Please tell me the exact time.
+kkujunhada | 꾸준하다 | to be steady; to be consistent | adj
+= [[꾸준한]] 노력이 중요해요. | Steady effort is what counts.
+eomgyeokhada | 엄격하다 | to be strict | adj
+= 우리 아버지는 아주 [[엄격하세요]]. | My father is very strict.
+dokteukhada | 독특하다 | to be unique; to be unusual | adj
+= 이 카페는 인테리어가 [[독특해요]]. | This café has an unusual interior.
+pyeongbeomhada | 평범하다 | to be ordinary | adj
+= 저는 [[평범한]] 회사원이에요. | I'm an ordinary office worker.
+heunhada | 흔하다 | to be common | adj
+= 이 이름은 한국에서 [[흔해요]]. | This name is common in Korea.
+deumulda | 드물다 | to be rare | adj | ㄹ-stem: 드물어요.
+= 요즘 손으로 편지를 쓰는 사람은 [[드물어요]]. | Few people write letters by hand these days.
+natseolda | 낯설다 | to be unfamiliar; to be strange | adj | ㄹ-stem: 낯설어요.
+= 처음에는 모든 게 [[낯설었어요]]. | At first everything felt strange.
+eosaekhada | 어색하다 | to be awkward | adj
+= 처음 만나서 좀 [[어색했어요]]. | It was a bit awkward meeting for the first time.
+jayeonseureopda | 자연스럽다 | to be natural | adj | ㅂ-irregular.
+= 한국어가 아주 [[자연스러워요]]. | Your Korean sounds very natural.
+baramjikhada | 바람직하다 | to be desirable | adj
+= 아이들에게 [[바람직한]] 습관을 가르쳐야 해요. | We should teach children good habits.
+simgakhada | 심각하다 | to be serious; to be grave | adj
+= 환경 문제가 [[심각해요]]. | Environmental problems are serious.
+sasohada | 사소하다 | to be trivial | adj
+= [[사소한]] 일로 싸우지 마세요. | Don't fight over little things.
+sobakhada | 소박하다 | to be modest; to be simple | adj
+= [[소박한]] 결혼식을 하고 싶어요. | I'd like a simple wedding.
+hwaryeohada | 화려하다 | to be fancy; to be colourful | adj
+= 그 가수의 무대는 정말 [[화려했어요]]. | The singer's stage was really spectacular.
+kkalkkeumhada | 깔끔하다 | to be neat; to be tidy | adj
+= 방이 아주 [[깔끔하네요]]. | Your room is very tidy.
+jijeobunhada | 지저분하다 | to be messy; to be dirty | adj
+= 책상이 너무 [[지저분해요]]. | The desk is really messy.
+sangkwaehada | 상쾌하다 | to be refreshing; to be fresh | adj
+= 아침 공기가 [[상쾌해요]]. | The morning air is fresh.
+mudeopda | 무덥다 | to be hot and humid | adj | ㅂ-irregular: 무더워요.
+= 오늘은 정말 [[무더워요]]. | It's really muggy today.
+chingeunhada | 친근하다 | to be friendly; to be familiar | adj
+= 그 선생님은 학생들에게 [[친근해요]]. | That teacher is friendly with the students.
+seongsukhada | 성숙하다 | to be mature | adj
+= 나이에 비해서 [[성숙해요]]. | She's mature for her age.
+eorida | 어리다 | to be young (child) | adj
+= [[어린]] 아이들은 이 영화를 볼 수 없어요. | Young children can't see this film.
+neulda-v | 늙다 | to grow old | v
+= 부모님이 많이 [[늙으셨어요]]. | My parents have aged a lot.
+nalssinhada | 날씬하다 | to be slim | adj
+= 언니는 키가 크고 [[날씬해요]]. | My sister is tall and slim.
+ttungttunghada | 뚱뚱하다 | to be fat | adj
+= 우리 고양이는 좀 [[뚱뚱해요]]. | Our cat's a bit fat.
+jalsaenggida | 잘생기다 | to be good-looking | v | Used in the past form: 잘생겼어요.
+= 그 배우는 정말 [[잘생겼어요]]. | That actor is really handsome.
+motsaenggida | 못생기다 | to be ugly | v | Past form: 못생겼어요.
+= 이 강아지는 [[못생겼지만]] 귀여워요. | This puppy is ugly but cute.
+oemo | 외모 | appearance; looks | n
+= 사람을 [[외모]]로 판단하면 안 돼요. | You shouldn't judge people by their looks.
+moseup | 모습 | figure; look; appearance | n
+= 열심히 일하는 [[모습]]이 멋있어요. | You look great when you're working hard.
+pigonhae-boida | 피곤해 보이다 | to look tired | exp
+= 오늘 좀 [[피곤해 보여요]]. | You look a bit tired today.
+
+## hyeongyong3-2 | Adverbs
+jeomcha | 점차 | by degrees; gradually | adv | Written; spoken 점점.
+= 날씨가 [[점차]] 따뜻해지고 있습니다. | The weather is gradually getting warmer.
+kkujunhi | 꾸준히 | steadily; consistently | adv
+= [[꾸준히]] 연습하면 실력이 늘어요. | If you practise steadily, you'll improve.
+ohiryeo | 오히려 | rather; on the contrary | adv
+= 약을 먹었는데 [[오히려]] 더 아파요. | I took the medicine but I feel worse, if anything.
+gyeolguk | 결국 | in the end; eventually | adv
+= [[결국]] 시험에 합격했어요. | In the end I passed the exam.
+yeoksi | 역시 | as expected; also | adv
+= [[역시]] 엄마 음식이 최고예요. | Mum's cooking really is the best.
+machimnae | 마침내 | finally; at last | adv
+= [[마침내]] 꿈을 이뤘어요. | At last I made my dream come true.
+hankkeobeone | 한꺼번에 | all at once | adv
+= 일이 [[한꺼번에]] 몰려서 너무 바빠요. | Everything came at once, so I'm really busy.
+jeojeolro | 저절로 | by itself; automatically | adv
+= 문이 [[저절로]] 열렸어요. | The door opened by itself.
+ilbureo | 일부러 | on purpose | adv
+= [[일부러]] 그런 거 아니에요. | I didn't do it on purpose.
+uyeonhi | 우연히 | by chance | adv
+= 길에서 [[우연히]] 옛날 친구를 만났어요. | I ran into an old friend in the street by chance.
+jebal | 제발 | please (begging) | adv
+= [[제발]] 조용히 해 주세요. | Please, be quiet.
+amuri | 아무리 | however (much) | adv | With ~아/어도: 아무리 바빠도.
+= [[아무리]] 바빠도 아침은 꼭 먹어요. | However busy I am, I always eat breakfast.
+charari | 차라리 | might as well; rather | adv
+= 이렇게 막히면 [[차라리]] 걸어가는 게 낫겠어요. | If it's this jammed, we might as well walk.
+birok | 비록 | even though | adv | With ~지만 or ~아/어도.
+= [[비록]] 작은 집이지만 행복해요. | It may be a small house, but we're happy.
+sangdanghi | 상당히 | considerably; quite | adv
+= 시험이 [[상당히]] 어려웠어요. | The exam was pretty difficult.
+kkwae | 꽤 | quite; fairly | adv
+= 오늘 [[꽤]] 춥네요. | It's quite cold today.
+goengjanghi | 굉장히 | extremely; tremendously | adv
+= 공연이 [[굉장히]] 좋았어요. | The show was terrific.
+daedanhi | 대단히 | greatly; very (formal) | adv | Formal.
+= [[대단히]] 감사합니다. | Thank you very much.
+yakgan | 약간 | slightly; a little | adv
+= 국이 [[약간]] 짜요. | The soup's a little salty.
+chungbunhi | 충분히 | enough; fully | adv
+= 시간은 [[충분히]] 있어요. | There's plenty of time.
+swipge | 쉽게 | easily | adv
+= 이 문제는 [[쉽게]] 풀 수 있어요. | You can solve this problem easily.
+molrae | 몰래 | secretly | adv
+= 친구 생일 파티를 [[몰래]] 준비했어요. | We secretly prepared a birthday party for our friend.
+seuseuro | 스스로 | oneself; on one's own | adv
+= 아이가 [[스스로]] 옷을 입었어요. | The child got dressed by herself.
+kkeutkkaji | 끝까지 | to the end | adv
+= 포기하지 말고 [[끝까지]] 하세요. | Don't give up — see it through to the end.
+dangyeonhi | 당연히 | naturally; of course | adv
+= [[당연히]] 도와줄게요. | Of course I'll help.
+wonrae | 원래 | originally; by nature | adv
+= [[원래]] 매운 음식을 못 먹었어요. | Originally I couldn't eat spicy food.
+siljero | 실제로 | actually; in reality | adv
+= 사진보다 [[실제로]] 보니까 더 예뻐요. | It's prettier in real life than in the photos.
+juro | 주로 | mainly; mostly | adv
+= 주말에는 [[주로]] 집에서 쉬어요. | At weekends I mostly rest at home.
+daegae | 대개 | generally; usually | adv
+= 한국 사람들은 [[대개]] 빨리 먹어요. | Koreans generally eat quickly.
+choedaehan | 최대한 | as much as possible | adv
+= [[최대한]] 빨리 갈게요. | I'll be there as fast as I can.
+jeokeodo | 적어도 | at least | adv
+= [[적어도]] 하루에 물을 여덟 잔 마시세요. | Drink at least eight glasses of water a day.
+ganeunghamyeon | 가능하면 | if possible | adv
+= [[가능하면]] 오늘 끝내 주세요. | If possible, please finish it today.
+ttaro | 따로 | separately | adv
+= 계산은 [[따로]] 할게요. | We'll pay separately.
+micheo | 미처 | (not) yet; (not) in time | adv | With a negative.
+= [[미처]] 생각하지 못했어요. | It hadn't even occurred to me.
+
+## hyeongyong3-3 | Linking ideas
+ttaraseo | 따라서 | therefore; accordingly | conj | Written.
+= 비가 많이 왔다. [[따라서]] 경기는 취소되었다. | It rained heavily. The match was therefore called off.
+banmyeone | 반면에 | on the other hand | adv
+= 형은 조용해요. [[반면에]] 동생은 활발해요. | My older brother is quiet. My younger one, on the other hand, is lively.
+geureondedo | 그런데도 | and yet; even so | conj
+= 열심히 공부했어요. [[그런데도]] 떨어졌어요. | I studied hard. And yet I failed.
+geureoja | 그러자 | whereupon; then | conj
+= 문을 두드렸어요. [[그러자]] 아이가 나왔어요. | I knocked on the door. Then a child came out.
+geureomyeonseo | 그러면서 | while saying so; at the same time | conj
+= 친구가 웃었어요. [[그러면서]] 괜찮다고 했어요. | My friend laughed, saying it was fine.
+geureodaga | 그러다가 | and then (while doing so) | conj
+= 계속 기다렸어요. [[그러다가]] 잠이 들었어요. | I kept waiting, and then fell asleep.
+geuraeya | 그래야 | only then | conj
+= 일찍 자요. [[그래야]] 내일 일찍 일어날 수 있어요. | Go to bed early. That's the only way you'll get up early tomorrow.
+jeuk | 즉 | that is; in other words | adv
+= 다음 주 토요일, [[즉]] 십 일에 만나요. | Let's meet next Saturday, that is, the tenth.
+yereul-deuleo | 예를 들어 | for instance; for example | exp
+= 한국 음식, [[예를 들어]] 김치는 건강에 좋아요. | Korean food — kimchi, for example — is good for you.
+mueotboda | 무엇보다 | above all | adv
+= [[무엇보다]] 건강이 제일 중요해요. | Above all, health is what matters most.
+hanpyeon | 한편 | meanwhile; on the other hand | adv
+= [[한편]] 서울은 맑은 날씨가 계속되겠습니다. | Meanwhile, Seoul will stay clear.
+machangaji | 마찬가지 | the same | n | 마찬가지예요: it's the same.
+= 저도 [[마찬가지]]예요. | Same here.
+deokbun | 덕분 | thanks to | n | ~덕분에: thanks to.
+= 선생님 [[덕분]]에 시험에 합격했어요. | Thanks to you, I passed the exam.
+tat | 탓 | fault; blame | n | ~탓이다: to be the fault of.
+= 늦은 건 제 [[탓]]이에요. | It's my fault we're late.
+daesin | 대신 | instead | n | ~대신에: instead of.
+= 커피 [[대신]] 차를 마셨어요. | I had tea instead of coffee.
+manyak | 만약 | if; in case | adv | With ~(으)면: 만약 비가 오면.
+= [[만약]] 비가 오면 집에 있을 거예요. | If it rains, I'll stay at home.
+daman | 다만 | only; but | adv
+= 좋아요. [[다만]] 시간이 좀 걸려요. | Fine. It'll just take a while.
+mit | 및 | and (formal) | conj | Written: 신청 및 문의.
+= 신청 [[및]] 문의는 홈페이지에서 하세요. | Applications and enquiries via the website.
+ttohan | 또한 | also; as well | adv | Written.
+= 이 제품은 싸고 [[또한]] 품질도 좋습니다. | This product is cheap and also good quality.
+icheoreom | 이처럼 | in this way; like this | adv | Written.
+= [[이처럼]] 환경 문제는 우리 모두의 문제입니다. | Like this, environmental problems are everyone's problem.
+ireotge | 이렇게 | like this; so | adv
+= [[이렇게]] 하면 돼요. | Do it like this.
+geureotge | 그렇게 | like that; so | adv
+= [[그렇게]] 많이 먹으면 배가 아파요. | If you eat that much you'll get a stomach ache.
+
+# yeoga3 | Leisure and travel
+
+## yeoga3-1 | Free time
+yeoga | 여가 | leisure; free time | n | 여가 시간, 여가 활동.
+= [[여가]] 시간에 주로 뭐 해요? | What do you usually do in your free time?
+cheheom | 체험 | (hands-on) experience | n | 체험하다: to try out.
+= 전통 문화 [[체험]] 프로그램에 참여했어요. | I took part in a traditional culture programme.
+sukbak | 숙박 | lodging; accommodation | n
+= [[숙박]]비가 생각보다 비쌌어요. | The accommodation was more expensive than I'd thought.
+iljeongpyo | 일정표 | itinerary | n
+= 여행 [[일정표]]를 만들었어요. | I made an itinerary for the trip.
+gaideu | 가이드 | guide | n
+= [[가이드]]가 설명을 잘해 줬어요. | The guide explained things well.
+myeongso | 명소 | famous sight | n | 관광 명소: tourist attraction.
+= 이곳은 서울의 관광 [[명소]]예요. | This is one of Seoul's tourist attractions.
+yujeokji | 유적지 | historic site | n
+= 경주에는 [[유적지]]가 많아요. | Gyeongju has lots of historic sites.
+matjip | 맛집 | popular restaurant; great place to eat | n
+= 이 동네 [[맛집]]을 알아요? | Do you know any good places to eat around here?
+dangilchigi | 당일치기 | day trip | n
+= 부산으로 [[당일치기]] 여행을 갔어요. | I went on a day trip to Busan.
+baenangyeohaeng | 배낭여행 | backpacking | n
+= 대학생 때 유럽으로 [[배낭여행]]을 갔어요. | I went backpacking round Europe at university.
+sanchaekro | 산책로 | walking path | n
+= 강을 따라 [[산책로]]가 있어요. | There's a walking path along the river.
+gongyeonjang | 공연장 | concert hall; venue | n
+= [[공연장]] 앞에 사람이 많았어요. | There were lots of people in front of the venue.
+jeonsi | 전시 | display; exhibition | n
+= 이번 [[전시]]는 다음 달까지 해요. | This exhibition runs until next month.
+noli | 놀이 | play; game | n
+= 아이들이 공원에서 [[놀이]]를 해요. | The children are playing games in the park.
+deungsanro | 등산로 | hiking trail | n
+= 이 [[등산로]]는 초보자도 갈 수 있어요. | Even beginners can manage this trail.
+jeongsang | 정상 | summit; top | n
+= 두 시간 만에 산 [[정상]]에 도착했어요. | We reached the summit in two hours.
+gyeongheomhada | 경험하다 | to experience | v
+= 다양한 문화를 [[경험하고]] 싶어요. | I want to experience lots of cultures.
+hyusik | 휴식 | rest; break | n
+= 일주일 동안 [[휴식]]이 필요해요. | I need a week's rest.
+hyuil | 휴일 | day off; holiday | n
+= [[휴일]]에는 늦잠을 자요. | I sleep in on my days off.
+neutjam | 늦잠 | sleeping in | n | 늦잠을 자다: to oversleep.
+= [[늦잠]]을 자서 회사에 지각했어요. | I overslept and was late for work.
+yeonhyu | 연휴 | long weekend; consecutive holidays | n
+= 이번 [[연휴]]에는 고향에 내려가요. | I'm going home this long weekend.
+ginyeomsajin | 기념사진 | souvenir photo | n
+= 다 같이 [[기념사진]]을 찍었어요. | We all took a group photo.
+punggyeong | 풍경 | landscape; scenery | n
+= 창밖 [[풍경]]이 그림 같아요. | The view out of the window is like a painting.
+bolgeori | 볼거리 | things to see; attractions | n
+= 이 도시는 [[볼거리]]가 많아요. | There's lots to see in this city.
+meokeulgeori | 먹을거리 | things to eat | n
+= 시장에 [[먹을거리]]가 많아요. | There's lots to eat at the market.
+
+# sobi | Shopping and food
+
+## sobi-1 | Buying and eating
+onrain-syoping | 온라인 쇼핑 | online shopping | n
+= 요즘은 [[온라인 쇼핑]]을 많이 해요. | I do a lot of online shopping these days.
+banpum | 반품 | return (of goods) | n | 반품하다: to return.
+= 사이즈가 안 맞아서 [[반품]]했어요. | It didn't fit, so I sent it back.
+baesong | 배송 | shipping; delivery | n | 배송비: delivery charge.
+= [[배송]]은 이삼 일 걸려요. | Delivery takes two or three days.
+hugi | 후기 | review | n
+= 사기 전에 [[후기]]를 꼭 읽어요. | I always read the reviews before buying.
+gyeolje | 결제 | payment | n | 결제하다: to pay.
+= 카드로 [[결제]]할게요. | I'll pay by card.
+kupon | 쿠폰 | coupon | n
+= 이 [[쿠폰]]을 쓰면 천 원 할인돼요. | Use this coupon and you get a thousand won off.
+jeokrip | 적립 | (loyalty) points; saving up | n
+= 포인트 [[적립]]해 드릴까요? | Shall I add points to your card?
+pumjeol | 품절 | sold out | n
+= 그 신발은 벌써 [[품절]]이에요. | Those shoes are already sold out.
+sinsangpum | 신상품 | new product | n
+= 이번 주에 [[신상품]]이 나왔어요. | New products came out this week.
+yutonggihan | 유통기한 | expiry date | n
+= 우유 [[유통기한]]이 지났어요. | The milk is past its sell-by date.
+jangbogi | 장보기 | grocery shopping | n
+= 주말에는 [[장보기]]를 해요. | I do the grocery shopping at weekends.
+sikpum | 식품 | food (products) | n
+= 이 매장은 건강 [[식품]]을 팔아요. | This shop sells health foods.
+matboda | 맛보다 | to taste; to sample | v
+= 이 소스 좀 [[맛보세요]]. | Have a taste of this sauce.
+sikyok | 식욕 | appetite | n
+= 요즘 [[식욕]]이 없어요. | I haven't got much appetite lately.
+pyeonsikhada | 편식하다 | to be a picky eater | v
+= 아이가 [[편식해서]] 걱정이에요. | I'm worried because my child is a picky eater.
+gwasikhada | 과식하다 | to overeat | v
+= 어제 [[과식해서]] 배가 아파요. | I ate too much yesterday and my stomach hurts.
+yasik | 야식 | late-night snack | n
+= 밤에 [[야식]]으로 치킨을 시켰어요. | We ordered chicken as a late-night snack.
+menyupan | 메뉴판 | menu (card) | n
+= [[메뉴판]] 좀 주세요. | Could I have the menu, please?
+chucheonhada | 추천하다 | to recommend | v
+= 이 식당에서 뭘 [[추천해요]]? | What do you recommend here?
+ingi-menyu | 인기 메뉴 | popular dish | n
+= 이게 이 식당의 [[인기 메뉴]]예요. | This is the restaurant's most popular dish.
+pojanghada | 포장하다 | to wrap; to take away | v
+= 남은 음식은 [[포장해]] 주세요. | Could you box up the leftovers?
+damda | 담다 | to fill (a container); to put in | v
+= 반찬을 그릇에 [[담았어요]]. | I put the side dishes in bowls.
+charida | 차리다 | to lay (a table); to prepare (a meal) | v
+= 엄마가 저녁을 [[차려]] 주셨어요. | Mum made dinner for us.
+sang | 상 | table (for a meal) | n | 상을 차리다: to set the table.
+= 생일 [[상]]을 차렸어요. | We laid on a birthday spread.
+gukmul | 국물 | broth; soup | n
+= 이 집은 [[국물]]이 진해요. | The broth here is rich.
+gosohada | 고소하다 | to be nutty; to taste rich | adj
+= 참기름 냄새가 [[고소해요]]. | The sesame oil smells lovely and nutty.
+naemsae | 냄새 | smell | n
+= 부엌에서 좋은 [[냄새]]가 나요. | There's a nice smell from the kitchen.
+hyang | 향 | scent; aroma | n
+= 이 차는 [[향]]이 좋아요. | This tea has a lovely aroma.
+sseokda | 썩다 | to rot; to go bad | v
+= 사과가 [[썩었어요]]. | The apple has gone bad.
+sanghada | 상하다 | to go off; to spoil | v
+= 여름에는 음식이 빨리 [[상해요]]. | Food goes off quickly in summer.
+ssotda | 쏟다 | to spill | v
+= 커피를 옷에 [[쏟았어요]]. | I spilled coffee on my clothes.
+heulrida | 흘리다 | to spill (drops); to shed (tears) | v
+= 밥을 먹으면서 국을 [[흘렸어요]]. | I dripped soup while eating.
+
+# ilsang3 | Daily life
+
+## ilsang3-1 | Around the day
+ilsang | 일상 | daily life; routine | n
+= 바쁜 [[일상]] 속에서 쉬는 시간이 필요해요. | We need time to rest in our busy lives.
+chultoegeun | 출퇴근 | commuting | n
+= [[출퇴근]] 시간에 지하철이 복잡해요. | The subway is crowded at commuting times.
+jeomsimsigan | 점심시간 | lunch break; lunchtime | n
+= [[점심시간]]에 은행에 다녀왔어요. | I went to the bank at lunchtime.
+jujung | 주중 | weekdays; during the week | n
+= [[주중]]에는 바빠서 운동을 못 해요. | I'm too busy to exercise during the week.
+yeonmal | 연말 | end of the year | n
+= [[연말]]에는 모임이 많아요. | There are lots of get-togethers at the end of the year.
+saehae | 새해 | new year | n
+= [[새해]] 복 많이 받으세요. | Happy New Year.
+haruharu | 하루하루 | day by day | n
+= [[하루하루]]가 소중해요. | Every single day is precious.
+myeochil | 며칠 | a few days; what date | n
+= [[며칠]] 동안 비가 왔어요. | It rained for a few days.
+bamsae | 밤새 | all night | adv
+= [[밤새]] 공부했어요. | I studied all night.
+simbureum | 심부름 | errand | n
+= 엄마 [[심부름]]으로 슈퍼에 갔어요. | I went to the shop on an errand for Mum.
+jipanil | 집안일 | housework | n
+= 남편과 [[집안일]]을 나눠서 해요. | My husband and I share the housework.
+darimjil | 다림질 | ironing | n
+= 셔츠 [[다림질]]을 했어요. | I ironed my shirt.
+hwajang | 화장 | make-up | n | 화장하다: to put on make-up.
+= 아침에 [[화장]]하는 데 십 분 걸려요. | It takes me ten minutes to do my make-up.
+meorireul-gamda | 머리를 감다 | to wash one's hair | exp
+= 아침마다 [[머리를 감아요]]. | I wash my hair every morning.
+myeondo | 면도 | shaving | n
+= 아침에 [[면도]]를 했어요. | I shaved this morning.
+otjang | 옷장 | wardrobe | n
+= [[옷장]]에 옷이 너무 많아요. | There are too many clothes in my wardrobe.
+seorap | 서랍 | drawer | n
+= 열쇠는 책상 [[서랍]]에 있어요. | The key's in the desk drawer.
+dalryeok | 달력 | calendar | n
+= [[달력]]에 약속을 적었어요. | I wrote the appointment on the calendar.
+memo | 메모 | memo; note | n
+= 잊어버리지 않게 [[메모]]해 두세요. | Make a note so you don't forget.
+alram | 알람 | alarm | n
+= [[알람]]을 여섯 시에 맞췄어요. | I set the alarm for six.
+matchuda | 맞추다 | to adjust; to set; to match | v
+= 시계를 [[맞췄어요]]. | I set the clock.
+neuteojida | 늦어지다 | to be delayed; to get late | v
+= 회의가 길어져서 퇴근이 [[늦어졌어요]]. | The meeting ran long, so I left work late.
+seodureuda | 서두르다 | to hurry | v | 르-irregular: 서둘러요.
+= 늦었으니까 [[서두르세요]]. | We're late, so hurry up.
+yeoyu | 여유 | spare (time, money); leisure | n
+= 요즘은 마음의 [[여유]]가 없어요. | I don't have any peace of mind these days.
+jeongsineopda | 정신없다 | to be hectic; to be out of one's mind (busy) | adj
+= 오늘 하루 종일 [[정신없었어요]]. | Today was hectic from start to finish.
+jichida | 지치다 | to be exhausted | v
+= 일이 많아서 [[지쳤어요]]. | I'm worn out from all the work.
+swineun-nal | 쉬는 날 | day off | exp
+= [[쉬는 날]]에는 뭐 해요? | What do you do on your day off?
+juchahada | 주차하다 | to park | v
+= 건물 앞에 [[주차하면]] 안 돼요. | You can't park in front of the building.
+
+# jinro | Careers and the future
+
+## jinro-1 | Jobs and plans
+jinro | 진로 | career path; future course | n
+= 졸업 후 [[진로]]를 아직 못 정했어요. | I haven't decided what to do after graduating.
+chwieop | 취업 | getting a job; employment | n | 취업하다: to get a job.
+= 요즘은 [[취업]]이 어려워요. | It's hard to get a job these days.
+iryeokseo | 이력서 | CV; résumé | n
+= [[이력서]]에 사진을 붙였어요. | I put a photo on my CV.
+jagisogaeseo | 자기소개서 | personal statement; cover letter | n
+= [[자기소개서]]를 쓰는 게 제일 어려워요. | Writing the cover letter is the hardest part.
+chaeyong | 채용 | hiring; recruitment | n
+= 그 회사에서 신입 사원을 [[채용]]한대요. | I hear that company is hiring new recruits.
+mojip | 모집 | recruitment; call (for applicants) | n | 모집하다: to recruit.
+= 동아리에서 새 회원을 [[모집]]하고 있어요. | The club is recruiting new members.
+hoewon | 회원 | member | n
+= 이 헬스장 [[회원]]이 되면 할인을 받아요. | Members of this gym get a discount.
+geunmu | 근무 | duty; work (formal) | n | 근무하다: to work (formal).
+= [[근무]] 시간은 아홉 시부터 여섯 시까지예요. | Working hours are nine to six.
+jeonmunga | 전문가 | expert; specialist | n
+= 이 분야의 [[전문가]]에게 물어보세요. | Ask an expert in this field.
+bunya | 분야 | field; area | n
+= 어떤 [[분야]]에서 일하고 싶어요? | What field do you want to work in?
+uisasotong | 의사소통 | communication | n
+= 일할 때 [[의사소통]]이 정말 중요해요. | Communication is really important at work.
+oegukeo | 외국어 | foreign language | n
+= [[외국어]]를 두 개 할 수 있어요. | I can speak two foreign languages.
+kkumkkuda | 꿈꾸다 | to dream (of) | v
+= 어렸을 때 가수를 [[꿈꿨어요]]. | As a child I dreamed of being a singer.
+jangrae-huimang | 장래 희망 | what one wants to be | n
+= 제 [[장래 희망]]은 선생님이에요. | I want to be a teacher when I grow up.
+jikjangin | 직장인 | salaried worker; office worker | n
+= [[직장인]]들은 주말을 기다려요. | Office workers live for the weekend.
+jayeongeop | 자영업 | self-employment | n
+= 아버지는 [[자영업]]을 하세요. | My father is self-employed.
+peuriraenseo | 프리랜서 | freelancer | n
+= 저는 [[프리랜서]]로 번역 일을 해요. | I work as a freelance translator.
+euntoehada | 은퇴하다 | to retire | v
+= 할아버지는 작년에 [[은퇴하셨어요]]. | My grandfather retired last year.
+wolgeupnal | 월급날 | payday | n
+= 오늘이 [[월급날]]이에요. | Today's payday.
+jeokseong | 적성 | aptitude | n
+= 이 일은 제 [[적성]]에 맞아요. | This job suits me.
+
+# gwahak | Nature, science and numbers
+
+## gwahak-1 | Measuring the world
+gwahak | 과학 | science | n
+= 저는 [[과학]] 과목을 좋아했어요. | I liked science at school.
+suhak | 수학 | mathematics | n
+= [[수학]] 시험이 제일 어려웠어요. | The maths exam was the hardest.
+yeoksa | 역사 | history | n
+= 한국 [[역사]]에 관심이 많아요. | I'm very interested in Korean history.
+gwamok | 과목 | (school) subject | n
+= 무슨 [[과목]]을 제일 좋아해요? | What's your favourite subject?
+silheom | 실험 | experiment | n
+= 과학 시간에 [[실험]]을 했어요. | We did an experiment in science class.
+peosenteu | 퍼센트 | per cent | n
+= 학생의 칠십 [[퍼센트]]가 찬성했어요. | Seventy per cent of the students agreed.
+miteo | 미터 | metre | n
+= 집에서 백 [[미터]]쯤 가면 편의점이 있어요. | There's a convenience store about a hundred metres from my house.
+kilromiteo | 킬로미터 | kilometre | n
+= 매일 오 [[킬로미터]]를 달려요. | I run five kilometres every day.
+kilrogeuraem | 킬로그램 | kilogram | n
+= 짐이 이십 [[킬로그램]]이 넘어요. | The bag is over twenty kilos.
+keugi | 크기 | size (dimensions) | n
+= 두 방의 [[크기]]가 비슷해요. | The two rooms are about the same size.
+gili | 길이 | length | n
+= 이 바지는 [[길이]]가 좀 길어요. | These trousers are a bit long.
+nopi | 높이 | height (of a thing) | n
+= 이 산의 [[높이]]는 천 미터예요. | This mountain is a thousand metres high.
+muge | 무게 | weight | n
+= 가방 [[무게]]를 재 봤어요. | I weighed my bag.
+jaeda | 재다 | to measure | v
+= 키를 [[재]] 봤어요. | I measured my height.
+sutja | 숫자 | numeral; number; figure | n
+= 이 [[숫자]]가 잘 안 보여요. | I can't make out this number.
+gyesangi | 계산기 | calculator | n
+= [[계산기]]로 계산해 보세요. | Work it out on a calculator.
+du-bae | 두 배 | double; twice as much | n
+= 가격이 작년의 [[두 배]]가 됐어요. | The price has doubled since last year.
+dongmulwon | 동물원 | zoo | n
+= 아이들과 [[동물원]]에 갔어요. | I went to the zoo with the kids.
+gonchung | 곤충 | insect | n
+= 여름에는 [[곤충]]이 많아요. | There are lots of insects in summer.
+mogi | 모기 | mosquito | n
+= [[모기]] 때문에 잠을 못 잤어요. | I couldn't sleep because of the mosquitoes.
+bakwibeolre | 바퀴벌레 | cockroach | n
+= 부엌에서 [[바퀴벌레]]를 봤어요. | I saw a cockroach in the kitchen.
+sikmul | 식물 | plant | n
+= 집에서 [[식물]]을 키워요. | I grow plants at home.
+haneulsaek | 하늘색 | sky blue | n
+= [[하늘색]] 셔츠를 샀어요. | I bought a sky-blue shirt.
+ttang | 땅 | land; ground | n
+= 비가 와서 [[땅]]이 젖었어요. | The ground's wet from the rain.
+bit | 빛 | light (rays) | n
+= 창문으로 [[빛]]이 들어와요. | Sunlight comes in through the window.
+geurimja | 그림자 | shadow | n
+= 저녁에는 [[그림자]]가 길어져요. | Shadows get longer in the evening.
+uju | 우주 | space; the universe | n
+= [[우주]]에 가 보고 싶어요. | I'd like to go to space.
+sagyejeol | 사계절 | the four seasons | n
+= 한국은 [[사계절]]이 뚜렷해요. | Korea has four distinct seasons.
+tturyeothada | 뚜렷하다 | to be distinct; to be clear | adj
+= 차이가 [[뚜렷해요]]. | The difference is clear.
+ilgyocha | 일교차 | daily temperature range | n
+= 가을에는 [[일교차]]가 커서 감기에 걸리기 쉬워요. | In autumn the temperature swings a lot, so it's easy to catch a cold.
+hwangsa | 황사 | yellow dust | n
+= 봄에는 [[황사]]가 자주 와요. | Yellow dust often comes in spring.
+pokyeom | 폭염 | heatwave | n
+= [[폭염]] 때문에 밖에 나가기 힘들어요. | It's hard to go outside because of the heatwave.
+pokseol | 폭설 | heavy snow | n
+= [[폭설]]로 비행기가 취소됐어요. | The flight was cancelled because of heavy snow.
+cheondung | 천둥 | thunder | n
+= 밤새 [[천둥]]이 쳤어요. | It thundered all night.
+beongae | 번개 | lightning | n
+= [[번개]]가 치고 비가 쏟아졌어요. | There was lightning and the rain poured down.
+jeotda | 젖다 | to get wet | v
+= 비를 맞아서 옷이 다 [[젖었어요]]. | I got caught in the rain and my clothes are soaked.

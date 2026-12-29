@@ -1,0 +1,131 @@
+# Spanish (Mexico) A2 mock exam questions. Format: docs/AUTHORING.md ("exam.txt").
+# Reading parts follow the four DELE A2 reading tasks; questions are in Spanish, as in the real exam.
+# Two papers' worth of every part: no text or question is shared between sittings.
+
+# part: context
+? Me ＿＿ el camión de las ocho y llegué tarde. | perdí | gané;dejé;olvidé
+? No encuentro mi ＿＿; necesito sacar dinero del cajero. | tarjeta de débito | receta;contraseña del wifi;credencial de la biblioteca
+? El elevador está ＿＿; hay que subir por la escalera. | descompuesto | apagado de luz;roto de vidrio;lleno de agua
+? Antes de viajar a Estados Unidos necesito sacar la ＿＿. | visa | maleta;reservación;salida
+? El ＿＿ me dio una receta para la tos. | doctor | plomero;mecánico;cajero
+? Tengo ＿＿ a los mariscos; no puedo comer camarones. | alergia | hambre;sabor;miedo de
+? Me ＿＿ la rodilla jugando fútbol. | lastimé | rompí de;dolí;enfermé
+? Mi jefe es muy ＿＿; nunca llega tarde. | puntual | flojo;grosero;tímido
+? La sopa está muy ＿＿; le pusiste demasiada sal. | salada | dulce;amarga;ácida
+? Voy a ＿＿ la casa porque mañana vienen mis suegros. | limpiar | ensuciar;romper;rentar
+? No hay luz porque se fundió el ＿＿. | foco | enchufe de agua;cajón;horno
+? Mis vecinos son muy ＿＿; ponen música toda la noche. | ruidosos | callados;tranquilos;tímidos
+? Para entrar al país hay que mostrar el ＿＿. | pasaporte | boleto del metro;recibo de luz;cargador
+? ¿Me puedes ＿＿ cien pesos? Te los pago el lunes. | prestar | pedir prestado;deber;ahorrar
+? En la ＿＿ de lluvias llueve casi todas las tardes. | temporada | estación de metro;semana pasada;vez
+? Hoy en el súper hay ＿＿ en la fruta: todo a mitad de precio. | descuento | cola;caja;propina
+? Me ＿＿ a la comida picante después de un mes en México. | acostumbré | acordé;equivoqué;enamoré
+? El avión va a ＿＿ en Cancún en veinte minutos. | aterrizar | despegar de;documentar;subir
+? Mi hija ＿＿ el examen de matemáticas; sacó un cinco. | reprobó | aprobó;ganó;pasó bien
+? Estoy ＿＿ de tanto tráfico; quiero mudarme al campo. | harto | contento;orgulloso;emocionado
+
+# part: reading-email
+@ Querida Martha: / ¿Cómo estás? Perdón por no escribirte antes, pero estas semanas fueron una locura. Como sabes, en agosto nos mudamos a Querétaro porque a Pepe le ofrecieron un trabajo en una fábrica de aviones. Al principio fue difícil: no conocíamos a nadie y los niños extrañaban mucho a sus amigos de la Ciudad de México. / Ahora ya estamos mejor. Rentamos una casa con jardín, cerca de la escuela de los niños, y los vecinos son muy amables. Yo todavía no encuentro trabajo, pero estoy tomando un curso de inglés en las mañanas. / Lo que más me gusta de aquí es que todo está cerca y no hay tanto tráfico. Lo que menos, que no hay buenos tacos de canasta como en el centro. / ¿Por qué no vienes a visitarnos en las vacaciones de diciembre? Tenemos un cuarto para invitados. / Un abrazo muy fuerte, / Rosa
+? ¿Por qué se mudaron a Querétaro? | Por el trabajo de Pepe. | Por la escuela de los niños.;Porque Rosa encontró trabajo.;Porque había mucho tráfico.
+? ¿Cómo fue el principio? | Difícil, porque no conocían a nadie. | Muy fácil y divertido.;Aburrido, por el curso de inglés.;Caro, por la renta.
+? ¿Qué hace Rosa en las mañanas? | Estudia inglés. | Trabaja en una fábrica.;Lleva a los niños al parque.;Busca casa.
+? ¿Qué es lo que menos le gusta de Querétaro? | Que no hay buenos tacos de canasta. | El tráfico.;Los vecinos.;Que todo está lejos.
+? ¿Qué le propone Rosa a Martha? | Ir a visitarlos en diciembre. | Mudarse a Querétaro.;Mandarle tacos.;Buscar trabajo con ella.
+
+@ Hola, Daniel: / ¿Qué tal todo en Monterrey? Te escribo para contarte de mi viaje a Baja California Sur. Fui con mi hermana una semana. Llegamos a La Paz y rentamos un carro para recorrer la costa. / El segundo día hicimos una excursión en barco y ¡nadamos con lobos marinos! Fue lo mejor del viaje. Después manejamos a Todos Santos, un pueblo mágico muy tranquilo, con galerías de arte y playas casi vacías. El único problema fue el calor: ¡cuarenta grados todos los días! / El último día, en Cabo San Lucas, mi hermana perdió su celular en la playa. Lo buscamos dos horas y al final un niño nos lo trajo. ¡Qué suerte! / Ya te enseñaré las fotos. ¿Cuándo vienes a la Ciudad de México? / Saludos, / Fernanda
+? ¿Cómo viajaron por la costa? | En un carro rentado. | En camión.;En barco.;En avión.
+? ¿Qué fue lo que más le gustó a Fernanda? | Nadar con lobos marinos. | Las galerías de arte.;El calor.;Las playas de Cabo San Lucas.
+? ¿Cómo es Todos Santos? | Tranquilo, con playas casi vacías. | Grande y con mucha gente.;Caro y ruidoso.;Muy frío.
+? ¿Qué problema tuvieron en el viaje, además del calor? | La hermana perdió su celular. | Perdieron el barco.;Se descompuso el carro.;Se enfermaron.
+? ¿Cómo terminó el problema? | Un niño les devolvió el celular. | Compraron otro celular.;Llamaron a la policía.;Nunca lo encontraron.
+
+# part: reading-short
+@ Señora Pérez: su paquete llegó hoy, pero no había nadie en casa. Puede recogerlo en nuestra oficina de la calle Juárez de lunes a viernes, de 9 a 18 h. Traiga una identificación.
+? ¿Qué tiene que hacer la señora Pérez? | Ir a recoger su paquete con una identificación. | Esperar en casa al cartero.;Llamar para cambiar la dirección.;Mandar un paquete el viernes.
+
+@ ¡Gracias a todos por venir a nuestra boda! Las fotos ya están en la página que les mandamos por correo. La contraseña es el nombre de nuestro perro. Con cariño, Ana y Luis.
+? ¿Para qué escriben Ana y Luis? | Para decir dónde están las fotos. | Para invitar a su boda.;Para pedir un regalo.;Para buscar a su perro.
+
+@ Hijo: fui al súper. La comida ya está hecha, solo caliéntala en el micro. No te olvides de sacar a pasear al perro a las cinco. Regreso a las siete. Mamá
+? ¿Qué tiene que hacer el hijo a las cinco? | Pasear al perro. | Calentar la comida.;Ir al súper.;Esperar a su mamá.
+
+@ Se renta cuarto amueblado en casa familiar, colonia Narvarte. Baño propio, internet y lavadora. Solo mujeres, no fumadoras. $4,500 al mes con servicios incluidos.
+? ¿Quién puede rentar el cuarto? | Una mujer que no fuma. | Una familia con niños.;Un estudiante que fuma.;Cualquier persona.
+
+@ Vecinos: el sábado 15 hay junta en el patio a las 10:00 para hablar del problema de las fugas de agua. Es muy importante que venga una persona de cada departamento.
+? ¿De qué van a hablar en la junta? | De las fugas de agua. | De la fiesta del edificio.;Del precio de la renta.;De los nuevos vecinos.
+
+@ Profe Martínez: mi hijo Emilio no fue a clase ayer porque tenía fiebre. Hoy ya está mejor. ¿Me puede decir qué tarea dejó? Gracias. Laura Gómez (mamá de Emilio)
+? ¿Qué quiere saber Laura? | Qué tarea hay. | Si Emilio puede faltar mañana.;A qué hora termina la clase.;Por qué Emilio tiene fiebre.
+
+@ Para mi primo: te dejé las llaves del carro con el portero. El tanque está lleno. Por favor, devuélvemelo el domingo antes de las seis porque el lunes lo necesito para trabajar. Beto
+? ¿Cuándo tiene que devolver el carro el primo? | El domingo en la tarde. | El lunes temprano.;El sábado.;Cuando quiera.
+
+@ ATENCIÓN CLIENTES: Por remodelación, la sucursal Centro estará cerrada del 1 al 20 de marzo. Durante esas fechas pueden visitarnos en la sucursal Norte, en Av. Universidad 300.
+? ¿Qué pasa en marzo? | Una sucursal cierra unos días. | Abren una sucursal nueva.;Cambian el horario.;Las dos sucursales cierran.
+
+@ Mi abuela cumple 80 años el domingo. Le vamos a hacer una fiesta sorpresa en casa de mi tía. ¡No le digas nada! Llega a las 2 para preparar todo. Vale
+? ¿Qué le pide Vale a la persona? | No decir nada de la fiesta. | Comprar el pastel.;Llevar a la abuela.;Llegar a las ocho.
+
+@ Busco compañero para practicar inglés y español. Soy de Guadalajara y tengo 28 años. Podemos vernos en un café los martes en la tarde. Escríbeme: Toño.
+? ¿Qué busca Toño? | Alguien para practicar idiomas. | Un maestro de inglés.;Un trabajo en un café.;Un compañero de departamento.
+
+@ Pasajeros del vuelo 347 a Tijuana: por mal tiempo, el vuelo saldrá con dos horas de retraso. La aerolínea les dará un cupón para comer en el aeropuerto.
+? ¿Qué van a recibir los pasajeros? | Un cupón para comer. | Un boleto nuevo.;Una noche de hotel.;Su dinero de regreso.
+
+@ Querido Pablo: gracias por cuidar a Lola mientras estuve de viaje. Te traje un pequeño regalo de Oaxaca: un mezcal. Está en tu escritorio. Lucía
+? ¿Por qué le da las gracias Lucía a Pablo? | Por cuidar a Lola. | Por un regalo de Oaxaca.;Por llevarla al aeropuerto.;Por un mezcal.
+
+@ Clínica Dental Sonríe: le recordamos su cita de limpieza dental mañana martes a las 16:30. Si no puede venir, avísenos con 24 horas de anticipación.
+? ¿Qué debe hacer el paciente si no puede ir? | Avisar un día antes. | Ir el miércoles.;Pagar la cita.;Llegar más temprano.
+
+@ Ya llegamos a Mérida. El vuelo estuvo bien, pero perdieron la maleta de Carlos. Dicen que la traen mañana al hotel. Hace muchísimo calor. Besos, Clau
+? ¿Qué problema tuvieron? | Perdieron una maleta. | El vuelo llegó tarde.;No encontraron hotel.;Carlos se enfermó.
+
+@ Se busca persona para cuidar a dos niños (4 y 7 años) de lunes a viernes, de 15:00 a 19:00. Con experiencia y referencias. Llamar a la señora Ortiz.
+? ¿Qué se necesita para el trabajo? | Experiencia y referencias. | Un carro propio.;Hablar inglés.;Saber cocinar.
+
+@ Ricardo: no pude esperarte más. Me fui al cine con Ana. Si quieres, alcánzanos en la función de las nueve; te guardo un lugar. Marco
+? ¿Qué puede hacer Ricardo? | Ir al cine a las nueve. | Esperar a Marco en casa.;Llamar a Ana.;Comprar los boletos.
+
+# part: reading-notice
+@ FERIA DEL LIBRO DE GUADALAJARA / Del 28 de noviembre al 6 de diciembre en la Expo Guadalajara. / Horario: lunes a viernes de 9:00 a 21:00; sábados y domingos de 10:00 a 21:00. / Entrada general: $40. Estudiantes, maestros y personas mayores de 60 años: gratis, con credencial. / Este año el país invitado es Colombia: habrá conciertos, comida típica y presentaciones de escritores colombianos. / Estacionamiento: $30 por día.
+? ¿Quién no paga la entrada? | Un maestro con su credencial. | Cualquier persona el domingo.;Un niño sin credencial.;Los colombianos.
+? ¿A qué hora abre la feria el sábado? | A las diez. | A las nueve.;A las veintiuna.;A las treinta.
+? ¿Qué habrá relacionado con Colombia? | Música, comida y escritores. | Solo libros en español.;Viajes a Colombia.;Clases de baile gratis.
+
+@ GIMNASIO FUERZA / ¡Promoción de enero! / Inscripción gratis si te inscribes antes del 31 de enero. / Mensualidad normal: $600. Si pagas seis meses, te regalamos uno. / Horario: lunes a sábado, de 6:00 a 22:00. Domingos cerrado. / Incluye: aparatos, regaderas y casilleros. Las clases de spinning y yoga tienen costo extra. / Trae una identificación y una foto.
+? ¿Qué pasa si te inscribes el 15 de enero? | No pagas inscripción. | Te regalan seis meses.;Pagas solo $300.;Las clases de yoga son gratis.
+? ¿Qué NO está incluido en la mensualidad? | Las clases de yoga. | Las regaderas.;Los casilleros.;Los aparatos.
+? ¿Qué necesitas para inscribirte? | Una identificación y una foto. | Un certificado médico.;Pagar seis meses.;Tu propia toalla.
+
+@ CAMPAMENTO DE VERANO PARA NIÑOS / Para niños de 6 a 12 años. / Del 15 de julio al 9 de agosto, de lunes a viernes, de 8:00 a 14:00. / Actividades: natación, fútbol, arte, música y excursiones los viernes. / Precio: $2,800 por semana o $9,500 las cuatro semanas. Hermanos: 10% de descuento. / Los niños deben traer comida, gorra y bloqueador. / Inscripciones en la recepción del Club Deportivo Las Águilas.
+? ¿Qué hacen los niños los viernes? | Van de excursión. | Nadan.;No tienen campamento.;Hacen arte.
+? ¿Qué tienen que llevar los niños? | Comida, gorra y bloqueador. | Uniforme de fútbol.;Dinero para la comida.;Un instrumento.
+? ¿Quién recibe descuento? | Los hermanos. | Los niños de seis años.;Los socios del club.;Los que pagan una semana.
+
+@ MUSEO FRIDA KAHLO (CASA AZUL) / Dirección: Londres 247, Coyoacán. / Abierto de martes a domingo, de 10:00 a 18:00. Los miércoles abre a las 11:00. Lunes cerrado. / Boletos solo en línea, con fecha y hora. No se venden boletos en la taquilla. / No se permite tomar fotos con flash ni entrar con mochilas grandes. / Visitas guiadas en inglés y español a las 12:00 y a las 16:00.
+? ¿Dónde se compran los boletos? | Por internet. | En la taquilla.;En la entrada con el guía.;En cualquier tienda.
+? ¿Qué día abre más tarde? | El miércoles. | El lunes.;El domingo.;El martes.
+? ¿Qué NO se puede hacer en el museo? | Entrar con una mochila grande. | Tomar fotos sin flash.;Hacer una visita en inglés.;Ir el domingo.
+
+# part: reading-long
+@ Mi primer año en México / Me llamo Kenji y soy de Osaka, Japón. Hace un año llegué a Puebla para estudiar ingeniería. Antes de venir solo sabía decir "hola" y "gracias" en español, así que los primeros meses fueron muy difíciles. No entendía a mis profesores y en el mercado no sabía cómo pedir las cosas. / Mi vecino, don Ramón, me ayudó mucho. Cada domingo me invitaba a comer con su familia y me corregía cuando me equivocaba. Así aprendí palabras que no están en los libros, como "ahorita" o "¿mande?". / Ahora ya hablo bastante bien. Lo que más me costó fue la comida picante: al principio lloraba con cualquier salsa. Hoy no puedo comer tacos sin chile. / El próximo verano voy a regresar a Japón un mes para ver a mi familia, pero después voy a volver a Puebla para terminar la carrera.
+? ¿Qué español sabía Kenji antes de llegar? | Casi nada. | Bastante, porque lo estudió en Japón.;Solo el español de los libros.;Mucho, por su vecino.
+? ¿Cómo lo ayudó don Ramón? | Lo invitaba a comer y lo corregía. | Le daba clases de ingeniería.;Le prestaba libros.;Le enseñaba a cocinar.
+? ¿Qué fue lo más difícil para Kenji? | La comida picante. | Los profesores.;El clima.;Las palabras de los libros.
+
+@ La lucha libre mexicana / La lucha libre es uno de los espectáculos más populares de México. Llegó al país en 1933 y muy pronto se volvió parte de la cultura popular. / Lo más característico de la lucha libre son las máscaras. Muchos luchadores nunca muestran su cara en público, ni siquiera fuera del ring. Perder la máscara en una pelea es la peor derrota para un luchador. / Los luchadores se dividen en "técnicos", que son los buenos y respetan las reglas, y "rudos", que son los malos y hacen trampas. El público grita, aplaude y a veces insulta a los rudos. / Hoy, las funciones más famosas son en la Arena México, en la Ciudad de México, los martes, viernes y domingos.
+? ¿Qué es lo más característico de la lucha libre? | Las máscaras. | Las reglas.;El público.;La Arena México.
+? ¿Qué es lo peor que le puede pasar a un luchador? | Perder su máscara. | Perder una pelea normal.;Ser un rudo.;Mostrar su cara a su familia.
+? ¿Cómo son los "rudos"? | No respetan las reglas. | Son los más fuertes.;Son los buenos.;Nunca usan máscara.
+
+@ Un día sin carro / El año pasado, la ciudad de Guadalajara organizó un "día sin carro". Durante un domingo, de las 8 de la mañana a las 2 de la tarde, las avenidas principales se cerraron a los coches. Miles de personas salieron a caminar, correr, andar en bicicleta y patinar. / Hubo clases de baile y yoga gratis, puestos de comida y música en vivo. Muchas familias dijeron que fue la primera vez que vieron su ciudad sin ruido y sin tráfico. / Sin embargo, no a todos les gustó: algunos taxistas y dueños de negocios se quejaron porque perdieron clientes ese día. / Ahora el gobierno quiere repetir la experiencia una vez al mes.
+? ¿Cuánto tiempo duró el "día sin carro"? | Seis horas. | Todo el domingo.;Dos horas.;Ocho horas.
+? ¿Qué dijeron muchas familias? | Que fue la primera vez que vieron la ciudad sin tráfico. | Que no les gustó.;Que perdieron clientes.;Que prefieren los domingos con carro.
+? ¿Quiénes se quejaron? | Algunos taxistas y dueños de negocios. | Las familias.;Los ciclistas.;Los maestros de yoga.
+
+@ Cómo ahorrar en la comida / Muchas familias mexicanas gastan una gran parte de su sueldo en comida. Estos son algunos consejos para ahorrar sin comer mal. / Primero, haz una lista antes de ir al súper y compra solo lo que está en ella. Segundo, compra la fruta y la verdura en el mercado o en el tianguis: suelen ser más frescas y más baratas. Tercero, cocina en casa y lleva tu comida al trabajo; comer todos los días en una fonda puede costar más de dos mil pesos al mes. / Por último, no tires la comida que sobra. Con el arroz de ayer puedes hacer unas tortitas, y con las tortillas duras, unos ricos chilaquiles.
+? ¿Qué hay que hacer antes de ir al súper? | Una lista. | Comer algo.;Ir al mercado.;Revisar las ofertas.
+? ¿Por qué recomiendan el mercado para la fruta? | Es más fresca y más barata. | Tiene más variedad.;Está más cerca.;Abre más temprano.
+? ¿Qué se puede hacer con las tortillas duras? | Chilaquiles. | Tortitas.;Arroz.;Tirarlas a la basura.

@@ -1,0 +1,566 @@
+# Spanish (Mexico) A2 grammar. Format: docs/AUTHORING.md ("grammar.txt").
+# ? question with ＿＿ | answer | wrong;wrong;wrong | English
+# Every drill must work without its English line (the mock exam shows none), so no wrong
+# option may be correct Spanish in that sentence.
+
+## pret-ar | hablé, hablaste | The simple past: -ar verbs
+p: hablar: hablé · hablaste · habló · hablamos · hablaron
+> The simple past (el pretérito) tells what happened and finished at a given time: ayer, el lunes, en 2010, hace un año. In Mexico it is the everyday past: ¿ya comiste? (have you eaten yet?) uses it too.
+> For -ar verbs: -é, -aste, -ó, -amos, -aron. Mind the accents: hablo is "I speak", habló is "he spoke".
+> The nosotros form is the same as in the present (hablamos); time words make it clear: ayer hablamos.
+= Ayer trabajé diez horas. | Yesterday I worked ten hours.
+= ¿Dónde compraste esa chamarra? | Where did you buy that jacket?
+= Mis papás llegaron el sábado. | My parents arrived on Saturday.
+? Ayer yo ＿＿ con mi mamá por teléfono. | hablé | habló;hablo;hablaron | Yesterday I talked to my mom on the phone.
+? ¿Tú ＿＿ la cena anoche? | preparaste | preparó;preparé;preparamos | Did you make dinner last night?
+? El año pasado mis primos ＿＿ en Cancún. | trabajaron | trabajó;trabajamos;trabajaste | Last year my cousins worked in Cancún.
+? Mi hermano ＿＿ en Monterrey hace dos años. | se casó | se casé;se casaron;casó se | My brother got married in Monterrey two years ago.
+? El sábado nosotros ＿＿ toda la noche. | bailamos | bailaron;bailé;bailó | On Saturday we danced all night.
+
+## pret-er-ir | comí, viví | The simple past: -er and -ir verbs
+p: comer: comí · comiste · comió · comimos · comieron   vivir: viví · viviste · vivió · vivimos · vivieron
+> -er and -ir verbs share one set of endings in the simple past: -í, -iste, -ió, -imos, -ieron.
+> With -ir verbs, nosotros is the same as the present (vivimos); with -er verbs it isn't (comemos now, comimos then).
+= Anoche comí tacos al pastor. | Last night I ate tacos al pastor.
+= ¿Recibiste mi mensaje? | Did you get my message?
+= Vivimos tres años en Puebla. | We lived in Puebla for three years.
+? Ayer yo ＿＿ pozole en casa de mi abuela. | comí | comió;como;comieron | Yesterday I ate pozole at my grandmother's.
+? ¿Tú ＿＿ el correo del jefe? | recibiste | recibió;recibí;recibieron | Did you get the boss's email?
+? Mis abuelos ＿＿ en el campo toda su vida. | vivieron | vivió;vivimos;viviste | My grandparents lived in the countryside all their lives.
+? Anoche nosotros ＿＿ muy tarde. | volvimos | volvemos;volvieron;volví | Last night we got back very late.
+? Mi hija ＿＿ una carta a los Reyes Magos. | escribió | escribí;escribiste;escriben | My daughter wrote a letter to the Three Kings.
+
+## pret-spelling | busqué, llegué, empecé | Spelling changes in the yo form
+p: -car → -qué (busqué) · -gar → -gué (llegué) · -zar → -cé (empecé) · leer → leyó, leyeron
+> A few verbs change their spelling in the yo form of the simple past so the sound stays the same: buscar → busqué, sacar → saqué, tocar → toqué; llegar → llegué, pagar → pagué, jugar → jugué; empezar → empecé, cruzar → crucé.
+> Only yo changes: buscaste, buscó, buscamos are regular.
+> Verbs like leer, creer, oír and caer write y in the third person: leyó, leyeron; creyó; oyó; se cayó.
+= Llegué tarde al trabajo. | I got to work late.
+= Ya pagué la renta. | I've already paid the rent.
+= Mi papá leyó el periódico en el camión. | My dad read the newspaper on the bus.
+? Yo ＿＿ las llaves por toda la casa. | busqué | buscé;busqué la;busquí | I looked for the keys all over the house.
+? Yo ＿＿ a las ocho en punto. | llegué | llegé;llegó;llegue la | I arrived at eight on the dot.
+? Ayer yo ＿＿ a estudiar francés. | empecé | empezé;empezó;empiecé | Yesterday I started learning French.
+? Mi hermana ＿＿ todo el libro en un día. | leyó | leió;leeó;leí | My sister read the whole book in one day.
+? Yo ＿＿ la cuenta del restaurante. | pagué | pagé;pagó;paguí | I paid the restaurant bill.
+
+## pret-ser-ir | fui, fuiste | ser and ir in the past
+p: ser / ir: fui · fuiste · fue · fuimos · fueron
+> Ser and ir have the same simple past. Context tells them apart: fui a la playa (I went to the beach), fue un día increíble (it was an amazing day).
+> These forms have no written accents: fui, fue.
+= El sábado fuimos al cine. | On Saturday we went to the movies.
+= La fiesta fue muy divertida. | The party was a lot of fun.
+= ¿Adónde fuiste de vacaciones? | Where did you go on holiday?
+? El año pasado yo ＿＿ a Oaxaca con mi familia. | fui | fue;iba a;fuí | Last year I went to Oaxaca with my family.
+? El concierto ＿＿ increíble. | fue | fui;fueron;fuiste | The concert was amazing.
+? ¿Ustedes ＿＿ a la boda de Ana? | fueron | fue;fuimos;fuiste | Did you go to Ana's wedding?
+? Nosotros ＿＿ compañeros de clase en la prepa. | fuimos | fueron;fue;fui | We were classmates in high school.
+? ¿Tú ＿＿ al doctor ayer? | fuiste | fue;fui;fuistes | Did you go to the doctor yesterday?
+
+## pret-strong | tuve, hice, estuve | Irregular simple past (1)
+p: tener → tuv- · estar → estuv- · poder → pud- · poner → pus- · saber → sup- · hacer → hic- · querer → quis- · venir → vin-   + -e · -iste · -o · -imos · -ieron
+> These common verbs take a new stem in the simple past and a special set of endings with no accents: -e, -iste, -o, -imos, -ieron. Tener: tuve, tuviste, tuvo, tuvimos, tuvieron.
+> Hacer writes hizo (with z) in the third person: ¿qué hizo?
+> Hay becomes hubo: hubo un accidente.
+= Tuve que trabajar el domingo. | I had to work on Sunday.
+= ¿Qué hiciste el fin de semana? | What did you do at the weekend?
+= Estuvimos dos semanas en Yucatán. | We were in Yucatán for two weeks.
+? Ayer yo ＿＿ que ir al banco. | tuve | tení;tuvo;tuví | Yesterday I had to go to the bank.
+? ¿Qué ＿＿ tú el sábado? | hiciste | haciste;hizo;hicistes | What did you do on Saturday?
+? Mi hermano no ＿＿ venir a la fiesta. | pudo | podió;pude;puedo | My brother couldn't come to the party.
+? Mis tíos ＿＿ de Tijuana para la boda. | vinieron | venieron;vinó;vino | My aunt and uncle came from Tijuana for the wedding.
+? Anoche ＿＿ un accidente en la carretera. | hubo | hayó;hubieron;habió | Last night there was an accident on the road.
+
+## pret-j | dije, traje, di, vi | Irregular simple past (2)
+p: decir → dije · traer → traje · conducir → conduje (… dijeron, trajeron)   dar → di, dio · ver → vi, vio
+> Decir, traer and verbs ending in -ducir (traducir, conducir) take a j stem: dije, dijiste, dijo, dijimos, dijeron. In the third person plural they drop the i: dijeron, trajeron, not dijieron.
+> Dar and ver are short and take no accents: di, diste, dio, dimos, dieron; vi, viste, vio, vimos, vieron.
+= ¿Qué te dijo el doctor? | What did the doctor tell you?
+= Te traje un recuerdo de Taxco. | I brought you a souvenir from Taxco.
+= Vimos una película muy buena. | We saw a very good film.
+? ¿Qué te ＿＿ tu mamá? | dijo | decí;dició;dijió | What did your mom tell you?
+? Mis amigos ＿＿ botana a la fiesta. | trajeron | trajieron;traieron;trajo | My friends brought snacks to the party.
+? Ayer yo ＿＿ a tu hermana en el súper. | vi | ví;vió;veí | Yesterday I saw your sister at the supermarket.
+? Mi abuela me ＿＿ cien pesos. | dio | dió;dé;dio a | My grandmother gave me a hundred pesos.
+? Yo ＿＿ la carta al inglés. | traduje | traducí;tradujé;traduzco ayer | I translated the letter into English.
+
+## pret-stem | pidió, durmió | -ir verbs that change in the past
+p: e → i: pedir → pidió, pidieron · o → u: dormir → durmió, durmieron (only in él and ellos)
+> -ir verbs that change their stem in the present also change in the simple past, but only in the third person: pidió, pidieron; sirvió, sirvieron; se divirtió, se divirtieron; durmió, durmieron; murió, murieron.
+> The other forms are regular: pedí, pediste, pedimos; dormí, dormiste, dormimos.
+> -ar and -er stem-changing verbs don't change in the past: pensó, volvió, entendió.
+= Mi hijo durmió diez horas. | My son slept ten hours.
+= ¿Qué pidieron ustedes? | What did you order?
+= Nos divertimos mucho en la boda. | We had a lot of fun at the wedding.
+? Mi papá ＿＿ enchiladas suizas. | pidió | pedió;pido;pidé | My dad ordered enchiladas suizas.
+? Los niños ＿＿ en el carro. | durmieron | dormieron;durmió;duermieron | The children slept in the car.
+? ¿Se ＿＿ tu hermana en la fiesta? | divirtió | divertió;divierte la;divirtieron | Did your sister have fun at the party?
+? Yo ＿＿ la cuenta al mesero. | pedí | pidí;pidió;pido ayer | I asked the waiter for the bill.
+? Mi abuelo ＿＿ el año pasado. | murió | morió;muerió;murieron | My grandfather died last year.
+
+## past-time | ayer, hace dos años | Saying when it happened
+p: ayer · anoche · anteayer · el lunes pasado · la semana pasada · el año pasado · en 2010 · hace + time
+> Time words that point to a finished moment go with the simple past: ayer, anoche, el martes, la semana pasada, el mes pasado, en mayo, hace dos días.
+> Hace + time is "ago": llegué hace tres años. ¿Cuándo? Hace un rato (a little while ago).
+> Pasado agrees with its noun: el año pasado, la semana pasada.
+= Hace un mes me cambié de departamento. | A month ago I moved apartments.
+= La semana pasada llovió todos los días. | Last week it rained every day.
+= Anoche no dormí bien. | Last night I didn't sleep well.
+? Me mudé aquí ＿＿ dos años. | hace | desde;hay;por | I moved here two years ago.
+? La semana ＿＿ fui al dentista. | pasada | pasado;pasó;que pasa | Last week I went to the dentist.
+? ＿＿ cené pizza con mis amigos. | Anoche | Mañana;La próxima semana;Dentro de una hora | Last night I had pizza with my friends.
+? El año ＿＿ visitamos Chiapas. | pasado | pasada;pasó;último pasado | Last year we visited Chiapas.
+? El camión pasó ＿＿ cinco minutos; el próximo viene en diez. | hace | desde hace;durante;dentro de | The bus came by five minutes ago; the next one comes in ten.
+
+## imperf | hablaba, comía | The imperfect
+p: -ar: hablaba · hablabas · hablaba · hablábamos · hablaban   -er/-ir: comía · comías · comía · comíamos · comían
+> The imperfect describes the past without a start or end: what things were like, what used to happen, what was going on. De niño vivía en Puebla. Siempre comíamos en casa de mi abuela.
+> -ar verbs take -aba; -er and -ir verbs take -ía. Yo and él share a form (hablaba), so add the subject when needed.
+> Words that go with it: antes, de niño, siempre, todos los días, normalmente, a veces, mientras.
+= De niño jugaba fútbol todos los días. | As a child I played football every day.
+= Antes vivíamos en el centro. | We used to live downtown.
+= Mi abuela siempre nos contaba historias. | My grandmother always used to tell us stories.
+? De niña yo ＿＿ en Monterrey. | vivía | vivaba;viví la;vive | As a child I lived in Monterrey.
+? Antes mis papás ＿＿ en una fábrica. | trabajaban | trabajían;trabajaba;trabajábamos | My parents used to work in a factory.
+? Cuando éramos niños, nosotros ＿＿ en la calle. | jugábamos | jugaban;juegábamos;jugamos ayer | When we were children, we used to play in the street.
+? Mi abuelo siempre ＿＿ el periódico en la mañana. | leía | leaba;leyó siempre;leían | My grandfather always read the newspaper in the morning.
+? ¿Tú ＿＿ mucha tele de niño? | veías | vías;veía;veíamos | Did you watch a lot of TV as a child?
+
+## imperf-irr | era, iba, veía | Irregular imperfects
+p: ser: era · eras · era · éramos · eran   ir: iba · ibas · iba · íbamos · iban   ver: veía…
+> Only three verbs are irregular in the imperfect: ser (era), ir (iba) and ver (veía). Everything else is regular, even tener (tenía) and hacer (hacía).
+> Era is for descriptions and the time in the past: era muy tímido; eran las diez.
+> Iba a + infinitive is "was going to": iba a llamarte.
+= Mi abuelo era carpintero. | My grandfather was a carpenter.
+= Los domingos íbamos al parque. | On Sundays we used to go to the park.
+= Eran las once de la noche. | It was eleven at night.
+? Cuando ＿＿ niño, vivía en un rancho. | era | fue;estaba;eraba | When I was a child, I lived on a ranch.
+? Todos los veranos mi familia y yo ＿＿ a la playa. | íbamos | iban;fuíamos;ibamos | Every summer my family and I used to go to the beach.
+? ＿＿ las tres de la mañana cuando llegaron. | Eran | Fueron;Estaban;Era | It was three in the morning when they arrived.
+? Mi casa ＿＿ pequeña pero muy bonita. | era | eraba;iba;estaba siendo | My house was small but very pretty.
+? Te ＿＿ a llamar, pero se me olvidó. | iba | era;voy;iría | I was going to call you, but I forgot.
+
+## pret-imp | comí or comía | Which past: what happened or what it was like
+p: simple past: events, finished at a time (fui, llovió) · imperfect: description, habits, background (era, llovía)
+> Use the simple past for events: what happened, one-off or a set number of times, with a clear end. Ayer fui al cine. Viví tres años en Puebla.
+> Use the imperfect for the scene around them: descriptions, the time, the weather, feelings, and what used to happen. Hacía calor y había mucha gente.
+> A story mixes both: Era un día bonito (scene) y decidimos ir a la playa (event).
+= Hacía mucho frío, entonces me puse la chamarra. | It was very cold, so I put on my jacket.
+= Cuando era niño, iba a la escuela a pie. | When I was a child, I walked to school.
+= Ayer fui al mercado y compré fruta. | Yesterday I went to the market and bought fruit.
+? Ayer ＿＿ al dentista a las diez. | fui | voy;era;fue yo | Yesterday I went to the dentist at ten.
+? De niño siempre ＿＿ en casa de mis abuelos los domingos. | comía | comí;comió;coma | As a child I always ate at my grandparents' on Sundays.
+? El hotel ＿＿ muy bonito y tenía una alberca enorme. | era | fue cuando;estuvo de;será | The hotel was very pretty and had a huge pool.
+? En 2015 ＿＿ a vivir a Guadalajara. | me mudé | me mudaba en;mudé me;me mudo | In 2015 I moved to Guadalajara.
+? Ayer ＿＿ tres horas en la junta. | estuve | estaba durante;estoy;estaré | Yesterday I was in the meeting for three hours.
+
+## interrupted | estaba… cuando | An action interrupted by another
+p: imperfect (what was going on) + cuando + simple past (what happened)
+> To say something happened in the middle of something else, the background action goes in the imperfect (or estaba + -ando) and the interruption in the simple past: Dormía cuando sonó el teléfono.
+> Mientras (while) usually takes the imperfect: mientras cocinaba, escuchaba música.
+= Estaba en la regadera cuando llegaste. | I was in the shower when you arrived.
+= Caminábamos por el centro cuando empezó a llover. | We were walking around the centre when it started raining.
+= Mientras mi mamá cocinaba, yo ponía la mesa. | While my mom was cooking, I was laying the table.
+? Veía la tele cuando ＿＿ la luz. | se fue | se van;se va;se irá | I was watching TV when the power went out.
+? ＿＿ en la oficina cuando me llamó mi esposa. | Estaba | Estuve cuando;Estoy;Estaré | I was in the office when my wife called me.
+? Mientras yo ＿＿, mi hermano lavaba los trastes. | cocinaba | cociné mientras;cocinaré;cocino ayer | While I was cooking, my brother was doing the dishes.
+? Manejaba a casa cuando ＿＿ el accidente. | vi | veía de repente;veo;veré | I was driving home when I saw the accident.
+? Los niños ＿＿ cuando llegamos. | dormían | durmieron cuando;duermen;dormirán | The children were sleeping when we arrived.
+
+## perfect | he comido | The present perfect
+p: he · has · ha · hemos · han + participle (-ado / -ido)
+> The present perfect is haber + the participle: -ar verbs take -ado (hablado), -er and -ir verbs -ido (comido, vivido). The participle never changes.
+> In Mexico it's used for experiences up to now (¿has estado en Oaxaca?, nunca he visto la nieve) and for things still going on (he trabajado mucho esta semana). For a finished moment, even this morning, Mexicans prefer the simple past: hoy comí tacos.
+> Nothing goes between haber and the participle; pronouns go before haber: ya lo he visto.
+= ¿Has probado los chapulines? | Have you tried grasshoppers?
+= Nunca he estado en Europa. | I've never been to Europe.
+= Esta semana hemos trabajado mucho. | This week we've worked a lot.
+? ¿＿＿ estado alguna vez en Chiapas? | Has | Ha tú;Habías estado;Hay | Have you ever been to Chiapas?
+? Nunca ＿＿ comido mole negro. | he | ha yo;hay;haber | I've never eaten black mole.
+? Mis papás nunca ＿＿ viajado en avión. | han | ha;hemos;habían de | My parents have never travelled by plane.
+? Esta semana nosotros ＿＿ mucho. | hemos trabajado | han trabajado;hemos trabajando;hemos trabajada | This week we've worked a lot.
+? ¿Ya ＿＿ visto la película? | la has | has la;la ha tú;has visto la | Have you seen the film yet?
+
+## participles | hecho, dicho, visto | Irregular participles
+p: hacer → hecho · decir → dicho · ver → visto · escribir → escrito · poner → puesto · volver → vuelto · abrir → abierto · romper → roto · morir → muerto
+> A handful of common verbs have irregular participles. They work the same way: he hecho, has dicho, hemos visto.
+> Participles can also be adjectives, agreeing with the noun: la puerta está abierta, los vasos están rotos.
+= ¿Qué has hecho hoy? | What have you done today?
+= Nunca he visto una ballena. | I've never seen a whale.
+= La tienda ya está abierta. | The shop is already open.
+? ¿Ya has ＿＿ la tarea? | hecho | hacido;hizo;haciendo | Have you done your homework yet?
+? Nunca hemos ＿＿ la nieve. | visto | veído;vido;viendo | We've never seen snow.
+? Mi hijo ya ha ＿＿ de la escuela. | vuelto | volvido;volvió;vuelvo | My son has already come back from school.
+? ¿Quién ha ＿＿ el vaso? | roto | rompido;rompió;rota | Who has broken the glass?
+? Las ventanas están ＿＿. | abiertas | abiertos;abridas;abierto | The windows are open.
+
+## ya-todavia | ya, todavía no, alguna vez | Already, not yet, ever
+p: ya (already) · todavía no / aún no (not yet) · alguna vez (ever) · nunca (never)
+> Ya is "already": ya comí. Todavía no is "not yet": todavía no llega. ¿Ya…? asks "…yet?": ¿ya terminaste?
+> Alguna vez is "ever", for experiences: ¿alguna vez has viajado sola? Nunca is "never".
+> In Mexico, todavía no often takes the present: todavía no llega (he hasn't arrived yet).
+= —¿Ya comiste? —No, todavía no. | "Have you eaten yet?" "No, not yet."
+= ¿Alguna vez has visto un volcán? | Have you ever seen a volcano?
+= Ya terminé la tarea. | I've already finished my homework.
+? —¿＿＿ llegó tu hermano? —Sí, hace una hora. | Ya | Todavía;Alguna vez;Nunca | "Has your brother arrived yet?" "Yes, an hour ago."
+? Todavía ＿＿ termino el libro. | no | ya;nunca no;nada | I haven't finished the book yet.
+? ¿＿＿ has comido chapulines? | Alguna vez | Ya nunca;Todavía no;Nada | Have you ever eaten grasshoppers?
+? No he ido ＿＿ a Europa. | nunca | ya;alguna vez;siempre | I've never been to Europe.
+? —¿Ya pagaste? —No, ＿＿. | todavía no | ya no;ya sí;nunca sí | "Have you paid yet?" "No, not yet."
+
+## indirect-obj | le, les | To whom: indirect object pronouns
+p: me · te · le · nos · les (to me, to you, to him / her / you, to us, to them / you all)
+> Indirect object pronouns say to whom or for whom something is done: le di el libro (I gave him the book), te mando la foto (I'll send you the photo).
+> Le and les are often used even when the person is named: le di el regalo a mi mamá. This doubling is normal, not a mistake.
+> Like other object pronouns, they go before the conjugated verb.
+= Le compré flores a mi esposa. | I bought flowers for my wife.
+= ¿Me prestas tu pluma? | Can you lend me your pen?
+= Les mandé un correo a los clientes. | I sent the clients an email.
+? ＿＿ escribí una carta a mi abuela. | Le | La;Lo;Les | I wrote my grandmother a letter.
+? ¿＿＿ puedes dar mi número a tus papás? | Les | Le;Los;Las | Can you give my number to your parents?
+? Mi novio ＿＿ regaló un anillo. | me | mí;yo;mío | My boyfriend gave me a ring.
+? El maestro ＿＿ explicó la tarea a nosotros. | nos | nosotros;les;se | The teacher explained the homework to us.
+? ¿Quién ＿＿ dijo eso a ti? | te | ti;tú;tu | Who told you that?
+
+## double-obj | se lo | Two pronouns together
+p: indirect + direct: me lo · te la · nos los · se lo (le/les + lo → se lo)
+> When both pronouns appear, the indirect (to whom) comes first: me lo dio (he gave it to me).
+> Le and les become se before lo, la, los, las: se lo di, never le lo di. Add a + person if it's unclear: se lo di a ella.
+= —¿Le diste el regalo? —Sí, ya se lo di. | "Did you give him the present?" "Yes, I've already given it to him."
+= Me lo dijo mi hermana. | My sister told me (it).
+= ¿Las llaves? Te las dejo en la mesa. | The keys? I'll leave them for you on the table.
+? —¿Le mandaste la foto a tu mamá? —Sí, ya ＿＿ mandé. | se la | le la;la le;se lo | "Did you send the photo to your mom?" "Yes, I've already sent it to her."
+? —¿Me prestas tu carro? —Sí, ＿＿ presto. | te lo | lo te;te le;se lo | "Will you lend me your car?" "Yes, I'll lend it to you."
+? Las galletas, mi abuela ＿＿ dio a nosotros. | nos las | las nos;nos les;se las | The cookies, my grandmother gave them to us.
+? ¿El libro? ＿＿ voy a dar a Ana mañana. | Se lo | Le lo;Lo le;Se le | The book? I'm going to give it to Ana tomorrow.
+? Los boletos, ¿quién ＿＿ compró a ustedes? | se los | les los;los les;se les | The tickets, who bought them for you?
+
+## pron-position | quiero comprarlo | Where object pronouns go
+p: before a conjugated verb (lo quiero comprar) · on the end of an infinitive or gerund (quiero comprarlo, estoy haciéndolo)
+> With a conjugated verb plus an infinitive or gerund, the pronouns can go before the whole thing or join the end of the infinitive or gerund: lo voy a comprar = voy a comprarlo; te estoy esperando = estoy esperándote.
+> Never between the two verbs: voy lo a comprar is wrong.
+> A gerund with a pronoun attached gets a written accent: haciéndolo, esperándote.
+= Voy a llamarte mañana. | I'm going to call you tomorrow.
+= Te estoy esperando en la esquina. | I'm waiting for you on the corner.
+= ¿El pastel? Estoy haciéndolo ahorita. | The cake? I'm making it right now.
+? Quiero ＿＿ un regalo a mi mamá. | comprarle | le comprar;comprar le;comprarla le | I want to buy my mom a present.
+? ＿＿ voy a ver mañana. | Te | Ti;Tú;Tu | I'm going to see you tomorrow.
+? Estoy ＿＿ la tarea. | haciendo | haciéndola la;la haciendo;haciendo la | I'm doing my homework.
+? ¿La carta? Estoy ＿＿ ahorita. | escribiéndola | escribiendola la;la escribiéndo;escribiéndolo | The letter? I'm writing it right now.
+? ¿Las fotos? ＿＿ voy a mandar en la noche. | Te las | Las te;Te los;Se te | The photos? I'll send them to you tonight.
+
+## gustar-like | me duele, me parece | Verbs that work like gustar
+p: me / te / le / nos / les + duele(n) · interesa(n) · molesta(n) · encanta(n) · parece(n) · falta(n) · queda(n)
+> Several verbs work like gustar: the thing is the subject and the person is the indirect object. Me duelen los pies (my feet hurt). Me molesta el ruido. Me interesan los idiomas.
+> Me falta(n): I'm missing, I need. Me queda(n): it fits me / I have … left. ¿Qué te parece?: what do you think of it?
+= Me duele mucho la cabeza. | I have a bad headache.
+= ¿Qué te parece mi nuevo corte? | What do you think of my new haircut?
+= Nos faltan dos sillas. | We're two chairs short.
+? Me ＿＿ los pies. | duelen | duele;dolen;duelo | My feet hurt.
+? A mi papá le ＿＿ el ruido. | molesta | molestan;molesto;molesto el | Noise bothers my dad.
+? ¿Qué te ＿＿ la película? | pareció | parecí;parecieron;pareciste | What did you think of the film?
+? Este pantalón ＿＿ queda grande. | me | yo;mi;mí | These trousers are too big for me.
+? A nosotros nos ＿＿ las películas de terror. | encantan | encanta;encantamos;encantar | We love horror films.
+
+## imp-tu | habla, come | Telling a friend what to do
+p: tú command = él form of the present: habla · come · escribe · cierra · duerme
+> To tell someone you call tú to do something, use the él/ella form of the present: ¡Habla más despacio! Come tus verduras. Cierra la puerta.
+> Stem changes stay: piensa, vuelve, pide.
+> Pronouns join the end, and an accent keeps the stress: cómpralo, llámame, siéntate.
+= Toma el metro y bájate en Bellas Artes. | Take the metro and get off at Bellas Artes.
+= Escríbeme al llegar. | Write to me when you get there.
+= Cierra la ventana, por favor. | Close the window, please.
+? Diego, ＿＿ tu cuarto, por favor. | limpia | limpias;limpie;limpiar tú | Diego, clean your room, please.
+? ＿＿ más agua, hace calor. | Toma | Tomas;Tome tú;Tomar tú | Drink more water, it's hot.
+? Mamá, ＿＿ la luz, por favor. | prende | prendes;prender;prendas | Mom, turn on the light, please.
+? ＿＿ más despacio, no te entiendo. | Habla | Hablas;Hable tú;Hablar | Speak more slowly, I don't understand you.
+? Hijo, ＿＿ la puerta, hace frío. | cierra | cerra;cierras;cerrar | Son, close the door, it's cold.
+
+## imp-tu-irr | ven, pon, haz | Irregular commands with tú
+p: venir → ven · poner → pon · salir → sal · hacer → haz · tener → ten · decir → di · ir → ve · ser → sé
+> Eight common verbs have short irregular tú commands: ven, pon, sal, haz, ten, di, ve, sé.
+> Pronouns join the end as usual: dime, ponlo, hazlo, vete (go away).
+= Ven a mi casa el sábado. | Come to my house on Saturday.
+= Ten cuidado con el perro. | Be careful with the dog.
+= Dime la verdad. | Tell me the truth.
+? ＿＿ aquí, por favor. | Ven | Viene;Venga tú;Vienes | Come here, please.
+? ＿＿ la tarea antes de ver la tele. | Haz | Hace;Hazes;Haga tú | Do your homework before watching TV.
+? ＿＿ la mesa, ya vamos a comer. | Pon | Pone;Pones;Ponga tú | Lay the table, we're about to eat.
+? ＿＿ cuidado con el tráfico. | Ten | Tiene;Tienes;Tenga tú | Be careful with the traffic.
+? ＿＿ la verdad. | Di | Dice;Dices;Diga tú | Tell the truth.
+
+## imp-usted | hable, coma | Commands with usted and ustedes
+p: -ar → -e (hable, hablen) · -er/-ir → -a (coma, coman; escriba, escriban) · from the yo form: tengo → tenga, hago → haga
+> For usted, take the yo form of the present, drop the -o, and add the "opposite" vowel: hablo → hable, como → coma, tengo → tenga, pongo → ponga. For ustedes, add -n: hablen, coman.
+> A few are irregular: ir → vaya, ser → sea, saber → sepa, dar → dé, estar → esté.
+> These are the polite commands of signs, recipes and shops: siga derecho, pase por aquí, no fumen.
+= Siga derecho y dé vuelta a la izquierda. | Go straight on and turn left.
+= Pasen, por favor. | Come in, please (all of you).
+= Tómese una pastilla cada ocho horas. | Take one pill every eight hours.
+? Señora, ＿＿ aquí, por favor. | firme | firma;firmes;firmar | Madam, sign here, please.
+? Niños, ＿＿ silencio. | hagan | hacen;hacian;hagas | Children, be quiet.
+? Señor, ＿＿ usted a la ventanilla tres. | vaya | ve;vas;ir | Sir, go to window three.
+? Señor, por favor, ＿＿ usted el formulario. | llene | llena;llenas;llenes | Sir, please fill in the form.
+? Pasajeros, ＿＿ su boleto en la mano. | tengan | tienen;tengas;tienes | Passengers, have your ticket in your hand.
+
+## imp-neg | no hables, no comas | Telling someone not to
+p: no + (hables · comas · escribas) for tú · no + (hable · coma) for usted
+> Negative commands use the same "opposite vowel" forms as usted commands, plus -s for tú: no hables, no comas, no escribas, no tengas miedo, no vayas.
+> Pronouns go before the verb, not on the end: no lo toques, no te preocupes, no se siente ahí.
+= No te preocupes, todo va a salir bien. | Don't worry, everything will be fine.
+= No toques eso, está caliente. | Don't touch that, it's hot.
+= No fumen aquí, por favor. | Please don't smoke here.
+? Hijo, no ＿＿ tan rápido. | comas | comes;come;comer | Son, don't eat so fast.
+? No ＿＿, el bebé está dormido. | grites | gritas;grita;gritar | Don't shout, the baby's asleep.
+? No ＿＿ preocupes por mí. | te | tú;ti;se tú | Don't worry about me.
+? No ＿＿ tarde, por favor. | llegues | llegas;llega;llegués | Don't be late, please.
+? Señor, no ＿＿ aquí; es zona de carga. | se estacione | estaciónese;se estacionas;estacionarse | Sir, don't park here; it's a loading zone.
+
+## future | hablaré | The future tense
+p: infinitive + é · ás · á · emos · án (hablaré, comerás, vivirá)
+> The future adds endings to the whole infinitive, the same for -ar, -er and -ir: hablaré, hablarás, hablará, hablaremos, hablarán. All but nosotros carry an accent.
+> In everyday Mexican speech, plans usually use ir a + infinitive (voy a viajar). The future sounds more formal or more certain, and is common in forecasts and promises: mañana lloverá; te llamaré.
+= El tren llegará a las diez. | The train will arrive at ten.
+= Mañana lloverá en el centro del país. | Tomorrow it will rain in the centre of the country.
+= Te prometo que estudiaré más. | I promise you I'll study more.
+? Mañana ＿＿ en todo el país. | lloverá | llueverá;llovió mañana;llovera | Tomorrow it will rain across the country.
+? El próximo año nosotros ＿＿ a Europa. | viajaremos | viajaremos a;viajarémos;viajamos el próximo | Next year we'll travel to Europe.
+? Te prometo que ＿＿ más temprano. | llegaré | llegare;llegaba;llegué mañana | I promise you I'll arrive earlier.
+? ¿Ustedes ＿＿ en la fiesta? | estarán | estaran;estarás;estuvieron mañana | Will you be at the party?
+? El presidente ＿＿ mañana a las ocho. | hablará | hablaré él;hablara;hablarán | The president will speak tomorrow at eight.
+
+## future-irr | tendré, haré | Irregular futures
+p: tener → tendr- · poner → pondr- · salir → saldr- · venir → vendr- · poder → podr- · saber → sabr- · querer → querr- · hacer → har- · decir → dir- · haber → habr-   + é · ás · á · emos · án
+> Twelve common verbs shorten or change the infinitive before the future endings. The endings are the same as for regular verbs.
+> Habrá is the future of hay: habrá mucha gente.
+= ¿Qué harás en vacaciones? | What will you do on holiday?
+= No podré ir a tu boda. | I won't be able to go to your wedding.
+= Habrá mucho tráfico mañana. | There will be a lot of traffic tomorrow.
+? Mañana ＿＿ más tiempo para platicar. | tendré | teneré;tenré;tuve mañana | Tomorrow I'll have more time to chat.
+? ¿Qué ＿＿ el fin de semana? | harás | hacerás;harías ayer;hacerás tú | What will you do at the weekend?
+? El vuelo ＿＿ a las seis. | saldrá | salirá;saldré;salerá | The flight will leave at six.
+? Mañana ＿＿ mucha gente en el centro. | habrá | haberá;hay mañana;habrán | Tomorrow there will be lots of people downtown.
+? Mis primos ＿＿ en diciembre. | vendrán | venirán;vendrá;venderán | My cousins will come in December.
+
+## future-ways | voy a viajar, viajaré, viajo | Three ways to talk about the future
+p: present (fixed plans) · ir a + infinitive (plans and intentions) · future (predictions, promises, formal)
+> The present is used for arrangements already fixed: mañana trabajo; el vuelo sale a las seis.
+> Ir a + infinitive is the everyday way to talk about plans: vamos a comer en casa de mi suegra.
+> The future is for predictions, promises and guesses: ¿Quién ganará? Te lo devolveré mañana. It can also guess about the present: serán las diez (it must be about ten).
+= Mañana tengo cita con el doctor. | Tomorrow I've got a doctor's appointment.
+= Este verano voy a aprender a nadar. | This summer I'm going to learn to swim.
+= ¿Dónde está Ana? —Estará en el tráfico. | "Where's Ana?" "She must be stuck in traffic."
+? Este fin de semana ＿＿ a visitar a mis abuelos. | vamos | iremos a;vamos ir;fuimos a | This weekend we're going to visit my grandparents.
+? Mañana ＿＿ a las nueve; ya tengo el boleto. | salgo | saliré;salía;voy salir | I leave tomorrow at nine; I've already got the ticket.
+? —¿Qué hora es? —No sé, ＿＿ las cinco. | serán | serían ayer;fueron;ser | "What time is it?" "I don't know, it must be about five."
+? Te prometo que te lo ＿＿ mañana. | devolveré | devolviré;devuelvo ayer;devolvería ayer | I promise I'll give it back to you tomorrow.
+? Voy a ＿＿ español en Guanajuato. | estudiar | estudio;estudiaré;estudiando | I'm going to study Spanish in Guanajuato.
+
+## por-para-1 | para | para: purpose, destination, deadline, recipient
+p: para + purpose (para aprender) · destination (para Monterrey) · recipient (para ti) · deadline (para el lunes) · opinion (para mí)
+> Para looks ahead to a goal. Use it for what something is for (es para cortar), why you do something (estudio para aprender), where you're heading (salgo para Monterrey), who something is for (es para ti), a deadline (para el viernes) and an opinion (para mí, es caro).
+= Este regalo es para ti. | This present is for you.
+= Necesito la tarea para el lunes. | I need the homework for Monday.
+= Ahorro para comprar un carro. | I'm saving to buy a car.
+? Estudio español ＿＿ hablar con mis suegros. | para | por;de;a | I'm studying Spanish to talk to my in-laws.
+? Estas flores son ＿＿ mi mamá. | para | por;de por;a para | These flowers are for my mom.
+? Mañana salgo ＿＿ Guadalajara. | para | por de;en;de para | Tomorrow I'm leaving for Guadalajara.
+? ＿＿ mí, el mejor taco es el de pastor. | Para | Por;A;De | For me, the best taco is al pastor.
+? Necesito el reporte ＿＿ el viernes. | para | por de;en el para;a | I need the report by Friday.
+
+## por-para-2 | por | por: cause, through, exchange, duration, means
+p: por + cause (por la lluvia) · through / along (por el parque) · exchange (por cien pesos) · duration (por dos horas) · means (por teléfono) · "per" (dos veces por semana)
+> Por looks back at a cause or describes the way: gracias por todo, no salimos por la lluvia. It's also "through" or "around" (caminamos por el centro), "in exchange for" (lo compré por cien pesos), "by" a means (por teléfono, por correo) and "per" (cien kilómetros por hora).
+> Fixed phrases: por favor, por eso, por fin, por ejemplo, por la mañana.
+= Gracias por la ayuda. | Thanks for the help.
+= Caminamos por el centro toda la tarde. | We walked around the centre all afternoon.
+= Compré esta chamarra por quinientos pesos. | I bought this jacket for five hundred pesos.
+? Gracias ＿＿ el regalo. | por | para;de;a | Thanks for the present.
+? No fuimos a la playa ＿＿ la lluvia. | por | para;de para;a | We didn't go to the beach because of the rain.
+? Hablamos ＿＿ teléfono todos los días. | por | para;de para;a la | We talk on the phone every day.
+? Lo compré ＿＿ doscientos pesos. | por | para;en para;de para | I bought it for two hundred pesos.
+? Voy al gimnasio tres veces ＿＿ semana. | por | para;de para;en | I go to the gym three times a week.
+
+## superlative | el más alto, buenísimo | The most, and -ísimo
+p: el / la / los / las + más + adjective (+ de) · adjective + -ísimo (rico → riquísimo)
+> The superlative is el más (or el menos) + adjective, with de for the group: es la ciudad más grande de México. Mejor and peor work the same way: el mejor restaurante de la ciudad.
+> To say "really, extremely", add -ísimo to the adjective (dropping a final vowel): bueno → buenísimo, caro → carísimo, rico → riquísimo, largo → larguísimo. It agrees like any adjective: una película buenísima.
+= Es el edificio más alto de la ciudad. | It's the tallest building in the city.
+= Mi abuela hace el mejor mole del mundo. | My grandmother makes the best mole in the world.
+= Los tacos estaban riquísimos. | The tacos were really delicious.
+? Es la playa más bonita ＿＿ México. | de | por;que;a | It's the prettiest beach in Mexico.
+? Este es el ＿＿ restaurante de la ciudad. | mejor | más bueno;más mejor;bueno más | This is the best restaurant in the city.
+? El vestido es ＿＿; cuesta cinco mil pesos. | carísimo | muy carísimo;caroísimo;más carísimo | The dress is really expensive; it costs five thousand pesos.
+? Las enchiladas estaban ＿＿. | buenísimas | buenísimos;buenas ísimas;muy buenísimas | The enchiladas were really good.
+? Monterrey es una de las ciudades ＿＿ grandes de México. | más | mas de;muy;tan | Monterrey is one of the biggest cities in Mexico.
+
+## tanto-como | tanto como, tan… como | As much as, as… as
+p: tan + adjective / adverb + como · tanto / tanta / tantos / tantas + noun + como · verb + tanto como
+> Tan… como compares qualities: soy tan alto como tú. With nouns use tanto, which agrees: tengo tantos libros como tú, no hay tanta gente como ayer. After a verb, tanto como doesn't change: trabajo tanto como tú.
+= Mi hermana es tan alta como mi papá. | My sister is as tall as my dad.
+= No tengo tanto dinero como tú. | I don't have as much money as you.
+= Hoy no hay tanto tráfico como ayer. | There isn't as much traffic today as yesterday.
+? Mi carro es ＿＿ rápido como el tuyo. | tan | tanto;tanta;tantos | My car is as fast as yours.
+? No hay ＿＿ gente como el sábado. | tanta | tanto;tan;tantas | There aren't as many people as on Saturday.
+? Tengo ＿＿ primos como tú. | tantos | tanto;tan;tantas | I have as many cousins as you.
+? Trabajo tanto ＿＿ mi jefe. | como | que;de;tan | I work as much as my boss.
+? Esta casa es tan grande ＿＿ la otra. | como | que;de;tan | This house is as big as the other one.
+
+## indefinites | algún, ningún | Some, any, none
+p: algo / nada · alguien / nadie · algún, alguna, algunos, algunas / ningún, ninguna
+> Alguno (some, any) and ninguno (none, not any) agree with their noun and drop the -o before a masculine singular noun: algún día, ningún problema.
+> Ninguno is almost always singular: no tengo ninguna pregunta, not ningunas.
+> Remember the double negative: no + verb + nada / nadie / ningún. ¿Tienes alguna pregunta? —No, no tengo ninguna.
+= ¿Hay algún banco por aquí? | Is there a bank around here?
+= No tengo ningún problema. | I don't have any problem.
+= Algunos estudiantes llegaron tarde. | Some students arrived late.
+? ¿Tienes ＿＿ pregunta? | alguna | algún;alguno;algo de | Do you have any questions?
+? No hay ＿＿ restaurante abierto. | ningún | ninguno;ninguna;algún no | There's no restaurant open.
+? ＿＿ día voy a vivir en la playa. | Algún | Alguno;Alguna;Ningún | Some day I'm going to live by the beach.
+? No conozco a ＿＿ aquí. | nadie | alguien;nada;ninguno de | I don't know anyone here.
+? —¿Compraste algo? —No, no compré ＿＿. | nada | algo;nadie;ningún | "Did you buy anything?" "No, I didn't buy anything."
+
+## acabar-de | acabo de llegar | Having just done something
+p: acabar de + infinitive (acabo de comer: I've just eaten)
+> Acabar de + infinitive says something has just happened: acabo de llegar (I've just arrived). Acabar is a regular -ar verb: acabas de, acaba de, acabamos de, acaban de.
+> In the imperfect it means "had just": acababa de salir cuando llegaste.
+= Acabo de hablar con tu mamá. | I've just spoken to your mom.
+= El camión acaba de pasar. | The bus has just gone by.
+= Acabamos de comer; no tenemos hambre. | We've just eaten; we're not hungry.
+? ＿＿ de llegar del trabajo. | Acabo | Acabé de;Acabar;Acabando | I've just got home from work.
+? El vuelo acaba ＿＿ aterrizar. | de | a;que;por | The flight has just landed.
+? Mis papás acaban de ＿＿ un carro. | comprar | comprado;compran;comprando | My parents have just bought a car.
+? —¿Está Pedro? —No, acaba de ＿＿. | salir | salió;sale;saliendo | "Is Pedro in?" "No, he's just gone out."
+? Nosotros ＿＿ de terminar la tarea. | acabamos | acaban;acabo;acabar | We've just finished our homework.
+
+## periphrasis | volver a, dejar de, seguir | Again, stop, keep on, start
+p: volver a + infinitive (again) · dejar de + infinitive (stop) · empezar a + infinitive (start) · seguir + gerund (keep on) · soler + infinitive (usually)
+> Some verbs combine with an infinitive or gerund to add a meaning: volver a llamar (to call again), dejar de fumar (to stop smoking), empezar a llover (to start raining), seguir trabajando (to keep on working), suelo comer en casa (I usually eat at home).
+> Mind the little word: volver a, dejar de, empezar a. Seguir takes the gerund, with no preposition: sigo viviendo en Puebla.
+= Mi papá dejó de fumar hace un año. | My dad stopped smoking a year ago.
+= Empezó a llover a las cinco. | It started raining at five.
+= ¿Sigues trabajando en el banco? | Are you still working at the bank?
+? Mi tío dejó ＿＿ fumar. | de | a;que;por | My uncle stopped smoking.
+? No contestaron; voy a volver ＿＿ llamar. | a | de;que;por | They didn't answer; I'm going to call again.
+? ¿Sigues ＿＿ en Querétaro? | viviendo | vivir;a vivir;de vivir | Are you still living in Querétaro?
+? De repente empezó ＿＿ llover. | a | de;que;por | Suddenly it started to rain.
+? Los domingos ＿＿ comer en casa de mi abuela. | solemos | soleamos;solimos;suelemos | On Sundays we usually eat at my grandmother's.
+
+## past-progressive | estaba comiendo | What was going on
+p: estaba · estabas · estaba · estábamos · estaban + gerund
+> Estar in the imperfect + a gerund describes an action in progress at a moment in the past: ¿Qué estabas haciendo a las diez? Estaba durmiendo.
+> It's very common with cuando for interruptions: estaba bañándome cuando sonó el teléfono.
+= Estaba manejando cuando me llamaste. | I was driving when you called me.
+= ¿Qué estaban haciendo los niños? | What were the children doing?
+= Estábamos cenando cuando llegó mi tío. | We were having dinner when my uncle arrived.
+? Cuando llamaste, ＿＿ bañándome. | estaba | estuve;estoy;estaré | When you called, I was having a shower.
+? ¿Qué ＿＿ haciendo tú a las diez? | estabas | estabas de;estás ayer;eras | What were you doing at ten?
+? Los niños estaban ＿＿ cuando llegamos. | jugando | jugado;jugar;juegan | The children were playing when we arrived.
+? Nosotros ＿＿ comiendo cuando empezó el temblor. | estábamos | estaban;estábamos de;éramos | We were eating when the earthquake started.
+? Estaba ＿＿ el periódico cuando oí el ruido. | leyendo | leiendo;leendo;leído | I was reading the newspaper when I heard the noise.
+
+## duration | hace dos años que | How long something has been going on
+p: hace + time + que + present · present + desde hace + time · llevar + time + gerund
+> To say how long something has been going on, Spanish uses the present, not a past tense: hace dos años que vivo aquí, or vivo aquí desde hace dos años (I've lived here for two years).
+> Llevar + time + gerund says the same: llevo dos años viviendo aquí.
+> Ask ¿cuánto tiempo hace que…? or ¿desde cuándo…?
+= Hace tres años que estudio español. | I've been studying Spanish for three years.
+= Trabajo aquí desde hace seis meses. | I've worked here for six months.
+= Llevo una hora esperando el camión. | I've been waiting for the bus for an hour.
+? ＿＿ cinco años que vivimos en Mérida. | Hace | Desde;Hay;Llevo | We've lived in Mérida for five years.
+? Trabajo en esta empresa desde ＿＿ un año. | hace | hay;por;durante | I've worked at this company for a year.
+? Llevo dos horas ＿＿ en el tráfico. | esperando | esperar;esperado;espero | I've been waiting in traffic for two hours.
+? ¿Cuánto tiempo hace que ＿＿ aquí? | vives | viviste ayer;vivido;vivir | How long have you lived here?
+? Hace un mes ＿＿ estudio francés. | que | de;desde;hace | I've been studying French for a month.
+
+## possessive-pron | mío, tuyo, suyo | Mine, yours, his
+p: mío/a(s) · tuyo/a(s) · suyo/a(s) · nuestro/a(s) · suyo/a(s)   el mío, la tuya…
+> After a noun or after ser, use the long possessives, which agree with the thing owned: un amigo mío (a friend of mine), ¿es tuya esta bolsa?, el carro es suyo.
+> With an article they stand for a noun: mi casa es grande; la tuya es más bonita.
+= ¿Esta chamarra es tuya? | Is this jacket yours?
+= Un amigo mío vive en Cancún. | A friend of mine lives in Cancún.
+= Tu carro es más nuevo que el mío. | Your car is newer than mine.
+? —¿Es tu celular? —Sí, es ＿＿. | mío | mi;mía;míos | "Is it your phone?" "Yes, it's mine."
+? Estas llaves no son mías. ¿Son ＿＿? | tuyas | tus;tuyos;tuya | These keys aren't mine. Are they yours?
+? Mi casa es pequeña; ＿＿ es más grande. | la suya | su;la su;el suyo | My house is small; his is bigger.
+? Una amiga ＿＿ trabaja en el museo. | mía | mi;mío;de mía | A friend of mine works at the museum.
+? Sus hijos y ＿＿ van a la misma escuela. | los nuestros | nuestros;las nuestras;los nosotros | Their children and ours go to the same school.
+
+## se-impersonal | se habla español | se for "people", "you", "one"
+p: se + verb in él form (se come bien) · se + plural verb with a plural noun (se venden casas)
+> Se with the third person says what is done in general, without saying who: aquí se come muy bien (you eat very well here), ¿cómo se dice…? (how do you say…?).
+> With a noun, the verb agrees with it: se vende carro, se venden carros; se renta departamento. Signs use this all the time.
+= ¿Cómo se dice "towel" en español? | How do you say "towel" in Spanish?
+= Se venden tamales los domingos. | Tamales for sale on Sundays.
+= En México se come muy tarde. | In Mexico people eat very late.
+? ¿Cómo ＿＿ escribe tu apellido? | se | le;lo;te se | How is your surname spelled?
+? Se ＿＿ departamentos. | rentan | renta;rentamos;rentar | Apartments for rent.
+? Aquí no se ＿＿ fumar. | puede | pueden;podemos;poder | You can't smoke here.
+? En este restaurante se ＿＿ muy bien. | come | comen la;comemos se;comer | You eat very well in this restaurant.
+? Se ＿＿ dos meseros con experiencia. | buscan | busca;buscamos;buscar | Two experienced waiters wanted.
+
+## reflexive-change | ir, irse | When se changes the meaning
+p: ir (go) / irse (leave) · dormir (sleep) / dormirse (fall asleep) · llamar (call) / llamarse (be called) · quedar (arrange, be left) / quedarse (stay) · poner (put) / ponerse (put on, become)
+> Many verbs change their meaning when they take se. Irse is to leave: ya me voy. Dormirse is to fall asleep: me dormí en la película. Quedarse is to stay: me quedé en casa. Ponerse is to put on (me puse la chamarra) or to become (se puso nervioso).
+= Me dormí a las doce. | I fell asleep at twelve.
+= Ya nos vamos; es tarde. | We're off now; it's late.
+= Me quedé en casa todo el fin de semana. | I stayed at home all weekend.
+? Ya es tarde; ＿＿ voy. | me | yo;mi;se | It's late; I'm off.
+? Anoche me ＿＿ viendo la tele. | dormí | durmió;dormía la;dormiste me | Last night I fell asleep watching TV.
+? El domingo nos ＿＿ en casa. | quedamos | quedaron;quedé;quedamos nos | On Sunday we stayed at home.
+? Hace frío; me voy a ＿＿ el suéter. | poner | ponerme;ponga;puesto | It's cold; I'm going to put my sweater on.
+? Mi hijo se ＿＿ nervioso antes del examen. | puso | ponió;puse;pone ayer | My son got nervous before the exam.
+
+## polite | me gustaría, podría | Asking politely
+p: me gustaría + infinitive · ¿podría(s) + infinitive? · quisiera + noun / infinitive
+> To soften requests and wishes, use these forms: me gustaría ir (I'd like to go), ¿podría ayudarme? (could you help me?), quisiera un café (I'd like a coffee).
+> Podría is for usted, podrías for tú. Quisiera is the most polite way to ask for something in a shop or restaurant.
+= Me gustaría reservar una mesa para cuatro. | I'd like to book a table for four.
+= ¿Podría hablar más despacio, por favor? | Could you speak more slowly, please?
+= Quisiera un café con leche. | I'd like a coffee with milk.
+? Me ＿＿ conocer a tu familia. | gustaría | gustarían;gusto;gustaré me | I'd like to meet your family.
+? ¿＿＿ ayudarme con las maletas, señor? | Podría | Podrías tú;Puedo usted;Puede de | Could you help me with the suitcases, sir?
+? ＿＿ una habitación doble, por favor. | Quisiera | Quisiera de;Quería de;Quiso | I'd like a double room, please.
+? ¿Te ＿＿ venir a cenar el sábado? | gustaría | gustarías;gustaría a;gustas | Would you like to come to dinner on Saturday?
+? ¿＿＿ prestarme tu cargador, Ana? | Podrías | Podría usted;Puedes de;Podías de | Could you lend me your charger, Ana?
+
+## relatives | que, donde, lo que | Joining sentences: who, which, where
+p: que (who, which, that) · donde (where) · lo que (what, the thing that)
+> Que joins a description to a noun, for people and things: el señor que vende tamales, la película que vimos. It can't be left out as "that" can in English.
+> Donde is for places: el pueblo donde nací. Lo que is "what" in the middle of a sentence: no entiendo lo que dices.
+= Es la chica que conocí en la fiesta. | She's the girl I met at the party.
+= Este es el restaurante donde cenamos ayer. | This is the restaurant where we had dinner yesterday.
+= No sé lo que quieres. | I don't know what you want.
+? El libro ＿＿ me prestaste es buenísimo. | que | lo que;donde;quien que | The book you lent me is really good.
+? Es la casa ＿＿ vivía de niño. | donde | que;lo que;cuando que | It's the house where I lived as a child.
+? No entiendo ＿＿ dices. | lo que | que lo;el que es;cual | I don't understand what you're saying.
+? Tengo un amigo ＿＿ habla cinco idiomas. | que | lo que;donde;cual | I have a friend who speaks five languages.
+? ＿＿ más me gusta de México es la gente. | Lo que | Que;El que de;Donde | What I like most about Mexico is the people.
+
+## time-clauses | antes de salir, cuando llegué | Before, after, when
+p: antes de + infinitive · después de + infinitive · al + infinitive (on doing) · cuando + verb
+> Antes de and después de take the infinitive when the subject is the same: me lavo las manos antes de comer; después de cenar, vemos la tele.
+> Al + infinitive is "on doing" or "when": al llegar, llámame (when you arrive, call me).
+> Cuando + the past tells when something happened: cuando llegué, ya estaban comiendo.
+= Después de comer, dormimos la siesta. | After lunch, we take a nap.
+= Apaga la luz antes de salir. | Turn the light off before you go out.
+= Al llegar a casa, me quité los zapatos. | When I got home, I took my shoes off.
+? Me lavo los dientes antes de ＿＿. | dormir | duermo;dormí;durmiendo | I brush my teeth before I go to sleep.
+? Después ＿＿ cenar, vemos una película. | de | que;a;por | After dinner, we watch a film.
+? ＿＿ llegar al hotel, nos fuimos a la playa. | Al | A el;En;Cuando | When we got to the hotel, we went to the beach.
+? ＿＿ era niño, vivía en Puebla. | Cuando | Al;Después de;Antes de | When I was a child, I lived in Puebla.
+? Llámame después de ＿＿ con el doctor. | hablar | hablas;hablaste;hablando | Call me after you talk to the doctor.
+
+## vosotros | vosotros (Spain) | Recognising vosotros
+p: vosotros / vosotras: habláis · coméis · vivís · sois · estáis · tenéis · vais · (pasado) hablasteis
+> In Spain, "you all" among friends and family is vosotros, with its own verb forms: ¿vosotros sois de aquí?, ¿qué queréis?, os quiero (I love you all). Spain keeps ustedes for formal situations.
+> Mexico and the rest of Latin America don't use vosotros at all: ustedes covers everyone. You don't need to say it, but you'll meet it in films, books and with Spanish people.
+> The object pronoun is os, and the possessive is vuestro: os veo mañana; vuestra casa.
+= ¿Vosotros sois de Madrid? (= ¿Ustedes son de Madrid?) | Are you from Madrid?
+= ¿Qué queréis comer? (= ¿Qué quieren comer?) | What do you want to eat?
+= Os espero en la plaza. (= Los espero en la plaza.) | I'll wait for you all in the square.
+? In Mexico, ¿Vosotros tenéis hambre? is ¿＿＿ tienen hambre? | Ustedes | Vosotros;Ellos tú;Nosotros | "Are you hungry?" in Mexican Spanish.
+? In Mexico, ¿Dónde vivís? is ¿Dónde ＿＿? | viven | vivís;vivimos;vive | "Where do you live?" in Mexican Spanish.
+? In Mexico, os llamo mañana is ＿＿ llamo mañana. | Los | Os;Les a;Nos | "I'll call you all tomorrow" in Mexican Spanish.
+? In Mexico, ¿Queréis más? is ¿＿＿ más? | Quieren | Queréis;Quieres ustedes;Queremos | "Do you want more?" in Mexican Spanish.
+? In Mexico, vuestra casa is ＿＿ casa. | su | vuestra;sus;tuya | "Your house" (to several people) in Mexican Spanish.

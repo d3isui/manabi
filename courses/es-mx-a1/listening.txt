@@ -1,0 +1,640 @@
+# Spanish (Mexico) A1 listening. Format: docs/AUTHORING.md ("listening.txt").
+#   ## id | type | where        type: reply, say, point, task   where: a lesson id, or "exam"
+#   reply  M:/F: the line you hear, then three spoken replies (first is correct)
+#   say    s: the situation in English, n: the narrator's description, v: who speaks the options
+#   point  i: the narrator's setup, q: the question, then the dialogue, four printed choices
+#   task   same shape as point; the question is what someone will do
+#   e: one line on why the answer is right
+# Numbers are written as words, so the recording says what the script says.
+
+# lesson | listen-reply | Quick replies | You hear one line, then three possible replies. Pick the one that fits. Nothing is printed, as in a real conversation.
+# lesson | listen-say | What do you say? | A situation is described, then you hear three things you could say. Pick the one that suits it.
+# lesson | listen-point | Short conversations | The question comes first. Listen for that one piece of information; the speakers usually mention the wrong answers too.
+# lesson | listen-task | Messages and plans | Listen and work out what someone has to do or will do. Plans often change, so wait for the end.
+
+## r01 | reply | listen-reply
+F: Hola, ¿cómo estás?
+1: Muy bien, gracias. ¿Y tú?
+2: Me llamo Ana.
+3: Soy de Monterrey.
+e: ¿Cómo estás? asks how you are, so the answer is how you are.
+
+## r02 | reply | listen-reply
+M: Muchas gracias por la ayuda.
+1: De nada.
+2: Igualmente.
+3: Mucho gusto.
+e: The answer to thanks is de nada. Igualmente and mucho gusto belong to introductions.
+
+## r03 | reply | listen-reply
+F: ¿De dónde eres?
+1: Soy de Canadá.
+2: Estoy en la oficina.
+3: Voy a Canadá.
+e: ¿De dónde eres? asks where you're from: soy de…
+
+## r04 | reply | listen-reply
+M: ¿Qué hora es?
+1: Son las cuatro y media.
+2: Tengo cuatro años.
+3: Es el cuatro de mayo.
+e: Asking the time: son las…
+
+## r05 | reply | exam
+F: Mucho gusto, soy Fernanda.
+1: Igualmente. Yo soy Carlos.
+2: De nada, Fernanda.
+3: Muy bien, gracias.
+e: Mucho gusto is answered with igualmente or encantado, then your own name.
+
+## r06 | reply | exam
+M: ¿Cuántos años tienes?
+1: Tengo veintiocho.
+2: Soy de Puebla.
+3: Tengo dos hermanos.
+e: ¿Cuántos años? asks your age, said with tener.
+
+## r07 | reply | exam
+F: ¿Quieres un café?
+1: Sí, por favor. Con leche.
+2: Sí, soy el café.
+3: No, está en la mesa.
+e: An offer is accepted with sí, por favor, or turned down with no, gracias.
+
+## r08 | reply | exam
+M: ¿Dónde está el baño?
+1: Al fondo, a la derecha.
+2: Es muy grande.
+3: Son las tres.
+e: ¿Dónde está…? asks for a place.
+p: 3
+
+## r09 | reply | exam
+F: ¿Cuánto cuestan las fresas?
+1: Cuarenta pesos el kilo.
+2: Son rojas.
+3: Me gustan mucho.
+e: ¿Cuánto cuestan? asks the price.
+
+## r10 | reply | exam
+M: ¿Vamos al cine el sábado?
+1: ¡Sí, qué buena idea!
+2: No, el cine es grande.
+3: El cine está cerrado los lunes.
+e: An invitation is accepted with sí or turned down with a reason. The other two don't answer the question.
+
+## r11 | reply | exam
+F: ¡Juan!
+1: ¿Mande?
+2: De nada.
+3: Igualmente.
+e: In Mexico ¿mande? is the polite way to answer when someone calls your name.
+p: 1
+
+## r12 | reply | exam
+M: ¿A qué te dedicas?
+1: Soy enfermera.
+2: Me dedico a las nueve.
+3: Estoy cansada.
+e: ¿A qué te dedicas? asks what you do for a living.
+
+## r13 | reply | exam
+F: ¿Tienes hermanos?
+1: Sí, una hermana mayor.
+2: Sí, tengo veinte años.
+3: No, no tengo hambre.
+e: The question is about brothers and sisters.
+
+## r14 | reply | exam
+M: ¿Puede hablar más despacio, por favor?
+1: Sí, claro. Perdón.
+2: No, no hablo.
+3: Sí, está muy lejos.
+e: A request to slow down: sí, claro.
+
+## r15 | reply | exam
+F: ¿Cómo se llama tu perro?
+1: Se llama Toby.
+2: Me llamo Toby.
+3: Es grande y negro.
+e: ¿Cómo se llama? asks its name: se llama… Me llamo would be your own name.
+p: 3
+
+## r16 | reply | exam
+M: ¿A qué hora empieza la clase?
+1: A las ocho en punto.
+2: En el salón tres.
+3: Los martes y jueves.
+e: ¿A qué hora? asks the time of day.
+
+## r17 | reply | exam
+F: Te presento a mi esposo, Roberto.
+1: Mucho gusto, Roberto.
+2: Hasta luego, Roberto.
+3: Gracias, Roberto.
+e: When someone is introduced, say mucho gusto.
+p: 1
+
+## r18 | reply | exam
+M: ¿Te gustan los tacos de pescado?
+1: Sí, me encantan.
+2: Sí, me gusta.
+3: Sí, los tacos.
+e: Los tacos is plural, so the reply is me gustan or me encantan.
+
+## r19 | reply | exam
+F: Lo siento, llego tarde.
+1: No te preocupes.
+2: De nada.
+3: Igualmente.
+e: An apology is answered with no te preocupes ("don't worry") or no pasa nada.
+
+## r20 | reply | exam
+M: ¿Qué vas a hacer el fin de semana?
+1: Voy a visitar a mis abuelos.
+2: Fui a la playa.
+3: Trabajo de lunes a viernes.
+e: Voy a + infinitive talks about plans, which is what the question asks.
+
+## s01 | say | listen-say
+s: You meet someone in the evening.
+n: Usted llega a una fiesta a las nueve de la noche. ¿Qué dice?
+v: M
+1: Buenas noches.
+2: Buenos días.
+3: Hasta mañana.
+e: After dark, people greet with buenas noches.
+
+## s02 | say | listen-say
+s: You want to know the price of a T-shirt.
+n: Usted está en una tienda y quiere saber el precio de una playera. ¿Qué dice?
+v: F
+1: ¿Cuánto cuesta esta playera?
+2: ¿De dónde es esta playera?
+3: ¿Cuántas playeras tienes?
+e: ¿Cuánto cuesta? asks the price.
+
+## s03 | say | listen-say
+s: You didn't hear what someone said.
+n: Una persona le habla, pero usted no entiende. ¿Qué dice?
+v: M
+1: Perdón, ¿puede repetir?
+2: Perdón, ¿cómo está?
+3: Sí, con gusto.
+e: To ask someone to say it again: ¿puede repetir?
+
+## s04 | say | listen-say
+s: You need to get past someone on the bus.
+n: Usted va en el camión y quiere bajar, pero hay una persona enfrente. ¿Qué dice?
+v: F
+1: Con permiso.
+2: Provecho.
+3: De nada.
+e: Con permiso is said when passing someone. Provecho is for people who are eating.
+
+## s05 | say | exam
+s: At a restaurant, you want the bill.
+n: Usted termina de comer en un restaurante. ¿Qué le dice al mesero?
+v: M
+1: La cuenta, por favor.
+2: El menú, por favor.
+3: Buen provecho.
+e: To ask for the bill: la cuenta, por favor.
+
+## s06 | say | exam
+s: You are leaving your friend's house at night.
+n: Usted sale de la casa de un amigo. Lo va a ver mañana. ¿Qué dice?
+v: F
+1: Hasta mañana.
+2: Buenos días.
+3: Mucho gusto.
+e: You'll see him tomorrow: hasta mañana.
+p: 3
+
+## s07 | say | exam
+s: You walk past people eating lunch.
+n: Usted pasa junto a unas personas que están comiendo. ¿Qué les dice?
+v: M
+1: Provecho.
+2: Salud.
+3: Bienvenidos.
+e: In Mexico you wish people eating provecho, even strangers.
+
+## s08 | say | exam
+s: You want to know where the metro is.
+n: Usted busca el metro y le pregunta a una señora. ¿Qué dice?
+v: F
+1: Disculpe, ¿dónde está el metro?
+2: Disculpe, ¿qué es el metro?
+3: Disculpe, ¿cuándo es el metro?
+e: Asking where something is: ¿dónde está…?
+
+## s09 | say | exam
+s: Someone thanks you for your help.
+n: Usted ayuda a un señor con sus maletas. Él le dice "gracias". ¿Qué contesta usted?
+v: M
+1: De nada.
+2: Gracias.
+3: Lo siento.
+e: Thanks are answered with de nada.
+
+## s10 | say | exam
+s: You're introduced to your friend's mother.
+n: Su amiga le presenta a su mamá. ¿Qué le dice usted a la señora?
+v: F
+1: Mucho gusto, señora.
+2: Hola, ¿qué onda?
+3: Adiós, señora.
+e: Mucho gusto when you meet someone. ¿Qué onda? is too casual for a friend's mother.
+
+## s11 | say | exam
+s: You want to order two tacos.
+n: Usted está en una taquería y quiere dos tacos de pollo. ¿Qué dice?
+v: M
+1: Dos tacos de pollo, por favor.
+2: Dos tacos de pollo, de nada.
+3: ¿Tiene dos años?
+e: Order with what you want, then por favor.
+p: 3
+
+## s12 | say | exam
+s: Your friend sneezes.
+n: Su amigo estornuda: "¡Achú!". ¿Qué le dice usted?
+v: F
+1: ¡Salud!
+2: ¡Provecho!
+3: ¡Felicidades!
+e: Mexicans say ¡salud! when someone sneezes.
+
+## s13 | say | exam
+s: You want to know your classmate's name.
+n: Usted conoce a un compañero nuevo en la clase. ¿Qué le pregunta?
+v: M
+1: ¿Cómo te llamas?
+2: ¿Cómo estás tú?
+3: ¿Cuántos años tienes?
+e: To ask his name: ¿cómo te llamas?
+
+## s14 | say | exam
+s: You want to pay by card.
+n: Usted quiere pagar en una tienda, pero no tiene efectivo. ¿Qué pregunta?
+v: F
+1: ¿Puedo pagar con tarjeta?
+2: ¿Puedo pagar en efectivo?
+3: ¿Cuánto es el cambio?
+e: No cash, so you ask about paying by card.
+
+## p01 | point | listen-point
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿De dónde es la mujer?
+M: Hola, soy Andrés. ¿Eres de aquí, de Guadalajara?
+F: No, vivo aquí, pero soy de Veracruz. Mi esposo es de Monterrey.
+1: De Veracruz.
+2: De Guadalajara.
+3: De Monterrey.
+4: De la Ciudad de México.
+e: Vivo aquí, pero soy de Veracruz: she lives in Guadalajara but is from Veracruz.
+
+## p02 | point | listen-point
+i: Escuche la conversación en una tienda.
+q: ¿Cuánto paga el hombre?
+M: ¿Cuánto cuesta el jugo de naranja?
+F: El chico cuesta veinte pesos y el grande, treinta.
+M: Uno grande, por favor.
+1: Treinta pesos.
+2: Veinte pesos.
+3: Cincuenta pesos.
+4: Trece pesos.
+e: He asks for a large one, which costs thirty.
+
+## p03 | point | listen-point
+i: Escuche la conversación entre dos amigos.
+q: ¿Qué día es la fiesta?
+F: ¿La fiesta de Sofía es el viernes?
+M: No, el viernes trabaja. Es el sábado en la noche.
+1: El sábado.
+2: El viernes.
+3: El domingo.
+4: El jueves.
+e: Not Friday, because she works: Saturday night.
+
+## p04 | point | listen-point
+i: Escuche la conversación en la calle.
+q: ¿Dónde está la farmacia?
+M: Disculpe, ¿hay una farmacia cerca?
+F: Sí, en la esquina, al lado del banco. Enfrente está el parque.
+1: Al lado del banco.
+2: Enfrente del banco.
+3: En el parque.
+4: Al lado del parque.
+e: En la esquina, al lado del banco. The park is opposite.
+
+## p05 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Cuántos hermanos tiene el hombre?
+F: ¿Tienes una familia grande?
+M: Más o menos. Tengo dos hermanas y un hermano. Y mi esposa tiene cinco hermanos.
+1: Tres.
+2: Dos.
+3: Cinco.
+4: Uno.
+e: Two sisters and one brother: three. Five is his wife's number.
+
+## p06 | point | exam
+i: Escuche la conversación en una estación de autobuses.
+q: ¿A qué hora sale el autobús a Puebla?
+M: Buenas tardes. ¿A qué hora sale el próximo autobús a Puebla?
+F: Hay uno a las cuatro, pero ya no hay boletos. El siguiente sale a las cinco y media.
+M: Entonces, uno para las cinco y media, por favor.
+1: A las cinco y media.
+2: A las cuatro.
+3: A las cuatro y media.
+4: A las cinco.
+e: The four o'clock bus is full; he buys a ticket for half past five.
+
+## p07 | point | exam
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Qué come la mujer normalmente?
+M: ¿Qué comes normalmente? ¿Tacos?
+F: No, casi nunca como tacos. Normalmente traigo sopa y una ensalada de casa.
+1: Sopa y ensalada.
+2: Tacos.
+3: Pollo con arroz.
+4: Fruta.
+e: Casi nunca como tacos; she brings soup and salad from home.
+
+## p08 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué trabajo tiene la mujer?
+M: ¿Eres maestra, como tu mamá?
+F: No, mi mamá es maestra y mi papá es doctor. Yo soy ingeniera.
+1: Es ingeniera.
+2: Es maestra.
+3: Es doctora.
+4: Es estudiante.
+e: Her mother is the teacher, her father the doctor; she is an engineer.
+
+## p09 | point | exam
+i: Escuche la conversación en un mercado.
+q: ¿Qué compra la mujer?
+F: Buenos días. ¿Tiene mangos?
+M: Hoy no, señora. Tengo papayas, plátanos y fresas muy buenas.
+F: Entonces, un kilo de fresas, por favor.
+1: Fresas.
+2: Mangos.
+3: Papayas.
+4: Plátanos.
+e: There are no mangoes today; she takes a kilo of strawberries.
+
+## p10 | point | exam
+i: Escuche la conversación entre dos amigos.
+q: ¿Cómo va a ir Laura al trabajo?
+M: Laura, ¿vas al trabajo en carro?
+F: No, mi carro está en el taller. Y el metro está muy lleno a esta hora. Voy en bicicleta.
+1: En bicicleta.
+2: En carro.
+3: En metro.
+4: A pie.
+e: Her car is at the garage and the metro is too full: she's going by bike.
+
+## p11 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Cuándo es el cumpleaños del hombre?
+F: Tu cumpleaños es en marzo, ¿verdad?
+M: No, el de mi hermano es en marzo. El mío es el doce de abril.
+1: El doce de abril.
+2: En marzo.
+3: El dos de abril.
+4: El doce de marzo.
+e: March is his brother's birthday; his is the twelfth of April.
+
+## p12 | point | exam
+i: Escuche la conversación en un hotel.
+q: ¿En qué piso está la habitación?
+M: Su habitación es la quinientos dos, en el quinto piso.
+F: ¿Hay elevador?
+M: Sí, a la izquierda, junto a la escalera.
+1: En el quinto piso.
+2: En el segundo piso.
+3: En el piso doce.
+4: En la planta baja.
+e: Room five hundred and two is on the fifth floor.
+
+## p13 | point | exam
+i: Escuche la conversación entre dos amigos.
+q: ¿Qué le gusta hacer al hombre los domingos?
+F: ¿Te gusta ir al cine los domingos?
+M: No mucho. Los domingos me gusta descansar y leer en el parque. Al cine voy los viernes.
+1: Leer en el parque.
+2: Ir al cine.
+3: Jugar fútbol.
+4: Ver la tele.
+e: Los domingos me gusta descansar y leer en el parque. The cinema is on Fridays.
+
+## p14 | point | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Dónde vive el hombre?
+F: ¿Vives en el centro?
+M: Antes sí, pero ahora vivo en una casa en la colonia del Valle, cerca de la universidad.
+1: Cerca de la universidad.
+2: En el centro.
+3: En un departamento en el centro.
+4: Lejos de la universidad.
+e: Antes sí: he used to live downtown; now he lives near the university.
+
+## p15 | point | exam
+i: Escuche la conversación en una tienda de ropa.
+q: ¿De qué color es la chamarra que compra el hombre?
+M: Busco una chamarra negra, talla mediana.
+F: En negro solo tengo grande. En mediana hay azul y gris.
+M: Bueno, la azul.
+1: Azul.
+2: Negra.
+3: Gris.
+4: Café.
+e: The black one only comes in large, so he takes the blue.
+
+## p16 | point | exam
+i: Escuche la conversación entre dos compañeros de clase.
+q: ¿Qué hora es?
+M: ¿Ya son las doce? La clase termina a las doce.
+F: No, todavía no. Son las once y cuarenta.
+1: Las once y cuarenta.
+2: Las doce.
+3: Las doce y cuarto.
+4: Las once y cuarto.
+e: Todavía no: it is eleven forty, not yet twelve.
+
+## t01 | task | listen-task
+i: Escuche el mensaje.
+q: ¿Qué tiene que comprar Diego?
+F: Hola, Diego, soy mamá. Por favor, compra tortillas y leche antes de venir a casa. Pan no, ya tenemos. Gracias.
+1: Tortillas y leche.
+2: Pan y leche.
+3: Tortillas y pan.
+4: Solo pan.
+e: Tortillas and milk; pan no, ya tenemos: they already have bread.
+
+## t02 | task | listen-task
+i: Escuche la conversación entre dos amigos.
+q: ¿Qué van a hacer esta tarde?
+M: ¿Vamos al parque esta tarde?
+F: Va a llover. Mejor vamos al cine, ¿no?
+M: Está bien, vamos al cine.
+1: Ir al cine.
+2: Ir al parque.
+3: Estudiar en casa.
+4: Ir de compras.
+e: Rain is coming, so they change the park for the cinema.
+
+## t03 | task | listen-task
+i: Escuche el mensaje del maestro.
+q: ¿Qué tienen que traer los estudiantes mañana?
+M: Mañana no vamos a usar el libro. Por favor, traigan su cuaderno y una pluma azul.
+1: Un cuaderno y una pluma.
+2: El libro.
+3: El libro y una pluma.
+4: Un lápiz.
+e: No book tomorrow: a notebook and a blue pen.
+
+## t04 | task | listen-task
+i: Escuche la conversación en la casa.
+q: ¿Qué va a hacer el hombre primero?
+F: ¿Me ayudas? Tenemos que limpiar la cocina y lavar la ropa.
+M: Claro. Primero lavo la ropa y después limpio la cocina.
+1: Lavar la ropa.
+2: Limpiar la cocina.
+3: Cocinar.
+4: Ir al mercado.
+e: Primero lavo la ropa: the washing comes first.
+
+## t05 | task | exam
+i: Escuche el mensaje en el teléfono.
+q: ¿A qué hora tiene que llegar Carmen?
+F: Carmen, soy Paty. La reunión de mañana ya no es a las nueve. Es a las diez, pero llega a las nueve y media, por favor, para preparar todo.
+1: A las nueve y media.
+2: A las nueve.
+3: A las diez.
+4: A las diez y media.
+e: The meeting moved to ten, but Paty asks her to arrive at half past nine.
+
+## t06 | task | exam
+i: Escuche la conversación en un restaurante.
+q: ¿Qué va a tomar la mujer?
+M: ¿Qué le traigo de tomar? ¿Un refresco?
+F: No, gracias. Un agua de jamaica, por favor. Y después un café.
+1: Agua de jamaica y café.
+2: Un refresco.
+3: Solo café.
+4: Agua natural.
+e: No soda: hibiscus water now and coffee afterwards.
+
+## t07 | task | exam
+i: Escuche el anuncio en el supermercado.
+q: ¿Qué está más barato hoy?
+M: Atención, clientes. Hoy, todo el pan dulce tiene cincuenta por ciento de descuento. La fruta y la verdura, mañana miércoles.
+1: El pan dulce.
+2: La fruta.
+3: La verdura.
+4: La leche.
+e: Today it's sweet bread; fruit and vegetables are tomorrow.
+
+## t08 | task | exam
+i: Escuche la conversación entre dos amigos.
+q: ¿Dónde van a comer?
+F: ¿Comemos en la fonda de la esquina?
+M: Hoy está cerrada. ¿Y en el restaurante del parque?
+F: Es muy caro. Mejor en mi casa; hago una sopa.
+M: ¡Perfecto!
+1: En la casa de la mujer.
+2: En la fonda.
+3: En el restaurante del parque.
+4: En la casa del hombre.
+e: The fonda is closed and the restaurant expensive: they eat at her place.
+
+## t09 | task | exam
+i: Escuche el mensaje del doctor.
+q: ¿Qué tiene que hacer el señor Ruiz?
+F: Buenos días, señor Ruiz, le llama la secretaria del doctor Pérez. El doctor no puede verlo el lunes. ¿Puede venir el martes a las once? Por favor, llámenos para confirmar.
+1: Llamar al consultorio.
+2: Ir al doctor el lunes.
+3: Comprar medicina.
+4: Escribir un correo.
+e: Llámenos para confirmar: he has to call back to confirm Tuesday.
+
+## t10 | task | exam
+i: Escuche la conversación entre una mujer y su hijo.
+q: ¿Qué va a hacer el niño ahora?
+F: Pepe, ¿y la tarea?
+M: Ahorita, mamá. Primero quiero ver la tele.
+F: No, primero la tarea, después la tele.
+M: Bueno.
+1: La tarea.
+2: Ver la tele.
+3: Jugar fútbol.
+4: Dormir.
+e: Primero la tarea, después la tele.
+
+## t11 | task | exam
+i: Escuche el anuncio en el aeropuerto.
+q: ¿Adónde tienen que ir los pasajeros del vuelo a Cancún?
+M: Pasajeros del vuelo a Cancún: la salida ya no es la puerta ocho. Por favor, pasen a la puerta doce.
+1: A la puerta doce.
+2: A la puerta ocho.
+3: A la puerta dos.
+4: A la salida principal.
+e: The gate changed from eight to twelve.
+
+## t12 | task | exam
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Qué va a hacer la mujer después del trabajo?
+M: ¿Vamos al gimnasio después del trabajo?
+F: Hoy no puedo. Tengo que ir al banco y después recoger a mi hija en la escuela.
+1: Ir al banco y a la escuela.
+2: Ir al gimnasio.
+3: Ir al banco y al gimnasio.
+4: Ir a casa a descansar.
+e: No gym today: the bank, then picking up her daughter at school.
+
+## t13 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué tiene que llevar Andrés a la fiesta?
+M: Andrés, soy Miguel. Para la fiesta del sábado ya tenemos refrescos y pastel. ¿Puedes traer hielo y unas papitas? Gracias.
+1: Hielo y papitas.
+2: Refrescos.
+3: Pastel.
+4: Refrescos y pastel.
+e: They have drinks and cake; Andrés brings ice and crisps.
+
+## t14 | task | exam
+i: Escuche la conversación en la calle.
+q: ¿Qué va a tomar el hombre para ir al centro?
+M: Disculpe, ¿cómo llego al centro? ¿En taxi?
+F: Un taxi es caro y hay mucho tráfico. Tome el metro, la línea dos. Son quince minutos.
+M: Muy bien, gracias.
+1: El metro.
+2: Un taxi.
+3: El camión.
+4: Una bicicleta.
+e: A taxi is expensive and slow; she tells him to take the metro and he agrees.
+
+## t15 | task | exam
+i: Escuche el mensaje de la escuela de idiomas.
+q: ¿Qué día es la nueva clase?
+F: Hola, le hablamos de la escuela de idiomas. La clase del jueves cambia. Ahora es el viernes, a la misma hora. Gracias.
+1: El viernes.
+2: El jueves.
+3: El miércoles.
+4: El sábado.
+e: Thursday's class moves to Friday at the same time.
+
+## t16 | task | exam
+i: Escuche la conversación entre un hombre y una mujer.
+q: ¿Qué va a comprar el hombre para su mamá?
+F: ¿Qué le vas a regalar a tu mamá? ¿Flores?
+M: Siempre le regalo flores. Este año le voy a comprar un libro de cocina.
+1: Un libro.
+2: Flores.
+3: Una bolsa.
+4: Un pastel.
+e: Flowers every year, but this year a cookbook.

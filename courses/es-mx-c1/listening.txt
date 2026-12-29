@@ -1,0 +1,813 @@
+# Spanish (Mexico) C1 listening. Format: docs/AUTHORING.md ("listening.txt").
+# Exam pools follow the four DELE C1 listening tasks: exam:talk (a lecture), exam:dialogue
+# (conversations), exam:interview, and point (short exchanges full of idioms).
+# Numbers are written as words, so the recording says what the script says.
+
+# lesson | listen5-reply | Quick replies | One line, then three replies. Listen for tone and implication.
+# lesson | listen5-say | What do you say? | Choose the reply that fits the situation and the register.
+# lesson | listen5-talk | Lectures | Part of a lecture. Follow the argument, not just the facts.
+# lesson | listen5-debate | Debates | Two people disagree. Work out who thinks what.
+
+## c1-r01 | reply | listen5-reply
+F: ¡Con lo que me costó conseguir boletos, y ahora cancelan el concierto!
+1: ¡Qué coraje! ¿Al menos te devuelven el dinero?
+2: ¡Qué bueno que te costó poco!
+3: Sí, el concierto estuvo increíble.
+e: She's complaining; sympathise and ask about a refund.
+
+## c1-r02 | reply | listen5-reply
+M: No es que no quiera ayudarte, es que de verdad no tengo tiempo.
+1: Lo entiendo, no te preocupes.
+2: Entonces, ¿por qué no quieres ayudarme?
+3: ¡Qué bueno que tienes tiempo!
+e: He's apologising for not helping; accept it graciously.
+
+## c1-r03 | reply | listen5-reply
+F: Fíjese que su pedido todavía no ha llegado.
+1: ¿Y para cuándo cree que esté?
+2: ¡Qué bien, gracias!
+3: Sí, ya lo recibí ayer.
+e: Fíjese que announces bad news; ask when it will arrive.
+
+## c1-r04 | reply | listen5-reply
+M: ¡Quién tuviera tus vacaciones!
+1: Ja, ja, me las gané a pulso.
+2: Las tiene mi hermano.
+3: No, no tengo vacaciones.
+e: He envies your holiday; a light-hearted reply.
+
+## c1-s01 | say | listen5-say
+s: You formally ask a stranger for directions.
+n: Usted necesita preguntarle a una señora mayor dónde está la oficina de correos. ¿Qué le dice?
+v: F
+1: Disculpe, señora, ¿me podría decir dónde queda la oficina de correos?
+2: Oye, ¿dónde está correos?
+3: ¡Dime dónde está correos!
+e: A stranger and an older person: usted and disculpe.
+
+## c1-s02 | say | listen5-say
+s: You give condolences to a colleague.
+n: Murió la mamá de un compañero de trabajo. ¿Qué le dice usted?
+v: M
+1: Te acompaño en tu dolor. Cualquier cosa que necesites, aquí estoy.
+2: ¡Qué padre! Me da gusto.
+3: Bueno, al mal tiempo, buena cara.
+e: Te acompaño en tu dolor is the standard condolence.
+
+## c1-s03 | say | listen5-say
+s: You politely decline extra food.
+n: En una comida familiar, su suegra le ofrece un tercer plato. Usted ya está lleno. ¿Qué le dice?
+v: F
+1: Muchas gracias, todo estuvo delicioso, pero ya no puedo más.
+2: No, ya no quiero su comida.
+3: Sí, deme otro, por favor.
+e: Praise the food, then decline.
+
+## c1-s04 | say | listen5-say
+s: You disagree diplomatically in a meeting.
+n: En una reunión, su jefe propone un plan que usted considera arriesgado. ¿Qué le dice?
+v: M
+1: Entiendo la idea, aunque me preocupa el riesgo. ¿Podríamos analizar otras opciones?
+2: Ese plan es una tontería.
+3: Me da igual lo que hagamos.
+e: Acknowledge, then raise the concern and propose an alternative.
+
+## c1-k01 | point | listen5-talk
+i: Escuche un fragmento de una conferencia sobre la migración.
+q: ¿Qué idea defiende la conferencista?
+F: Solemos hablar de la migración como un problema. Pero si miramos la historia, las ciudades que más han prosperado son precisamente las que recibieron migrantes. La pregunta no es cómo detener la migración, sino cómo integrarla para que beneficie a todos.
+1: La migración bien integrada puede ser beneficiosa.
+2: La migración es siempre un problema.
+3: Hay que detener la migración.
+4: Las ciudades no necesitan migrantes.
+e: "La pregunta no es cómo detenerla, sino cómo integrarla."
+
+## c1-k02 | point | listen5-talk
+i: Escuche un fragmento de una conferencia sobre economía.
+q: ¿Qué critica el conferencista?
+M: Medimos el éxito de un país por su producto interno bruto. Pero el PIB no distingue entre producir medicinas y producir armas, ni toma en cuenta el trabajo de quienes cuidan a niños y ancianos sin cobrar. Es un termómetro útil, pero mide la fiebre equivocada.
+1: Que el PIB no refleja todo el bienestar de un país.
+2: Que el PIB crece demasiado lento.
+3: Que se producen pocas medicinas.
+4: Que el trabajo de cuidados está mal pagado.
+e: GDP ignores unpaid care and doesn't distinguish what's produced.
+
+## c1-k03 | point | listen5-talk
+i: Escuche un fragmento de una conferencia sobre la ciudad.
+q: ¿Qué propone la conferencista?
+F: Durante décadas construimos fraccionamientos a cuarenta kilómetros de los centros de trabajo. Hoy miles de esas casas están abandonadas, porque la gente no puede pasar cuatro horas al día en el transporte. La solución no es construir más lejos, sino recuperar los centros de las ciudades para que la gente pueda vivir cerca de donde trabaja.
+1: Hacer que la gente pueda vivir cerca de su trabajo.
+2: Construir más fraccionamientos.
+3: Mejorar las carreteras.
+4: Abandonar los centros de las ciudades.
+e: Recover city centres so people live near work.
+
+## c1-k04 | point | listen5-talk
+i: Escuche un fragmento de una conferencia sobre la memoria histórica.
+q: ¿Cuál es la idea principal?
+M: Un pueblo que no conoce su historia está condenado a repetirla, dice la frase. Yo añadiría: un pueblo que solo conoce una versión de su historia también. La historia no es un monumento, sino una conversación que cada generación tiene que volver a empezar.
+1: Hay que revisar la historia desde distintas perspectivas.
+2: La historia debe aprenderse de memoria.
+3: Solo existe una versión de la historia.
+4: Los monumentos son lo más importante.
+e: "La historia… es una conversación que cada generación tiene que volver a empezar."
+
+## c1-b01 | point | listen5-debate
+i: Escuche el debate.
+q: ¿Qué opina la mujer sobre las tareas escolares?
+M: Yo creo que los niños deberían tener tarea todos los días; así aprenden disciplina.
+F: Disciplina sí, pero no a costa del juego. Un niño que pasa tres horas haciendo tarea no tiene tiempo de ser niño. Prefiero poca tarea y bien pensada.
+1: Prefiere poca tarea y de calidad.
+2: Está de acuerdo con el hombre.
+3: Cree que no debería haber tarea nunca.
+4: Piensa que los niños deben jugar menos.
+e: "Prefiero poca tarea y bien pensada."
+
+## c1-b02 | point | listen5-debate
+i: Escuche el debate.
+q: ¿Qué argumento usa el hombre?
+F: Prohibir los autos en el centro histórico sería lo mejor para todos.
+M: Para los que viven ahí, quizá. Pero piensa en los comerciantes: si los clientes no pueden llegar, se van a los centros comerciales. Habría que ofrecer transporte público de calidad antes de prohibir nada.
+1: Primero hay que mejorar el transporte público.
+2: Los autos no contaminan.
+3: Los comerciantes quieren la prohibición.
+4: El centro histórico no importa.
+e: "Habría que ofrecer transporte público de calidad antes de prohibir nada."
+
+## c1-b03 | point | listen5-debate
+i: Escuche el debate.
+q: ¿En qué coinciden los dos?
+M: La inteligencia artificial va a eliminar millones de empleos.
+F: Eliminará algunos, sí, y creará otros. En lo que sí tienes razón es en que los gobiernos no están preparados para ayudar a quienes pierdan su trabajo.
+1: En que los gobiernos no están preparados.
+2: En que se perderán millones de empleos.
+3: En que no se creará ningún empleo.
+4: En que la inteligencia artificial es inútil.
+e: "En lo que sí tienes razón es en que los gobiernos no están preparados."
+
+## c1-b04 | point | listen5-debate
+i: Escuche el debate.
+q: ¿Qué propone la mujer?
+M: Las redes sociales deberían prohibirse a los menores de dieciséis años.
+F: Prohibir nunca funciona; los jóvenes encuentran la manera. Yo preferiría que las escuelas enseñaran a usarlas de forma crítica.
+1: Educar a los jóvenes para usar las redes con sentido crítico.
+2: Prohibir las redes a menores.
+3: Cerrar las redes sociales.
+4: Dejar que los padres decidan todo.
+e: "Que las escuelas enseñaran a usarlas de forma crítica."
+
+# --- Exam task 1: a lecture (exam:talk)
+
+## c1-t01 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el sueño.
+q: Según la conferencista, ¿qué relación hay entre el celular y el sueño?
+F: La luz azul de las pantallas engaña al cerebro: le hace creer que todavía es de día y retrasa la producción de melatonina, la hormona que nos ayuda a dormir. Pero el problema no es solo la luz. Es el contenido: un correo del jefe a las once de la noche activa el estrés justo cuando el cuerpo necesita calma.
+1: Tanto la luz como el contenido dificultan el sueño.
+2: Solo la luz azul afecta el sueño.
+3: El celular ayuda a relajarse.
+4: Los correos no tienen ningún efecto.
+e: Both the light and the content (a late email) disrupt sleep.
+
+## c1-t02 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la alimentación.
+q: ¿Qué ejemplo da el conferencista?
+M: Durante siglos, la dieta de los pueblos de Mesoamérica se basó en la combinación de maíz, frijol y calabaza. No era casualidad: el maíz y el frijol juntos aportan las proteínas que cada uno por separado no tiene completas. Era una ciencia de la nutrición antes de que existiera la palabra.
+1: La combinación de maíz y frijol como dieta equilibrada.
+2: El consumo excesivo de calabaza.
+3: La llegada de nuevos alimentos de Europa.
+4: Los problemas de la dieta actual.
+e: Maize and beans together provide complete protein.
+
+## c1-t03 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el trabajo.
+q: ¿Qué advierte la conferencista sobre la flexibilidad laboral?
+F: La flexibilidad se presenta siempre como una ventaja: trabajas cuando quieres, desde donde quieres. Pero para muchos trabajadores de plataformas, flexibilidad significa no tener seguro médico, ni vacaciones, ni ingresos estables. Flexibilidad para quién, esa es la pregunta.
+1: Que a veces solo beneficia a las empresas.
+2: Que siempre es una ventaja para el trabajador.
+3: Que las plataformas pagan muy bien.
+4: Que todos deberían trabajar desde casa.
+e: "Flexibilidad para quién": workers lose insurance and stable income.
+
+## c1-t04 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el patrimonio.
+q: ¿Qué tensión describe el conferencista?
+M: Cuando la UNESCO declara una ciudad patrimonio de la humanidad, llegan los turistas, sube el valor de las casas y muchos habitantes originales tienen que irse. Paradójicamente, protegemos los edificios, pero perdemos la vida que los hacía valiosos.
+1: Proteger los edificios puede expulsar a sus habitantes.
+2: La UNESCO no protege nada.
+3: Los turistas no visitan las ciudades patrimonio.
+4: Las casas pierden valor.
+e: "Protegemos los edificios, pero perdemos la vida que los hacía valiosos."
+
+## c1-t05 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la educación.
+q: ¿Qué propone la conferencista?
+F: Seguimos evaluando a los alumnos con exámenes que premian la memoria. Pero en un mundo donde cualquier dato está a un clic, lo que necesitamos evaluar es la capacidad de buscar, contrastar y usar la información para resolver problemas reales.
+1: Evaluar la capacidad de usar la información, no solo de memorizar.
+2: Prohibir internet en las escuelas.
+3: Hacer más exámenes de memoria.
+4: Eliminar las evaluaciones.
+e: Assess finding, comparing and using information.
+
+## c1-t06 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la salud mental.
+q: Según el conferencista, ¿por qué no se atiende la salud mental?
+M: En México, por cada cien personas que necesitan atención psicológica, menos de veinte la reciben. Las razones son conocidas: faltan especialistas en el sistema público, las consultas privadas son caras y, sobre todo, persiste el estigma: mucha gente todavía cree que ir al psicólogo es cosa de locos.
+1: Por falta de especialistas, el costo y el estigma.
+2: Porque nadie la necesita.
+3: Porque las consultas son gratuitas.
+4: Porque hay demasiados psicólogos.
+e: Lack of specialists, cost and above all stigma.
+
+## c1-t07 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el lenguaje.
+q: ¿Qué idea expresa la conferencista?
+F: Cuando una lengua desaparece, no se pierden solo palabras. Se pierde una manera de ver el mundo: nombres de plantas medicinales, formas de contar el tiempo, relaciones con la tierra que no existen en ninguna otra lengua. Cada lengua es una biblioteca entera.
+1: Con una lengua se pierde un conocimiento único.
+2: Las lenguas desaparecen sin consecuencias.
+3: Solo importan las lenguas con escritura.
+4: Las bibliotecas protegen las lenguas.
+e: "Se pierde una manera de ver el mundo."
+
+## c1-t08 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el consumo.
+q: ¿Qué es la "obsolescencia programada", según el conferencista?
+M: Muchos aparatos se diseñan para durar poco. Una impresora que deja de funcionar después de cierto número de copias, un celular que ya no recibe actualizaciones a los tres años. Es lo que llamamos obsolescencia programada: el producto está pensado para que lo tiremos y compremos otro.
+1: Diseñar productos para que duren poco.
+2: Reparar los productos viejos.
+3: Actualizar los celulares cada año.
+4: Vender productos usados.
+e: Products designed to be thrown away and replaced.
+
+## c1-t09 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la ciencia.
+q: ¿Qué defiende la conferencista?
+F: Muchas veces se critica a la ciencia porque "cambia de opinión": un día el café es malo, al otro es bueno. Pero eso no es una debilidad, es justamente su fortaleza. La ciencia se corrige a sí misma cuando aparecen nuevas pruebas. Lo preocupante sería que nunca cambiara.
+1: Que la ciencia corrija sus conclusiones es una virtud.
+2: La ciencia nunca se equivoca.
+3: El café es malo para la salud.
+4: La ciencia no debería cambiar.
+e: "Eso no es una debilidad, es justamente su fortaleza."
+
+## c1-t10 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la vivienda.
+q: ¿Qué problema señala el conferencista?
+M: En las colonias céntricas de la capital, muchos departamentos ya no se rentan a familias, sino a turistas por noche a través de plataformas. Para el dueño es más rentable; para el barrio significa menos vecinos, rentas más caras y tiendas que cierran porque ya no tienen clientes de todos los días.
+1: La renta a turistas desplaza a los vecinos permanentes.
+2: Los turistas no quieren departamentos céntricos.
+3: Las rentas han bajado en el centro.
+4: Las plataformas están prohibidas.
+e: Fewer neighbours, higher rents and closing shops.
+
+## c1-t11 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la felicidad en el trabajo.
+q: ¿Qué factor considera más importante la conferencista?
+F: Las empresas creen que la felicidad se compra con mesas de ping-pong y fruta gratis. Las encuestas dicen otra cosa: lo que más valoran los empleados es sentir que su trabajo tiene sentido y que su jefe los respeta.
+1: Sentir que el trabajo tiene sentido y ser respetado.
+2: Las mesas de ping-pong.
+3: La fruta gratis.
+4: Un sueldo muy alto.
+e: Meaningful work and a respectful boss.
+
+## c1-t12 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el clima.
+q: ¿Qué dato menciona el conferencista sobre México?
+M: México es especialmente vulnerable al cambio climático: tiene costas en dos océanos expuestas a huracanes cada vez más intensos, y al mismo tiempo, más de la mitad del territorio sufre sequía con frecuencia. Es decir, el país enfrenta los dos extremos a la vez.
+1: Enfrenta a la vez huracanes y sequías.
+2: Solo tiene problemas de sequía.
+3: No tiene huracanes.
+4: Su clima no ha cambiado.
+e: Hurricanes on two coasts and drought over half the territory.
+
+# --- Exam task 2: conversations (exam:dialogue)
+
+## c1-d01 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué piensa la mujer de la propuesta de su amigo?
+M: ¿Y si dejamos los dos nuestros trabajos y abrimos un café?
+F: Mira, la idea me encanta, pero ninguno de los dos sabe nada de negocios. Antes de dejar todo, ¿por qué no tomamos un curso y lo pensamos con calma?
+1: Le gusta, pero quiere prepararse antes.
+2: Le parece una pésima idea.
+3: Quiere renunciar mañana.
+4: Prefiere abrir un restaurante.
+e: She likes it but wants a course and time first.
+
+## c1-d02 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Por qué está molesto el hombre?
+F: ¿Qué tienes? Te noto raro.
+M: Nada, que me enteré por otros de que te vas a mudar. Pensé que me lo ibas a decir tú.
+1: Porque no se enteró de la mudanza por ella.
+2: Porque ella se va a mudar.
+3: Porque no lo invitaron.
+4: Porque perdió su trabajo.
+e: He found out from others rather than from her.
+
+## c1-d03 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué decide hacer la mujer?
+M: ¿Vas a aceptar la oferta de Barcelona?
+F: Le di muchas vueltas. Es una gran oportunidad, pero mis papás ya están grandes y no quiero estar tan lejos. Les voy a proponer trabajar a distancia; si no aceptan, me quedo.
+1: Proponer trabajar a distancia y, si no, quedarse.
+2: Aceptar la oferta sin condiciones.
+3: Mudarse con sus papás a Barcelona.
+4: Rechazar la oferta sin negociar.
+e: She'll propose remote work; if refused, she stays.
+
+## c1-d04 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué insinúa el hombre?
+F: Ya terminé el informe. Me quedó perfecto, ¿no crees?
+M: Está muy completo… aunque yo lo revisaría otra vez antes de mandarlo al director.
+1: Que el informe tiene errores.
+2: Que el informe es perfecto.
+3: Que el director ya lo vio.
+4: Que debería mandarlo ya.
+e: "Yo lo revisaría otra vez": he's hinting at mistakes.
+
+## c1-d05 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Cómo reacciona la mujer a la noticia?
+M: ¿Supiste que van a construir un centro comercial en el parque?
+F: ¡No puede ser! ¡Es el único espacio verde de la colonia! Hay que juntar firmas y hablar con la alcaldía cuanto antes.
+1: Se indigna y quiere organizarse para impedirlo.
+2: Le parece una buena idea.
+3: No le importa.
+4: Quiere trabajar en el centro comercial.
+e: She's outraged and wants to collect signatures.
+
+## c1-d06 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué opina el hombre de la película?
+F: ¿Qué te pareció la película? A mí me encantó.
+M: Bueno, la fotografía es preciosa, eso no te lo discuto. Pero la historia… digamos que no me quitó el sueño.
+1: No le impresionó la historia.
+2: Le encantó todo.
+3: Le pareció muy emocionante.
+4: No le gustó la fotografía.
+e: "No me quitó el sueño" means it didn't impress him.
+
+## c1-d07 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué le aconseja la mujer a su amigo?
+M: Mi jefe me ofreció un ascenso, pero tendría que viajar todas las semanas.
+F: Antes de contestar, pregúntale cuánto te van a pagar y si puedes probar unos meses. No aceptes a ciegas.
+1: Que pida más información antes de decidir.
+2: Que acepte de inmediato.
+3: Que rechace el ascenso.
+4: Que renuncie.
+e: Ask about pay and a trial period first.
+
+## c1-d08 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué problema tiene el hombre con su vecino?
+F: ¿Cómo va lo de tu vecino?
+M: Igual. Sigue estacionando su camioneta frente a mi cochera, y cuando le digo algo, se hace el desentendido.
+1: Le bloquea la entrada y finge no entender.
+2: Hace mucho ruido.
+3: No paga el mantenimiento.
+4: Tiene un perro peligroso.
+e: He parks in front of his garage and plays dumb.
+
+## c1-d09 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Por qué la mujer no quiere ir a la reunión familiar?
+M: ¿No vas a ir a la comida del domingo?
+F: Es que cada vez que voy, mi tía me pregunta cuándo me voy a casar. Ya estoy harta.
+1: Porque su tía le hace preguntas incómodas.
+2: Porque no le gusta la comida.
+3: Porque tiene que trabajar.
+4: Porque está enferma.
+e: Her aunt keeps asking when she's getting married.
+
+## c1-d10 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué piensa el hombre del nuevo gerente?
+F: ¿Qué tal el nuevo gerente?
+M: Pues mucho ruido y pocas nueces. Llegó prometiendo cambios y en tres meses no ha hecho nada.
+1: Promete mucho y hace poco.
+2: Ha hecho muchos cambios.
+3: Es muy callado.
+4: Trabaja demasiado.
+e: "Mucho ruido y pocas nueces": all talk.
+
+## c1-d11 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué le pasó a la mujer?
+M: ¿Y cómo te fue con la casa que ibas a comprar?
+F: No me hables. Ya había dado el anticipo y resulta que el terreno tenía un problema legal. Me dieron gato por liebre.
+1: La engañaron en la compra.
+2: Compró la casa sin problemas.
+3: Le regalaron un gato.
+4: Ganó un juicio.
+e: "Me dieron gato por liebre": she was cheated.
+
+## c1-d12 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Cuál es la actitud del hombre?
+F: ¿Ya hablaste con tu hermano para hacer las paces?
+M: Ni loco. Él fue el que empezó; que él dé el primer paso.
+1: Orgullosa: espera que el otro se disculpe.
+2: Conciliadora.
+3: Arrepentida.
+4: Indiferente.
+e: He won't make the first move.
+
+## c1-d13 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué propone la mujer para resolver el problema?
+M: Los vecinos no se ponen de acuerdo con el tema de la basura.
+F: Pues hagamos una asamblea, pero esta vez con un moderador que no sea de ningún bando. Si no, vamos a estar en las mismas.
+1: Una reunión con un moderador neutral.
+2: Contratar una empresa de limpieza.
+3: Denunciar a los vecinos.
+4: Cambiarse de edificio.
+e: An assembly with a neutral moderator.
+
+## c1-d14 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué quiere decir el hombre?
+F: ¿Le vas a prestar dinero otra vez a Ramiro?
+M: Ya me la hizo tres veces. Esta vez, que se las arregle solo.
+1: Que no le va a prestar más.
+2: Que le va a prestar el triple.
+3: Que Ramiro ya le pagó.
+4: Que le va a ayudar a arreglar algo.
+e: "Que se las arregle solo": he's on his own now.
+
+## c1-d15 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Cómo se siente la mujer después del examen?
+M: ¿Cómo te fue en el examen de admisión?
+F: No sé. Hice lo que pude, pero hubo preguntas que ni entendí. Prefiero no hacerme ilusiones.
+1: Insegura y prudente con sus expectativas.
+2: Segura de haber aprobado.
+3: Enojada con los profesores.
+4: Feliz porque fue fácil.
+e: "Prefiero no hacerme ilusiones."
+
+## c1-d16 | point | exam:dialogue
+i: Escuche la conversación.
+q: ¿Qué critica el hombre?
+F: ¿Viste que subieron otra vez el predial?
+M: Sí, y lo peor no es pagar más, sino que no se ve en qué se gasta. Las calles siguen llenas de baches.
+1: Que no se vea el uso del dinero de los impuestos.
+2: Que el predial sea muy barato.
+3: Que hayan arreglado las calles.
+4: Que no haya impuestos.
+e: "Lo peor… es que no se ve en qué se gasta."
+
+# --- Exam task 3: an interview (exam:interview)
+
+## c1-v01 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una urbanista.
+q: ¿Qué opina la urbanista de los segundos pisos?
+M: Usted ha criticado mucho los segundos pisos en las vías rápidas. ¿Por qué?
+F: Porque son un alivio temporal. Al principio el tráfico mejora, pero en unos años vuelve a saturarse, porque más gente decide usar el coche. Es como aflojarse el cinturón en lugar de dejar de comer de más.
+1: Solo alivian el tráfico por poco tiempo.
+2: Son la mejor solución al tráfico.
+3: Deberían construirse más.
+4: Reducen el uso del coche.
+e: They're a temporary relief; traffic returns.
+
+## c1-v02 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un escritor.
+q: ¿Por qué escribe el autor sobre su pueblo natal?
+F: Todas sus novelas transcurren en el mismo pueblo. ¿No le cansa?
+M: Al contrario. Cuanto más escribo sobre ese pueblo, más descubro que en él cabe el mundo entero. No hay que irse lejos para encontrar grandes historias.
+1: Porque en ese lugar encuentra historias universales.
+2: Porque no conoce otros lugares.
+3: Porque sus lectores se lo piden.
+4: Porque quiere atraer turistas.
+e: "En él cabe el mundo entero."
+
+## c1-v03 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una médica rural.
+q: ¿Qué aprendió la médica en la comunidad?
+M: ¿Qué fue lo más difícil al llegar a la comunidad?
+F: Entender que no bastaba con saber medicina. Al principio, la gente no confiaba en mí; preferían a la partera y al curandero. Tuve que aprender a escucharlos y a trabajar junto a ellos, no en su contra.
+1: A colaborar con quienes ya cuidaban a la comunidad.
+2: Que la medicina tradicional es inútil.
+3: Que la gente confía en los médicos de inmediato.
+4: A trabajar sola.
+e: She learned to work alongside the midwife and healer.
+
+## c1-v04 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un chef.
+q: ¿Qué piensa el chef de la "cocina de autor"?
+F: ¿Cómo define su cocina?
+M: No me gusta la etiqueta de "cocina de autor". Yo no invento nada; aprendo de las cocineras tradicionales y trato de no estropear lo que ellas llevan siglos perfeccionando. El verdadero autor es el pueblo.
+1: Le da el mérito a las cocineras tradicionales.
+2: Se considera un gran inventor.
+3: Desprecia la cocina tradicional.
+4: Le gusta mucho esa etiqueta.
+e: "El verdadero autor es el pueblo."
+
+## c1-v05 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una periodista.
+q: ¿Qué es lo que más le preocupa a la periodista?
+M: ¿Qué es lo más peligroso de ejercer el periodismo hoy?
+F: Las amenazas existen, y son muy graves. Pero lo que más me preocupa a largo plazo es la desconfianza: que la gente ya no crea en ningún medio y solo lea lo que confirma lo que ya piensa.
+1: La desconfianza generalizada en los medios.
+2: Solo las amenazas físicas.
+3: La falta de periodistas.
+4: El precio de los periódicos.
+e: Long-term, distrust and people reading only what confirms their views.
+
+## c1-v06 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un economista.
+q: ¿Qué recomienda el economista a los jóvenes?
+F: ¿Qué consejo le daría a un joven que empieza a ganar dinero?
+M: Que ahorre aunque sea poco, pero desde el principio. No por la cantidad, sino por el hábito. Y que desconfíe de cualquiera que le prometa ganancias rápidas: si suena demasiado bueno, probablemente es una estafa.
+1: Ahorrar desde el inicio y desconfiar de ganancias fáciles.
+2: Invertir todo en la bolsa.
+3: Gastar mientras es joven.
+4: Pedir créditos para invertir.
+e: Save early for the habit; beware quick returns.
+
+## c1-v07 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una arqueóloga.
+q: ¿Qué cambió en la arqueología, según ella?
+M: ¿Cómo ha cambiado su profesión en los últimos años?
+F: Muchísimo. Antes había que excavar para saber qué había bajo tierra. Hoy, con tecnología láser desde avionetas, podemos ver ciudades enteras bajo la selva sin mover una piedra. Hemos descubierto más en diez años que en el siglo anterior.
+1: La tecnología permite descubrir sin excavar.
+2: Ya no se descubre nada nuevo.
+3: Hay que excavar más que antes.
+4: La selva ha desaparecido.
+e: Laser scanning reveals cities under the jungle.
+
+## c1-v08 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un activista.
+q: ¿Qué estrategia defiende el activista?
+F: ¿Por qué decidió trabajar con el gobierno en lugar de protestar desde fuera?
+M: Protestar es necesario, no lo niego. Pero llegó un momento en que me pregunté: ¿de qué sirve gritar si nadie escucha? Prefiero sentarme a la mesa, aunque sea incómodo, y lograr cambios concretos, por pequeños que sean.
+1: Negociar para lograr cambios concretos.
+2: Solo protestar en la calle.
+3: No hacer nada.
+4: Entrar en política para ser presidente.
+e: Sit at the table and achieve concrete change.
+
+## c1-v09 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una deportista paralímpica.
+q: ¿Qué le molesta a la deportista?
+M: ¿Qué es lo que más le molesta que le digan?
+F: Que soy un ejemplo de superación. Lo dicen con buena intención, pero yo no quiero ser inspiración por tener una discapacidad; quiero que me reconozcan por mis marcas, como a cualquier atleta.
+1: Que la vean como inspiración solo por su discapacidad.
+2: Que reconozcan sus marcas.
+3: Que la comparen con otros atletas.
+4: Que no la entrevisten.
+e: She wants recognition for her results, like any athlete.
+
+## c1-v10 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un traductor literario.
+q: ¿Qué es lo más difícil de traducir para él?
+F: ¿Qué es lo más difícil de traducir una novela mexicana al inglés?
+M: Los silencios. En español de México decimos mucho sin decirlo: un "ahorita" puede ser hoy o nunca, un "a ver qué día" significa casi siempre "no". Traducir las palabras es fácil; traducir lo que no se dice, casi imposible.
+1: Lo que se dice de forma implícita.
+2: Las palabras técnicas.
+3: Los nombres de los personajes.
+4: Los diálogos largos.
+e: "Traducir lo que no se dice, casi imposible."
+
+## c1-v11 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una maestra jubilada.
+q: ¿Qué extraña la maestra de su trabajo?
+M: Después de cuarenta años dando clases, ¿qué extraña?
+F: No extraño los papeles ni las juntas, eso se lo regalo a quien quiera. Extraño ese momento en que a un niño se le ilumina la cara porque por fin entendió algo. Eso no lo da ningún sueldo.
+1: Ver a los alumnos comprender algo.
+2: Las juntas.
+3: El sueldo.
+4: Los trámites.
+e: The moment a child's face lights up.
+
+## c1-v12 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un ingeniero.
+q: ¿Qué opina el ingeniero de los edificios en zonas sísmicas?
+F: Después del último sismo, ¿son seguros los edificios de la ciudad?
+M: Los nuevos, en general, sí; las normas actuales son muy estrictas. El problema son los edificios antiguos y las construcciones irregulares, que se hicieron sin permisos ni supervisión. Ahí está el verdadero riesgo.
+1: El riesgo está en los edificios viejos o irregulares.
+2: Ningún edificio es seguro.
+3: Las normas son demasiado flexibles.
+4: Todos los edificios son seguros.
+e: New buildings are generally safe; old and unregulated ones aren't.
+
+# --- Exam task 4: short exchanges (point, exam)
+
+## c1-x01 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué quiere decir la mujer?
+M: ¿Me ayudas a mover el sillón?
+F: Ahorita no, que estoy en una llamada. Dame diez minutos.
+1: Que lo ayudará un poco más tarde.
+2: Que lo ayudará de inmediato.
+3: Que no lo ayudará nunca.
+4: Que el sillón ya está movido.
+e: Ahorita no… dame diez minutos: in a bit.
+
+## c1-x02 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué piensa el hombre?
+F: Dice Pepe que esta vez sí va a dejar de fumar.
+M: Sí, cómo no. Ya me lo sé de memoria.
+1: Que no lo va a lograr.
+2: Que esta vez sí lo logrará.
+3: Que ya dejó de fumar.
+4: Que Pepe nunca ha fumado.
+e: "Sí, cómo no" is sarcastic: he doesn't believe it.
+
+## c1-x03 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué le pasa al hombre?
+F: ¿Por qué tan serio?
+M: Estoy hasta el gorro de que me pidan cosas a última hora.
+1: Está harto.
+2: Está enfermo.
+3: Está contento.
+4: Tiene frío.
+e: "Estar hasta el gorro": to be fed up.
+
+## c1-x04 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué quiere decir la mujer?
+M: ¿Crees que te den el puesto?
+F: Yo ya hice mi parte. Ahora, que sea lo que Dios quiera.
+1: Que el resultado ya no depende de ella.
+2: Que está segura de que se lo darán.
+3: Que no quiere el puesto.
+4: Que va a rezar para que no se lo den.
+e: She's done her part; the outcome is out of her hands.
+
+## c1-x05 | point | exam
+i: Escuche el diálogo.
+q: ¿Cómo describe el hombre la reunión?
+F: ¿Qué tal la reunión con el cliente?
+M: Un rollo. Dos horas hablando y no llegamos a nada.
+1: Larga e inútil.
+2: Corta y productiva.
+3: Divertida.
+4: Muy importante.
+e: Un rollo: tedious; no llegamos a nada: no result.
+
+## c1-x06 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué hizo el hombre?
+F: ¿Le dijiste a tu jefa lo del error?
+M: Sí, al final agarré al toro por los cuernos y se lo conté todo.
+1: Enfrentó la situación directamente.
+2: Ocultó el error.
+3: Renunció.
+4: Culpó a otra persona.
+e: "Agarrar al toro por los cuernos": face it head on.
+
+## c1-x07 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué opina la mujer del precio?
+M: El departamento cuesta veinte mil al mes.
+F: ¿Veinte mil? ¡Ni que fuera un palacio!
+1: Le parece demasiado caro.
+2: Le parece barato.
+3: Quiere vivir en un palacio.
+4: Le parece un precio justo.
+e: "¡Ni que fuera un palacio!": far too expensive.
+
+## c1-x08 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué quiere decir el hombre?
+F: ¿Vamos a la fiesta de Carla?
+M: A ver qué día… es que esta semana tengo muchísimo trabajo.
+1: Que probablemente no irá.
+2: Que irá seguro.
+3: Que la fiesta es otro día.
+4: Que Carla no lo invitó.
+e: "A ver qué día" usually means a polite no.
+
+## c1-x09 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué piensa la mujer del plan?
+M: ¿Y si vamos a la playa en carro? Son solo diez horas.
+F: ¿Diez horas? Ni de chiste. Mejor tomamos un vuelo.
+1: Lo rechaza completamente.
+2: Le encanta.
+3: Lo acepta con dudas.
+4: Prefiere manejar más.
+e: "Ni de chiste": no way.
+
+## c1-x10 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué le pasó al hombre?
+F: ¿Y el carro nuevo?
+M: Me salió de lo más caro: al mes ya tenía una falla en el motor. Me dieron gato por liebre.
+1: Le vendieron algo de mala calidad.
+2: Le regalaron un carro.
+3: El carro le salió barato.
+4: Cambió el carro por un gato.
+e: "Me dieron gato por liebre": he was cheated.
+
+## c1-x11 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué hará la mujer?
+M: ¿Vas a reclamar lo del cobro?
+F: Claro. No pienso quedarme de brazos cruzados.
+1: Va a actuar.
+2: No va a hacer nada.
+3: Va a pagar sin reclamar.
+4: Va a cruzar los brazos para descansar.
+e: "No quedarse de brazos cruzados": not sit back and do nothing.
+
+## c1-x12 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué quiere decir el hombre?
+F: ¿Sabes algo del aumento?
+M: Ni idea. Por ahora estoy como el cartero: sin noticias.
+1: Que no sabe nada.
+2: Que trabaja de cartero.
+3: Que ya le dieron el aumento.
+4: Que está esperando una carta.
+e: He knows nothing yet.
+
+## c1-x13 | point | exam
+i: Escuche el diálogo.
+q: ¿Cómo está la mujer?
+M: ¿Cómo vas con la mudanza?
+F: Hecha polvo. Llevo tres días empacando cajas.
+1: Muy cansada.
+2: Muy contenta.
+3: Enferma.
+4: Aburrida.
+e: "Hecha polvo": worn out.
+
+## c1-x14 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué opina el hombre de su compañero?
+F: ¿Qué tal el nuevo de contabilidad?
+M: Tiene mucho colmillo. En una semana ya sabía a quién pedirle qué.
+1: Es astuto y aprende rápido.
+2: Es muy ingenuo.
+3: Es agresivo.
+4: Tiene problemas con los dientes.
+e: "Tener colmillo": to be savvy (Mexican).
+
+## c1-x15 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué piensa la mujer de la idea?
+M: Podríamos organizar una fiesta sorpresa para la directora.
+F: Me late. Yo me encargo del pastel.
+1: Le gusta y quiere participar.
+2: No le gusta.
+3: Prefiere no hacer nada.
+4: Quiere que la fiesta sea para ella.
+e: "Me late" (Mexican): I like the idea.
+
+## c1-x16 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué quiere decir el hombre?
+F: ¿Le dijiste a Luis que no puede venir a la boda?
+M: No le dije nada directamente, pero se lo di a entender.
+1: Que se lo insinuó.
+2: Que se lo dijo claramente.
+3: Que no le comunicó nada.
+4: Que Luis sí puede venir.
+e: "Dar a entender": to hint.
+
+## c1-x17 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué piensa la mujer del político?
+M: Prometió bajar los impuestos y mejorar los hospitales al mismo tiempo.
+F: Del dicho al hecho hay mucho trecho.
+1: Duda que cumpla.
+2: Confía plenamente en él.
+3: Cree que ya lo hizo.
+4: Quiere votar por él.
+e: Easier said than done: she doubts it.
+
+## c1-x18 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué le sugiere el hombre a la mujer?
+F: No sé si llamar a mi ex para pedirle perdón.
+M: Yo que tú lo consultaría con la almohada.
+1: Que lo piense antes de decidir.
+2: Que lo llame ya.
+3: Que se vaya a dormir y lo olvide.
+4: Que le compre una almohada.
+e: "Consultarlo con la almohada": sleep on it.
+
+## c1-x19 | point | exam
+i: Escuche el diálogo.
+q: ¿Cómo reaccionó el hombre?
+F: ¿Y qué dijo tu papá cuando le contaste lo del carro?
+M: Puso el grito en el cielo.
+1: Se enojó muchísimo.
+2: Se rió.
+3: No dijo nada.
+4: Se puso a rezar.
+e: "Poner el grito en el cielo": to hit the roof.
+
+## c1-x20 | point | exam
+i: Escuche el diálogo.
+q: ¿Qué quiere decir la mujer?
+M: ¿Y si le pedimos ayuda a Rodrigo con la mudanza?
+F: ¿A Rodrigo? Ese no mueve un dedo por nadie.
+1: Que Rodrigo nunca ayuda.
+2: Que Rodrigo está lastimado.
+3: Que Rodrigo ayuda a todos.
+4: Que Rodrigo está ocupado hoy.
+e: "No mover un dedo": not lift a finger.

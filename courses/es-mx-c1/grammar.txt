@@ -1,0 +1,443 @@
+# Spanish (Mexico) C1 grammar. Format: docs/AUTHORING.md ("grammar.txt").
+# ? question with ＿＿ | answer | wrong;wrong;wrong | English
+# Every drill must work without its English line (the mock exam shows none), so no wrong
+# option may be correct Spanish in that sentence.
+
+## mood-meaning | Dice que venga / dice que viene | Verbs whose meaning changes with the mood
+p: decir / escribir / insistir que + indicative (report) or subjunctive (order) · sentir que + indicative (perceive) or subjunctive (regret) · comprender / entender que + indicative (realise) or subjunctive (accept as reasonable)
+> Some verbs mean different things depending on the mood that follows. Decir que viene reports; decir que venga orders.
+> Sentir que + indicative is "to feel, sense": siento que algo va mal. With the subjunctive it's "to be sorry": siento que no puedas venir.
+> Comprender que + indicative is "to realise"; + subjunctive, "to understand why": comprendo que estés enojado.
+= Siento que alguien nos [[está]] siguiendo. | I sense someone is following us.
+= Siento mucho que no [[puedas]] venir. | I'm very sorry you can't come.
+= Comprendo que [[estés]] molesto, pero no fue mi culpa. | I understand that you're upset, but it wasn't my fault.
+? Le escribí que ＿＿ antes del viernes; es una orden del jefe. | entregara | entregaba;entregó;entregaría | I wrote telling him to hand it in before Friday; it's the boss's order.
+? Siento que no ＿＿ venir a mi boda. Te voy a extrañar. | puedas | puedes;podrás;pudiste | I'm sorry you can't come to my wedding. I'll miss you.
+? Al ver su cara, comprendí que ＿＿ la verdad. | sabía | supiera;sepa;sabría de | When I saw her face, I realised she knew the truth.
+? Insiste en que ＿＿ inocente; nunca lo ha negado. | es | sea;fuera;será de | He insists he's innocent; he has never wavered.
+? Mi mamá insiste en que me ＿＿ un suéter, aunque no hace frío. | ponga | pongo;puse;pondré | My mom insists I put on a jumper, even though it isn't cold.
+
+## no-porque | No porque…, sino porque… | Denying a reason
+p: no porque + subjunctive, sino porque + indicative · no es que + subjunctive, es que + indicative
+> When you deny that something is the reason, the denied reason goes in the subjunctive: lo hago no porque me guste, sino porque es necesario.
+> No es que + subjunctive works the same: no es que no quiera, es que no puedo.
+= No es que no [[quiera]], es que no puedo. | It's not that I don't want to, it's that I can't.
+= Lo dejó, no porque [[fuera]] difícil, sino porque se aburría. | He gave it up, not because it was hard, but because he was bored.
+= No lo digo porque [[sea]] mi hermano. | I'm not saying it because he's my brother.
+? No es que me ＿＿ la comida, es que no tengo hambre. | disguste | disgusta;disgustó;disgustaría | It's not that I dislike the food, it's that I'm not hungry.
+? Renunció, no porque le ＿＿ poco, sino porque odiaba a su jefe. | pagaran | pagando;pagan;pagarán | She resigned not because they paid her little, but because she hated her boss.
+? No es que ＿＿ mal, es que no es lo que buscamos. | esté | está;estaría;estuvo | It's not that it's bad, it's that it isn't what we're looking for.
+? No lo critico porque me ＿＿ mal, sino porque se equivocó. | caiga | caer;caerá;cayó | I'm not criticising him because I dislike him, but because he made a mistake.
+? No es que no te ＿＿, es que necesito tiempo. | quiera | quiero;quise;querré | It's not that I don't love you, it's that I need time.
+
+## concessive-c1 | por muy caro que sea | Concession: the full range
+p: por (muy) + adj/adv + que + subjunctive · aun + gerund · con lo que + indicative · así + subjunctive (even if, LatAm)
+> Por muy + adjective + que: "however… it is": por muy caro que sea, lo compro.
+> Aun + gerund: "even though…ing": aun sabiéndolo, no dijo nada.
+> Con lo que / con lo + adjective + que, with the indicative, is a complaint about a known fact: ¡con lo que estudió y reprobó!
+> In Mexico and much of Latin America, así + subjunctive means "even if": no voy así me paguen.
+= Por muy cansado que [[estés]], tienes que terminar. | However tired you are, you have to finish.
+= Aun [[sabiendo]] el riesgo, aceptó. | Even knowing the risk, he accepted.
+= ¡Con lo que [[estudió]], y reprobó! | After all that studying, he failed!
+? Por muy rápido que ＿＿, no llegarás a tiempo. | corras | corres;corriste;correrías | However fast you run, you won't make it in time.
+? Aun ＿＿ enfermo, fue a trabajar. | estando | estar;estuvo;esté | Even though he was ill, he went to work.
+? No acepto ese trabajo así me ＿＿ el doble. | paguen | pagan;pagarán;pagaron | I won't take that job even if they pay me double.
+? ¡Con lo bien que ＿＿ y no la contrataron! | habla | hable;hablara;hablaría | She speaks so well and they didn't hire her!
+? Por mucho que ＿＿, no lo vas a convencer. | insistas | insistes;insististe;insistirías | However much you insist, you won't convince him.
+
+## conditional-c1 | siempre y cuando, con que | Conditions: the full range
+p: siempre y cuando · con que (as long as just) · en el supuesto de que · a + infinitive (a juzgar por) · de + infinitive
+> Siempre y cuando means "provided that" and takes the subjunctive: te lo presto siempre y cuando me lo cuides.
+> Con que + subjunctive means "as long as just": con que llegues a las nueve, basta.
+> A + infinitive can be conditional in set phrases: a juzgar por su cara, no le gustó (judging by his face).
+= Puedes ir, siempre y cuando [[regreses]] temprano. | You can go, provided you're back early.
+= Con que me [[avises]], es suficiente. | As long as you let me know, that's enough.
+= A [[juzgar]] por las nubes, va a llover. | Judging by the clouds, it's going to rain.
+? Te lo vendo siempre y cuando me ＿＿ en efectivo. | pagues | pagas;pagarás;pagaste | I'll sell it to you provided you pay me in cash.
+? Con que ＿＿ el cincuenta por ciento, ya apruebas. | saques | sacas;sacarás;sacaste | As long as you get fifty per cent, you pass.
+? En el supuesto de que no ＿＿ el pago, se cancelará el servicio. | se reciba | se recibe;se recibirá;se recibió | Should payment not be received, the service will be cancelled.
+? A ＿＿ por los resultados, el plan funciona. | juzgar | juzgando;juzgado;juzga | Judging by the results, the plan works.
+? De ＿＿ así, tendríamos que repetir el examen. | ser | siendo;sido;sea | If that were the case, we'd have to retake the exam.
+
+## purpose-cause-c1 | no vaya a ser que, que causal | Purpose and cause in speech
+p: no vaya a ser que / no sea que + subjunctive (in case, lest) · por si + indicative (just in case) · que + indicative (because, in commands)
+> No vaya a ser que and no sea que warn against a possibility: llévate el paraguas, no vaya a ser que llueva.
+> Por si takes the indicative: por si llueve, por si acaso.
+> After a command, que + indicative gives the reason: apúrate, que ya es tarde (hurry, it's late).
+= Lleva suéter, no vaya a ser que [[haga]] frío. | Take a jumper in case it gets cold.
+= Te dejo mi número por si [[necesitas]] algo. | I'll leave you my number in case you need anything.
+= Vámonos, que ya [[es]] tarde. | Let's go, it's late.
+? Apaga la estufa, no sea que ＿＿ un accidente. | haya | hay;habrá;hubo | Turn off the stove in case there's an accident.
+? Guarda el recibo por si ＿＿ que devolverlo. | tienes | tengas;tener;tendrías | Keep the receipt in case you have to return it.
+? Habla más bajo, que el bebé ＿＿ dormido. | está | esté;estuviera;estará de | Speak more quietly, the baby's asleep.
+? Revisa la dirección, no vaya a ser que te ＿＿. | equivoques | equivocas;equivocarás;equivocaste | Check the address in case you get it wrong.
+? Llévate dinero por si ＿＿ hambre. | te da | te dé;darte;te daría | Take some money in case you get hungry.
+
+## time-c1 | apenas, nada más, según | Time clauses: finer points
+p: apenas / no bien + verb (as soon as) · nada más + infinitive (as soon as, Mexican) · según + verb (as, in step with)
+> Apenas means "as soon as" when it introduces a clause: apenas llegó, se durmió. Like cuando, it takes the subjunctive for the future: apenas sepa algo, te aviso.
+> Nada más + infinitive is a Mexican favourite for "as soon as": nada más llegar, me llamó.
+> Según + verb means "as" (in step with): según vayan llegando, pasen a la sala.
+= Apenas [[llegues]], llámame. | As soon as you arrive, call me.
+= Nada más [[salir]] de la junta, me fui a comer. | As soon as I got out of the meeting, I went for lunch.
+= Según [[vayan]] terminando, pueden irse. | As you finish, you can leave.
+? Apenas ＿＿ los resultados, te los mando. | tenga | tengo;tendré;tuviera | As soon as I have the results, I'll send them to you.
+? Apenas ＿＿ a casa, se puso a llorar. | llegó | llegue;llegara;llegará | As soon as she got home, she started crying.
+? Nada más ＿＿ la puerta, el perro salió corriendo. | abrir | abriendo;abrí de;abierto | As soon as I opened the door, the dog ran out.
+? Según ＿＿ llegando los invitados, sírveles algo. | vayan | van;fueron;irán | As the guests arrive, serve them something.
+? No bien ＿＿ de comer, sonó el teléfono. | terminamos | terminemos;terminando;terminaremos | We had no sooner finished eating than the phone rang.
+
+## relative-c1 | quien quiera, cuanto pida | Relatives with no antecedent
+p: quien + subjunctive (whoever) · cuanto / todo lo que + subjunctive (as much as, everything) · el que + subjunctive (whoever)
+> Quien and el que without a noun mean "whoever": quien quiera venir, que venga.
+> Cuanto (and cuantos, cuantas) means "all that, as much as": dale cuanto pida (give him whatever he asks for).
+> With the subjunctive they leave the person or thing open; with the indicative they refer to someone known: el que llegó primero fue Juan.
+= Quien [[quiera]] participar, que levante la mano. | Whoever wants to take part, raise your hand.
+= Puedes comer cuanto [[quieras]]. | You can eat as much as you like.
+= El que [[llegó]] primero fue Pablo. | The one who arrived first was Pablo.
+? Quien ＿＿ el examen recibirá un diploma. | apruebe | aprueba;aprobaría;aprobó de | Whoever passes the exam will receive a diploma.
+? Te doy cuanto ＿＿ si me ayudas. | pidas | pides;pedirás;pediste de | I'll give you whatever you ask if you help me.
+? El que ＿＿ la ventana anoche fue mi hermano. | rompió | rompa;rompiera;romperá | The one who broke the window last night was my brother.
+? Los que ＿＿ entrar después de las nueve, no podrán. | quieran | quieren de;querer;quisieron de | Those who want to come in after nine won't be able to.
+? Que levante la mano quien no ＿＿ de acuerdo. | esté | estar;estará;estuvo | Whoever disagrees, raise your hand.
+
+## future-subj | adonde fueres | The future subjunctive (recognition)
+p: hablare, comiere, fuere, hubiere (ellos form of the simple past, -ron → -re)
+> Spanish once had a future subjunctive. Today it survives only in legal texts and old sayings. You need to recognise it, not use it.
+> Legal: Quien infringiere esta norma será sancionado (anyone who breaks this rule…). Sayings: Adonde fueres, haz lo que vieres (when in Rome, do as the Romans do).
+> In normal Spanish, replace it with the present subjunctive: quien infrinja, adonde vayas.
+= Adonde [[fueres]], haz lo que vieres. | When in Rome, do as the Romans do.
+= Quien [[infringiere]] esta disposición será multado. | Anyone who breaches this provision will be fined.
+= Sea lo que [[fuere]], hay que decidir hoy. | Be that as it may, we have to decide today.
+? "Quien no cumpliere" en español actual: quien no ＿＿ | cumpla | cumple;cumpliera de;cumplirá de | "Whoever fails to comply" in modern Spanish
+? "Adonde fueres" en español actual: adonde ＿＿ | vayas | vas;fueras;irás | "Wherever you go" in modern Spanish
+? "Si hubiere dudas" en español actual: si ＿＿ dudas | hay | haya;hubiera de;habrá de | "If there are any doubts" in modern Spanish
+? "El que tuviere hambre" en español actual: el que ＿＿ hambre | tenga | tiene de;tuviera de;tendrá de | "Whoever is hungry" in modern Spanish
+? "Lo que fuere necesario" en español actual: lo que ＿＿ necesario | sea | es de;fuera de;será de | "Whatever is necessary" in modern Spanish
+
+## se-forms | hablase, hubiese | The imperfect subjunctive in -se
+p: -ra and -se are interchangeable in the subjunctive: hablara = hablase, hubiera = hubiese
+> The imperfect subjunctive has a second set of endings in -se: hablase, comiese, fuese, tuviese. They mean exactly the same as the -ra forms.
+> Mexicans mostly use -ra in speech; -se appears in Spain and in formal or literary writing. Recognise both.
+> The -ra form can also replace the conditional (quisiera, debiera); the -se form can't: quisiese un café is wrong.
+= Si [[tuviese]] tiempo, iría. | If I had time, I'd go.
+= Le pedí que [[viniese]] temprano. | I asked him to come early.
+= [[Quisiera]] un café, por favor. | I'd like a coffee, please.
+? "Si hubiese sabido" con la forma en -ra: si ＿＿ sabido | hubiera | habría;habiera;hubiese de | "If I had known" with the -ra form
+? "Me pidió que esperase" con la forma en -ra: que ＿＿ | esperara | esperaría;espere de;esperaba | "He asked me to wait" with the -ra form
+? Para pedir algo con cortesía: ＿＿ hablar con el gerente. | Quisiera | Quisiese;Quise;Quiero de | Politely: I'd like to speak to the manager.
+? "Como si fuera" con la forma en -se: como si ＿＿ | fuese | fuere;sería;fue | "As if it were" with the -se form
+? "Ojalá pudiera" con la forma en -se: ojalá ＿＿ | pudiese | pudiere;podría;pude | "If only I could" with the -se form
+
+## cleft | Fue él quien… | Emphasis: cleft sentences
+p: ser + emphasised part + relative (quien, el que, donde, cuando, como, lo que) · lo que + verb + ser + …
+> To highlight one part of a sentence, put it after ser and continue with a relative that matches it: fue Ana quien llamó (it was Ana who called); es aquí donde vivo; fue en 2010 cuando nos conocimos.
+> Lo que + verb + ser puts the focus at the end: lo que necesito es dormir.
+> Mexicans often say es por eso que and fue así que; in formal writing prefer por eso es por lo que, or just por eso.
+= Fue mi hermana [[quien]] me lo dijo. | It was my sister who told me.
+= Es aquí [[donde]] nos conocimos. | It's here that we met.
+= Lo que más me molesta [[es]] la mentira. | What bothers me most is the lying.
+? Fue en Puebla ＿＿ nací. | donde | que donde;cual;quien | It was in Puebla that I was born.
+? Fueron los vecinos ＿＿ llamaron a la policía. | quienes | quien;cuales;donde | It was the neighbours who called the police.
+? Fue así ＿＿ empezó todo. | como | que como;cual;donde | That's how it all began.
+? Lo que necesitas ＿＿ descansar. | es | está;son;eres | What you need is to rest.
+? Fue el lunes ＿＿ me enteré. | cuando | que cuando;cual;quien | It was on Monday that I found out.
+
+## doubling | Las llaves las dejé… | Topic first: pronoun doubling
+p: object placed first + matching pronoun: a Juan lo vi ayer · el pastel lo hizo mi mamá · a mí me gusta
+> When the object comes before the verb (to make it the topic), Spanish repeats it with a pronoun: las llaves las dejé en la mesa. Without the pronoun it sounds wrong.
+> Indirect objects are usually doubled even in normal order: le di el libro a Ana; a mí me encanta.
+= El pastel [[lo]] hizo mi abuela. | My grandmother made the cake.
+= A tu hermano [[lo]] vi en el súper. | I saw your brother at the supermarket.
+= Le dije [[a]] Ana que viniera. | I told Ana to come.
+? Las fotos ＿＿ subí a la nube. | las | los;les;se | I uploaded the photos to the cloud.
+? A mis papás ＿＿ visito cada domingo. | los | les;las;se | I visit my parents every Sunday.
+? Esa película ya ＿＿ vi. | la | lo;le;se | I've already seen that film.
+? ＿＿ mi jefa le encanta el café. | A | Para;De;En | My boss loves coffee.
+? El informe ＿＿ entrego mañana. | lo | le;la;se | I'll hand in the report tomorrow.
+
+## haber-agreement | hubo muchos problemas | Impersonal haber: always singular
+p: hay / había / hubo / habrá + plural noun (never hubieron, habían as "there were")
+> Haber meaning "there is / there are" has no subject, so it's always singular: había muchas personas, hubo problemas, habrá cambios.
+> Hubieron problemas and habían muchas personas are very common in Mexican speech, but they're considered errors in writing and exams.
+> Plural forms are correct only as an auxiliary: habían llegado (they had arrived).
+= [[Hubo]] muchos accidentes ese día. | There were a lot of accidents that day.
+= [[Había]] cien personas en la sala. | There were a hundred people in the room.
+= [[Habrá]] cambios en el horario. | There will be changes to the timetable.
+? Anoche ＿＿ tres apagones. | hubo | hubieron;habían;han habido | There were three power cuts last night.
+? En la fiesta ＿＿ más de cien invitados. | había | habían;hubieron;han | There were over a hundred guests at the party.
+? El año que viene ＿＿ elecciones. | habrá | habrán;hay de;hubieron | There will be elections next year.
+? Cuando llegué, ya se ＿＿ ido todos. | habían | había;hubo;habrá | When I arrived, they had all left.
+? Puede que ＿＿ cambios en el horario. | haya | hayan;habrán;hubieron | There may be changes to the timetable.
+
+## dequeismo | pienso que / me di cuenta de que | Que or de que?
+p: verb + que (pensar, creer, decir, opinar que) · verb/noun + de + que (darse cuenta de que, estar seguro de que, acordarse de que, el hecho de que)
+> Use de que only when the verb or noun itself takes de: me acuerdo de algo → me acuerdo de que…; estoy seguro de algo → estoy seguro de que…
+> Adding de where it doesn't belong (pienso de que, me dijo de que) is called dequeísmo and is a common mistake, also in Mexico. Leaving out a needed de (me di cuenta que) is queísmo, widely heard but avoided in careful writing.
+> A quick test: turn the clause into eso. Pienso eso → pienso que. Me di cuenta de eso → me di cuenta de que.
+= Creo [[que]] tienes razón. | I think you're right.
+= Me di cuenta [[de que]] no traía la cartera. | I realised I didn't have my wallet.
+= Estoy segura [[de que]] va a llover. | I'm sure it's going to rain.
+? Me dijo ＿＿ no podía venir. | que | de que;en que;a que | He told me he couldn't come.
+? No me acordé ＿＿ era tu cumpleaños. | de que | que de;en que;a que | I didn't remember it was your birthday.
+? Opino ＿＿ deberíamos esperar. | que | de que;en que;con que | I think we should wait.
+? Tengo miedo ＿＿ no lleguemos a tiempo. | de que | que de;en que;a que | I'm afraid we won't make it in time.
+? Insistió ＿＿ pagáramos nosotros. | en que | de que;a que;con que | He insisted that we pay.
+
+## leismo | le vi, la dije | Spain's pronoun habits (recognition)
+p: Mexico: lo vi (him), le dije (to her) · Spain: le vi (him) is accepted for people; la dije (to her) is heard in parts of Spain but not standard
+> In Mexico and most of Latin America, lo and la are direct objects, le is indirect: lo vi, la llamé, le dije.
+> In much of Spain le is used for a male person as direct object: le vi ayer. This leísmo is accepted. Using la for an indirect object (la dije que viniera) is laísmo and is considered wrong.
+> In Mexico, use the standard: lo, la for direct objects; le for indirect.
+= A Pedro [[lo]] vi ayer. (Mexico) | I saw Pedro yesterday.
+= A Pedro [[le]] vi ayer. (Spain) | I saw Pedro yesterday.
+= A María [[le]] dije la verdad. | I told María the truth.
+? En México: A mi primo ＿＿ invité a la fiesta. | lo | le de;la;les | In Mexico: I invited my cousin to the party.
+? A mi hermana ＿＿ regalé un libro. | le | la;lo;las | I gave my sister a book.
+? A las niñas ＿＿ llevé al parque. | las | les;los;le | I took the girls to the park.
+? A mis papás ＿＿ mandé un mensaje. | les | los;las;le de | I sent my parents a message.
+? A la doctora ＿＿ vi en el hospital. | la | le de;lo;les | I saw the doctor at the hospital.
+
+## vosotros-c1 | vosotros habláis | Vosotros forms (recognition)
+p: present: habláis, coméis, vivís · past: hablasteis · command: hablad, comed · pronouns: os, vuestro
+> Spain uses vosotros for informal "you all"; Latin America uses ustedes for everyone. You need to understand vosotros when you read or hear Spanish from Spain.
+> Present endings: -áis, -éis, -ís. Commands end in -d: venid, sentaos. The pronoun is os and the possessive vuestro: ¿os gusta vuestra casa?
+= ¿Vosotros [[venís]] a la cena? | Are you all coming to the dinner?
+= ¿[[Os]] gustó la película? | Did you all like the film?
+= [[Sentaos]], por favor. | Sit down, please.
+? "Ustedes tienen" en España: vosotros ＿＿ | tenéis | tenís;tienéis;tenen | "You all have" in Spain
+? "Ustedes fueron" en España: vosotros ＿＿ | fuisteis | fuistes;fuéis;fueron | "You all went" in Spain
+? "Su casa (de ustedes)" en España: ＿＿ casa | vuestra | vuestro;vosotra;sus de | "Your house (you all)" in Spain
+? "Vengan" en España: ＿＿ | venid | venís;venir;venéis de | "Come (you all)" in Spain
+? "¿Les gusta?" en España: ¿＿＿ gusta? | Os | Vos;Les de;Se | "Do you all like it?" in Spain
+
+## voseo | vos tenés, vení | Voseo (recognition)
+p: vos + present: hablás, comés, vivís, sos, tenés · commands: hablá, comé, vení, decime
+> In Argentina, Uruguay, Paraguay and much of Central America (including parts of Chiapas), vos replaces tú, with its own verb forms.
+> Present: stress on the last syllable (vos hablás, tenés, podés); ser → sos. Commands drop the final -r and stress it: vení, decime, mirá.
+> Object pronouns stay as in tú: te, tu. ¿Vos querés que te llame?
+= ¿[[Vos]] sos de Rosario? | Are you from Rosario?
+= ¿Qué [[querés]] tomar? | What do you want to drink?
+= [[Vení]], sentate acá. | Come here, sit down.
+? "Tú tienes" con voseo: vos ＿＿ | tenés | tienes de;tenís;tienés | "You have" with voseo
+? "Tú eres" con voseo: vos ＿＿ | sos | sós;eres de;seis | "You are" with voseo
+? "Ven" con voseo: ＿＿ | vení | vén;venite;venés | "Come" with voseo
+? "¿Puedes?" con voseo: ¿＿＿? | Podés | Puedés;Podís;Poedes | "Can you?" with voseo
+? "Mira" con voseo: ＿＿ | mirá | mire de;mirés;miras de | "Look" with voseo
+
+## passive-c1 | está siendo, se busca a | Passives: finer points
+p: estar siendo + participle (being done now) · se + verb (singular) + a + person (impersonal se with people)
+> Estar siendo + participle describes a passive action in progress: el edificio está siendo revisado. It's common in the press; in speech people prefer están revisando el edificio.
+> When se is used with people as objects, the verb stays singular and the people take a: se busca a los responsables (the culprits are being sought). Se buscan responsables is also heard.
+= El caso está [[siendo]] investigado. | The case is being investigated.
+= Se [[detuvo]] a tres sospechosos. | Three suspects were arrested.
+= Se [[busca]] a los dueños del perro. | The dog's owners are being sought.
+? El puente está ＿＿ reparado. | siendo | estando;sido;ser | The bridge is being repaired.
+? Se ＿＿ a los ganadores por teléfono. | avisará | avisarán a;avisarán de;avisaría de | The winners will be notified by phone.
+? Se ＿＿ a todos los empleados a la reunión. | convocó | convocaron a;convocaron de;convoca de | All employees were called to the meeting.
+? La propuesta está siendo ＿＿ por el comité. | analizada | analizado;analizando;analizar | The proposal is being analysed by the committee.
+? Se ＿＿ a los vecinos que no salgan. | recomienda | recomiendan de;recomendaron de;recomendar | Residents are advised not to go out.
+
+## periphrasis-c1 | venir a, darle por, tener + participle | More verb phrases
+p: venir a + inf (roughly, end up) · darle a alguien por + inf (take it into one's head) · echarse a / romper a + inf (burst out) · tener / llevar + participle (results so far) · alcanzar a + inf (manage to, Mexican)
+> Venir a + infinitive gives an approximation: viene a costar unos mil pesos (it comes to about a thousand pesos).
+> Darle por: a sudden new habit: le dio por correr maratones.
+> Tener + participle (agreeing) stresses a result: tengo leídos tres capítulos. Llevar + participle counts progress: llevo vistos diez episodios.
+> In Mexico, alcanzar a + infinitive means "to manage to (in time)": no alcancé a despedirme.
+= Viene a [[costar]] lo mismo. | It comes to the same cost.
+= Le [[dio]] por aprender a tocar el violín. | He took it into his head to learn the violin.
+= No [[alcancé]] a llegar a la junta. | I didn't manage to make it to the meeting.
+? Tengo ＿＿ cinco páginas del ensayo. | escritas | escrito;escribidas;escribiendo | I've got five pages of the essay written.
+? Al final le ＿＿ por estudiar medicina. | dio | hizo;puso;vino | In the end he took it into his head to study medicine.
+? Corrí, pero no ＿＿ a tomar el camión. | alcancé | llegué de;pude de;logré de | I ran, but I didn't manage to catch the bus.
+? Cuando le dieron la noticia, ＿＿ a llorar. | rompió | se rompió;dio;vino | When they gave her the news, she burst into tears.
+? Llevo ＿＿ tres libros este mes. | leídos | leído de;leyendo de;leer | I've read three books so far this month.
+
+## perception-gerund | La vi saliendo | Perception verbs with infinitive or gerund
+p: ver / oír / escuchar / sentir + object + infinitive (the whole action) or gerund (in progress)
+> After verbs of perception, the infinitive presents the whole action: la vi salir (I saw her leave). The gerund shows it in progress: la vi saliendo (I saw her as she was leaving).
+> Don't use que + verb here in careful Spanish: la vi salir, not vi que salía (which means "I saw that she was leaving").
+= Te [[oí]] llegar anoche. | I heard you come in last night.
+= Lo vi [[corriendo]] en el parque. | I saw him running in the park.
+= Sentí [[temblar]] el edificio. | I felt the building shake.
+? Anoche escuché a alguien ＿＿ en la calle. | gritar | gritó;gritaba;grite | Last night I heard someone shout in the street.
+? La vi ＿＿ del banco con una maleta. | saliendo | salía;salió;salga | I saw her coming out of the bank with a suitcase.
+? ¿Sentiste ＿＿ la tierra anoche? | moverse | se movía;se mueva;movido | Did you feel the ground move last night?
+? Los oí ＿＿ toda la noche. | discutiendo | discutían;discutan;discutido | I heard them arguing all night.
+? Vimos ＿＿ el sol sobre el mar. | salir | salía;salió;sale | We watched the sun rise over the sea.
+
+## discourse-markers | bueno, pues, o sea, este… | Spoken discourse markers
+p: bueno (well, OK) · pues (well, so) · o sea (I mean) · este… (um, Mexican) · digamos (let's say) · vamos (I mean, Spain) · en fin (anyway) · la verdad (honestly)
+> Markers organise speech. Bueno opens, accepts or changes topic; pues starts an answer or a reaction; o sea reformulates.
+> Este… is the Mexican hesitation sound, like "um". Digamos softens: es, digamos, complicado.
+> En fin closes a topic; la verdad (es que) introduces honesty.
+= [[Bueno]], ¿empezamos? | Right, shall we start?
+= Es caro, [[o sea]], no lo puedo pagar. | It's expensive, I mean, I can't afford it.
+= [[En fin]], ya veremos qué pasa. | Anyway, we'll see what happens.
+? —¿Vienes mañana? —＿＿, no sé, depende del trabajo. | Pues | Pero;Sino;Aunque | —Are you coming tomorrow? —Well, I don't know, it depends on work.
+? Llegó tarde, ＿＿, como siempre. | o sea | sino;aunque;pero que | He arrived late, I mean, as always.
+? ＿＿, ya es tarde. Mejor lo platicamos mañana. | En fin | Sin embargo de;Aunque;No obstante que | Anyway, it's late. Let's talk about it tomorrow.
+? ＿＿ es que no me gustó la película. | La verdad | Lo verdad;Verdad que;De verdad que es | Honestly, I didn't like the film.
+? Es una situación, ＿＿, delicada. | digamos | digan;decimos;dicho | It's a, let's say, delicate situation.
+
+## politeness | Quería pedirle… | Softening requests
+p: imperfect (quería, venía a) · conditional (¿podría?, me gustaría) · quisiera · ¿sería tan amable de…? · fíjese que (Mexican, to introduce bad news)
+> Mexicans value indirectness. Shift tenses back to soften: quería pedirle un favor (I wanted to ask you a favour) sounds gentler than quiero.
+> ¿Sería tan amable de + infinitive? is very formal. Fíjese que… introduces an awkward explanation: fíjese que no voy a poder ir.
+> Answer a thank-you with de nada, no hay de qué, or a Mexican favourite: para servirle.
+= [[Quería]] preguntarle si tiene un momento. | I wanted to ask if you have a moment.
+= ¿[[Sería]] tan amable de cerrar la ventana? | Would you be so kind as to close the window?
+= [[Fíjese]] que no le tengo su pedido todavía. | I'm afraid I don't have your order yet.
+? ＿＿ pedirte un favor, si no es molestia. | Quería | Queriendo;Querré;Quiera | I wanted to ask you a favour, if it's no trouble.
+? ¿＿＿ tan amable de esperar un momento? | Sería | Fuera de;Es de;Será de | Would you be so kind as to wait a moment?
+? ＿＿ que no voy a poder ir a tu fiesta. | Fíjate | Fíjense tú;Fijarte;Fijado | I'm afraid I won't be able to come to your party.
+? —Muchas gracias. —＿＿. | Para servirle | Para servido;Por servirle;A servir | —Thank you very much. —My pleasure.
+? ＿＿ hablar con el gerente, por favor. | Quisiera | Quisiese;Quiera;Querré | I'd like to speak to the manager, please.
+
+## colloquial-forms | pa', 'ta, nomás | Spoken Mexican forms
+p: pa' = para · 'ta / 'tá = está · 'ora = ahora · nomás = only, just · luego luego = right away · se me hace que = I think
+> In fast Mexican speech, para becomes pa' (pa' que veas), está becomes 'tá (¿'tá bien?), ahora becomes 'ora (¡órale!).
+> Nomás means "only" or "just": nomás quería saludarte. Luego luego means "right away". Se me hace que… means "I think / I suspect".
+> Recognise these; in writing, use the full forms.
+= Nomás [[quería]] saludarte. | I just wanted to say hi.
+= Se me [[hace]] que va a llover. | I think it's going to rain.
+= Me contestó luego [[luego]]. | He answered straight away.
+? "Para que veas" en habla rápida: ＿＿ que veas | pa' | pra;par;pe | "So you see" in fast speech
+? "Solo quería preguntarte" en México: ＿＿ quería preguntarte | nomás | nada más que de;no más de;solamente de | "I just wanted to ask you" in Mexico
+? "Creo que no viene" en México: se me ＿＿ que no viene | hace | hizo de;dice;parece de | "I think he isn't coming" in Mexico
+? "Inmediatamente" en México: luego ＿＿ | luego | pronto;ya;rápido | "Right away" in Mexico
+? "¿Está bien?" en habla rápida: ¿＿＿ bien? | 'Tá | Ta';'Stá de;Estó | "Is that OK?" in fast speech
+
+## prepositions-mx | en la mañana, ir con el doctor | Mexican preposition habits
+p: en la mañana (Mexico) = por la mañana (Spain) · ir con el doctor = ir al doctor · jugar fútbol = jugar al fútbol · a mano / a pie
+> Some preposition choices mark Mexican Spanish. Mexicans say en la mañana, en la tarde, en la noche; Spain says por la mañana. Both are correct.
+> Going to see a professional: ir con el doctor, con el mecánico (Mexico) or ir al doctor.
+> With sports, Mexicans drop the a: jugar fútbol; Spain says jugar al fútbol.
+= Te veo [[en]] la tarde. | See you in the afternoon.
+= Mañana voy [[con]] el dentista. | Tomorrow I'm going to the dentist.
+= Los domingos juego [[fútbol]] con mis amigos. | On Sundays I play football with my friends.
+? Mañana tengo que ir ＿＿ el mecánico. | con | a;en;para | Tomorrow I have to go to the mechanic's.
+? Siempre corro ＿＿ la mañana. | en | a;de;sobre | I always run in the morning.
+? Lo hizo ＿＿ propósito. | a | de;en;por de | He did it on purpose.
+? Vamos ＿＿ pie; está cerca. | a | en;de;por | Let's walk; it's close.
+? Me lo dijo ＿＿ broma. | en | a;con;por de | He said it as a joke.
+
+## lo-de | lo de ayer, lo de Juan | Lo de + noun/adverb
+p: lo de + noun / name / adverb = the business about, the matter of
+> Lo de refers to a matter both speakers know: lo de ayer (what happened yesterday), lo de tu trabajo (the thing about your job), lo de Juan (the business with Juan).
+> It's extremely common in speech and saves naming something awkward: ¿ya supiste lo de Ana?
+= ¿Ya supiste lo [[de]] Ana? | Have you heard about Ana?
+= Perdón por lo [[de]] ayer. | Sorry about yesterday.
+= Lo de la mudanza [[está]] complicado. | The move is complicated.
+? ¿Qué pasó con ＿＿ del trabajo nuevo? | lo | lo que;le;los que | What happened with the new job thing?
+? Todavía estoy molesto por lo ＿＿ la fiesta. | de | que;del que;en | I'm still annoyed about what happened at the party.
+? Lo de tu hermano ＿＿ muy triste. | es | son;está de;eres | What happened to your brother is very sad.
+? Olvídate ＿＿ lo de anoche. | de | en;a;con de | Forget about last night.
+? ¿Te contaron lo ＿＿ Pedro? | de | que;con;a | Did they tell you about Pedro?
+
+## inf-noun | el ir y venir | The infinitive as a noun
+p: (el) + infinitive as subject or object: el fumar, su constante quejarse, el ir y venir
+> The infinitive works as a noun, often with el: el fumar daña la salud. Adjectives and possessives can go with it: su constante quejarse (his constant complaining).
+> Fixed nouns from infinitives: el deber (duty), el poder (power), el amanecer (dawn), el atardecer (dusk), el saber (knowledge).
+= [[Fumar]] daña la salud. | Smoking damages your health.
+= El ir y [[venir]] de la gente me marea. | All the coming and going makes me dizzy.
+= Me cansa su constante [[quejarse]]. | I'm tired of his constant complaining.
+? ＿＿ temprano es bueno para la salud. | Levantarse | Levantándose;Levantado;Se levanta | Getting up early is good for your health.
+? El ＿＿ de ser padre cambia todo. | hecho | hacer;haciendo;hecha | The fact of being a parent changes everything.
+? Me molesta su constante ＿＿. | interrumpir | interrumpiendo;interrumpido;interrumpe | His constant interrupting annoys me.
+? ＿＿ idiomas abre puertas. | Saber | Sabiendo;Sabido;Sabe | Knowing languages opens doors.
+? El ＿＿ en el campo es muy tranquilo. | vivir | viviendo;vivido;vive | Living in the countryside is very peaceful.
+
+## comparison-c1 | más de lo que, de lo más | Advanced comparisons
+p: más / menos de lo que + clause · más de los que + clause (counting) · de lo más + adjective (extremely) · cada vez más
+> When the comparison is with a whole clause, use de lo que: es más caro de lo que pensaba. With a counted noun, de + article + que: hay más personas de las que esperábamos.
+> De lo más + adjective is a strong "really": es de lo más simpática.
+= Es más difícil [[de]] lo que parece. | It's harder than it looks.
+= Vinieron más personas de las [[que]] esperábamos. | More people came than we expected.
+= La película fue de lo [[más]] aburrida. | The film was incredibly boring.
+? Gané más ＿＿ lo que esperaba. | de | que;del;que de | I earned more than I expected.
+? Hay menos alumnos ＿＿ había el año pasado. | de los que | que los;de lo que;del que | There are fewer students than there were last year.
+? Su novio es de lo ＿＿ amable. | más | muy;tan;mucho | Her boyfriend is extremely kind.
+? Tardamos más ＿＿ lo planeado. | de | que;del que;a | It took us longer than planned.
+? Compré más tortillas de las ＿＿ necesitábamos. | que | cuales que;de;lo que | I bought more tortillas than we needed.
+
+## exclamation-c1 | ¡Si será…!, ¡Quién pudiera! | Expressive sentences
+p: ¡Si + future/indicative! (indignation) · ¡Quién + imperfect subjunctive! (if only I could) · ¡Vaya + noun! (what a…) · ¡Mira que…!
+> ¡Si será tonto! expresses exasperation ("he really is an idiot!"). ¡Si ya te lo dije! protests: "but I already told you!"
+> ¡Quién + imperfect subjunctive! wishes you were in someone's place: ¡quién tuviera tu edad! (I wish I were your age!).
+> ¡Vaya…! is "what a…" (more Spain); ¡Mira que…! introduces a complaint: ¡mira que olvidarte de mi cumpleaños!
+= ¡Quién [[pudiera]] viajar como tú! | I wish I could travel like you!
+= ¡Si ya te lo [[dije]]! | But I already told you!
+= ¡Mira que [[llegar]] tarde a tu propia boda! | Fancy being late for your own wedding!
+? ¡Quién ＿＿ veinte años otra vez! | tuviera | tenga;tendría;tiene | If only I were twenty again!
+? ¡Si te lo ＿＿ mil veces! | he dicho | diga;dijera;diría | But I've told you a thousand times!
+? ¡Mira que ＿＿ las llaves otra vez! | olvidar | olvides;olvidabas;olvidaste de | Fancy forgetting the keys again!
+? ¡Quién ＿＿ estar en la playa ahora! | pudiera | pueda;podría;puede | I wish I could be at the beach right now!
+? ¡Si ＿＿ despistado este niño! | será | sea;fuera;sería | This boy really is scatterbrained!
+
+## reporting-verbs | afirmó que, negó que | Reporting verbs and mood
+p: afirmar / asegurar / reconocer / advertir que + indicative · negar / dudar que + subjunctive · sugerir / proponer / pedir / exigir que + subjunctive
+> The press uses many reporting verbs. Statements (afirmar, asegurar, reconocer, explicar, advertir) take the indicative: reconoció que se había equivocado.
+> Negar takes the subjunctive: negó que hubiera recibido dinero. Influence verbs (sugerir, proponer, exigir) take the subjunctive.
+> Advertir que + indicative warns of a fact; advertir que + subjunctive warns someone to do something.
+= Reconoció que [[había]] cometido un error. | He admitted he had made a mistake.
+= Negó que [[hubiera]] estado allí. | She denied she had been there.
+= Propuso que [[votáramos]] de nuevo. | He proposed that we vote again.
+? El ministro aseguró que no ＿＿ más aumentos. | habría | hubiera;haya;habiendo | The minister assured there would be no more increases.
+? La empresa negó que ＿＿ despedido a nadie. | hubiera | había;habría;ha de | The company denied it had fired anyone.
+? Los vecinos exigieron que se ＿＿ la obra. | detuviera | detenía;detendría;detuvo | The residents demanded the building work be stopped.
+? Advirtió que la carretera ＿＿ cerrada por obras. | estaba | estuviera;esté;estaría de | He warned that the road was closed for works.
+? Sugirió que ＿＿ la reunión para el lunes. | cambiáramos | cambiábamos;cambiamos;cambiaríamos | She suggested we move the meeting to Monday.
+
+## puede-que | puede que, igual | Probability: puede que, igual
+p: puede (ser) que + subjunctive · es posible / probable que + subjunctive · igual (Mexico, Spain) / a lo mejor + indicative
+> Puede que and puede ser que (it may be that) always take the subjunctive: puede que llueva.
+> Es probable que and es posible que also take it. Igual and a lo mejor take the indicative: igual llueve, a lo mejor no viene.
+= Puede que [[llegue]] tarde. | I may be late.
+= Es probable que [[cancelen]] el vuelo. | They'll probably cancel the flight.
+= Igual [[vamos]] el sábado. | We might go on Saturday.
+? Puede que mañana ＿＿ sol. | haga | hace;hará;hizo de | It may be sunny tomorrow.
+? Es probable que el jefe no ＿＿ hoy. | venga | viene;vendrá;vino de | The boss probably won't come in today.
+? Igual ＿＿ a verte en la noche. | paso | pase;pasara;pasaría de | I might drop by to see you tonight.
+? Puede ser que ＿＿ razón. | tengas | tienes;tendrás;tuviste de | You may be right.
+? A lo mejor ＿＿ el examen. | apruebo | apruebe;aprobara;aprobaría de | Maybe I'll pass the exam.
+
+## influence-inf | Me permitió salir | Influence verbs: infinitive or que + subjunctive
+p: permitir / prohibir / impedir / obligar a / aconsejar + infinitive (with an object pronoun) or que + subjunctive
+> Verbs of permission and influence can take an infinitive when the person is an object pronoun: me permitieron entrar, nos prohíben fumar, lo obligaron a firmar.
+> The same with que + subjunctive is also correct: me permitieron que entrara. The infinitive is more common and shorter.
+= Me [[permitieron]] salir temprano. | They let me leave early.
+= Nos prohíben [[usar]] el celular en clase. | We're not allowed to use our phones in class.
+= Lo obligaron a [[firmar]] la renuncia. | They forced him to sign his resignation.
+? El doctor le prohibió ＿＿ sal. | comer | come;coma de;comido | The doctor forbade him salt.
+? La lluvia nos impidió ＿＿ a tiempo. | llegar | lleguemos de;llegando;llegamos | The rain prevented us from arriving on time.
+? Me obligaron ＿＿ pagar una multa. | a | de;en;que | They made me pay a fine.
+? Te aconsejo ＿＿ antes de decidir. | esperar | esperes de;esperando;esperado | I advise you to wait before deciding.
+? Mi jefe no me permite ＿＿ desde casa. | trabajar | trabaje de;trabajando;trabajo | My boss doesn't let me work from home.
+
+## mexican-c1 | ahorita, mande, ándale pues | Mexican pragmatics
+p: ¿mande? (pardon?) · ahorita (now / later) · ándale pues (OK then) · ¿qué tal si…? (how about…?) · con permiso (excuse me, passing / leaving) · provecho (enjoy your meal)
+> Mexican courtesy runs through small words. ¿Mande? answers when you're called or didn't hear, and sounds respectful.
+> Ahorita can mean "right now" or "in a bit": ahorita vengo usually means "I'll be back (soon-ish)". Ahorita no means a polite no.
+> Ándale pues closes an agreement. Say provecho to people eating, and con permiso when you pass someone or leave the table.
+= —¡Lupita! —¿[[Mande]]? | —Lupita! —Yes?
+= [[Ahorita]] vengo, voy a la tienda. | I'll be right back, I'm going to the shop.
+= Ándale [[pues]], nos vemos mañana. | OK then, see you tomorrow.
+? Al pasar entre dos personas que platican, usted dice: ＿＿ | Con permiso. | Provecho.;¿Mande?;Ándale pues. | Passing between two people who are chatting, you say: excuse me.
+? Al ver a alguien comiendo, usted dice: ＿＿ | Provecho. | Con permiso.;¿Mande?;Ahorita. | Seeing someone eating, you say: enjoy your meal.
+? Alguien lo llama por su nombre y usted no escuchó bien. Usted dice: ＿＿ | ¿Mande? | ¿Qué quieres de?;Con permiso.;Provecho. | Someone calls your name and you didn't catch it. You say: yes? / pardon?
+? Para aceptar un plan y despedirse, usted dice: ＿＿ | Ándale pues. | Ándele de pues.;Provecho.;Con permiso de. | To agree to a plan and say goodbye, you say: OK then.
+? Para proponer algo amablemente: ¿Qué tal ＿＿ vamos al cine? | si | que;como;cuando | How about going to the cinema?
+
+## register | Formal and informal | Matching register
+p: informal: tú, oye, ¿qué onda?, ¿me pasas…? · neutral: usted, disculpe, ¿me podría…? · formal written: estimado, le agradecería, quedo a sus órdenes
+> At C1 you choose the register as well as the words. With friends: tú, oye, ¿me pasas la sal? With strangers, older people and in shops: usted, disculpe, ¿me podría decir…?
+> In formal writing: le agradecería que + imperfect subjunctive, me permito informarle, quedo a sus órdenes.
+= Le [[agradecería]] que me enviara la factura. | I would be grateful if you could send me the invoice.
+= Oye, ¿me [[pasas]] la sal? | Hey, can you pass me the salt?
+= Me permito [[informarle]] que su solicitud fue aprobada. | I am pleased to inform you that your application was approved.
+? En un correo formal: Le agradecería que me ＿＿ una respuesta. | enviara | envía;enviará;envíe de | In a formal email: I'd be grateful if you could send me a reply.
+? A un desconocido en la calle: Disculpe, ¿me ＿＿ decir la hora? | podría | podrías;puedes;pudo | To a stranger in the street: Excuse me, could you tell me the time?
+? A un amigo: Oye, ＿＿ prestas tu cargador? | ¿me | ¿te;¿nos de;¿se | To a friend: Hey, can you lend me your charger?
+? Al final de una carta formal: Quedo a sus ＿＿. | órdenes | ordenes de;mandos;pedidos | At the end of a formal letter: I remain at your service.
+? En un correo formal: Me ＿＿ informarle que el pago fue recibido. | permito | dejo;doy;hago | In a formal email: I am writing to inform you that the payment was received.

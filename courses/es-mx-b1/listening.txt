@@ -1,0 +1,880 @@
+# Spanish (Mexico) B1 listening. Format: docs/AUTHORING.md ("listening.txt").
+# Lessons: the four kinds from A2 plus the news. Exam: the five DELE B1 tasks, each with its own
+# pool: task (messages), exam:talk (someone tells a story), exam:news, exam:opinion, exam:dialogue.
+# Numbers are written as words, so the recording says what the script says.
+
+# lesson | listen3-reply | Quick replies | One line, then three replies. Pick the one that fits. Nothing is printed.
+# lesson | listen3-say | What do you say? | A situation is described, then three things you could say. Pick the one that suits it.
+# lesson | listen3-point | Conversations | The question comes first; listen for that piece of information. The wrong answers are usually mentioned too.
+# lesson | listen3-task | Messages | Voicemails and announcements: work out what someone has to do. Plans change, so wait for the end.
+# lesson | listen3-news | The news | Short radio news. Listen for what happened, where and why.
+
+## b1-r01 | reply | listen3-reply
+F: Ojalá que no llueva mañana.
+1: Sí, ojalá. Quiero ir a la playa.
+2: No, no llovió.
+3: Sí, está lloviendo mucho.
+e: Ojalá is a hope about tomorrow; the answer shares the hope.
+
+## b1-r02 | reply | listen3-reply
+M: ¿Te importa si abro la ventana?
+1: No, para nada. Ábrela.
+2: Sí, me importa mucho la ventana.
+3: No, no la abrí.
+e: ¿Te importa si…? asks permission: no, para nada means "go ahead".
+
+## b1-r03 | reply | listen3-reply
+F: Se me olvidó traer tu libro.
+1: No te preocupes, me lo das otro día.
+2: ¡Qué bueno que lo trajiste!
+3: Sí, me olvidé de ti.
+e: Se me olvidó: she forgot it. The kind reply is no te preocupes.
+
+## b1-r04 | reply | listen3-reply
+M: Yo que tú, hablaría con el jefe.
+1: Tienes razón, mañana le digo.
+2: Sí, tú hablas con el jefe.
+3: No, yo no soy tú.
+e: Yo que tú… is advice; the reply accepts or rejects it.
+
+## b1-r05 | reply | exam
+F: ¿Me harías un favor?
+1: Claro, dime.
+2: Sí, te lo hice ayer.
+3: No, gracias, no quiero.
+e: A request for a favour: claro, dime.
+
+## b1-r06 | reply | exam
+M: Me acaban de decir que me dieron la beca.
+1: ¡No me digas! ¡Qué padre!
+2: Lo siento mucho.
+3: Igualmente.
+e: Good news: ¡no me digas!, ¡qué padre!, ¡felicidades!
+
+## b1-r07 | reply | exam
+F: ¿Cuánto tiempo llevas esperando?
+1: Como veinte minutos.
+2: Llevo una mochila.
+3: Espero que pronto.
+e: Llevar + time asks how long: como veinte minutos.
+
+## b1-r08 | reply | exam
+M: Perdón, no fue mi intención.
+1: No pasa nada, ya se me olvidó.
+2: Sí, fue tu intención.
+3: De nada, con gusto.
+e: Accepting an apology: no pasa nada.
+
+## b1-s01 | say | listen3-say
+s: A friend has an important exam tomorrow.
+n: Su amiga tiene un examen muy importante mañana. ¿Qué le dice usted?
+v: F
+1: ¡Que te vaya muy bien!
+2: ¡Que te mejores pronto!
+3: ¡Que descanses en paz!
+e: ¡Que te vaya bien! wishes good luck. ¡Que te mejores! is for someone ill.
+
+## b1-s02 | say | listen3-say
+s: You want to suggest going to the cinema.
+n: Usted quiere proponerle a un amigo ir al cine. ¿Qué le dice?
+v: M
+1: ¿Y si vamos al cine?
+2: Fuimos al cine ayer.
+3: ¿Por qué fuiste al cine?
+e: ¿Y si…? or ¿por qué no…? make a suggestion.
+
+## b1-s03 | say | listen3-say
+s: You can't hear the person on the phone.
+n: Usted está hablando por teléfono y no escucha bien a la otra persona. ¿Qué le dice?
+v: F
+1: Perdón, no te escucho bien. ¿Me lo repites?
+2: Perdón, no te veo bien.
+3: Habla más bajo, por favor.
+e: Asking someone to repeat: ¿me lo repites?
+
+## b1-s04 | say | listen3-say
+s: You disagree politely with a colleague.
+n: Usted no está de acuerdo con la idea de un compañero de trabajo. ¿Qué le dice?
+v: M
+1: Entiendo tu punto, pero yo lo veo diferente.
+2: Tienes toda la razón.
+3: Me da igual.
+e: Polite disagreement: entiendo tu punto, pero…
+
+## b1-s05 | say | exam
+s: A friend's grandfather has died.
+n: Se murió el abuelo de su amiga. ¿Qué le dice usted?
+v: F
+1: Lo siento mucho. Te acompaño en tu dolor.
+2: ¡Qué suerte!
+3: ¡Que lo disfrutes!
+e: Condolences: lo siento mucho, mi más sentido pésame.
+
+## b1-s06 | say | exam
+s: You want to ask for a discount.
+n: Usted quiere comprar una chamarra, pero le parece cara. ¿Qué le dice al vendedor?
+v: M
+1: ¿No me hace un descuento?
+2: ¿Me la regala?
+3: Está muy barata.
+e: Asking for a discount: ¿no me hace un descuento?
+
+## b1-p01 | point | listen3-point
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Por qué no fue el hombre a la reunión?
+F: Oye, ¿por qué no viniste a la reunión? Te estuvimos esperando.
+M: Perdón, es que se me descompuso el carro en el periférico y tuve que esperar a la grúa casi dos horas.
+F: ¡Qué mala suerte! Bueno, luego te cuento lo que decidimos.
+1: Se le descompuso el carro.
+2: Estaba enfermo.
+3: Se le olvidó.
+4: Había mucho tráfico.
+e: "Se me descompuso el carro." Traffic isn't mentioned as the reason.
+
+## b1-p02 | point | listen3-point
+i: Escuche la conversación entre dos amigos.
+q: ¿Qué van a hacer el sábado?
+M: ¿Qué te parece si el sábado vamos a Tepoztlán?
+F: Me encantaría, pero va a llover todo el fin de semana. ¿Por qué no mejor vamos a un museo?
+M: Bueno, va. Hay una exposición de Frida en el centro.
+F: ¡Perfecto!
+1: Ir a una exposición.
+2: Ir a Tepoztlán.
+3: Quedarse en casa.
+4: Ir al cine.
+e: Tepoztlán is suggested first, but they agree on the exhibition.
+
+## b1-p03 | point | listen3-point
+i: Escuche la conversación en una tienda.
+q: ¿Qué quiere hacer la mujer?
+F: Buenas tardes. Compré esta licuadora la semana pasada y ya no funciona.
+M: ¿Trae su ticket? Si quiere, se la cambiamos por una nueva.
+F: Prefiero que me devuelvan el dinero, la verdad.
+M: Muy bien, déjeme hablar con el gerente.
+1: Que le devuelvan el dinero.
+2: Cambiar la licuadora.
+3: Arreglar la licuadora.
+4: Comprar otra licuadora.
+e: The shop offers an exchange, but she prefers a refund.
+
+## b1-p04 | point | listen3-point
+i: Escuche la conversación entre una pareja.
+q: ¿Dónde van a pasar Navidad?
+M: Este año quiero que pasemos Navidad con mis papás en Puebla.
+F: Pero el año pasado también fuimos con tus papás. Este año nos toca con los míos, en Veracruz.
+M: Tienes razón. Entonces Navidad en Veracruz y Año Nuevo en Puebla.
+1: En Veracruz.
+2: En Puebla.
+3: En su casa.
+4: En la playa, solos.
+e: Puebla is for New Year; Christmas is with her parents in Veracruz.
+
+## b1-t01 | task | listen3-task
+i: Escuche el mensaje.
+q: ¿Qué tiene que hacer Daniela?
+F: Hola, Daniela, soy Mónica, de recursos humanos. Te llamo porque para terminar tu contrato nos falta una copia de tu comprobante de domicilio. Tráela mañana, por favor, antes de las doce. El acta de nacimiento ya la tenemos, no te preocupes.
+1: Llevar un comprobante de domicilio.
+2: Llevar su acta de nacimiento.
+3: Firmar el contrato hoy.
+4: Llamar a Mónica.
+e: The birth certificate is already there; she must bring proof of address.
+
+## b1-t02 | task | listen3-task
+i: Escuche el anuncio en el aeropuerto.
+q: ¿Qué tienen que hacer los pasajeros del vuelo a Mérida?
+M: Atención, pasajeros del vuelo cuatrocientos doce con destino a Mérida: les informamos que hubo un cambio de puerta. Favor de dirigirse a la sala veintiocho. El vuelo sale a la hora programada.
+1: Ir a otra sala.
+2: Esperar dos horas más.
+3: Documentar otra vez.
+4: Cambiar de vuelo.
+e: Hubo un cambio de puerta: they go to gate twenty-eight. The flight is on time.
+
+## b1-t03 | task | listen3-task
+i: Escuche el mensaje.
+q: ¿Qué tiene que hacer Jorge?
+M: Jorge, soy tu papá. Oye, ahorita no puedo ir por tu hermana a la escuela porque tengo una junta. ¿Puedes ir tú a las dos? Ah, y si puedes, pasa a la farmacia por la medicina de tu abuela. Ya está pagada.
+1: Recoger a su hermana y la medicina.
+2: Ir a una junta.
+3: Pagar la medicina.
+4: Llevar a su abuela al doctor.
+e: Pick up his sister at two and collect the medicine, which is already paid for.
+
+## b1-t04 | task | listen3-task
+i: Escuche el mensaje del consultorio.
+q: ¿Qué tiene que hacer la señora Ruiz?
+F: Buenos días, le llamamos del consultorio del doctor Salas para la señora Ruiz. Su cita del jueves se tiene que cambiar porque el doctor va a estar en un congreso. Le podemos dar el viernes a las cinco o el lunes a las diez. Por favor, llámenos para confirmar.
+1: Llamar para escoger otra cita.
+2: Ir al consultorio el jueves.
+3: Ir al congreso.
+4: Esperar a que el doctor la llame.
+e: Her Thursday appointment has to move; she must call back to choose Friday or Monday.
+
+## b1-n01 | point | listen3-news
+i: Escuche la noticia.
+q: ¿Qué pasó en Oaxaca?
+M: Un sismo de magnitud cinco punto ocho se sintió esta mañana en Oaxaca. Según Protección Civil, no hubo heridos, aunque algunas casas antiguas tuvieron daños leves. Las clases se suspendieron por hoy para revisar las escuelas.
+1: Hubo un temblor sin heridos.
+2: Hubo un huracán.
+3: Se cayeron muchas casas.
+4: Hubo una inundación.
+e: Un sismo is an earthquake (temblor). No one was hurt; some old houses had minor damage.
+
+## b1-n02 | point | listen3-news
+i: Escuche la noticia.
+q: ¿Por qué hubo tráfico en la autopista?
+F: La autopista México-Querétaro estuvo cerrada durante cuatro horas esta mañana debido a un accidente entre dos tráileres. No hubo muertos, pero se formaron filas de más de diez kilómetros. Ya se abrieron todos los carriles.
+1: Por un accidente.
+2: Por una marcha.
+3: Por obras en la carretera.
+4: Por la lluvia.
+e: "Debido a un accidente entre dos tráileres."
+
+## b1-n03 | point | listen3-news
+i: Escuche la noticia.
+q: ¿Qué quiere lograr la campaña?
+M: La Secretaría de Salud inició una campaña para reducir el consumo de refrescos entre los niños. Durante tres meses, en las escuelas primarias se darán pláticas sobre alimentación y se instalarán bebederos de agua potable.
+1: Que los niños tomen menos refresco.
+2: Que los niños hagan más deporte.
+3: Que las escuelas vendan agua.
+4: Que los niños coman más fruta.
+e: "Para reducir el consumo de refrescos entre los niños."
+
+## b1-n04 | point | listen3-news
+i: Escuche la noticia.
+q: ¿Cuándo empieza el festival?
+F: El Festival de Otoño de San Luis Potosí celebrará su décima edición este año. Originalmente iba a empezar el nueve de octubre, pero los organizadores decidieron adelantarlo una semana. Habrá más de cuatrocientas actividades, muchas de ellas gratuitas.
+1: Una semana antes de lo planeado.
+2: El nueve de octubre.
+3: Una semana después de lo planeado.
+4: No se sabe todavía.
+e: It was going to start on 9 October, but it was moved forward a week (adelantar).
+
+# --- Exam task 1: messages (task)
+
+## b1-xt01 | task | exam
+i: Escuche el mensaje.
+q: ¿Para qué llama Raquel?
+F: Hola, Lalo, soy Raquel. Oye, ¿te acuerdas de que quedamos en vernos el sábado para el cumpleaños de Pepe? Pues al final no va a ser en el restaurante sino en su casa, porque su mamá no puede caminar mucho. La hora es la misma: a las ocho.
+1: Para avisar que cambió el lugar.
+2: Para cambiar la hora.
+3: Para cancelar la fiesta.
+4: Para invitarlo a un restaurante.
+e: Not the restaurant but Pepe's house; the time stays the same.
+
+## b1-xt02 | task | exam
+i: Escuche el anuncio.
+q: ¿Qué tienen que hacer los clientes para obtener el descuento?
+M: Este fin de semana, en Muebles Hogar, todas las salas tienen treinta por ciento de descuento. Para obtenerlo, solo tiene que presentar su credencial de cliente frecuente en caja. Si todavía no la tiene, la puede tramitar gratis en cualquiera de nuestras tiendas.
+1: Mostrar su credencial de cliente.
+2: Pagar en efectivo.
+3: Comprar dos salas.
+4: Llamar por teléfono.
+e: "Presentar su credencial de cliente frecuente en caja."
+
+## b1-xt03 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué le pide el señor Gómez a su secretaria?
+M: Lucía, buenos días, habla el licenciado Gómez. Voy a llegar tarde porque tengo una cita en el banco. Por favor, cancele mi reunión de las diez, pero no la de las doce: esa es muy importante. Y si llama el señor Ortiz, dígale que le marco en la tarde.
+1: Que cancele la reunión de las diez.
+2: Que cancele todas sus reuniones.
+3: Que llame al señor Ortiz.
+4: Que vaya al banco.
+e: Only the ten o'clock meeting; he'll call Mr Ortiz himself.
+
+## b1-xt04 | task | exam
+i: Escuche el anuncio en el supermercado.
+q: ¿Qué se anuncia?
+F: Estimados clientes: les recordamos que hoy, por inventario, la tienda cerrará a las ocho de la noche, dos horas antes de lo normal. Mañana abriremos en nuestro horario de siempre, a las siete de la mañana.
+1: Hoy la tienda cierra más temprano.
+2: Mañana la tienda abre más tarde.
+3: Hoy la tienda abre a las ocho.
+4: Mañana la tienda está cerrada.
+e: Today it closes at eight, two hours early; tomorrow is normal.
+
+## b1-xt05 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué tiene que hacer Mariana?
+F: Mariana, soy tu tía Rosa. ¿Me haces un favor? Mañana llega tu prima de Tijuana y yo no la puedo recoger en el aeropuerto porque trabajo. Su vuelo llega a la una y media. Ella ya sabe que vas tú. Te debo una.
+1: Recoger a su prima en el aeropuerto.
+2: Comprar un boleto a Tijuana.
+3: Trabajar en lugar de su tía.
+4: Llamar a su prima.
+e: She has to pick up her cousin at the airport at half past one.
+
+## b1-xt06 | task | exam
+i: Escuche el mensaje del banco.
+q: ¿Qué debe hacer el cliente si no reconoce el cargo?
+M: Le hablamos de su banco. Detectamos un cargo de tres mil quinientos pesos en su tarjeta en una tienda en línea. Si usted no hizo esta compra, marque uno para bloquear su tarjeta inmediatamente. Recuerde que nunca le pediremos su contraseña por teléfono.
+1: Marcar uno.
+2: Dar su contraseña.
+3: Ir al banco.
+4: Pagar el cargo.
+e: "Si usted no hizo esta compra, marque uno."
+
+## b1-xt07 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué tiene que llevar Andrés a la excursión?
+M: Andrés, habla el profe Martín. Te recuerdo que la excursión a las grutas es el viernes. No se te olvide llevar tu permiso firmado por tus papás. La comida y el transporte ya están pagados, así que no necesitas traer dinero. Eso sí, trae zapatos cómodos.
+1: Un permiso firmado y zapatos cómodos.
+2: Dinero para la comida.
+3: Dinero para el transporte.
+4: Una linterna y un suéter.
+e: The signed permission slip and comfortable shoes; no money needed.
+
+## b1-xt08 | task | exam
+i: Escuche el anuncio en la estación de camiones.
+q: ¿Qué tienen que hacer los pasajeros a Guadalajara?
+F: Pasajeros con destino a Guadalajara de las tres de la tarde: les informamos que su autobús saldrá del andén siete y no del andén cuatro como estaba programado. Les pedimos que estén en el andén quince minutos antes de la salida.
+1: Ir al andén siete.
+2: Ir al andén cuatro.
+3: Esperar al autobús de las cuatro.
+4: Cambiar su boleto.
+e: Platform seven, not four.
+
+## b1-xt09 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué quiere Sofía?
+F: Hola, Toño, habla Sofía, tu vecina del cinco. Perdón que te moleste, pero salgo de viaje el lunes y quería ver si podías regar mis plantas. Solo es una vez a la semana. Te dejo la llave con el portero. Avísame si puedes, ¿sí?
+1: Que riegue sus plantas.
+2: Que cuide a su perro.
+3: Que le preste su llave.
+4: Que vaya de viaje con ella.
+e: She wants him to water her plants while she's away.
+
+## b1-xt10 | task | exam
+i: Escuche el anuncio en la radio.
+q: ¿Qué tienen que hacer los interesados en el curso?
+M: ¿Quieres aprender a programar? El Instituto Tecnológico ofrece un curso gratuito de programación para jóvenes de quince a veinticinco años. Los lugares son limitados, así que inscríbete en nuestra página de internet antes del domingo. No necesitas experiencia ni computadora: nosotros te la prestamos.
+1: Inscribirse en internet antes del domingo.
+2: Comprar una computadora.
+3: Pagar el curso.
+4: Ir al instituto el domingo.
+e: Sign up online before Sunday. It's free and computers are lent.
+
+## b1-xt11 | task | exam
+i: Escuche el mensaje.
+q: ¿Qué tiene que hacer Ernesto?
+F: Ernesto, soy Laura. Oye, el plomero dice que viene hoy entre las cuatro y las seis. Yo no voy a estar porque tengo clase. ¿Puedes salir temprano del trabajo y esperarlo? Ya le pagué la mitad; la otra mitad se la damos cuando termine.
+1: Estar en casa en la tarde para recibir al plomero.
+2: Pagarle todo al plomero.
+3: Llamar a otro plomero.
+4: Ir a clase con Laura.
+e: Wait at home for the plumber between four and six.
+
+## b1-xt12 | task | exam
+i: Escuche el anuncio en el museo.
+q: ¿Qué está prohibido?
+M: Les recordamos a nuestros visitantes que dentro de las salas se pueden tomar fotografías, pero sin flash. No está permitido introducir alimentos ni bebidas. Las mochilas grandes se pueden dejar gratis en el guardarropa.
+1: Comer y beber dentro de las salas.
+2: Tomar fotografías.
+3: Entrar con mochila pequeña.
+4: Dejar las mochilas en el guardarropa.
+e: Photos are allowed without flash; food and drink are not.
+
+# --- Exam task 2: someone tells a story (exam:talk)
+
+## b1-xk01 | point | exam:talk
+i: Escuche a una mujer que habla de su primer trabajo.
+q: ¿Qué aprendió en su primer trabajo?
+F: Mi primer trabajo fue en una zapatería del centro, cuando tenía dieciséis años. Trabajaba los sábados y domingos. El dueño era muy exigente, pero me enseñó algo que nunca olvidé: a tratar a todos los clientes con respeto, compren o no compren. Hoy tengo mi propia tienda y sigo haciendo lo mismo.
+1: A tratar con respeto a todos los clientes.
+2: A vender muchos zapatos.
+3: A llegar siempre temprano.
+4: A manejar el dinero.
+e: "Me enseñó… a tratar a todos los clientes con respeto."
+
+## b1-xk02 | point | exam:talk
+i: Escuche a un hombre que habla de un viaje.
+q: ¿Qué problema tuvo en el viaje?
+M: El año pasado fui a Chiapas con mi esposa. Todo iba muy bien hasta que llegamos a San Cristóbal y nos dimos cuenta de que la reservación del hotel era para el mes siguiente. Yo me había equivocado de fecha. Por suerte, el dueño nos consiguió un cuarto en el hotel de su hermano, a dos cuadras.
+1: Había reservado el hotel para otra fecha.
+2: Perdieron las maletas.
+3: El hotel estaba cerrado.
+4: Su esposa se enfermó.
+e: "La reservación del hotel era para el mes siguiente. Yo me había equivocado de fecha."
+
+## b1-xk03 | point | exam:talk
+i: Escuche a una mujer que habla de su abuela.
+q: ¿Qué hacía la abuela todos los domingos?
+F: Mi abuela vivía en un pueblo de Michoacán. Todos los domingos preparaba un pozole enorme y llegaban hijos, nietos, vecinos… a veces éramos treinta personas. Nunca supe cómo le alcanzaba el dinero, pero nadie se iba sin comer. Ahora que ella ya no está, yo trato de juntar a la familia una vez al mes.
+1: Cocinaba para toda la familia.
+2: Iba a misa con sus nietos.
+3: Vendía pozole en el mercado.
+4: Visitaba a sus vecinos.
+e: She made a huge pozole and the whole family came.
+
+## b1-xk04 | point | exam:talk
+i: Escuche a un hombre que habla de cómo aprendió inglés.
+q: ¿Cómo aprendió inglés?
+M: En la escuela nunca aprendí nada de inglés. Lo aprendí ya de grande, cuando trabajé dos años en un restaurante en Texas. Al principio no entendía nada, pero mis compañeros me ayudaban y yo veía series con subtítulos todas las noches. Cuando regresé a México, ya podía tener una conversación sin problema.
+1: Trabajando en Estados Unidos.
+2: En la escuela.
+3: Tomando un curso en línea.
+4: Con un maestro particular.
+e: "Lo aprendí… cuando trabajé dos años en un restaurante en Texas."
+
+## b1-xk05 | point | exam:talk
+i: Escuche a una mujer que habla de un cambio en su vida.
+q: ¿Por qué se mudó al campo?
+F: Viví en la Ciudad de México treinta años y me encantaba. Pero cuando nació mi segundo hijo, empecé a pensar que no quería que crecieran con tanto tráfico y contaminación. Mi esposo consiguió trabajo en Xalapa y nos fuimos a un pueblo cerca. Ganamos menos, pero vivimos mucho más tranquilos.
+1: Para que sus hijos crecieran en un lugar más sano.
+2: Porque perdió su trabajo.
+3: Porque la vida en la ciudad era muy cara.
+4: Porque su familia vivía en Xalapa.
+e: She didn't want her children to grow up with traffic and pollution.
+
+## b1-xk06 | point | exam:talk
+i: Escuche a un hombre que habla de su perro.
+q: ¿Cómo encontró a su perro?
+M: A Canelo lo encontré una noche de lluvia, debajo de un carro, cerca de mi trabajo. Estaba flaquísimo y tenía una pata lastimada. Lo llevé al veterinario y pensaba buscarle una familia, pero a los tres días ya no lo quise regalar. Ya lleva ocho años conmigo.
+1: Estaba solo en la calle una noche.
+2: Se lo regaló un vecino.
+3: Lo adoptó en un albergue.
+4: Lo compró en una tienda.
+e: He found him under a car on a rainy night.
+
+## b1-xk07 | point | exam:talk
+i: Escuche a una mujer que habla de su carrera.
+q: ¿Por qué cambió de carrera?
+F: Mis papás querían que yo fuera abogada, así que entré a estudiar Derecho. Pero en segundo semestre me di cuenta de que no era lo mío: me aburría muchísimo. Lo que realmente me gustaba eran los animales. Así que me cambié a Veterinaria, aunque mis papás tardaron un año en aceptarlo.
+1: Porque no le gustaba Derecho.
+2: Porque reprobó muchas materias.
+3: Porque sus papás se lo pidieron.
+4: Porque la carrera era muy cara.
+e: "Me aburría muchísimo"; she preferred animals.
+
+## b1-xk08 | point | exam:talk
+i: Escuche a un hombre que habla de un día difícil.
+q: ¿Qué pasó al final del día?
+M: Ese día todo salió mal: se me hizo tarde, se me ponchó una llanta y llegué a la entrevista con la camisa manchada de café. Estaba seguro de que no me iban a contratar. Pero en la tarde me llamaron: el puesto era mío. Después me contaron que les gustó que fuera honesto y les explicara lo que me había pasado.
+1: Le dieron el trabajo.
+2: Tuvo un accidente.
+3: Perdió la entrevista.
+4: Compró una camisa nueva.
+e: "En la tarde me llamaron: el puesto era mío."
+
+## b1-xk09 | point | exam:talk
+i: Escuche a una mujer que habla de un pasatiempo.
+q: ¿Qué hace ahora con su pasatiempo?
+F: Empecé a hacer pan en casa durante la pandemia, solo para no aburrirme. Al principio me salía horrible, pero poco a poco fui mejorando. Mis vecinos empezaron a pedirme pan, y ahora vendo conchas y bolillos los fines de semana. No me hago rica, pero me encanta.
+1: Vende pan los fines de semana.
+2: Tiene una panadería grande.
+3: Da clases de cocina.
+4: Ya no hace pan.
+e: "Ahora vendo conchas y bolillos los fines de semana."
+
+## b1-xk10 | point | exam:talk
+i: Escuche a un hombre que habla de su barrio.
+q: ¿Qué cambió en su barrio?
+M: Crecí en una colonia muy tranquila de Guadalajara. Los niños jugábamos fútbol en la calle hasta la noche. Hoy la colonia está llena de edificios nuevos y cafés caros, y ya no hay lugar para los niños. Muchos vecinos de toda la vida se tuvieron que ir porque las rentas subieron muchísimo.
+1: Ahora es más cara y hay muchos edificios.
+2: Ahora es más peligrosa.
+3: Cerraron los cafés.
+4: Hay más niños jugando en la calle.
+e: New buildings, expensive cafés and higher rents.
+
+## b1-xk11 | point | exam:talk
+i: Escuche a una mujer que habla de una experiencia.
+q: ¿Qué sintió cuando terminó el maratón?
+F: Nunca me había gustado correr, pero a los cuarenta años decidí entrenar para un maratón. Fueron seis meses muy duros. El día de la carrera, en el kilómetro treinta, pensé que no iba a poder. Cuando crucé la meta me puse a llorar, no de cansancio sino de orgullo.
+1: Orgullo.
+2: Cansancio.
+3: Decepción.
+4: Miedo.
+e: "No de cansancio sino de orgullo."
+
+## b1-xk12 | point | exam:talk
+i: Escuche a un hombre que habla de una costumbre.
+q: ¿Qué hace la familia el dos de noviembre?
+M: En mi familia, el Día de Muertos es muy importante. Desde finales de octubre ponemos la ofrenda con fotos de los abuelos, pan de muerto y la comida que les gustaba. Y el dos de noviembre vamos todos al panteón a limpiar las tumbas y a llevarles flores y música.
+1: Va al panteón con flores y música.
+2: Pone la ofrenda.
+3: Hace pan de muerto.
+4: Se queda en casa.
+e: The altar goes up in late October; on 2 November they go to the cemetery.
+
+# --- Exam task 3: the news (exam:news)
+
+## b1-xn01 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué se inauguró?
+F: Este lunes se inauguró en Puebla el primer hospital público especializado en niños con cáncer del estado. El hospital tendrá cien camas y atenderá también a familias de Tlaxcala y Veracruz.
+1: Un hospital para niños.
+2: Una escuela.
+3: Un centro deportivo.
+4: Una universidad.
+e: The first public children's cancer hospital in the state.
+
+## b1-xn02 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué recomiendan las autoridades?
+M: Por la ola de calor que afecta al norte del país, con temperaturas de hasta cuarenta y cinco grados, las autoridades de salud recomiendan tomar mucha agua y no salir a la calle entre las doce y las cuatro de la tarde.
+1: No salir a mediodía.
+2: Ir a la playa.
+3: Cerrar las escuelas.
+4: No tomar agua de la llave.
+e: Stay indoors from twelve to four and drink plenty of water.
+
+## b1-xn03 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué pasó con el precio de la tortilla?
+F: El precio del kilo de tortilla subió dos pesos en promedio en todo el país durante el último mes. Los productores explican que el aumento se debe al alto costo del maíz y del gas.
+1: Subió por el precio del maíz y del gas.
+2: Bajó dos pesos.
+3: Subió por falta de lluvia.
+4: Se mantuvo igual.
+e: "El aumento se debe al alto costo del maíz y del gas."
+
+## b1-xn04 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué ganó la deportista?
+M: La clavadista mexicana Daniela Ramos ganó la medalla de plata en la Copa del Mundo de clavados que se celebró en Canadá. Es su tercera medalla internacional este año.
+1: Una medalla de plata.
+2: Una medalla de oro.
+3: Su primera medalla.
+4: Un premio en dinero.
+e: Silver, her third international medal this year.
+
+## b1-xn05 | point | exam:news
+i: Escuche la noticia.
+q: ¿Cuál es el objetivo del programa?
+F: El gobierno de la Ciudad de México presentó un programa para plantar un millón de árboles en los próximos tres años. El objetivo es mejorar la calidad del aire y reducir la temperatura en las zonas con menos áreas verdes.
+1: Mejorar la calidad del aire.
+2: Construir parques de diversiones.
+3: Vender árboles a los vecinos.
+4: Reducir el tráfico.
+e: "El objetivo es mejorar la calidad del aire y reducir la temperatura."
+
+## b1-xn06 | point | exam:news
+i: Escuche la noticia.
+q: ¿Por qué no hubo clases?
+M: Este viernes no hubo clases en las escuelas públicas de Jalisco porque los maestros participan en una reunión de capacitación sobre los nuevos libros de texto. Las clases continúan normalmente el lunes.
+1: Por una capacitación de los maestros.
+2: Por una huelga.
+3: Por un día festivo.
+4: Por la lluvia.
+e: The teachers had a training meeting.
+
+## b1-xn07 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué encontraron los arqueólogos?
+F: Un equipo de arqueólogos encontró en Teotihuacan una cueva con más de doscientos objetos de cerámica de hace mil quinientos años. Los objetos se van a exponer en el museo del sitio a partir del próximo año.
+1: Objetos de cerámica antiguos.
+2: Una pirámide nueva.
+3: Restos de un animal.
+4: Una tumba de un rey.
+e: More than two hundred ceramic objects, fifteen hundred years old.
+
+## b1-xn08 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué cambia en el metro desde el lunes?
+M: A partir del próximo lunes, el boleto del metro se podrá pagar con tarjeta bancaria o con el celular directamente en los torniquetes. El precio del boleto no cambia.
+1: La forma de pagar.
+2: El precio del boleto.
+3: El horario del metro.
+4: Las estaciones cerradas.
+e: You'll be able to pay by card or phone; the price stays the same.
+
+## b1-xn09 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué pasó en Baja California Sur?
+F: Un huracán de categoría dos tocó tierra anoche cerca de Los Cabos con vientos de ciento cincuenta kilómetros por hora. Más de dos mil personas pasaron la noche en albergues. Hasta ahora no se reportan víctimas.
+1: Llegó un huracán.
+2: Hubo un temblor.
+3: Hubo un incendio forestal.
+4: Hubo una sequía.
+e: A category-two hurricane made landfall near Los Cabos.
+
+## b1-xn10 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué dice la encuesta?
+M: Según una encuesta nacional, siete de cada diez mexicanos leen al menos un libro al año, la mayoría en formato digital. Los jóvenes de quince a veinticuatro años son los que más leen.
+1: Los jóvenes son los que más leen.
+2: La mayoría lee libros de papel.
+3: Los mexicanos leen cada vez menos.
+4: Nadie lee libros digitales.
+e: Most read in digital format; young people read most.
+
+## b1-xn11 | point | exam:news
+i: Escuche la noticia.
+q: ¿Qué deben hacer los ciudadanos?
+F: El Instituto Nacional Electoral recuerda a los ciudadanos que la credencial para votar que vence este año se debe renovar antes del treinta de septiembre. El trámite es gratuito y se hace con cita en cualquier módulo del instituto.
+1: Renovar su credencial si vence este año.
+2: Votar antes de septiembre.
+3: Pagar por una credencial nueva.
+4: Ir al módulo sin cita.
+e: Renew the voter card before 30 September; it's free, with an appointment.
+
+## b1-xn12 | point | exam:news
+i: Escuche la noticia.
+q: ¿Por qué cerraron la playa?
+M: Las autoridades de Acapulco cerraron temporalmente la playa Caleta después de que se detectó contaminación en el agua por las lluvias de los últimos días. Se volverá a abrir cuando los análisis muestren que el agua está limpia.
+1: Por contaminación en el agua.
+2: Por un tiburón.
+3: Por obras en la playa.
+4: Por un festival.
+e: The rain caused contamination in the water.
+
+# --- Exam task 4: what do they think? (exam:opinion)
+
+## b1-xo01 | point | exam:opinion
+i: Escuche a una persona que habla de las redes sociales.
+q: ¿Qué opina esta persona?
+F: Yo uso redes sociales para todo: para trabajar, para saber de mi familia, para enterarme de las noticias. Pero hace un año decidí no usarlas los domingos y la verdad me siento mucho mejor. Leo más y platico más con mi familia.
+1: Es bueno descansar de las redes un día a la semana.
+2: Las redes sociales son peligrosas.
+3: No usa redes sociales para trabajar.
+4: Las noticias en redes son falsas.
+e: She doesn't use them on Sundays and feels much better.
+
+## b1-xo02 | point | exam:opinion
+i: Escuche a una persona que habla del transporte en su ciudad.
+q: ¿Qué opina esta persona?
+M: Mucha gente se queja del metro, y es cierto que va lleno, pero para mí es lo mejor de la ciudad. Es barato, es rápido y llega a casi todas partes. Lo que sí hace falta es más seguridad en las estaciones de noche.
+1: El metro es bueno, pero necesita más seguridad.
+2: El metro es demasiado caro.
+3: Prefiere manejar su carro.
+4: El metro no llega a ningún lado.
+e: Cheap and fast, but more security is needed at night.
+
+## b1-xo03 | point | exam:opinion
+i: Escuche a una persona que habla de la comida rápida.
+q: ¿Qué opina esta persona?
+F: No estoy en contra de la comida rápida; de vez en cuando unas papas fritas no le hacen daño a nadie. El problema es cuando se vuelve un hábito. Yo trato de cocinar en casa entre semana y el sábado nos damos un gusto.
+1: Está bien comer comida rápida de vez en cuando.
+2: Nunca hay que comer comida rápida.
+3: Come comida rápida todos los días.
+4: La comida casera es aburrida.
+e: Now and then is fine; the problem is when it becomes a habit.
+
+## b1-xo04 | point | exam:opinion
+i: Escuche a una persona que habla de trabajar y estudiar.
+q: ¿Qué opina esta persona?
+M: Yo trabajé y estudié al mismo tiempo durante toda la carrera. Fue muy cansado, pero aprendí a organizarme y cuando terminé ya tenía experiencia. Si pudiera regresar el tiempo, lo volvería a hacer.
+1: Valió la pena trabajar mientras estudiaba.
+2: Fue un error trabajar y estudiar.
+3: Es mejor no trabajar durante la carrera.
+4: No terminó la carrera por el trabajo.
+e: "Lo volvería a hacer."
+
+## b1-xo05 | point | exam:opinion
+i: Escuche a una persona que habla de los videojuegos.
+q: ¿Qué opina esta persona?
+F: Mis hijos juegan videojuegos y no me preocupa, siempre que hagan la tarea primero y no pasen más de una hora al día. Algunos juegos incluso les ayudan a resolver problemas y a trabajar en equipo.
+1: Los videojuegos están bien si hay límites.
+2: Los videojuegos son malos para los niños.
+3: Sus hijos no hacen la tarea.
+4: Prohibió los videojuegos en su casa.
+e: Fine, as long as homework comes first and they play for at most an hour.
+
+## b1-xo06 | point | exam:opinion
+i: Escuche a una persona que habla de vivir con sus papás.
+q: ¿Qué opina esta persona?
+M: Tengo veintinueve años y sigo viviendo con mis papás. Mucha gente piensa que es raro, pero aquí en México es muy normal. Les ayudo con los gastos y ahorro para comprarme una casa. No me da vergüenza.
+1: Es normal vivir con los papás a su edad.
+2: Le da pena vivir con sus papás.
+3: Quiere rentar un departamento pronto.
+4: Sus papás quieren que se vaya.
+e: "Aquí en México es muy normal… No me da vergüenza."
+
+## b1-xo07 | point | exam:opinion
+i: Escuche a una persona que habla de los libros.
+q: ¿Qué opina esta persona?
+F: Todo el mundo dice que los libros electrónicos son más prácticos, y sí, ocupan menos espacio. Pero a mí me gusta el olor del papel, subrayar y prestarle mis libros a mis amigas. Para mí no hay comparación.
+1: Prefiere los libros de papel.
+2: Prefiere los libros electrónicos.
+3: No le gusta leer.
+4: No presta sus libros.
+e: She likes paper, underlining and lending books.
+
+## b1-xo08 | point | exam:opinion
+i: Escuche a una persona que habla del turismo en su pueblo.
+q: ¿Qué opina esta persona?
+M: Desde que nombraron a mi pueblo pueblo mágico, llegan miles de turistas cada fin de semana. Hay más trabajo, eso es verdad, pero también más basura y todo está más caro. Creo que el gobierno debería controlar mejor el turismo.
+1: El turismo trae cosas buenas y malas.
+2: El turismo solo trae problemas.
+3: Hay menos trabajo que antes.
+4: El gobierno controla bien el turismo.
+e: More work, but more rubbish and higher prices.
+
+## b1-xo09 | point | exam:opinion
+i: Escuche a una persona que habla de aprender idiomas.
+q: ¿Qué opina esta persona?
+F: Yo creo que nunca es tarde para aprender un idioma. Empecé a estudiar francés a los sesenta años y ahora puedo leer el periódico. Lo importante no es la edad sino practicar todos los días, aunque sea quince minutos.
+1: Lo más importante es practicar todos los días.
+2: Hay que empezar de niño.
+3: El francés es muy difícil.
+4: Quince minutos no sirven de nada.
+e: "Lo importante no es la edad sino practicar todos los días."
+
+## b1-xo10 | point | exam:opinion
+i: Escuche a una persona que habla de las bodas.
+q: ¿Qué opina esta persona?
+M: Mis amigos gastan muchísimo dinero en sus bodas: salón, mariachi, trescientos invitados… Yo cuando me case quiero algo pequeño, con la familia y los amigos más cercanos. Prefiero usar ese dinero para viajar.
+1: Prefiere una boda pequeña.
+2: Quiere una boda con mariachi.
+3: No se quiere casar.
+4: Las bodas son baratas.
+e: Something small, and spend the money on travelling.
+
+## b1-xo11 | point | exam:opinion
+i: Escuche a una persona que habla del ejercicio.
+q: ¿Qué opina esta persona?
+F: Yo no soporto los gimnasios: hay mucha gente y es carísimo. Pero no necesitas pagar para hacer ejercicio. Yo camino una hora todos los días en el parque y me siento mejor que nunca.
+1: Se puede hacer ejercicio sin pagar.
+2: Los gimnasios son baratos.
+3: No le gusta caminar.
+4: Hay que ir al gimnasio todos los días.
+e: She walks in the park instead of paying for a gym.
+
+## b1-xo12 | point | exam:opinion
+i: Escuche a una persona que habla de su ciudad.
+q: ¿Qué opina esta persona?
+M: Me mudé a Mérida hace tres años por trabajo. Lo único que me costó trabajo fue el calor, que es terrible en mayo. Pero la gente es amabilísima, la comida es buenísima y es una ciudad muy segura. No me iría por nada.
+1: Le gusta mucho vivir en Mérida.
+2: Quiere regresar a su ciudad.
+3: Mérida es peligrosa.
+4: El calor no le molesta.
+e: "No me iría por nada."
+
+# --- Exam task 5: who says it? (exam:dialogue)
+
+## b1-xd01 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién dice que el restaurante es caro?
+F: ¿Fuiste al restaurante nuevo de la esquina?
+M: Sí, el sábado. La comida está riquísima, pero carísima: pagué como mil pesos por dos platos.
+F: ¡No manches! Entonces mejor vamos a la fonda de siempre.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He says it's carísima; she only reacts.
+
+## b1-xd02 | point | exam:dialogue
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Quién va a renunciar?
+M: Oye, ¿es cierto que te vas de la empresa?
+F: No, yo no. Es Ramiro el que renunció. Le ofrecieron un trabajo en Monterrey.
+M: ¡Ah! Yo pensé que eras tú.
+1: Ninguno de los dos.
+2: La mujer.
+3: El hombre.
+4: Los dos.
+e: Neither of them: it's Ramiro.
+
+## b1-xd03 | point | exam:dialogue
+i: Escuche la conversación entre una pareja.
+q: ¿Quién quiere ir a la playa?
+F: Para las vacaciones, yo quiero ir a la playa. Necesito sol.
+M: ¡Yo también! Estaba pensando en Huatulco.
+F: ¡Perfecto!
+1: Los dos.
+2: La mujer.
+3: El hombre.
+4: Ninguno de los dos.
+e: She wants the beach and he says yo también.
+
+## b1-xd04 | point | exam:dialogue
+i: Escuche la conversación entre dos hermanos.
+q: ¿Quién olvidó el cumpleaños de la mamá?
+M: ¿Ya le llamaste a mamá? Hoy es su cumpleaños.
+F: ¡Híjole! Se me olvidó por completo. Ahorita le marco.
+M: Yo le mandé flores en la mañana.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: "Se me olvidó por completo", she says.
+
+## b1-xd05 | point | exam:dialogue
+i: Escuche la conversación entre dos vecinos.
+q: ¿Quién tiene problemas con el ruido?
+F: Buenas noches, vecino. Perdón que lo moleste, pero su perro ladra toda la noche y no puedo dormir.
+M: ¡Uy, perdóneme! No sabía. Es que trabajo de noche. Voy a buscar a alguien que lo cuide.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: She can't sleep because of his dog.
+
+## b1-xd06 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién ya vio la película?
+M: ¿Vamos a ver la nueva película de Cuarón?
+F: Ya la vi el fin de semana. Está buenísima.
+M: Ah, pues entonces voy con mi hermano.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: "Ya la vi el fin de semana," she says; he hasn't seen it.
+
+## b1-xd07 | point | exam:dialogue
+i: Escuche la conversación entre dos compañeros de clase.
+q: ¿Quién no estudió para el examen?
+F: ¿Estudiaste para el examen de mañana?
+M: No, nada. ¿Y tú?
+F: Tampoco. Estuve trabajando todo el fin de semana.
+1: Los dos.
+2: La mujer.
+3: El hombre.
+4: Ninguno de los dos.
+e: He says no, nada; she says tampoco.
+
+## b1-xd08 | point | exam:dialogue
+i: Escuche la conversación en una oficina.
+q: ¿Quién va a llegar tarde mañana?
+M: Mañana tengo cita con el dentista a las nueve, así que voy a llegar tarde.
+F: No te preocupes. Yo abro la oficina.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He has a dentist's appointment; she'll open up.
+
+## b1-xd09 | point | exam:dialogue
+i: Escuche la conversación entre dos amigas.
+q: ¿Quién se va a mudar?
+F: Ya encontré departamento. Me mudo el mes que viene.
+M: ¡Qué bien! ¿Dónde?
+F: En la Roma, cerca de mi trabajo.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: "Me mudo el mes que viene," she says.
+
+## b1-xd10 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién tiene coche?
+M: ¿Cómo vamos a ir a la boda? Yo no tengo coche.
+F: Yo tampoco. Podemos pedirle un aventón a Rafa.
+1: Ninguno de los dos.
+2: El hombre.
+3: La mujer.
+4: Los dos.
+e: Neither has a car: they'll ask Rafa for a lift.
+
+## b1-xd11 | point | exam:dialogue
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Quién piensa que la propuesta es buena?
+F: ¿Qué te pareció la propuesta del jefe?
+M: A mí me parece muy buena. Por fin vamos a poder hacer home office.
+F: Sí, a mí también me gustó mucho.
+1: Los dos.
+2: El hombre.
+3: La mujer.
+4: Ninguno de los dos.
+e: Both like it: muy buena and a mí también.
+
+## b1-xd12 | point | exam:dialogue
+i: Escuche la conversación entre una pareja.
+q: ¿Quién quiere tener un perro?
+M: ¿Y si adoptamos un perro? Los niños se pondrían felices.
+F: No sé. Yo soy la que lo va a tener que sacar a pasear. Mejor un gato.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He suggests it; she prefers a cat.

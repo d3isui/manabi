@@ -1,0 +1,112 @@
+# N4 reading lessons. Sample lesson; see docs/AUTHORING.md for the format.
+
+## read-messages-1 | Messages and notes 1 | Short messages about plans
+@ mail-ryokan | 山田さん、こんにちは。来週の旅行のことですが、旅館を予約しました。駅から歩いて五分で、とても便利です。空港には午後二時に着く予定です。着いたら、電話します。
+t: Hello, Ms. Yamada. About next week's trip: I have booked an inn. It is a five-minute walk from the station and very convenient. I plan to arrive at the airport at 2 p.m. I will call you when I arrive.
+? 旅館はどこにありますか。 | 駅の近く | 空港の近く;山田さんのうちの近く;海の近く
+! 駅から歩いて五分 is "a five-minute walk from the station".
+? この人は、空港に着いたら、なにをしますか。 | 山田さんに電話します | 旅館を予約します;駅まで歩きます;山田さんのうちへ行きます
+! 着いたら、電話します: "when I arrive, I will call."
+@ note-meeting | 田中さんへ / 会議の予定が変わりました。金曜日ではなくて、木曜日の十時からです。田中さんの意見も聞きたいと思いますから、ぜひ来てください。 / 鈴木
+t: To Mr. Tanaka. The meeting schedule has changed. It is not on Friday; it starts at ten on Thursday. I would like to hear your opinion too, so please do come. Suzuki
+? 会議はいつですか。 | 木曜日の十時 | 金曜日の十時;木曜日の二時;金曜日の二時
+! 金曜日ではなくて means "not Friday": the meeting moved to Thursday.
+? 鈴木さんは、どうして田中さんに来てほしいですか。 | 田中さんの意見を聞きたいから | 会議の予定が変わったから;金曜日は休みだから;田中さんに旅館を予約してほしいから
+@ memo-mother | ゆいへ / お母さんは今日、おばあちゃんの病院へ行きます。帰りは{七時|しちじ}ごろになります。冷蔵庫にカレーがあるので、温めて食べてください。食べたら、お皿を洗っておいてね。 / 母
+t: To Yui. I'm going to Grandma's hospital today and will be back at around seven. There's curry in the fridge, so heat it up and eat it. When you've eaten, please wash the dishes. Mum
+? ゆいさんは、晩ご飯のあと、なにをしなければなりませんか。 | お皿を洗います | カレーを作ります;病院へ行きます;お母さんに電話します
+! 食べたら、お皿を洗っておいてね: "when you've eaten, wash the dishes."
+? お母さんは、どうして家にいませんか。 | おばあちゃんの病院へ行くから | 仕事があるから;買い物に行くから;カレーを作っているから
+! おばあちゃんの病院へ行きます: she is going to Grandma's hospital.
+
+## read-messages-2 | Messages and notes 2 | Emails and texts about changes of plan
+@ mail-teacher | 山田先生 / おはようございます。リンです。昨日の夜から熱があって、のども痛いので、今日の授業を休ませていただけませんか。宿題はできているので、明日持っていきます。よろしくお願いします。
+t: Dear Ms. Yamada, good morning. This is Lin. I've had a fever since last night and my throat hurts, so may I miss today's class? My homework is finished, so I'll bring it tomorrow. Thank you.
+? リンさんは、どうしてこのメールを書きましたか。 | 授業を休みたいから | 宿題を忘れたから;病院の場所を聞きたいから;先生に会いたいから
+! 授業を休ませていただけませんか asks permission to miss class.
+? 宿題はどうなっていますか。 | もうできている | まだ始めていない;今日出す;先生がまだ出していない
+! 宿題はできているので、明日持っていきます: it's done and she'll bring it tomorrow.
+@ text-party | 田中さん、土曜日のパーティーですが、場所が変わりました。駅の前のレストランではなくて、山下さんのアパートです。時間は同じ六時からです。飲み物は山下さんが用意するので、何か食べ物を一つ持ってきてください。
+t: Mr. Tanaka, about Saturday's party: the place has changed. It's not the restaurant in front of the station but Mr. Yamashita's apartment. The time is the same, from six. Mr. Yamashita is getting the drinks, so please bring one thing to eat.
+? 田中さんは、パーティーに何を持っていきますか。 | 食べ物 | 飲み物;お金;何も持っていかない
+! 何か食べ物を一つ持ってきてください: bring one thing to eat.
+? パーティーについて、正しいのはどれですか。 | 時間は変わらない | 駅の前のレストランでする;日曜日になった;{七時|しちじ}から始まる
+! 時間は同じ六時からです: the time is still six.
+@ note-office | 鈴木さんへ / さっき、ABC会社の木村さんから電話がありました。明日の会議の資料を、今日の五時までにメールで送ってほしいそうです。木村さんは{四時|よじ}まで外出しているので、電話はしなくてもいいそうです。 / 中村
+t: To Ms. Suzuki. Mr. Kimura from ABC Company called just now. He would like you to email the papers for tomorrow's meeting by five today. He's out until four, so he says there's no need to call him.
+? 鈴木さんは、まず何をしなければなりませんか。 | 資料をメールで送る | 木村さんに電話する;明日の会議に出る;ABC会社へ行く
+! 資料を…メールで送ってほしいそうです; and 電話はしなくてもいい.
+
+## read-notices-1 | Notices 1 | Signs and notices at school and home
+@ notice-library | 図書館からのお知らせ / 来週の月曜日から水曜日まで、本棚の工事のため、図書館は休みです。この間に本を返したい人は、入口の前の返却ポストに入れてください。木曜日からは、いつもどおり午前{九時|くじ}から午後八時まで開いています。
+t: Notice from the library. From next Monday to Wednesday the library is closed for work on the bookshelves. If you want to return books during this time, put them in the return box in front of the entrance. From Thursday it will be open as usual from 9 a.m. to 8 p.m.
+? 来週の火曜日に本を返したい人は、どうしますか。 | 入口の前のポストに入れる | 図書館の中のカウンターに出す;木曜日まで返さない;本棚に戻す
+! この間に本を返したい人は、入口の前の返却ポストに入れてください.
+? 図書館は、来週いつから使えますか。 | 木曜日から | 月曜日から;水曜日から;再来週から
+! 木曜日からは、いつもどおり…開いています.
+@ notice-gomi | アパートの皆さんへ / ごみの出し方が変わります。来月から、燃えるごみは月曜日と木曜日、プラスチックは水曜日、びんとかんは金曜日に出してください。ごみは朝八時までに出してください。夜は出さないでください。 / 管理人
+t: To all residents. The rules for putting out rubbish are changing. From next month, burnable rubbish goes out on Mondays and Thursdays, plastic on Wednesdays, and bottles and cans on Fridays. Put rubbish out by 8 a.m. Please don't put it out at night.
+? 来月から、びんはいつ出しますか。 | 金曜日の朝 | 水曜日の朝;木曜日の夜;金曜日の夜
+! びんとかんは金曜日 … 朝八時までに … 夜は出さないでください.
+@ notice-class | 二年A組の皆さんへ / 明日の三時間目の数学の授業は、先生が出張のため、ありません。その時間は教室で自習をしてください。数学の宿題は、あさっての授業で集めます。 / 担任
+t: To class 2A. There will be no maths in tomorrow's third period because the teacher is away on business. Please study on your own in the classroom during that time. The maths homework will be collected in the class the day after tomorrow.
+? 明日の三時間目、学生はどこで何をしますか。 | 教室で自分で勉強する | 数学の授業を受ける;家へ帰る;宿題を出す
+! その時間は教室で自習をしてください: self-study in the classroom.
+
+## read-notices-2 | Notices 2 | Shops, sports centres and events
+@ notice-sale | さくらスーパー 秋のセール / 十月{十日|とおか}（{土|ど}）から十二日（{月|げつ}）まで、野菜と果物がぜんぶ二割引きです。千円以上買った方には、卵を{一|ひと}パック差し上げます。ただし、卵は一日五十パックまでです。
+t: Sakura Supermarket autumn sale. From Saturday 10 to Monday 12 October, all fruit and vegetables are 20% off. Anyone who spends 1,000 yen or more gets a free pack of eggs, but there are only fifty packs a day.
+? 卵をもらうためには、どうすればいいですか。 | 千円以上買い物をする | 野菜を{十個|じゅっこ}買う;十月{十日|とおか}だけ買い物をする;卵を{一|ひと}パック買う
+! 千円以上買った方には、卵を{一|ひと}パック差し上げます.
+? このセールについて、正しいのはどれですか。 | 卵がもらえない人もいる | 肉も安くなる;{一週間|いっしゅうかん}続く;日曜日は休みだ
+! 卵は一日五十パックまで: after fifty packs a day there are none left.
+@ notice-pool | 市民プールのご案内 / 開いている時間：午前十時から午後{九時|くじ}まで（月曜日は休み）。料金：大人五百円、中学生以下二百円。小学生は、大人と一緒に来てください。泳ぐときは、必ず帽子をかぶってください。
+t: City swimming pool information. Open 10 a.m. to 9 p.m. (closed Mondays). Charges: adults 500 yen, junior high school students and younger 200 yen. Elementary school children must come with an adult. Everyone must wear a swimming cap.
+? 小学生の子どもが一人でプールに行きたいです。どうなりますか。 | 一人では入れない | 二百円で入れる;五百円で入れる;月曜日なら入れる
+! 小学生は、大人と一緒に来てください.
+? 大人一人と中学生二人で行くと、いくらですか。 | 九百円 | 千二百円;七百円;千五百円
+! 500 + 200 + 200 = 900 yen.
+@ notice-festival | 夏祭りのお知らせ / 八月十五日の夕方六時から、駅前の公園で夏祭りをします。雨の場合は、次の日にします。おどりの練習は、八月一日から毎週土曜日、公民館でします。参加したい人は、八月五日までに町の事務所に電話してください。
+t: Summer festival notice. The summer festival will be held in the park in front of the station from 6 p.m. on 15 August. If it rains, it will be the next day. Dance practice is held every Saturday from 1 August at the community hall. If you'd like to take part, phone the town office by 5 August.
+? おどりに参加したい人は、何をしなければなりませんか。 | 八月五日までに電話する | 八月一日に公園へ行く;八月十五日に事務所へ行く;毎週土曜日に電話する
+! 参加したい人は、八月五日までに町の事務所に電話してください.
+? 八月十五日に雨が降ったら、どうなりますか。 | 十六日にする | 中止になる;公民館でする;{一週間後|いっしゅうかんご}にする
+! 雨の場合は、次の日にします.
+
+## read-everyday-1 | Diaries and letters | Everyday writing about people's lives
+@ diary-rain | 十月三日（{日|にち}）雨 / 今日は友達と山に登る約束をしていたが、朝から雨が降っていたので、やめた。午前中は家で本を読んだ。午後、雨が止んだので、近くの公園を散歩した。山には来週行くことにした。
+t: Sunday 3 October, rain. I'd arranged to climb a mountain with a friend today, but it was raining from the morning, so we called it off. In the morning I read at home. In the afternoon the rain stopped, so I took a walk in the nearby park. We've decided to go to the mountain next week.
+? この人は、今日の午後、何をしましたか。 | 公園を散歩した | 山に登った;家で本を読んだ;友達と会った
+! 午後、雨が止んだので、近くの公園を散歩した.
+? 山に登る約束はどうなりましたか。 | 来週になった | なくなった;午後になった;友達が一人で行った
+! 山には来週行くことにした.
+@ letter-host | 佐藤さん / お元気ですか。日本でのホームステイでは、本当にお世話になりました。毎日おいしい料理を作っていただいて、ありがとうございました。国に帰ってから、佐藤さんに教えてもらったカレーを作ってみましたが、同じ味になりませんでした。今度作り方をもう一度教えてください。 / マリア
+t: Dear Mrs. Sato, how are you? Thank you so much for looking after me during my homestay in Japan, and for cooking delicious meals for me every day. Since getting home I tried making the curry you taught me, but it didn't taste the same. Please teach me how to make it again sometime. Maria
+? マリアさんは、どうしてこの手紙を書きましたか。 | お礼を言うため | 料理の店を紹介するため;日本へ行く予定を知らせるため;カレーを送るため
+! 本当にお世話になりました…ありがとうございました: the letter is to say thank you.
+? マリアさんが作ったカレーは、どうでしたか。 | 佐藤さんのカレーと味が違った | とてもおいしかった;作れなかった;佐藤さんが食べた
+! 同じ味になりませんでした: it didn't taste the same.
+@ essay-hobby | わたしの趣味 / わたしの趣味は写真です。高校生のとき、父に古いカメラをもらってから、写真を撮るようになりました。最初は家族や犬の写真ばかり撮っていましたが、今は町の古い建物の写真を撮るのが好きです。古い建物はだんだん少なくなっているので、写真に残しておきたいと思っています。
+t: My hobby. My hobby is photography. I started taking pictures when my father gave me an old camera in high school. At first I took nothing but photos of my family and the dog, but now I like photographing the old buildings in town. Old buildings are gradually disappearing, so I want to keep a record of them in photos.
+? この人は、今、{何|なん}の写真を撮るのが好きですか。 | 町の古い建物 | 家族;犬;新しいビル
+! 今は町の古い建物の写真を撮るのが好きです.
+? どうして古い建物の写真を撮りたいのですか。 | 古い建物が少なくなっているから | 父が好きだったから;写真が上手になりたいから;カメラが古いから
+! 古い建物はだんだん少なくなっているので、写真に残しておきたい.
+
+## read-opinions-1 | Longer texts | Explanations and opinions of about 300 to 450 characters
+@ essay-bike | 自転車で通う / わたしは去年から、会社まで自転車で通っています。前は電車で通っていましたが、朝の電車はいつもとても込んでいて、立ったまま{四十分|よんじゅっぷん}も乗らなければなりませんでした。自転車だと{三十分|さんじゅっぷん}ぐらいかかりますが、好きな時間に出発できるし、運動にもなります。それに、電車代がかからないので、{一|いっ}か{月|げつ}で一万円ぐらい安くなりました。 / でも、困ることもあります。雨の日は自転車に乗れないので、やはり電車を使います。また、夏は会社に着くと、汗でシャツがぬれてしまいます。それで、会社にもう一枚シャツを置いておくことにしました。これからも、天気がいい日は自転車で通うつもりです。
+t: Cycling to work. Since last year I've cycled to work. I used to take the train, but the morning trains were always packed and I had to stand for forty minutes. By bike it takes about thirty minutes, but I can leave when I like and it's exercise too. Besides, I don't pay train fares, so I save about 10,000 yen a month. But there are problems too. I can't ride on rainy days, so then I take the train after all. And in summer my shirt is soaked with sweat when I arrive. So I've decided to keep a spare shirt at work. I plan to keep cycling on fine days.
+? この人が自転車で通うようになった理由ではないものはどれですか。 | 自転車のほうが早く着くから | 電車が込んでいるから;運動になるから;お金がかからないから
+! 自転車だと{三十分|さんじゅっぷん}ぐらいかかります: only ten minutes less than the train, and the text gives the other three as reasons; speed is not one.
+? 雨の日、この人はどうしますか。 | 電車で行く | 自転車で行く;会社を休む;シャツを二枚持っていく
+! 雨の日は自転車に乗れないので、やはり電車を使います.
+? この人は、夏のために何をしましたか。 | 会社にシャツを置いておいた | 早く家を出るようにした;電車で通うことにした;新しい自転車を買った
+! 会社にもう一枚シャツを置いておくことにしました.
+@ essay-phone | 電話より手紙 / 最近は、何かあるとすぐにメールや電話で連絡します。とても便利ですが、わたしは大切なことを伝えたいとき、手紙を書くようにしています。 / 去年、祖母が入院したとき、毎週手紙を送りました。電話だと、祖母は耳があまりよく聞こえないので、話が分からないことがありました。手紙なら、祖母は何度でもゆっくり読むことができます。退院した後、祖母は「手紙を全部箱に入れて、大事にしているよ」と言ってくれました。 / 手紙を書くには時間がかかります。でも、その時間に相手のことを考えるのが、手紙のいいところだと思います。
+t: Letters rather than calls. These days, whenever anything happens, we get in touch straight away by email or phone. It's very convenient, but when I want to say something important, I make a point of writing a letter. Last year, when my grandmother was in hospital, I sent her a letter every week. On the phone she sometimes couldn't follow what I said, because her hearing isn't very good. With a letter, she can read it slowly as many times as she likes. After she left hospital, she told me, "I've kept all your letters in a box, and I treasure them." Writing a letter takes time. But I think thinking about the other person during that time is the good thing about letters.
+? この人は、どんなときに手紙を書きますか。 | 大切なことを伝えたいとき | 急いで連絡したいとき;祖母が病気のときだけ;電話が壊れたとき
+! 大切なことを伝えたいとき、手紙を書くようにしています.
+? 祖母にとって、電話より手紙のほうがよかったのはどうしてですか。 | 何度も読めるから | 安いから;早く届くから;字を書く練習になるから
+! 手紙なら、祖母は何度でもゆっくり読むことができます; on the phone she couldn't always hear.
+? この人は、手紙のいいところは{何|なん}だと言っていますか。 | 書く間、相手のことを考えること | 時間がかからないこと;箱に入れておけること;便利なこと
+! その時間に相手のことを考えるのが、手紙のいいところだと思います.

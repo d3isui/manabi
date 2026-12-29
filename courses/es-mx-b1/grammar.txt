@@ -1,0 +1,652 @@
+# Spanish (Mexico) B1 grammar. Format: docs/AUTHORING.md ("grammar.txt").
+# ? question with ＿＿ | answer | wrong;wrong;wrong | English
+# Every drill must work without its English line (the mock exam shows none), so no wrong
+# option may be correct Spanish in that sentence.
+
+## subj-regular | hable, coma, viva | The present subjunctive: regular verbs
+p: hablar → hable, hables, hable, hablemos, hablen   comer → coma, comas, coma, comamos, coman   vivir → viva, vivas, viva, vivamos, vivan
+> The subjunctive (el subjuntivo) is a second set of present-tense forms. It is used after words like quiero que, ojalá, para que and es importante que: when the sentence is about wishes, feelings, doubts or things that haven't happened yet, rather than facts.
+> To make it, swap the vowel: -ar verbs take e (hable), -er and -ir verbs take a (coma, viva). You already know these forms from usted commands (hable, coma) and negative commands (no hables).
+> Yo and él/ella/usted are the same: que yo hable, que ella hable.
+= Quiero que [[hables]] con tu hermano. | I want you to talk to your brother.
+= Es importante que [[coman]] bien. | It's important that they eat well.
+= Ojalá que [[vivamos]] cerca. | I hope we live close by.
+? Quiero que tú ＿＿ con el gerente. | hables | hablas;hablar;hablaste | I want you to talk to the manager.
+? Ojalá que ustedes ＿＿ mucho en el viaje. | aprendan | aprenden;aprender;aprendieron | I hope you learn a lot on the trip.
+? Es necesario que nosotros ＿＿ temprano. | lleguemos | llegamos;llegar;llegaremos | We need to arrive early.
+? Mi mamá quiere que yo ＿＿ en casa. | coma | como;comer;comí | My mom wants me to eat at home.
+? Espero que ellos ＿＿ pronto mi carta. | reciban | reciben;recibir;recibiendo | I hope they get my letter soon.
+
+## subj-yo | tenga, haga, salga | The subjunctive of irregular yo verbs
+p: yo tengo → tenga · hago → haga · salgo → salga · digo → diga · conozco → conozca · veo → vea
+> Most irregular verbs build the subjunctive on the yo form of the present: take off the -o and add the subjunctive ending. Tengo → tenga, pongo → ponga, vengo → venga, traigo → traiga, oigo → oiga.
+> The whole verb follows that stem: que tengamos, que hagan, que digas.
+> This is why ¡Oiga! and ¡Diga! sound the way they do: they're usted commands, which are subjunctive forms.
+= Ojalá que [[tengas]] suerte. | I hope you're lucky.
+= No quiero que [[digas]] nada. | I don't want you to say anything.
+= Es mejor que [[salgamos]] temprano. | It's better if we leave early.
+? Ojalá que no ＿＿ tráfico. | haya | hay;hayas;había | I hope there's no traffic.
+? Quiero que tú ＿＿ la tarea ahora. | hagas | haces;hacer;hiciste | I want you to do your homework now.
+? Es importante que ustedes ＿＿ su pasaporte. | traigan | traen;traer;trajeron | It's important that you bring your passport.
+? No es necesario que ＿＿ temprano mañana. | vengas | vienes;venir;viniste | You don't need to come early tomorrow.
+? Espero que ＿＿ a mi novio en la fiesta. | conozcas | conoces;conocer;conociste | I hope you meet my boyfriend at the party.
+
+## subj-stem | pueda, quiera, pida, duerma | The subjunctive of stem-changing verbs
+p: poder → pueda, puedas, pueda, podamos, puedan · pedir → pida, pidamos · dormir → duerma, durmamos
+> Verbs that change their stem in the present (e→ie, o→ue, e→i) change it in the same places in the subjunctive: pueda, quieras, piense.
+> -ir verbs also change in the nosotros form: pidamos, sirvamos, durmamos, sintamos. -ar and -er verbs don't: podamos, pensemos.
+= Ojalá que [[puedas]] venir. | I hope you can come.
+= Es mejor que [[pidamos]] un taxi. | We'd better order a taxi.
+= Que [[duermas]] bien. | Sleep well.
+? Ojalá que mi papá ＿＿ venir a la boda. | pueda | puede;poder;podía | I hope my dad can come to the wedding.
+? Te recomiendo que ＿＿ antes de contestar. | pienses | piensas;pensar;pensaste | I recommend you think before you answer.
+? Es mejor que ＿＿ la cuenta ya. | pidamos | pedimos;pedamos;pidimos | We'd better ask for the bill now.
+? Quiero que los niños ＿＿ temprano hoy. | duerman | duermen;dormir;durmieron | I want the children to sleep early today.
+? Ojalá que la película te ＿＿. | guste | gusta;gustar;gustando | I hope you like the film.
+
+## subj-irr | sea, esté, vaya, haya, sepa, dé | Six irregular subjunctives
+p: ser → sea · estar → esté · ir → vaya · haber → haya · saber → sepa · dar → dé
+> Six verbs don't follow the yo-form rule. Learn them as a set: sea, esté, vaya, haya, sepa, dé.
+> Estar and dar carry written accents in most forms: esté, estés, estén; dé (to tell it from the word de).
+> Haya is the subjunctive of hay: ojalá que haya boletos.
+= Ojalá que [[sea]] verdad. | I hope it's true.
+= Espero que [[estés]] bien. | I hope you're well.
+= Que te [[vaya]] bien. | All the best. (May it go well for you.)
+? Ojalá que el examen no ＿＿ difícil. | sea | es;esté;será | I hope the exam isn't difficult.
+? Espero que tus papás ＿＿ bien. | estén | están;sean;estan | I hope your parents are well.
+? No quiero que tú ＿＿ solo a esa colonia. | vayas | vas;ir;fuiste | I don't want you to go to that neighbourhood alone.
+? Ojalá que todavía ＿＿ boletos. | haya | hay;hayan;habían | I hope there are still tickets.
+? Es importante que el jefe no lo ＿＿. | sepa | sabe;sabía;saba | It's important that the boss doesn't find out.
+
+## subj-spelling | busque, llegue, empiece | Spelling changes in the subjunctive
+p: -car → -que (busque) · -gar → -gue (llegue) · -zar → -ce (empiece) · -ger → -ja (escoja)
+> To keep the same sound before e, the spelling changes in every person: busque, busques, busquemos; pague, paguen; empiece, empecemos.
+> The same change happens in the yo form of the simple past (busqué, llegué), so the pattern is familiar.
+> Verbs in -ger and -gir use j before a: escoger → escoja, elegir → elija, exigir → exija.
+= Ojalá que [[lleguen]] a tiempo. | I hope they get there on time.
+= Es mejor que [[paguemos]] con tarjeta. | It's better if we pay by card.
+= Quiero que [[escojas]] tú. | I want you to choose.
+? No quiero que ＿＿ tarde otra vez. | llegues | llegas;llegues tú no;llegaste | I don't want you to arrive late again.
+? Es importante que la clase ＿＿ a tiempo. | empiece | empieza;empieze;empezó | It's important that the class starts on time.
+? Te pido que ＿＿ bien las llaves antes de irte. | busques | buscas;buskes;buscaste | Please look properly for the keys before you go.
+? Ojalá que ＿＿ la renta este mes. | paguen | pagan;pagen;pagaron | I hope they pay the rent this month.
+? Mi jefe quiere que yo ＿＿ el proyecto. | organice | organizo;organize;organicé | My boss wants me to organise the project.
+
+## subj-wish | Quiero que vengas | Wanting someone else to do something
+p: querer / esperar / preferir + que + subjunctive  ·  but: quiero venir (same person)
+> When you want something for yourself, use the infinitive: quiero ir. When you want someone else to do it, use que + subjunctive: quiero que vayas.
+> The same goes for esperar (to hope), preferir, necesitar and desear: espero que te guste; prefiero que vengas mañana; necesito que me ayudes.
+> The subjunctive goes in the second part of the sentence, after que; the first verb stays in the indicative.
+= Quiero que [[vengas]] a mi fiesta. | I want you to come to my party.
+= Prefiero que me [[llames]] en la tarde. | I'd rather you call me in the afternoon.
+= Necesito que me [[ayudes]] con la mudanza. | I need you to help me with the move.
+? Mis papás quieren que yo ＿＿ medicina. | estudie | estudio;estudiar;estudié | My parents want me to study medicine.
+? Yo quiero ＿＿ medicina. | estudiar | estudie;estudio;que estudie | I want to study medicine.
+? Espero que te ＿＿ el regalo. | guste | gusta;gustar;gustará | I hope you like the present.
+? Necesito que me ＿＿ cien pesos. | prestes | prestas;prestar;prestaste | I need you to lend me a hundred pesos.
+? Prefiero que nos ＿＿ en el café. | veamos | vemos;ver;vimos | I'd rather we meet at the café.
+
+## ojala | Ojalá que llueva | Hoping with ojalá
+p: ojalá (que) + subjunctive
+> Ojalá means "I hope" or "let's hope". It is always followed by the subjunctive, with or without que: ojalá llueva, ojalá que llueva.
+> It doesn't change for person: ojalá never takes yo or tú. To say who is hoping, use espero que instead.
+= [[Ojalá]] que no llueva el sábado. | I hope it doesn't rain on Saturday.
+= Ojalá [[gane]] México. | I hope Mexico wins.
+= Ojalá que te [[den]] el trabajo. | I hope they give you the job.
+? Ojalá que mañana ＿＿ sol. | haga | hace;hará;hizo | I hope it's sunny tomorrow.
+? Ojalá que ＿＿ el examen. | apruebes | apruebas;aprobar;aprobaste | I hope you pass the exam.
+? Ojalá ＿＿ tiempo para visitarnos. | tengan | tienen;tener;teniendo | I hope you have time to visit us.
+? Ojalá que el doctor me ＿＿ hoy. | atienda | atiende;atender;atendió | I hope the doctor sees me today.
+? Ojalá que el camión ＿＿ pronto. | pase | pasa;pasar;pasando | I hope the bus comes soon.
+
+## subj-request | Te pido que… | Asking and telling people to do things
+p: pedir / decir / rogar + que + subjunctive  ·  decir que + indicative = passing on information
+> Pedir que and decir que with the subjunctive pass on a request or an order: me pide que la llame (she asks me to call her); dile que venga (tell him to come).
+> Decir que with the indicative just reports a fact: dice que viene (he says he's coming). Dice que vengas means "he says you should come".
+> The person you ask goes in front as an indirect object: te pido, le digo, les ruego.
+= Te pido que no [[llegues]] tarde. | Please don't be late.
+= Dile a tu hermano que me [[llame]]. | Tell your brother to call me.
+= Dice que [[viene]] mañana. | He says he's coming tomorrow.
+? Mi mamá me pide que ＿＿ mi cuarto. | ordene | ordeno;ordenar;ordené | My mom asks me to tidy my room.
+? Dile a Carlos que ＿＿ el pastel. | traiga | traer;trayendo;traído | Tell Carlos to bring the cake.
+? La maestra nos dice que ＿＿ el capítulo dos para el lunes. | leamos | leer;leyendo;leído | The teacher tells us to read chapter two for Monday.
+? Ana dice que ＿＿ cansada y que no va a salir. | está | esté;estar;estuviera | Ana says she's tired and isn't going out.
+? Les ruego que ＿＿ silencio durante la función. | guarden | guardan;guardar;guardaron | Please keep quiet during the show.
+
+## subj-advice | Te recomiendo que… | Giving advice
+p: recomendar / aconsejar / sugerir + que + subjunctive  ·  es mejor que + subjunctive
+> Advice works like requests: te recomiendo que pruebes el mole; el doctor me aconseja que haga ejercicio.
+> Es mejor que and más vale que give advice too: es mejor que te vayas temprano.
+> Without a person, use the infinitive: es mejor salir temprano.
+= Te [[recomiendo]] que pruebes los chiles en nogada. | I recommend you try the chiles en nogada.
+= El doctor me aconseja que [[duerma]] más. | The doctor advises me to sleep more.
+= Es mejor que [[reserves]] con tiempo. | You'd better book in advance.
+? Te recomiendo que ＿＿ al museo temprano. | vayas | vas;ir;fuiste | I recommend you go to the museum early.
+? El dentista me sugiere que no ＿＿ tanto refresco. | tome | tomo;tomar;tomé | The dentist suggests I don't drink so much fizzy drink.
+? Es mejor que ＿＿ un suéter; va a hacer frío. | lleves | llevas;llevar;llevaste | You'd better take a jumper; it's going to be cold.
+? Les aconsejo que no ＿＿ dinero en efectivo. | carguen | cargan;cargar;cargaron | I advise you not to carry cash.
+? Es mejor ＿＿ temprano para evitar el tráfico. | salir | salga;salgo;que salir | It's better to leave early to avoid the traffic.
+
+## subj-emotion | Me alegra que estés aquí | Feelings about something
+p: me alegra / me molesta / me preocupa / siento / me da gusto + que + subjunctive
+> When you say how you feel about something, the thing you feel about goes in the subjunctive, even when it's a fact: me alegra que estés aquí (you are here, and I'm glad).
+> Many of these work like gustar: me molesta que, me encanta que, me preocupa que, me da miedo que, me sorprende que. Others are verbs: siento que, me alegro de que, tengo miedo de que.
+> If the person feeling and the person doing are the same, use the infinitive: me alegra estar aquí.
+= Me alegra que [[estés]] mejor. | I'm glad you're better.
+= Me molesta que [[hablen]] en el cine. | It annoys me when people talk in the cinema.
+= Siento mucho que no [[puedas]] venir. | I'm very sorry you can't come.
+? Me encanta que mis hijos ＿＿ juntos. | jueguen | juegan;jugar;jugaron | I love it when my kids play together.
+? Me preocupa que mi papá ＿＿ tanto. | trabaje | trabaja;trabajar;trabajó | It worries me that my dad works so much.
+? Me da miedo que ＿＿ un temblor. | haya | hay;hubo;ha | I'm afraid there might be an earthquake.
+? Me sorprende que no ＿＿ nada. | sepas | sabes;saber;supiste | I'm surprised you don't know anything.
+? Me alegra ＿＿ en México otra vez. | estar | esté;estoy;que estar | I'm glad to be in Mexico again.
+
+## subj-doubt | No creo que venga | Doubt and disbelief
+p: creo que / pienso que + indicative  ·  no creo que / dudo que / no es seguro que + subjunctive
+> Creo que and pienso que state what you believe, so they take the indicative: creo que viene.
+> Turned negative they express doubt, so they take the subjunctive: no creo que venga. Dudo que always takes it.
+> In questions both are possible; at this level, use the indicative: ¿crees que va a llover?
+= Creo que [[tienes]] razón. | I think you're right.
+= No creo que [[tengas]] razón. | I don't think you're right.
+= Dudo que [[lleguen]] antes de las ocho. | I doubt they'll get here before eight.
+? Creo que el restaurante ＿＿ los lunes. | cierra | cierre;cerrar;cerrara | I think the restaurant closes on Mondays.
+? No creo que el restaurante ＿＿ los lunes. | cierre | cierra;cerrar;cerrando | I don't think the restaurant closes on Mondays.
+? Dudo que ＿＿ boletos para el concierto. | queden | quedan;quedar;quedando | I doubt there are any tickets left for the concert.
+? Pienso que ＿＿ una buena idea. | es | sea;ser;seas | I think it's a good idea.
+? Dudo que Juan ＿＿ la verdad. | diga | dice;decir;diciendo | I doubt Juan is telling the truth.
+
+## subj-impersonal | Es importante que… | It's important, necessary, normal…
+p: es + adjective + que + subjunctive  ·  es + adjective + infinitive (no particular person)
+> Es importante, es necesario, es mejor, es posible, es normal, es raro, es una lástima: all take que + subjunctive when they talk about a particular person: es importante que descanses.
+> To speak in general, use the infinitive: es importante descansar.
+> Hace falta que (it's necessary) works the same way: hace falta que alguien lo arregle.
+= Es necesario que [[traigas]] tu INE. | You need to bring your voter ID.
+= Es una lástima que no [[vengas]]. | It's a shame you're not coming.
+= Es posible que [[llueva]] en la tarde. | It may rain in the afternoon.
+? Es importante que los niños ＿＿ verduras. | coman | comen;comer;comieron | It's important that children eat vegetables.
+? Es normal que ＿＿ nervioso antes de una entrevista. | estés | estás;estar;estuviste | It's normal to be nervous before an interview.
+? Es posible que el vuelo ＿＿ retraso. | tenga | tiene;tener;tuvo | The flight may be delayed.
+? Es importante ＿＿ agua cuando hace calor. | tomar | tome;tomo;que tomar | It's important to drink water when it's hot.
+? Hace falta que alguien ＿＿ la fuga. | arregle | arregla;arreglar;arregló | Someone needs to fix the leak.
+
+## subj-certain | Es verdad que… / No es verdad que… | Facts versus doubts
+p: es verdad / es cierto / es obvio / está claro + que + indicative  ·  no es verdad / no es cierto que + subjunctive
+> Expressions of certainty state a fact, so they take the indicative: es verdad que hace calor; es obvio que está cansado.
+> Turned negative they deny it, so they take the subjunctive: no es verdad que haga calor; no es cierto que yo lo sepa.
+> Estoy seguro de que + indicative; no estoy seguro de que + subjunctive.
+= Es obvio que [[estás]] cansado. | It's obvious you're tired.
+= No es verdad que [[cueste]] tanto. | It isn't true that it costs that much.
+= Estoy segura de que [[va]] a ganar. | I'm sure she's going to win.
+? Es cierto que el museo ＿＿ gratis los domingos. | es | sea;ser;siendo | It's true the museum is free on Sundays.
+? No es cierto que el museo ＿＿ gratis los domingos. | sea | es;ser;siendo | It isn't true the museum is free on Sundays.
+? Está claro que no ＿＿ ganas de trabajar. | tienes | tengas;tener;teniendo | It's clear you don't feel like working.
+? No estoy seguro de que ＿＿ abierto el banco. | esté | está;estar;estando | I'm not sure the bank is open.
+? Es evidente que ＿＿ mucho para el examen. | estudiaste | estudies;estudiar;estudiando | It's clear you studied hard for the exam.
+
+## subj-cuando | Cuando llegues… | When: habits versus the future
+p: cuando + indicative (habits, the past)  ·  cuando + subjunctive (the future)
+> Cuando with the indicative talks about what usually happens or happened: cuando llego a casa, me baño; cuando era niño, vivía en Puebla.
+> When the "when" hasn't happened yet, it takes the subjunctive: cuando llegues, llámame. The other verb is often future, ir a or a command.
+> Questions with ¿cuándo? always take the indicative: ¿cuándo llegas?
+= Cuando [[llegues]] a Monterrey, llámame. | When you get to Monterrey, call me.
+= Cuando [[llego]] a casa, me quito los zapatos. | When I get home, I take my shoes off.
+= Cuando [[tenga]] dinero, voy a viajar. | When I have money, I'm going to travel.
+? Cuando ＿＿ grande, voy a ser bombero. | sea | soy;seré;era | When I grow up, I'm going to be a firefighter.
+? Cuando ＿＿ pequeña, vivía con mis abuelos. | era | sea;soy;seré | When I was little, I lived with my grandparents.
+? Te pago cuando me ＿＿ la quincena. | llegue | llega;llegará;llegó | I'll pay you when my wages come in.
+? Siempre me duele la cabeza cuando ＿＿ poco. | duermo | duerma;dormiré;dormir | I always get a headache when I don't sleep much.
+? ¿Cuándo ＿＿ tus papás? | llegan | lleguen;llegando;llegar | When are your parents arriving?
+
+## subj-time | antes de que, hasta que, en cuanto | More time words
+p: antes de que + subjunctive (always)  ·  hasta que / en cuanto / después de que / mientras + subjunctive (future) or indicative (habit, past)
+> Antes de que always takes the subjunctive: vámonos antes de que llueva.
+> Hasta que, en cuanto (as soon as), después de que, tan pronto como and mientras follow the cuando rule: subjunctive for the future, indicative for habits and the past.
+> With the same person, use the infinitive: antes de salir, después de comer, hasta terminar.
+= Vámonos antes de que [[cierren]]. | Let's go before they close.
+= Espera aquí hasta que [[regrese]]. | Wait here until I come back.
+= En cuanto [[supe]] la noticia, te llamé. | As soon as I heard the news, I called you.
+? Termina la tarea antes de que ＿＿ tu papá. | llegue | llega;llegó;llegará | Finish your homework before your dad gets home.
+? No me voy hasta que me ＿＿ una respuesta. | den | dan;dieron;darán | I'm not leaving until they give me an answer.
+? En cuanto ＿＿ el trabajo, te aviso. | termine | terminando;terminé;terminaré | As soon as I finish the work, I'll let you know.
+? Ayer esperé hasta que ＿＿ el último camión. | pasó | pase;pasa;pasando | Yesterday I waited until the last bus came.
+? Lávate las manos antes de ＿＿. | comer | comas;comes;que comer | Wash your hands before you eat.
+
+## para-que | para que, sin que | In order that, without
+p: para + infinitive (same person)  ·  para que + subjunctive (another person)  ·  sin que + subjunctive
+> Para + infinitive gives your own purpose: trabajo para ganar dinero. When the purpose involves someone else, use para que + subjunctive: trabajo para que mis hijos estudien.
+> Sin que (without someone doing) always takes the subjunctive: salió sin que nadie lo viera… at B1, keep to the present: lo hago sin que nadie me ayude.
+> ¿Para qué…? asks what for, and the answer can be para que: —¿Para qué me llamas? —Para que me ayudes.
+= Te lo explico [[para que]] entiendas. | I'm explaining it so that you understand.
+= Ahorro [[para]] comprar un carro. | I'm saving to buy a car.
+= Lo hago sin que nadie me [[ayude]]. | I do it without anyone helping me.
+? Te presto mi chamarra para que no ＿＿ frío. | tengas | tienes;tener;tuviste | I'll lend you my jacket so you don't get cold.
+? Estudio inglés para ＿＿ un mejor trabajo. | conseguir | consiga;consigo;que conseguir | I'm studying English to get a better job.
+? Habla más fuerte para que todos te ＿＿. | oigan | oyen;oír;oyeron | Speak louder so everyone can hear you.
+? Salgo de la casa sin que me ＿＿ los perros. | vean | ven;ver;vieron | I leave the house without the dogs seeing me.
+? Mi mamá me dio dinero para que ＿＿ el boleto. | compre | compro;comprar;compré | My mom gave me money to buy the ticket.
+
+## aunque | aunque llueva | Although, even if
+p: aunque + indicative (a known fact)  ·  aunque + subjunctive (even if; it doesn't matter)
+> Aunque with the indicative states a fact: aunque llueve, vamos a salir (it is raining, but we're going out).
+> With the subjunctive it means "even if", or that the fact doesn't matter: aunque llueva, vamos a salir (even if it rains).
+> Both are correct; they mean different things. Look at whether the speaker knows it's true.
+= Aunque [[está]] cansada, va a ir a la fiesta. | Although she's tired, she's going to the party.
+= Aunque [[esté]] cansada, va a ir a la fiesta. | Even if she's tired, she's going to the party.
+= Voy a comprarlo aunque [[sea]] caro. | I'm going to buy it even if it's expensive.
+? Mañana vamos a la playa aunque ＿＿; ya compramos los boletos. | llueva | llovió;lloviendo;llover | We're going to the beach tomorrow even if it rains; we've already bought the tickets.
+? Aunque ayer ＿＿ mucho, no me cansé. | caminé | camine;caminar;caminando | Although I walked a lot yesterday, I didn't get tired.
+? No te voy a perdonar aunque me ＿＿ perdón mil veces. | pidas | pedir;pidiendo;pedido | I'm not going to forgive you even if you say sorry a thousand times.
+? Aunque mi abuela ya ＿＿ ochenta años, todavía maneja. | tiene | tener;teniendo;tenido | Although my grandmother is eighty, she still drives.
+? Aunque no ＿＿ ganas, tienes que ir a la escuela. | tengas | tuviste;tener;teniendo | Even if you don't feel like it, you have to go to school.
+
+## subj-relative | Busco a alguien que hable inglés | Describing what you're looking for
+p: a known person or thing + que + indicative  ·  an unknown or non-existent one + que + subjunctive
+> When you describe something that exists and you know about, use the indicative: tengo un amigo que habla japonés.
+> When you're looking for it, don't know if it exists, or say it doesn't, use the subjunctive: busco a alguien que hable japonés; no conozco a nadie que hable japonés.
+> The personal a drops when the person is unknown: busco un plomero que sea barato.
+= Tengo un vecino que [[sabe]] arreglar todo. | I have a neighbour who can fix anything.
+= Busco un departamento que [[tenga]] estacionamiento. | I'm looking for an apartment with parking.
+= No hay nadie que [[quiera]] trabajar los domingos. | There's nobody who wants to work on Sundays.
+? Necesito un doctor que ＿＿ inglés. | hable | habla;hablar;hablando | I need a doctor who speaks English.
+? Tengo una doctora que ＿＿ inglés. | habla | hable;hablar;hablando | I have a doctor who speaks English.
+? ¿Hay algún restaurante por aquí que ＿＿ hasta tarde? | abra | abrir;abriendo;abriera | Is there a restaurant round here that's open late?
+? No conozco a nadie que ＿＿ en esa empresa. | trabaje | trabaja;trabajar;trabajando | I don't know anyone who works at that company.
+? Quiero un perro que no ＿＿ mucho espacio. | necesite | necesitar;necesitando;necesitó | I want a dog that doesn't need much space.
+
+## quizas | quizás, tal vez, a lo mejor | Maybe
+p: quizás / tal vez + subjunctive (or indicative)  ·  a lo mejor + indicative only
+> Quizás and tal vez can take either mood: the subjunctive makes the idea less likely. Quizás venga (maybe she'll come, I'm not sure); quizás viene (she probably will).
+> A lo mejor and igual y (Mexican, informal) always take the indicative: a lo mejor llueve.
+> Probablemente and posiblemente work like quizás.
+= Quizás [[vaya]] a Oaxaca en diciembre. | Maybe I'll go to Oaxaca in December.
+= A lo mejor [[salgo]] más temprano hoy. | Maybe I'll leave earlier today.
+= Tal vez [[tengas]] razón. | Maybe you're right.
+? A lo mejor ＿＿ a la fiesta, no sé. | voy | vaya;ir;yendo | Maybe I'll go to the party, I don't know.
+? Igual y ＿＿ al cine mañana. | vamos | vayamos;ir;yendo | Maybe we'll go to the cinema tomorrow.
+? A lo mejor el doctor ＿＿ en la tarde. | está | esté;estar;estando | Maybe the doctor is in this afternoon.
+? A lo mejor ＿＿ el examen. | repruebo | repruebe;reprobar;reprobando | Maybe I'll fail the exam.
+? A lo mejor tu hermano ＿＿ la respuesta. | sabe | sepa;saber;sabiendo | Maybe your brother knows the answer.
+
+## que-wishes | ¡Que te vaya bien! | Wishes with que
+p: ¡Que + subjunctive!
+> Many everyday wishes are que + subjunctive, with ojalá or espero left out: ¡Que te vaya bien! ¡Que descanses! ¡Que te mejores! ¡Que lo disfrutes! ¡Que cumplas muchos más!
+> Que + subjunctive can also repeat or pass on an order: ¡Que te calles! (I said be quiet!); que pasen (have them come in).
+= ¡Que [[descanses]]! | Rest well!
+= ¡Que te [[mejores]] pronto! | Get well soon!
+= ¡Que [[cumplas]] muchos más! | Many happy returns!
+? ¡Que te ＿＿ bien en el examen! | vaya | va;ir;fue | Good luck in the exam!
+? ¡Que ＿＿ tu viaje! | disfrutes | disfrutas;disfrutar;disfrutaste | Enjoy your trip!
+? ¡Que ＿＿ buen fin de semana! | tengas | tienes;tener;tuviste | Have a good weekend!
+? ¡Que te ＿＿ pronto, amiga! | mejores | mejoras;mejorar;mejoraste | Get better soon, my friend!
+? Doctora, ya llegó el señor Ruiz. —Que ＿＿, por favor. | pase | pasa;pasar;pasó | Doctor, Mr Ruiz is here. —Show him in, please.
+
+## imp-nosotros | ¡Vamos! ¡Comamos! | Let's…
+p: nosotros subjunctive = let's: hablemos, comamos  ·  ir → vamos  ·  reflexive: sentémonos (the s drops)
+> The nosotros form of the subjunctive works as "let's": hablemos, pidamos tacos, salgamos ya.
+> In everyday Mexican Spanish vamos a + infinitive is more common: vamos a comer. Ir itself is vamos (¡vámonos!), not vayamos.
+> With a reflexive pronoun the final s of the verb drops: sentemos + nos → sentémonos.
+= [[Hablemos]] de otra cosa. | Let's talk about something else.
+= [[Pidamos]] unas quesadillas. | Let's order some quesadillas.
+= ¡[[Vámonos]], ya es tarde! | Let's go, it's late!
+? Ya es tarde. ＿＿ un taxi. | Tomemos | Tomamos los;Tomen nosotros;Tomándonos | It's late. Let's take a taxi.
+? ¡＿＿ ya, que se va el camión! | Vámonos | Vayámonos;Vamosnos;Vámosnos | Let's go now, the bus is leaving!
+? Estoy cansada. ＿＿ un rato. | Sentémonos | Sentémosnos;Sentamosnos;Nos sentemos | I'm tired. Let's sit down for a while.
+? No ＿＿ más; ya es muy tarde. | discutamos | discutámonos;discutiendo;discutido | Let's not argue any more; it's very late.
+? ＿＿ la verdad: no nos gustó. | Digamos | Decimos los;Decimos nos;Diciendo | Let's be honest: we didn't like it.
+
+## perf-subj | Espero que hayas llegado bien | The perfect subjunctive
+p: haya / hayas / haya / hayamos / hayan + participle
+> The present perfect has a subjunctive too: haya comido, hayas visto. Use it after the same triggers when the action is already over: espero que hayas llegado bien; me alegra que hayan venido; no creo que lo haya hecho.
+> Compare: espero que llegues bien (you haven't left yet) and espero que hayas llegado bien (you should be there by now).
+= Espero que [[hayas]] llegado bien. | I hope you got there safely.
+= Me alegra que [[hayan]] venido. | I'm glad you came.
+= No creo que lo [[haya]] hecho a propósito. | I don't think he did it on purpose.
+? Ojalá que ya ＿＿ terminado la reunión. | haya | ha;había;hayan sido | I hope the meeting has finished.
+? Es raro que no ＿＿ llamado todavía. | hayas | has;habías;hayas sido | It's odd that you haven't called yet.
+? No creo que los niños ＿＿ comido nada. | hayan | han;habían;hayan sido | I don't think the children have eaten anything.
+? Me alegra que te ＿＿ gustado la comida. | haya | ha;había;hayas | I'm glad you liked the food.
+? Espero que ustedes ＿＿ dormido bien. | hayan | han;habían;haya | I hope you slept well.
+
+## conditional | hablaría | The conditional
+p: infinitive + -ía, -ías, -ía, -íamos, -ían: hablaría, comería, viviría
+> The conditional means "would": me gustaría, ¿podrías…? You met it in A2 for polite requests.
+> It's made like the future: the whole infinitive plus endings, the same for all three verb groups. The endings are those of the -er imperfect: -ía, -ías, -ía, -íamos, -ían.
+> Use it for what would happen, for advice and to soften a request: yo hablaría con él; ¿me ayudarías?
+= Me [[encantaría]] vivir en la playa. | I'd love to live by the beach.
+= ¿[[Cambiarías]] de trabajo por más dinero? | Would you change jobs for more money?
+= Con más tiempo, [[viajaríamos]] más. | With more time, we'd travel more.
+? Yo en tu lugar no ＿＿ ese carro. | compraría | compraríamos;comprarías;comprando | If I were you, I wouldn't buy that car.
+? ¿Te ＿＿ venir a cenar el sábado? | gustaría | gustarías;gustaríamos;gustando | Would you like to come for dinner on Saturday?
+? Con ese sueldo, nosotros ＿＿ muy bien. | viviríamos | viviría;vivirían;vivirías | On that salary we'd live very well.
+? ¿Me ＿＿ con la maleta, por favor? | ayudarías | ayudaríamos;ayudé;ayudando | Would you help me with the suitcase, please?
+? Mis papás nunca ＿＿ en un lugar tan frío. | vivirían | viviríamos;vivirías;viviría | My parents would never live somewhere so cold.
+
+## conditional-irr | tendría, haría, podría | Irregular conditionals
+p: tener → tendría · poner → pondría · salir → saldría · venir → vendría · poder → podría · saber → sabría · querer → querría · haber → habría · hacer → haría · decir → diría
+> The verbs with an irregular future have the same irregular stem in the conditional: tendré → tendría, haré → haría, diré → diría.
+> Habría is the conditional of hay: habría más trabajo si…
+= ¿[[Podrías]] cerrar la ventana? | Could you close the window?
+= Yo no le [[diría]] nada. | I wouldn't say anything to him.
+= Sin ti no [[sabría]] qué hacer. | Without you I wouldn't know what to do.
+? ¿Qué ＿＿ tú en mi lugar? | harías | hacerías;haríamos;hiciendo | What would you do in my place?
+? Con más dinero, ＿＿ una casa más grande. | tendríamos | teneríamos;tendremos de;teniendo | With more money we'd have a bigger house.
+? Yo nunca ＿＿ de mi país. | saldría | saliría;saldríamos;saliendo | I'd never leave my country.
+? ¿＿＿ decirme dónde está la estación? | Podría | Podería;Puede usted que;Podiendo | Could you tell me where the station is?
+? Sin el tráfico, ＿＿ más gente al centro. | vendría | veniría;vendrían;viniendo | Without the traffic, more people would come to the centre.
+
+## conditional-uses | Yo que tú… | Advice, wishes and the future in the past
+p: yo que tú / yo en tu lugar + conditional  ·  dijo que + conditional  ·  debería, tendría que
+> Advice: yo que tú, iría al doctor (if I were you, I'd go to the doctor). Deberías and tendrías que soften should: deberías descansar.
+> Wishes: me gustaría, me encantaría, preferiría.
+> Reporting a future from the past: dijo que vendría (he said he would come), from "vendré".
+= Yo que tú, [[hablaría]] con el jefe. | If I were you, I'd talk to the boss.
+= [[Deberías]] dormir más. | You should sleep more.
+= Me dijo que me [[llamaría]] el lunes. | He said he'd call me on Monday.
+? Yo que tú, no ＿＿ esa chamarra; está carísima. | compraría | comprarías;compré;compre | If I were you, I wouldn't buy that jacket; it's really expensive.
+? ＿＿ ir al dentista; ya te duele mucho la muela. | Deberías | Debería de tú;Deberían tú;Deberías que | You ought to go to the dentist; your tooth hurts a lot now.
+? Ana prometió que ＿＿ temprano, pero llegó a las once. | llegaría | llega;llegue;llegando | Ana promised she'd arrive early, but she arrived at eleven.
+? Me ＿＿ conocer Japón algún día. | encantaría | encanta que;encantará que;encantó que | I'd love to visit Japan one day.
+? El pronóstico dijo que ＿＿ toda la tarde, y no cayó ni una gota. | llovería | llueve;llueva;lloviendo | The forecast said it would rain all afternoon, and not a drop fell.
+
+## probability | Estará en casa | Guessing with the future and conditional
+p: future = probably now  ·  conditional = probably then
+> The future can express a guess about the present: ¿Dónde está Ana? —Estará en el trabajo (she's probably at work). ¿Qué hora será? (I wonder what time it is.)
+> The conditional does the same for the past: Serían las diez cuando llegó (it must have been about ten).
+> Mexicans also say a lo mejor or ha de + infinitive for this: ha de estar en el trabajo.
+= No contesta; [[estará]] dormido. | He's not answering; he must be asleep.
+= ¿Cuántos años [[tendrá]] tu jefe? | How old do you think your boss is?
+= [[Serían]] las tres cuando se fue la luz. | It must have been about three when the power went out.
+? —¿Dónde está Luis? —No sé, ＿＿ en el gimnasio. | estará | estaría;estuvo;esté | —Where's Luis? —I don't know, he's probably at the gym.
+? Anoche no vino. ＿＿ mucho trabajo. | Tendría | Tenga;Tendríamos;Teniendo | He didn't come last night. He must have had a lot of work.
+? Alguien toca la puerta. ＿＿ el cartero. | Será | Seremos;Sea;Fue | Someone's knocking at the door. It must be the postman.
+? ¿Qué hora ＿＿? Ya tengo hambre. | será | seremos;sea;fue | I wonder what time it is. I'm already hungry.
+? Cuando llegué a México ＿＿ unos veinte años. | tendría | tendré;tenga;tengo | When I came to Mexico I must have been about twenty.
+
+## pluperfect | había comido | The past perfect
+p: había / habías / había / habíamos / habían + participle
+> The past perfect (el pluscuamperfecto) tells what had already happened before another past moment: cuando llegué, la película ya había empezado.
+> It's haber in the imperfect plus the participle you know from the present perfect: había visto, habían dicho.
+> Ya and todavía no often go with it: todavía no había comido.
+= Cuando llegamos, el camión ya se [[había]] ido. | When we arrived, the bus had already left.
+= Nunca [[había]] visto tanta gente. | I had never seen so many people.
+= Me dijo que ya [[había]] pagado. | He told me he'd already paid.
+? Cuando llegué a la fiesta, todos ya se ＿＿ ido. | habían | han;hayan;habrían sido | When I got to the party, everyone had already left.
+? Antes de este viaje, yo nunca ＿＿ en avión. | había volado | he volado;volaría;volando | Before this trip, I had never flown.
+? Le devolví el libro, pero todavía no lo ＿＿. | había leído | ha leído;leyendo;habrá leyendo | I gave him the book back, but I hadn't read it yet.
+? Cuando llamaste, ya nos ＿＿ dormido. | habíamos | hemos;hayamos;habíamos sido | When you called, we had already fallen asleep.
+? Llegué tarde porque se me ＿＿ el despertador. | había descompuesto | ha descompuesto;descompuesto;descomponiendo | I was late because my alarm clock had broken.
+
+## narration | Telling a story | Which past for what
+p: pretérito = what happened · imperfecto = the scene, what was going on · pluscuamperfecto = what had happened before
+> A story uses three pasts. The simple past moves the story on: llegué, abrí la puerta, vi… The imperfect sets the scene: era de noche, llovía, no había nadie. The past perfect looks further back: alguien había entrado.
+> Time words help: de repente, en ese momento and al día siguiente go with the simple past; mientras, siempre and todos los días with the imperfect.
+= Era tarde y [[llovía]]. De repente, alguien tocó la puerta. | It was late and it was raining. Suddenly someone knocked at the door.
+= Cuando abrí, vi que alguien [[había]] dejado una caja. | When I opened it, I saw someone had left a box.
+= Mientras yo [[cocinaba]], mi hermano puso la mesa. | While I was cooking, my brother set the table.
+? ＿＿ las once de la noche y no había nadie en la calle. | Eran | Fueron;Han sido;Serán | It was eleven at night and there was nobody in the street.
+? De repente, ＿＿ un ruido muy fuerte. | escuchamos | escuchábamos;habíamos escuchando;escuchemos | Suddenly we heard a very loud noise.
+? Cuando llegó la policía, el ladrón ya se ＿＿. | había escapado | escapando;escape;ha escapando | When the police arrived, the thief had already escaped.
+? Mientras ＿＿ la tele, se fue la luz. | veíamos | ver;veamos;habíamos ver | While we were watching TV, the power went out.
+? Al día siguiente ＿＿ a la policía. | llamamos | llamábamos siempre;llamemos;habíamos llamando | The next day we called the police.
+
+## rel-quien | quien, con quien | Relative clauses with people
+p: la persona con quien hablé · el amigo a quien le presté dinero · quien + verb (whoever)
+> After a preposition, a person can be quien (plural quienes): la chava con quien salgo, los vecinos a quienes les pedí ayuda. El que and la que work too: la chava con la que salgo.
+> Without a preposition, use que: el señor que vive al lado (not quien).
+> Quien on its own can mean "whoever" or "the one who": quien llegue primero, gana.
+= Es el chavo con [[quien]] trabajo. | He's the guy I work with.
+= Los vecinos a [[quienes]] les pedí ayuda fueron muy amables. | The neighbours I asked for help were very kind.
+= [[Quien]] termine primero puede irse. | Whoever finishes first can leave.
+? Ella es la amiga con ＿＿ viajé a Cuba. | quien | que;quienes;cual | She's the friend I travelled to Cuba with.
+? Mis primos, con ＿＿ crecí, viven en Tijuana. | quienes | quien;que;cuales | My cousins, who I grew up with, live in Tijuana.
+? El señor ＿＿ vive al lado es dentista. | que | quien;a quien;cual | The man who lives next door is a dentist.
+? Es la persona a ＿＿ le pedí el favor. | quien | que;cual;quienes | She's the person I asked the favour of.
+? ＿＿ quiera venir, es bienvenido. | Quien | Que;Cual;Quienes | Whoever wants to come is welcome.
+
+## rel-prep | en el que, con la que | Relative clauses after a preposition
+p: preposition + el que / la que / los que / las que (+ lo que for ideas)
+> When the relative word comes after a preposition, Spanish puts the preposition first and adds the article: la casa en la que crecí (the house I grew up in), el lápiz con el que escribo.
+> The article agrees with the noun before it: el día en el que, la razón por la que, los amigos con los que.
+> Donde can replace en el que for places: la casa donde crecí. Lo que refers to a whole idea: no entiendo lo que dices.
+= Esta es la casa en la [[que]] crecí. | This is the house I grew up in.
+= No sé la razón por la [[que]] renunció. | I don't know the reason why she quit.
+= Son los amigos con los [[que]] fui a Cancún. | They're the friends I went to Cancún with.
+? Es la empresa para la ＿＿ trabajo. | que | cual que;quien;donde | It's the company I work for.
+? El día en el ＿＿ nos conocimos, llovía. | que | cual que;quien;cuando | The day we met, it was raining.
+? Esta es la pluma con la ＿＿ firmé el contrato. | que | quien;cual que;donde | This is the pen I signed the contract with.
+? Ese es el motivo por el ＿＿ no vine. | que | quien;cual que;cuando | That's the reason I didn't come.
+? No entiendo ＿＿ me estás diciendo. | lo que | el que;que lo;la que | I don't understand what you're telling me.
+
+## se-passive | Se venden casas | The passive with se
+p: se + verb (3rd person) + noun: se vende casa, se venden casas  ·  se construyó en 1910
+> The most common passive in Spanish uses se: se habla español (Spanish is spoken), se rentan cuartos (rooms for rent). The verb agrees with the thing: se vende una casa, se venden dos casas.
+> It's used when who does it doesn't matter: el museo se construyó en el siglo diecinueve; aquí se hacen llaves.
+> You met impersonal se in A2 (se come bien aquí). This is the same structure with a thing as subject.
+= Aquí se [[hablan]] inglés y español. | English and Spanish are spoken here.
+= Se [[rentan]] departamentos. | Apartments for rent.
+= La catedral se [[construyó]] en el siglo dieciséis. | The cathedral was built in the sixteenth century.
+? En este taller se ＿＿ bicicletas. | arreglan | arregla;arreglamos;arreglando | Bikes are repaired in this workshop.
+? Se ＿＿ cuarto amueblado. | renta | rentan;rentamos;rentando | Furnished room for rent.
+? El puente se ＿＿ el año pasado. | terminó | terminaron;terminamos;terminando | The bridge was finished last year.
+? ¿Dónde se ＿＿ los boletos? | compran | compra;compramos;comprando | Where are the tickets bought?
+? En México se ＿＿ más de sesenta lenguas. | hablan | habla;hablamos;hablando | More than sixty languages are spoken in Mexico.
+
+## ser-passive | fue construido por | The passive with ser
+p: ser + participle (agreeing) + por + who did it
+> The passive with ser appears in news, history and formal writing: el puente fue construido en 1950; los ladrones fueron detenidos por la policía.
+> The participle agrees with the subject like an adjective: la iglesia fue construida, los ladrones fueron detenidos.
+> In speech, Spanish prefers an active sentence (la policía detuvo a los ladrones) or se.
+= El hospital fue [[inaugurado]] por el gobernador. | The hospital was opened by the governor.
+= Las ruinas fueron [[descubiertas]] en mil novecientos cincuenta. | The ruins were discovered in nineteen fifty.
+= El ladrón fue [[detenido]] ayer. | The thief was arrested yesterday.
+? La novela fue ＿＿ por Juan Rulfo. | escrita | escrito;escribida;escribiendo | The novel was written by Juan Rulfo.
+? Los heridos fueron ＿＿ al hospital. | llevados | llevado;llevadas;llevando | The injured were taken to hospital.
+? La casa fue ＿＿ por el huracán. | destruida | destruido;destruidas;destruyendo | The house was destroyed by the hurricane.
+? El museo ＿＿ construido en mil novecientos sesenta y cuatro. | fue | era siendo;estuvo siendo;fueron | The museum was built in nineteen sixty-four.
+? Las fotos fueron ＿＿ por mi abuelo. | tomadas | tomado;tomados;tomando | The photos were taken by my grandfather.
+
+## se-accidental | Se me olvidó | Things that happen to you
+p: se + me / te / le / nos / les + verb + thing  ·  se me olvidó, se me cayeron las llaves
+> Spanish describes accidents as things that happen to you: se me olvidó (it slipped my mind), se me cayó el vaso (the glass fell from me), se nos descompuso el carro.
+> The verb agrees with the thing, not the person: se me perdió la llave, se me perdieron las llaves.
+> The pronoun says who it happened to: se le rompió (it broke on him), se les acabó (they ran out).
+= Se me [[olvidó]] tu cumpleaños. | I forgot your birthday.
+= Se nos [[acabó]] la leche. | We've run out of milk.
+= A mi hijo se le [[cayeron]] los lentes al mar. | My son dropped his glasses in the sea.
+? Se me ＿＿ las llaves en el taxi. | olvidaron | olvidó;olvidé;olvidamos | I left my keys in the taxi.
+? Se te ＿＿ el celular. | cayó | caíste;cayeron;cae tú | You dropped your phone.
+? A Lupita se ＿＿ rompió la taza favorita de su mamá. | le | la;se;les | Lupita broke her mom's favourite mug.
+? Se nos ＿＿ el carro en la carretera. | descompuso | descompusimos;descompusieron;descomponemos | Our car broke down on the motorway.
+? A los niños se ＿＿ perdió el perro. | les | le;los;se | The children lost their dog.
+
+## reported-present | Dice que… | Passing on what someone says
+p: dice que + statement · pregunta si + yes/no question · pregunta dónde / cuándo / qué…
+> To pass on what someone says now, use dice que and keep the tense: "Estoy cansada" → dice que está cansada.
+> Yes/no questions become pregunta si: "¿Vienes?" → pregunta si vienes. Other questions keep their question word, with its accent: pregunta dónde vives.
+> Pronouns and possessives change to fit the new speaker: "mi casa" → su casa.
+= Dice que [[está]] cansada. | She says she's tired.
+= Pregunta [[si]] puedes venir. | He's asking if you can come.
+= Mi mamá pregunta [[cuándo]] vamos a visitarla. | My mom's asking when we're going to visit her.
+? "¿Tienes hambre?" → Pregunta ＿＿ tienes hambre. | si | que;qué;sí | He's asking if you're hungry.
+? "Mi carro está descompuesto." → Dice que ＿＿ carro está descompuesto. | su | mi;tu;sus | He says his car has broken down.
+? "¿Dónde está el baño?" → Pregunta ＿＿ está el baño. | dónde | donde que;si;qué | She's asking where the toilet is.
+? "Llego a las seis." → Dice que ＿＿ a las seis. | llega | llego;llegue;llegó | She says she'll be here at six.
+? "¿A qué hora empieza?" → Pregunta a ＿＿ hora empieza. | qué | que;si;cual | He's asking what time it starts.
+
+## reported-past | Dijo que… | Reporting what someone said
+p: "Estoy cansado" → dijo que estaba cansado · "Fui" → dijo que había ido · "Voy a ir" → dijo que iba a ir · "Iré" → dijo que iría
+> When the reporting verb is past (dijo, me contó, preguntó), the tenses step back: present → imperfect, past → past perfect, future → conditional, ir a → iba a.
+> In conversation, people often keep the original tense when it's still true: me dijo que viene mañana. Both are fine; in the exam, step back.
+= Me dijo que [[estaba]] cansado. | He told me he was tired.
+= Me contó que [[había]] perdido el trabajo. | She told me she'd lost her job.
+= Dijeron que [[llegarían]] tarde. | They said they'd be late.
+? "Tengo frío." → Dijo que ＿＿ frío. | tenía | tengo;tuviera;tuvo de | She said she was cold.
+? "Vi la película." → Me dijo que ＿＿ la película. | había visto | ha visto;veía;vería visto | He told me he'd seen the film.
+? "Voy a renunciar." → Dijo que ＿＿ a renunciar. | iba | va a ir;irá;fue | She said she was going to quit.
+? "Te llamaré." → Me prometió que me ＿＿. | llamaría | llamará de;llamaba yo;llamé | He promised he would call me.
+? "¿Quieres bailar?" → Me preguntó si ＿＿ bailar. | quería | quiero;quisiste;querría de | He asked me if I wanted to dance.
+
+## cause | porque, como, ya que | Giving reasons
+p: porque (after the main idea) · como (at the start) · ya que / puesto que (known reason) · debido a / a causa de + noun · por + noun
+> Porque comes after what it explains: no fui porque estaba enferma. To start a sentence with the reason, use como: como estaba enferma, no fui.
+> Ya que and puesto que give a reason both people know: ya que estás aquí, ayúdame.
+> Before a noun, use debido a, a causa de, por, or por culpa de (when it's someone's fault): por la lluvia, por culpa del tráfico.
+= No fui [[porque]] estaba enferma. | I didn't go because I was ill.
+= [[Como]] no tenía dinero, no salí. | As I had no money, I didn't go out.
+= Llegué tarde por [[culpa]] del tráfico. | I was late because of the traffic.
+? ＿＿ llovía mucho, nos quedamos en casa. | Como | Por eso;Por;Debido a | As it was raining hard, we stayed at home.
+? Nos quedamos en casa ＿＿ llovía mucho. | porque | como;debido a;por culpa de | We stayed at home because it was raining hard.
+? Cancelaron el vuelo ＿＿ la tormenta. | debido a | porque;como;ya que | They cancelled the flight due to the storm.
+? ＿＿ ya estás aquí, quédate a cenar. | Ya que | Debido a;Por;A causa de | Since you're here, stay for dinner.
+? Perdimos el camión por ＿＿ de mi hermano. | culpa | causa que;razón que;porque | We missed the bus because of my brother.
+
+## contrast | pero, sino, sin embargo | Contrasting ideas
+p: pero · sino (after no: not A but B) · sin embargo · a pesar de + noun/infinitive · aunque (B1 grammar)
+> Pero joins two ideas that contrast: es caro, pero bueno.
+> Sino corrects a negative: no es caro sino barato (it isn't expensive, it's cheap). Before a verb, use sino que: no lo compró, sino que lo rentó.
+> Sin embargo starts a new sentence or clause: estudié; sin embargo, reprobé. A pesar de goes before a noun or infinitive: a pesar del frío, a pesar de estar cansado.
+= No es mi hermana [[sino]] mi prima. | She isn't my sister but my cousin.
+= El hotel era barato; [[sin embargo]], estaba muy limpio. | The hotel was cheap; however, it was very clean.
+= Salimos a pesar [[de]] la lluvia. | We went out despite the rain.
+? No vamos el sábado ＿＿ el domingo. | sino | pero;sin embargo;aunque | We're not going on Saturday but on Sunday.
+? Quería ir, ＿＿ no pude. | pero | sino;sino que;a pesar de | I wanted to go, but I couldn't.
+? No se quedó en casa, ＿＿ salió a correr. | sino que | sino;pero que;sin embargo que | He didn't stay at home; instead he went out for a run.
+? ＿＿ estar enfermo, fue a trabajar. | A pesar de | Sin embargo;Aunque;Pero | Despite being ill, he went to work.
+? Practiqué mucho; ＿＿, perdí la competencia. | sin embargo | sino;a pesar de;sino que | I practised a lot; however, I lost the competition.
+
+## consequence | así que, por eso, por lo tanto | Saying what follows
+p: así que · por eso · por lo tanto (formal) · de modo que / de manera que
+> Así que is the everyday "so": estaba cansada, así que me dormí. Por eso means "that's why": perdí las llaves; por eso llegué tarde.
+> Por lo tanto and de modo que are more formal and common in writing: no hubo quórum; por lo tanto, se canceló la junta.
+= Tenía hambre, [[así que]] pedí unos tacos. | I was hungry, so I ordered some tacos.
+= Se me olvidó la cartera; [[por eso]] no compré nada. | I forgot my wallet; that's why I didn't buy anything.
+= No hubo suficientes alumnos; por lo [[tanto]], se canceló el curso. | There weren't enough students; therefore the course was cancelled.
+? Ya era tarde, ＿＿ tomamos un taxi. | así que | porque;como;a pesar de | It was already late, so we took a taxi.
+? Estudió mucho; ＿＿ sacó diez. | por eso | porque;ya que;aunque | She studied a lot; that's why she got top marks.
+? El banco estaba cerrado, ＿＿ no pude pagar. | así que | ya que;debido a;porque | The bank was closed, so I couldn't pay.
+? No había luz; por lo ＿＿, suspendieron las clases. | tanto | cual;eso que;tan | There was no power; therefore classes were suspended.
+? Está lloviendo, ＿＿ lleva paraguas. | así que | porque;como;sino | It's raining, so take an umbrella.
+
+## estar-participle | Está cerrado | Results: estar + participle
+p: estar + participle (agreeing): la puerta está cerrada, las tiendas están abiertas
+> Estar with a participle describes the state something is in after an action: alguien cerró la puerta → la puerta está cerrada.
+> The participle agrees like an adjective: el vidrio está roto, las sillas están rotas.
+> Compare ser + participle, which describes the action (fue cerrada por el guardia).
+= La tienda ya [[está]] cerrada. | The shop is already closed.
+= Los platos están [[lavados]]. | The dishes are washed.
+= La cena ya está [[hecha]]. | Dinner's ready (already made).
+? La ventana está ＿＿. | abierta | abierto;abrida;abriendo | The window is open.
+? Las camas ya están ＿＿. | tendidas | tendidos;tendida;tendiendo | The beds are already made.
+? El problema ya ＿＿ resuelto. | está | es;hay;tiene | The problem is already solved.
+? Mis papás están ＿＿ desde hace treinta años. | casados | casado;casadas;casando | My parents have been married for thirty years.
+? Todos los boletos están ＿＿. | vendidos | vendido;vendidas;vendiendo | All the tickets are sold.
+
+## ser-estar-change | ser listo, estar listo | Adjectives that change with ser and estar
+p: ser listo (clever) · estar listo (ready) · ser aburrido (boring) · estar aburrido (bored) · ser malo (bad) · estar malo (ill; off) · ser rico (rich) · estar rico (tasty)
+> Some adjectives change meaning with ser and estar. With ser they describe what something or someone is like; with estar, a state or how it seems now.
+> Ser listo: to be clever. Estar listo: to be ready. Ser aburrido: to be boring. Estar aburrido: to be bored. Ser rico: to be rich. Estar rico: to taste good. Ser verde: to be green. Estar verde: to be unripe.
+= ¿Ya [[estás]] lista? Nos vamos. | Are you ready yet? We're leaving.
+= La clase [[es]] muy aburrida. | The class is very boring.
+= El pozole [[está]] riquísimo. | The pozole is delicious.
+? Este mango todavía ＿＿ verde; no te lo comas. | está | eres;son;hay | This mango is still unripe; don't eat it.
+? Mi hermano ＿＿ muy listo; siempre saca diez. | es | está;están;hay | My brother is very clever; he always gets top marks.
+? No tengo nada que hacer; ＿＿ muy aburrida. | estoy | soy;es;hay | I've got nothing to do; I'm really bored.
+? La sopa ＿＿ muy rica, ¿quién la hizo? | está | eres;son;hay | The soup tastes great, who made it?
+? Su familia ＿＿ muy rica; tienen tres casas. | es | está;están;hay | Her family is very rich; they have three houses.
+
+## lo-adj | lo bueno, lo mejor, lo que más | Lo + adjective
+p: lo + adjective = the … thing / part: lo bueno, lo malo, lo importante, lo mejor, lo peor  ·  lo que más me gusta
+> Lo before a masculine adjective makes it a noun meaning "the … thing": lo bueno es que no llovió (the good thing is that it didn't rain).
+> Lo mejor and lo peor: the best thing, the worst thing. Lo más importante: the most important thing.
+> Lo que más / menos + verb picks out one thing: lo que más me gusta de México es la comida.
+= [[Lo]] bueno es que nadie se lastimó. | The good thing is that nobody was hurt.
+= Lo [[peor]] fue el tráfico. | The worst thing was the traffic.
+= Lo que [[más]] extraño es a mi familia. | What I miss most is my family.
+? ＿＿ importante es que estés bien. | Lo | El;La;Los | The important thing is that you're OK.
+? Lo ＿＿ del viaje fue la comida. | mejor | mejores;bien;bueno más | The best thing about the trip was the food.
+? Lo que menos me ＿＿ es levantarme temprano. | gusta | gustan;gusto;guste | What I like least is getting up early.
+? ＿＿ malo es que el hotel está lejos. | Lo | El;La;Las | The bad thing is that the hotel is far away.
+? Lo que más me ＿＿ de esta ciudad es la gente. | gusta | gustan;gusto;gustas | What I like most about this city is the people.
+
+## verbs-prep | pensar en, soñar con | Verbs that take a preposition
+p: pensar en · soñar con · casarse con · enamorarse de · acordarse de · depender de · tratar de · dejar de · confiar en · fijarse en
+> Many verbs need a particular preposition, and it doesn't always match English: casarse con (marry), enamorarse de (fall in love with), soñar con (dream of), pensar en (think about), confiar en (trust).
+> The preposition stays before an infinitive too: trato de dormir, dejé de fumar, me acordé de llamar.
+= Siempre [[pienso]] en ti. | I always think about you.
+= Se casó [[con]] su novio de la prepa. | She married her high-school boyfriend.
+= Dejé [[de]] fumar hace un año. | I gave up smoking a year ago.
+? Anoche soñé ＿＿ mi abuela. | con | en;de;a | Last night I dreamed about my grandmother.
+? Se enamoró ＿＿ una chava de Mérida. | de | con;en;a | He fell in love with a girl from Mérida.
+? No me acordé ＿＿ comprar pan. | de | en;con;a | I didn't remember to buy bread.
+? Todo depende ＿＿ ti. | de | en;con;a | It all depends on you.
+? No confío ＿＿ los bancos. | en | de;con;a | I don't trust banks.
+
+## becoming | ponerse, volverse, hacerse | Ways to say "become"
+p: ponerse + adjective (a quick change) · volverse (a deeper change) · hacerse (through effort) · quedarse (a result)
+> Spanish has no single verb for "to become". Ponerse is for quick changes of mood or look: se puso rojo, me pongo nerviosa.
+> Volverse is for a deeper change in character: se volvió muy famoso, se volvió loco. Hacerse is a change you work for: se hizo rico, se hizo doctor.
+> Quedarse is the result of something: se quedó ciego, me quedé sin trabajo, se quedó dormido (fell asleep).
+= Se [[puso]] muy nerviosa en la entrevista. | She got very nervous in the interview.
+= Con los años se [[volvió]] muy amargado. | Over the years he became very bitter.
+= Me [[quedé]] dormido en el camión. | I fell asleep on the bus.
+? Cuando la vi, me ＿＿ rojo. | puse | volví;hice;quedé | When I saw her, I went red.
+? Trabajó mucho y se ＿＿ millonario. | hizo | puso;quedó;volvió a | He worked hard and became a millionaire.
+? Con la fama se ＿＿ muy presumido. | volvió | quedó en;puso en;hizo en | With fame he became very conceited.
+? Se ＿＿ sin dinero a mitad del viaje. | quedaron | pusieron;volvieron;hicieron | They ran out of money halfway through the trip.
+? Siempre me ＿＿ triste cuando llueve. | pongo | vuelvo;hago;quedo en | I always get sad when it rains.
+
+## diminutives | ahorita, un cafecito | Diminutives in Mexico
+p: -ito / -ita: casa → casita, café → cafecito, ahora → ahorita, poco → poquito
+> Mexicans use diminutives constantly, not only for small things but to sound friendly and soft: ¿un cafecito?, espérame tantito, ahorita vengo.
+> Most words add -ito or -ita: perro → perrito, mesa → mesita. Words ending in -e, -n or -r usually add -cito: café → cafecito, camión → camioncito, mujer → mujercita. Spelling adjusts: chico → chiquito, poco → poquito.
+> Ahorita can mean "right now" or "in a bit"; context tells which.
+= ¿Quieres un [[cafecito]]? | Would you like a coffee?
+= Espérame [[tantito]]. | Wait a moment for me.
+= Mi hija es muy [[chiquita]]. | My daughter is very little.
+? Dame un ＿＿ de agua, por favor. | poquito | pocito;poquita;poquico | Give me a little water, please.
+? Tienen un ＿＿ muy bonito. | perrito | perrocito;perrita;perrico | They have a very sweet little dog.
+? ¿Me das un ＿＿ de pastel? | pedacito | pedazito;pedazita;pedacita | Can I have a little piece of cake?
+? Vivimos en una ＿＿ en el campo. | casita | casacita;casito;caseta | We live in a little house in the country.
+? ¿Vamos por un ＿＿? | cafecito | cafeito;cafetito;cafecita | Shall we go for a coffee?
+
+## llevar-gerund | Llevo dos años aquí | How long you've been doing something
+p: llevar + time + gerund: llevo dos años estudiando español  ·  llevar + time + place/adjective
+> Llevar with a length of time says how long something has been going on: llevo tres horas esperando (I've been waiting for three hours).
+> It also works without a gerund: llevo dos años en México; lleva un mes enfermo.
+> The same idea with hace: hace dos años que estudio español (A2). Llevar is very common in speech.
+= [[Llevo]] media hora esperando el camión. | I've been waiting for the bus for half an hour.
+= ¿Cuánto tiempo [[llevas]] viviendo aquí? | How long have you been living here?
+= Mis papás llevan treinta años [[casados]]. | My parents have been married for thirty years.
+? ＿＿ dos años estudiando japonés. | Llevo | Hago;Tengo que;Estoy | I've been studying Japanese for two years.
+? Mi hermana lleva una semana ＿＿ en cama. | enferma | enfermando;enfermó;enfermar | My sister has been ill in bed for a week.
+? Llevamos tres horas ＿＿ en el tráfico. | atorados | atorando;atorar;atoramos | We've been stuck in traffic for three hours.
+? ¿Cuántos años ＿＿ trabajando en esa empresa? | llevas | haces;tienes que;estás | How many years have you been working at that company?
+? Llevo todo el día ＿＿ en el proyecto. | trabajando | trabajar;trabajado;trabajo | I've been working on the project all day.
+
+## periphrasis-2 | estar a punto de, ponerse a | Verb phrases for timing
+p: estar a punto de (be about to) · ponerse a (start to) · tardar en (take time to) · terminar de (finish) · volver a (do again)
+> Estar a punto de + infinitive: something is about to happen. Ponerse a + infinitive: someone suddenly starts doing something.
+> Tardar en + infinitive: to take a while to do something. ¿Cuánto tardas en llegar? Terminar de + infinitive: to finish doing.
+> Volver a (A2) means "again": volví a llamar.
+= El camión [[está]] a punto de salir. | The bus is about to leave.
+= De repente se [[puso]] a llorar. | Suddenly she started crying.
+= ¿Cuánto [[tardas]] en llegar al trabajo? | How long does it take you to get to work?
+? La película está a punto ＿＿ empezar. | de | a;en;que | The film is about to start.
+? Cuando vio la foto, se puso ＿＿ reír. | a | de;en;que | When he saw the photo, he started laughing.
+? Tardé dos horas ＿＿ encontrar estacionamiento. | en | de;a;que | It took me two hours to find a parking space.
+? Ya terminé ＿＿ leer el libro. | de | a;en;que | I've finished reading the book.
+? Estábamos a punto de salir cuando ＿＿ a llover. | empezó | empezaba;empieza;empiece | We were about to leave when it started to rain.
+
+## indirect-questions | No sé si… | Questions inside sentences
+p: no sé si… · ¿sabes dónde…? · me pregunto qué… · dime cuándo…
+> A question inside another sentence keeps its question word and accent: ¿sabes dónde está el baño?; no sé qué hacer; dime cuándo llegas.
+> A yes/no question becomes si (no accent): no sé si viene (I don't know if he's coming).
+> The verb stays in the indicative: no sé dónde vive.
+= No sé [[si]] voy a poder ir. | I don't know if I'll be able to go.
+= ¿Sabes [[dónde]] queda el museo? | Do you know where the museum is?
+= No entiendo [[por qué]] se enojó. | I don't understand why he got angry.
+? No sé ＿＿ tiene coche o no. | si | sí;que;qué | I don't know if he has a car or not.
+? ¿Me puedes decir ＿＿ cuesta? | cuánto | cuanto que;cuántos;qué tanto de | Can you tell me how much it costs?
+? No me acuerdo de ＿＿ dejé las llaves. | dónde | donde que;cuál;quién | I can't remember where I left my keys.
+? Pregúntale ＿＿ quiere venir con nosotros. | si | sí;que si de;cuál | Ask her if she wants to come with us.
+? No sé ＿＿ regalarle a mi mamá. | qué | que;quién;cuál de | I don't know what to give my mom.

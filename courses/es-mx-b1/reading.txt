@@ -1,0 +1,110 @@
+# Spanish (Mexico) B1 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Spanish, as in the DELE; the explanations (!) are in English.
+
+## read3-forum | Opinions online | People give their view on a question
+@ foro-home-office | ¿Prefieres trabajar desde casa o en la oficina? / Marcela, Guadalajara: Yo llevo dos años haciendo home office y no regresaría a la oficina por nada. Ahorro dos horas de tráfico al día y como mejor, porque cocino en casa. Lo único malo es que a veces trabajo de más, porque no hay horario de salida. / Julio, Puebla: A mí no me funciona. En casa me distraigo con todo: la tele, los vecinos, el perro. Además, extraño a mis compañeros. Prefiero ir a la oficina, aunque sea solo tres días a la semana. / Ana, Monterrey: Depende del trabajo. Para escribir reportes, la casa es perfecta; para resolver problemas en equipo, es mejor estar juntos.
+? ¿Qué es lo malo del home office para Marcela? | Que a veces trabaja más horas. | Que pierde tiempo en el tráfico.;Que come peor.;Que extraña a sus compañeros.
+! "A veces trabajo de más, porque no hay horario de salida."
+? ¿Qué propone Julio? | Ir a la oficina algunos días. | Trabajar siempre en casa.;Cambiar de trabajo.;Comprar otra tele.
+! "Prefiero ir a la oficina, aunque sea solo tres días a la semana."
+? ¿Qué opina Ana? | Que depende de la tarea. | Que la casa siempre es mejor.;Que la oficina siempre es mejor.;Que los reportes son aburridos.
+! "Depende del trabajo": home for writing, the office for teamwork.
+t: Do you prefer working from home or at the office? Marcela, Guadalajara: I've been working from home for two years and I wouldn't go back to the office for anything. I save two hours of traffic a day and I eat better, because I cook at home. The only bad thing is that I sometimes work too much, because there's no time to finish. Julio, Puebla: It doesn't work for me. At home I get distracted by everything: the TV, the neighbours, the dog. And I miss my colleagues. I'd rather go to the office, even if it's only three days a week. Ana, Monterrey: It depends on the job. For writing reports, home is perfect; for solving problems as a team, it's better to be together.
+
+@ foro-mascotas | ¿Es buena idea regalar una mascota en Navidad? / Rodrigo: No estoy de acuerdo con regalar animales. Muchas familias los regalan a los niños y en marzo ya nadie los quiere cuidar. En los albergues se llenan de perros después de las fiestas. / Fernanda: Yo creo que sí puede ser buena idea, siempre que toda la familia esté de acuerdo y sepa lo que significa. A mi hijo le regalamos un gato hace cuatro años y es el que más lo cuida. / Beto: Lo mejor es adoptar, no comprar. Y no hace falta que sea Navidad: un animal no es un juguete.
+? ¿Por qué Rodrigo está en contra? | Porque muchas familias abandonan a los animales después. | Porque los animales son caros.;Porque los niños tienen alergias.;Porque en Navidad no hay albergues abiertos.
+! "En marzo ya nadie los quiere cuidar"; the shelters fill up after the holidays.
+? ¿Con qué condición está de acuerdo Fernanda? | Que toda la familia esté de acuerdo. | Que sea un gato.;Que el niño tenga cuatro años.;Que lo compren en un albergue.
+! "Siempre que toda la familia esté de acuerdo y sepa lo que significa."
+? ¿Qué recomienda Beto? | Adoptar un animal en lugar de comprarlo. | Regalar juguetes.;Comprar un perro de raza.;Esperar a Navidad.
+! "Lo mejor es adoptar, no comprar."
+t: Is it a good idea to give a pet for Christmas? Rodrigo: I don't agree with giving animals as presents. Lots of families give them to their children and by March nobody wants to look after them. The shelters fill up with dogs after the holidays. Fernanda: I think it can be a good idea, as long as the whole family agrees and knows what it means. We gave our son a cat four years ago and he's the one who looks after it most. Beto: The best thing is to adopt, not to buy. And it doesn't have to be Christmas: an animal isn't a toy.
+
+@ foro-celular | ¿A qué edad deberían tener celular los niños? / Paty: En mi opinión, no antes de los doce. Antes de esa edad no saben usar bien las redes y pueden encontrar cosas peligrosas. / Óscar: Mi hija tiene nueve años y tiene un celular sencillo, sin internet, solo para llamarme cuando sale de la escuela. Me parece la mejor solución: ella está segura y yo estoy tranquilo. / Lucía: No es cuestión de edad sino de reglas. En mi casa nadie usa el celular en la mesa, ni siquiera los adultos.
+? ¿Para qué usa el celular la hija de Óscar? | Para llamar a su papá. | Para entrar a las redes.;Para jugar.;Para hacer la tarea.
+! "Un celular sencillo, sin internet, solo para llamarme."
+? Según Lucía, ¿qué es lo más importante? | Tener reglas en casa. | La edad del niño.;El precio del celular.;Tener internet.
+! "No es cuestión de edad sino de reglas."
+t: At what age should children have a mobile phone? Paty: In my opinion, not before twelve. Before that age they don't know how to use social media properly and can come across dangerous things. Óscar: My daughter is nine and has a basic phone, without internet, just to call me when she leaves school. I think it's the best solution: she's safe and I'm at ease. Lucía: It's not a question of age but of rules. In my house nobody uses their phone at the table, not even the adults.
+
+## read3-news | Short news | What happened, where and why
+@ nota-cenote | YUCATÁN. Un grupo de buzos descubrió un cenote desconocido cerca de Valladolid. Según los investigadores de la universidad del estado, el cenote tiene más de cuarenta metros de profundidad y en su interior se encontraron restos de cerámica maya. Las autoridades pidieron a la población no visitar el lugar hasta que se termine el estudio, que podría durar seis meses. Se espera que después se abra al turismo.
+? ¿Quién descubrió el cenote? | Unos buzos. | Unos turistas.;Las autoridades.;Unos campesinos.
+! "Un grupo de buzos descubrió un cenote desconocido."
+? ¿Qué piden las autoridades? | Que la gente no vaya todavía. | Que la gente lleve la cerámica a la universidad.;Que los turistas paguen una entrada.;Que se cierren todos los cenotes.
+! "Pidieron a la población no visitar el lugar hasta que se termine el estudio."
+t: YUCATÁN. A group of divers discovered an unknown cenote near Valladolid. According to researchers from the state university, the cenote is more than forty metres deep and pieces of Mayan pottery were found inside it. The authorities asked people not to visit the site until the study is finished, which could take six months. It is expected to open to tourists afterwards.
+
+@ nota-metro | CIUDAD DE MÉXICO. A partir del próximo lunes, la Línea 1 del metro estará cerrada entre las estaciones Pantitlán y Balderas por obras de mantenimiento. El gobierno de la ciudad informó que habrá camiones gratuitos entre las estaciones cerradas, de las cinco de la mañana a la medianoche. Se recomienda a los usuarios salir con tiempo, ya que se esperan retrasos de hasta cuarenta minutos en hora pico.
+? ¿Por qué cierran la línea? | Por obras de mantenimiento. | Por un accidente.;Por una marcha.;Por la lluvia.
+! "Por obras de mantenimiento."
+? ¿Qué ofrece el gobierno a los usuarios? | Un servicio de camiones sin costo. | Boletos de metro más baratos.;Taxis a mitad de precio.;Un horario más largo en el metro.
+! "Habrá camiones gratuitos entre las estaciones cerradas."
+? ¿Qué recomiendan? | Salir de casa más temprano. | No viajar en hora pico.;Usar la Línea 2.;Comprar boletos antes.
+! "Se recomienda a los usuarios salir con tiempo."
+t: MEXICO CITY. From next Monday, metro Line 1 will be closed between Pantitlán and Balderas stations for maintenance work. The city government announced there will be free buses between the closed stations, from five in the morning until midnight. Users are advised to leave early, as delays of up to forty minutes are expected at rush hour.
+
+@ nota-voluntarios | MONTERREY. Más de trescientos voluntarios limpiaron el río Santa Catarina el sábado pasado. En solo cinco horas sacaron casi dos toneladas de basura, sobre todo botellas de plástico y llantas. La organización Ríos Limpios, que organizó la jornada, explicó que la mayoría de la basura llega al río por el drenaje durante la temporada de lluvias. La próxima limpieza será en octubre y cualquier persona mayor de quince años puede participar.
+? ¿Qué encontraron sobre todo? | Botellas de plástico y llantas. | Muebles viejos.;Restos de comida.;Animales muertos.
+! "Sobre todo botellas de plástico y llantas."
+? ¿Quién puede participar en la próxima limpieza? | Personas de más de quince años. | Solo miembros de la organización.;Solo vecinos de Monterrey.;Cualquier persona, sin límite de edad.
+! "Cualquier persona mayor de quince años puede participar."
+t: MONTERREY. More than three hundred volunteers cleaned the Santa Catarina river last Saturday. In just five hours they removed almost two tonnes of rubbish, mostly plastic bottles and tyres. The organisation Clean Rivers, which organised the day, explained that most of the rubbish reaches the river through the drains during the rainy season. The next clean-up will be in October and anyone over fifteen can take part.
+
+## read3-ads | Adverts and job offers | Who it's for and what it asks
+@ anuncio-empleo | SE SOLICITA RECEPCIONISTA / Hotel boutique en el centro de Oaxaca busca recepcionista para turno de tarde (de 15:00 a 23:00). / Requisitos: preparatoria terminada, inglés intermedio, experiencia mínima de un año en atención a clientes. Se valorará que hable una lengua indígena. / Ofrecemos: sueldo competitivo, prestaciones de ley, comida en el hotel y capacitación pagada. / Interesados, mandar currículum con foto a empleo@hotelcasaverde.mx antes del 30 de mayo.
+? ¿Qué es obligatorio para el puesto? | Tener experiencia atendiendo a clientes. | Hablar una lengua indígena.;Tener licenciatura.;Trabajar en la mañana.
+! The requirements are high school, intermediate English and a year's customer-service experience; an indigenous language is only a plus.
+? ¿Qué ofrece el hotel, además del sueldo? | Comida y capacitación. | Alojamiento gratis.;Un carro de la empresa.;Clases de inglés.
+! "Comida en el hotel y capacitación pagada."
+t: RECEPTIONIST WANTED. Boutique hotel in the centre of Oaxaca is looking for a receptionist for the afternoon shift (3 to 11 p.m.). Requirements: completed high school, intermediate English, at least one year's customer-service experience. Speaking an indigenous language will be valued. We offer: competitive pay, the benefits required by law, meals at the hotel and paid training. Those interested should send a CV with a photo to empleo@hotelcasaverde.mx before 30 May.
+
+@ anuncio-taller | TALLER DE CERÁMICA PARA PRINCIPIANTES / ¿Siempre quisiste hacer tus propias tazas y platos? En nuestro taller aprenderás a trabajar el barro desde cero. / Cuándo: sábados de 10:00 a 13:00, del 6 de julio al 31 de agosto. / Precio: $2,400 por todo el curso. El material está incluido. Si te inscribes antes del 20 de junio, tienes un diez por ciento de descuento. / No necesitas experiencia. Trae ropa que se pueda manchar. / Cupo limitado a doce personas.
+? ¿Qué tienen que llevar los alumnos? | Ropa vieja. | Su propio barro.;Tazas y platos.;Herramientas.
+! "Trae ropa que se pueda manchar."
+? ¿Cómo se puede pagar menos? | Inscribiéndose antes del 20 de junio. | Yendo solo cuatro sábados.;Llevando el material.;Inscribiéndose con un amigo.
+! "Si te inscribes antes del 20 de junio, tienes un diez por ciento de descuento."
+t: CERAMICS WORKSHOP FOR BEGINNERS. Have you always wanted to make your own mugs and plates? In our workshop you'll learn to work with clay from scratch. When: Saturdays 10 a.m. to 1 p.m., 6 July to 31 August. Price: 2,400 pesos for the whole course. Materials included. If you sign up before 20 June, you get a ten per cent discount. No experience needed. Bring clothes that can get stained. Limited to twelve people.
+
+@ anuncio-depa | SE RENTA DEPARTAMENTO EN COYOACÁN / Dos recámaras, un baño, cocina integral y cuarto de lavado. Tercer piso sin elevador. A cinco minutos del metro. / $12,000 al mes, mantenimiento incluido. Luz y gas aparte. / Se pide: un mes de depósito, aval con propiedad en la Ciudad de México y contrato mínimo de un año. / No se aceptan mascotas. / Informes por WhatsApp de lunes a viernes, de 9 a 18 h.
+? ¿Qué está incluido en la renta? | El mantenimiento. | La luz.;El gas.;Un lugar de estacionamiento.
+! "Mantenimiento incluido. Luz y gas aparte."
+? ¿Quién no podría rentar este departamento? | Una persona con un perro. | Una pareja con un bebé.;Un estudiante.;Una persona que trabaja en el centro.
+! "No se aceptan mascotas."
+t: APARTMENT FOR RENT IN COYOACÁN. Two bedrooms, one bathroom, fitted kitchen and laundry room. Third floor, no lift. Five minutes from the metro. 12,000 pesos a month, building maintenance included. Electricity and gas extra. Required: one month's deposit, a guarantor who owns property in Mexico City and a minimum one-year contract. No pets. Information by WhatsApp, Monday to Friday, 9 a.m. to 6 p.m.
+
+## read3-story | A story | What happened, in order
+@ historia-cartera | El viernes pasado me pasó algo increíble. Salí de la oficina muy tarde y tomé un taxi para llegar a casa. Estaba tan cansada que me quedé dormida en el camino. Cuando llegamos, pagué y bajé corriendo porque estaba lloviendo. Ya en la casa me di cuenta de que no tenía la cartera: se me había caído en el taxi. Ahí tenía mi tarjeta, mi INE y como dos mil pesos. Estaba segura de que nunca la iba a recuperar. / Al día siguiente, alguien tocó el timbre a las ocho de la mañana. Era el taxista. Había encontrado la cartera debajo del asiento y había buscado mi dirección en la INE. No faltaba nada. Quise darle una recompensa, pero no la aceptó. Me dijo: "Lo único que le pido es que usted también ayude a alguien cuando pueda".
+? ¿Por qué no se dio cuenta de que había perdido la cartera? | Porque se durmió y luego bajó corriendo. | Porque estaba hablando por teléfono.;Porque el taxista la distrajo.;Porque no traía la cartera.
+! She fell asleep on the way and ran out of the taxi because of the rain.
+? ¿Cómo encontró el taxista su casa? | Con la dirección de la INE. | Porque la recordaba.;Porque ella lo llamó.;Con la tarjeta del banco.
+! "Había buscado mi dirección en la INE."
+? ¿Qué le pidió el taxista? | Ayudar a otra persona algún día. | Dinero por el viaje.;Recomendarlo con sus amigos.;No contarle a nadie.
+! "Lo único que le pido es que usted también ayude a alguien cuando pueda."
+t: Last Friday something incredible happened to me. I left the office very late and took a taxi home. I was so tired I fell asleep on the way. When we arrived, I paid and ran out because it was raining. Once I was home I realised I didn't have my wallet: it had fallen out in the taxi. My card, my voter ID and about two thousand pesos were in it. I was sure I'd never get it back. The next day, someone rang the bell at eight in the morning. It was the taxi driver. He had found the wallet under the seat and had looked up my address on the ID card. Nothing was missing. I wanted to give him a reward, but he wouldn't accept it. He said: "All I ask is that you help someone too when you can."
+
+@ historia-boda | Mi primo Arturo se casó en un rancho cerca de San Miguel de Allende. Todo estaba perfecto: las mesas en el jardín, el mariachi listo y unas flores preciosas. Pero media hora antes de la ceremonia, empezó a caer una tormenta horrible. Los invitados corrieron a la casa y la novia se puso a llorar porque su vestido se había mojado. / Entonces la abuela de Arturo, que tiene ochenta y cinco años, se levantó y dijo: "En mi boda también llovió, y llevo sesenta años casada. La lluvia trae suerte". Todos se rieron y la novia se calmó. Al final la ceremonia se hizo en la sala, con todos los invitados de pie, y fue la boda más divertida a la que he ido.
+? ¿Qué pasó antes de la ceremonia? | Empezó a llover muy fuerte. | Se fue la luz.;El mariachi no llegó.;La novia se enfermó.
+! "Empezó a caer una tormenta horrible."
+? ¿Qué hizo la abuela? | Contó que en su boda también llovió. | Ayudó a secar el vestido.;Organizó las mesas en la sala.;Llamó al mariachi.
+! "En mi boda también llovió… La lluvia trae suerte."
+? ¿Dónde fue la ceremonia al final? | Dentro de la casa. | En el jardín.;En una iglesia.;En otro rancho.
+! "La ceremonia se hizo en la sala."
+t: My cousin Arturo got married on a ranch near San Miguel de Allende. Everything was perfect: the tables in the garden, the mariachi band ready and some beautiful flowers. But half an hour before the ceremony a terrible storm started. The guests ran into the house and the bride burst into tears because her dress had got wet. Then Arturo's grandmother, who is eighty-five, stood up and said: "It rained at my wedding too, and I've been married for sixty years. Rain brings luck." Everyone laughed and the bride calmed down. In the end the ceremony was held in the living room, with all the guests standing, and it was the most fun wedding I've ever been to.
+
+## read3-articles | Articles | The main idea and the details
+@ articulo-agua | ¿Cómo ahorrar agua en casa? / En muchas ciudades de México, el agua escasea cada vez más, sobre todo en los meses de calor. Los expertos dicen que una familia puede reducir su consumo hasta en un treinta por ciento con cambios sencillos. / El primero es revisar que no haya fugas: una llave que gotea puede desperdiciar más de treinta litros al día. También recomiendan bañarse en cinco minutos y poner una cubeta en la regadera mientras sale el agua caliente; esa agua sirve para el baño o para las plantas. / En la cocina, es mejor lavar los trastes en un recipiente y no con la llave abierta. Y para el carro, una cubeta y un trapo en lugar de la manguera. Pequeños hábitos, dicen, hacen una gran diferencia.
+? ¿Cuál es la idea principal del artículo? | Con cambios pequeños se puede ahorrar mucha agua. | El agua en México es muy cara.;Hay que comprar aparatos nuevos.;Las fugas no son importantes.
+! "Pequeños hábitos hacen una gran diferencia."
+? ¿Para qué sirve la cubeta en la regadera? | Para guardar el agua fría y usarla después. | Para bañarse más rápido.;Para lavar el carro.;Para calentar el agua.
+! "Esa agua sirve para el baño o para las plantas."
+? ¿Qué recomiendan para lavar el carro? | Usar una cubeta en lugar de la manguera. | Llevarlo a un autolavado.;Lavarlo solo en temporada de lluvias.;Usar agua caliente.
+! "Una cubeta y un trapo en lugar de la manguera."
+t: How to save water at home. In many Mexican cities water is getting scarcer, especially in the hot months. Experts say a family can cut its consumption by up to thirty per cent with simple changes. The first is checking for leaks: a dripping tap can waste more than thirty litres a day. They also recommend showering in five minutes and putting a bucket in the shower while the hot water comes through; that water can be used for the toilet or the plants. In the kitchen, it's better to wash the dishes in a bowl and not under a running tap. And for the car, a bucket and a cloth instead of the hose. Small habits, they say, make a big difference.
+
+@ articulo-siesta | ¿Dormir la siesta es bueno o malo? / Muchas personas piensan que dormir en la tarde es de flojos, pero varios estudios dicen lo contrario. Una siesta corta, de veinte o treinta minutos, ayuda a concentrarse mejor, mejora la memoria y reduce el estrés. / El problema es cuando la siesta es demasiado larga. Si dormimos más de una hora, nos despertamos de peor humor y en la noche nos cuesta trabajo dormir. Los especialistas recomiendan hacerla después de comer, antes de las cuatro de la tarde, y no acostarse en la cama sino en un sillón, para no dormir de más.
+? Según el artículo, ¿qué pasa con una siesta corta? | Ayuda a concentrarse. | Provoca insomnio.;Es de personas flojas.;Aumenta el estrés.
+! "Ayuda a concentrarse mejor, mejora la memoria y reduce el estrés."
+? ¿Por qué recomiendan un sillón y no la cama? | Para no dormir demasiado. | Porque es más cómodo.;Para no despertar a la familia.;Porque en la cama hace calor.
+! "No acostarse en la cama sino en un sillón, para no dormir de más."
+t: Is taking a nap good or bad? Many people think sleeping in the afternoon is lazy, but several studies say the opposite. A short nap of twenty or thirty minutes helps you concentrate better, improves memory and reduces stress. The problem is when the nap is too long. If we sleep more than an hour, we wake up in a worse mood and find it hard to sleep at night. Specialists recommend taking it after lunch, before four in the afternoon, and lying not on the bed but on a sofa, so as not to oversleep.

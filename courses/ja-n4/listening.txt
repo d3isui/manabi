@@ -1,0 +1,754 @@
+# Listening questions in the four N4 formats. Format: see docs/AUTHORING.md ("listening.txt").
+#   ## id | type | where        type: reply, say, point, task   where: a lesson id, or "exam"
+# Ids carry "n4-" so they never clash with ja-n5's.
+
+# lesson | listen4-task | Listening for what to do | Listen to the conversation and work out what the person will do. Plans change part-way through, so wait for the end before you choose.
+# lesson | listen4-point | Listening for one point | Read the question first, then listen for that one piece of information. The wrong answers are usually mentioned too.
+# lesson | listen4-say | What do you say? | A situation is described, then you hear three things you could say. Pick the one that suits the situation.
+# lesson | listen4-reply | Quick replies | You hear one line, then three possible replies. Nothing is printed. Pick the reply that fits.
+
+## n4-t01 | task | listen4-task
+i: 会社で男の人と女の人が話しています。
+q: 女の人は、このあと、まず何をしますか。
+M: 山田さん、明日の会議の資料、もうできましたか。
+F: はい、できました。今からコピーします。
+M: あ、コピーの前に、一度わたしに見せてください。少し直したいところがあるかもしれないので。
+F: 分かりました。すぐ持っていきます。
+1: 資料を男の人に見せる
+2: 資料をコピーする
+3: 資料を直す
+4: 会議に出る
+e: He asks to see the papers before she copies them.
+
+## n4-t02 | task | listen4-task
+i: 家で母親と息子が話しています。
+q: 息子は、何を買いに行きますか。
+F: たけし、ちょっと買い物に行ってくれない？牛乳と卵がないの。
+M: いいよ。パンは？
+F: パンはまだあるからいいわ。あ、それから、卵はやっぱりいらない。さっきお隣さんにもらったんだった。
+M: じゃ、牛乳だけだね。
+1: 牛乳
+2: 牛乳と卵
+3: 牛乳とパン
+4: 卵とパン
+e: The eggs came from the neighbour and there is still bread, so only milk.
+
+## n4-t03 | task | listen4-task
+i: 大学で先生と学生が話しています。
+q: 学生は、レポートをいつまでに出しますか。
+M: レポートは来週の金曜日までに出してください。
+F: 先生、来週の金曜日は大学が休みですが。
+M: あ、そうでしたね。じゃ、その前の日までにお願いします。
+F: 木曜日ですね。分かりました。
+1: 来週の木曜日
+2: 来週の金曜日
+3: 今週の金曜日
+4: 来週の月曜日
+e: Friday is a holiday, so the deadline moves to the day before.
+
+## n4-t04 | task | listen4-task
+i: 駅で女の人と駅の人が話しています。
+q: 女の人は、どうやって美術館へ行きますか。
+F: すみません、美術館へ行きたいんですが、何番のバスに乗ればいいですか。
+M: 美術館ですか。バスもありますが、今の時間は道が込んでいますから、地下鉄のほうが早いですよ。二つ目の駅で降りて、歩いて五分です。
+F: そうですか。じゃ、そうします。
+1: 地下鉄に乗って、歩く
+2: バスに乗る
+3: タクシーに乗る
+4: 駅から歩いて行く
+e: The roads are busy, so the subway is quicker, then a five-minute walk.
+
+## n4-t05 | task | exam
+i: 男の人と女の人が電話で話しています。
+q: 男の人は、何を持っていきますか。
+F: もしもし、明日のピクニックだけど、わたしがお弁当を作っていくね。
+M: ありがとう。じゃ、僕は飲み物を持っていくよ。
+F: 飲み物は公園の前の店で買えるから、いいよ。それより、座るものがないから、シートを持ってきてくれる？
+M: 分かった。じゃ、シートを持っていく。
+1: シート
+2: 飲み物
+3: お弁当
+4: いす
+e: Drinks can be bought at the park, so he brings a mat to sit on.
+
+## n4-t06 | task | exam
+i: 学校で先生が学生に話しています。
+q: 学生は、明日、なんじにどこに集まりますか。
+M: 明日の見学ですが、{九時|くじ}に駅に集まることになっていましたね。でも、電車の時間が変わったので、{八時半|はちじはん}に集まってください。場所は同じです。遅れないようにしてください。
+1: {八時半|はちじはん}に駅
+2: {九時|くじ}に駅
+3: {八時半|はちじはん}に学校
+4: {九時|くじ}に学校
+e: Same place, but half an hour earlier because the train time changed.
+
+## n4-t07 | task | exam
+i: 店で女の人と店の人が話しています。
+q: 女の人は、どのかばんを買いますか。
+F: すみません、旅行に使うかばんを探しているんですが。
+M: こちらの大きいのはいかがですか。たくさん入りますよ。
+F: うーん、大きいのは重そうですね。
+M: では、こちらの小さいのはいかがでしょう。軽くて丈夫です。
+F: いいですね。でも、黒はちょっと。茶色はありますか。
+M: はい、ございます。
+F: じゃ、それをください。
+1: 小さい茶色のかばん
+2: 小さい黒いかばん
+3: 大きい茶色のかばん
+4: 大きい黒いかばん
+e: The big one looks heavy, so she takes the small one, in brown.
+
+## n4-t08 | task | exam
+i: 家で夫と妻が話しています。
+q: 夫は、このあと、まず何をしますか。
+F: ねえ、お客さんが来る前に、部屋の掃除をしてくれない？
+M: いいよ。でも、その前に洗濯物を中に入れないと。雨が{降|ふ}りそうだよ。
+F: あ、本当だ。じゃ、それを先にお願い。わたしは料理をするから。
+1: 洗濯物を中に入れる
+2: 部屋を掃除する
+3: 料理をする
+4: お客さんを迎えに行く
+e: It looks like rain, so the washing comes in before the cleaning.
+
+## n4-t09 | task | exam
+i: 病院で医者と女の人が話しています。
+q: 女の人は、熱がないとき、薬をいつ飲みますか。
+M: この薬は一日二回、朝と夜、ご飯を食べた後で飲んでください。
+F: 昼は飲まなくてもいいですか。
+M: ええ。それから、この白い薬は、熱が出たときだけ飲んでください。
+F: 分かりました。
+1: 朝ご飯と晩ご飯の{後|あと}
+2: 朝と昼と晩のご飯の{後|あと}
+3: 朝ご飯と晩ご飯の前
+4: 熱が出たときだけ
+e: Twice a day, after breakfast and dinner; the white medicine is only for a fever.
+
+## n4-t10 | task | exam
+i: 会社で女の人と男の人が話しています。
+q: 男の人は、会議室に何を持っていきますか。
+F: 鈴木さん、三時からの会議の準備をお願いできますか。
+M: はい。いすは足りますか。
+F: いすはもう並べてあります。パソコンとお茶をお願いします。あ、お茶はわたしが持っていきますから、パソコンだけでいいです。
+M: 分かりました。
+1: パソコン
+2: パソコンとお茶
+3: いす
+4: お茶
+e: The chairs are out and she will bring the tea, so he only takes the computer.
+
+## n4-t11 | task | exam
+i: 男の学生と女の学生が話しています。
+q: 女の学生は、明日、まず何をしますか。
+M: 明日の発表の準備、もうできた？
+F: 資料はできたけど、まだ練習していないの。
+M: じゃ、明日の朝、一緒に練習しない？
+F: うん。でも、その前に図書館に本を返さなくちゃ。今日までだったのに、忘れてたの。
+M: じゃ、それから練習しよう。
+1: 図書館に本を返す
+2: 発表の練習をする
+3: 資料を作る
+4: 発表をする
+e: She must return an overdue library book first, and then they will practise.
+
+## n4-t12 | task | exam
+i: 旅行会社で男の人と店の人が話しています。
+q: 男の人は、{何日|なんにち}に出発しますか。
+M: 来月、京都に{二泊|にはく}したいんですが、{十日|とおか}から行けますか。
+F: {十日|とおか}はホテルがいっぱいなんです。{十一日|じゅういちにち}からならありますが。
+M: そうですか。{十三日|じゅうさんにち}までに帰りたいんですが。
+F: {十一日|じゅういちにち}から{二泊|にはく}なら、{十三日|じゅうさんにち}にお帰りになれますよ。
+M: じゃ、それでお願いします。
+1: {十一日|じゅういちにち}
+2: {十日|とおか}
+3: {十三日|じゅうさんにち}
+4: {十二日|じゅうににち}
+e: The tenth is full; leaving on the eleventh for two nights gets him home on the thirteenth.
+
+## n4-t13 | task | exam
+i: 図書館で女の人と図書館の人が話しています。
+q: 女の人は、まず何をしなければなりませんか。
+F: すみません、本を借りたいんですが。
+M: カードはお持ちですか。
+F: いいえ、初めてなんです。
+M: では、まずこの紙に名前と住所を書いてください。それから、住所が分かるものを見せてください。カードはその{後|あと}でお作りします。
+1: 紙に名前と住所を書く
+2: カードを作る
+3: 本を借りる
+4: 住所が分かるものを見せる
+e: First the form, then something showing her address, then the card.
+
+## n4-t14 | task | exam
+i: 会社で女の人と部長が話しています。
+q: 女の人は、なんじの新幹線に乗りますか。
+F: 部長、大阪の会議は二時からなので、{十時|じゅうじ}の新幹線で行こうと思います。
+M: {十時|じゅうじ}だと、着くのは{一時|いちじ}前だね。昼ご飯を食べる時間があっていいね。
+F: でも、その前に会社で資料をもらわなければならないんです。{十時|じゅうじ}は無理かもしれません。
+M: じゃ、{十一時|じゅういちじ}のにしたら？{一時半|いちじはん}には着くよ。
+F: そうします。
+1: {十一時|じゅういちじ}
+2: {十時|じゅうじ}
+3: {一時|いちじ}
+4: 二時
+e: She has to collect papers first, so the eleven o'clock train instead of the ten.
+
+## n4-t15 | task | exam
+i: 女の学生と男の学生が話しています。
+q: 二人は、どこで写真を撮りますか。
+F: 卒業式の写真、どこで撮る？学校の門の前がいいかな。
+M: 門の前は人が多いと思うよ。桜の木の下はどう？
+F: 桜はもう終わっちゃったよ。
+M: そうか。じゃ、図書館の前は？あそこは静かだし、建物もきれいだよ。
+F: いいね。そうしよう。
+1: 図書館の前
+2: 学校の門の前
+3: 桜の木の下
+4: 教室
+e: The gate is crowded and the blossom is over, so they choose the library.
+
+## n4-t16 | task | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、パーティーに何を持っていきますか。
+M: 土曜日のパーティー、みんなで料理を一つずつ持ってくることになったんだ。
+F: そう。わたしはケーキを作ろうかな。
+M: ケーキは山田さんが買ってくるって。
+F: じゃ、サラダにする。
+M: サラダもあるんだ。サンドイッチはまだだれも持ってこないよ。
+F: じゃ、それにする。
+1: サンドイッチ
+2: ケーキ
+3: サラダ
+4: 飲み物
+e: Cake and salad are taken, so she brings sandwiches.
+
+## n4-t17 | task | exam
+i: 日本語学校で先生が話しています。
+q: 学生は、試験の日に何を持っていかなければなりませんか。
+F: 来週の試験について話します。試験の日は、受験票と鉛筆と消しゴムを持ってきてください。ボールペンは使えません。時計は持ってきてもいいですが、携帯電話は使えません。
+1: 受験票と鉛筆と消しゴム
+2: 受験票とボールペン
+3: 鉛筆と時計と携帯電話
+4: 鉛筆と消しゴムだけ
+e: The exam ticket, a pencil and an eraser are required; a watch is optional.
+
+## n4-t18 | task | exam
+i: 家で女の人と男の人が話しています。
+q: 男の人は、まず何をしますか。
+F: 引っ越しの荷物、今日中に片付けたいね。
+M: うん。まず台所から始めようか。
+F: 台所はわたしがやるから、本を棚に並べてくれる？
+M: いいよ。あ、でも、その前に電気屋さんに電話しなくちゃ。冷蔵庫が動かないんだ。
+F: あ、そうだった。じゃ、それを先にして。
+1: 電気屋さんに電話する
+2: 本を棚に並べる
+3: 台所を片付ける
+4: 冷蔵庫を直す
+e: The fridge isn't working, so he phones the electrician before shelving the books.
+
+## n4-t19 | task | exam
+i: 女の学生と男の学生が話しています。
+q: 二人は、明日、何で行きますか。
+F: 明日の映画、何で行く？バス？
+M: バスは時間がかかるから、自転車で行かない？
+F: でも、明日は雨みたいだよ。
+M: そうか。じゃ、電車にしよう。駅から映画館まですぐだし。
+1: 電車
+2: バス
+3: 自転車
+4: タクシー
+e: The bus is slow and rain rules out cycling, so they take the train.
+
+## n4-t20 | task | exam
+i: 会社で男の人が新しい社員に話しています。
+q: 新しい社員は、明日、まず何をしますか。
+M: 新しく入った皆さん、明日は{九時|くじ}に会社に来てください。まず{三階|さんがい}の会議室で社長のあいさつを聞いてください。そのあと、自分の課へ行って、仕事の説明を受けます。昼ご飯は、課の人と一緒に食べてください。
+1: 社長のあいさつを聞く
+2: 仕事の説明を受ける
+3: 昼ご飯を食べる
+4: 自分の課へ行く
+e: The president's welcome comes first, in the third-floor meeting room.
+
+## n4-p01 | point | listen4-point
+i: 男の人と女の人が話しています。
+q: 女の人は、どうして昨日パーティーに行きませんでしたか。
+M: 昨日のパーティー、どうして来なかったの？楽しかったよ。
+F: 行きたかったんだけど、急に母が来ることになって。
+M: そうか。体の具合でも悪かったのかと思ったよ。
+F: ううん、元気だよ。
+1: お母さんが来たから
+2: 体の具合が悪かったから
+3: 仕事があったから
+4: パーティーが好きじゃないから
+e: Her mother came unexpectedly; she wasn't ill.
+
+## n4-p02 | point | listen4-point
+i: 店で女の人と店の人が話しています。
+q: 女の人は、どうしてシャツを取り替えてほしいのですか。
+F: すみません、昨日このシャツを買ったんですが、取り替えていただけませんか。
+M: サイズが合いませんでしたか。
+F: いいえ、サイズはいいんですが、ここが汚れているんです。
+M: あ、本当ですね。申し訳ありません。すぐ新しいのをお持ちします。
+1: 汚れていたから
+2: サイズが合わなかったから
+3: 色が好きじゃなかったから
+4: 高かったから
+e: The size is fine, but the shirt is dirty.
+
+## n4-p03 | point | listen4-point
+i: 男の人と女の人が話しています。
+q: 男の人は、週末に何をしましたか。
+F: 週末はどこか行きましたか。
+M: 海へ行こうと思っていたんですが、台風が来たので、ずっと家にいました。
+F: じゃあ、ゆっくり休めましたね。
+M: いいえ、窓が割れてしまって、その片付けで大変でした。
+1: 割れた窓を片付けた
+2: 海へ行った
+3: 家でゆっくり休んだ
+4: 台風を見に行った
+e: The typhoon kept him home, and he spent the weekend clearing up a broken window.
+
+## n4-p04 | point | listen4-point
+i: 女の人が店に電話をしています。
+q: 女の人は、なんじごろ{店|みせ}に着きますか。
+F: もしもし、{七時|しちじ}に予約した林です。すみません、電車が遅れていて、{七時半|しちじはん}ごろになりそうです。料理は、みんながそろってから始めてください。
+1: {七時半|しちじはん}ごろ
+2: {七時|しちじ}ごろ
+3: {八時|はちじ}ごろ
+4: {六時半|ろくじはん}ごろ
+e: The table is booked for seven, but her train is late, so about half past.
+
+## n4-p05 | point | exam
+i: 男の人と女の人が話しています。
+q: 男の人は、何が一番大変だと言っていますか。
+F: 新しい仕事はどうですか。
+M: 仕事は面白いんですが、会社が遠いので、朝早く起きなければならないのが一番大変です。
+F: なんじに起きるんですか。
+M: {五時半|ごじはん}です。残業も少ないし、みんな親切なんですけどね。
+1: 朝早く起きること
+2: 残業が多いこと
+3: 会社の人が親切じゃないこと
+4: 仕事が面白くないこと
+e: The work is interesting and people are kind; the early start is the hard part.
+
+## n4-p06 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、どうしてアルバイトをやめましたか。
+M: レストランのアルバイト、やめたんだって？店の人と何かあったの？
+F: ううん、みんないい{人|ひと}だったよ。給料も悪くなかったし。でも、来月から大学の授業が夜まであるから、続けられなくなったの。
+1: 授業が夜まであるから
+2: 店の人とけんかしたから
+3: 給料が安かったから
+4: 仕事が大変だったから
+e: From next month her university classes run into the evening.
+
+## n4-p07 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、全部でどのくらい日本語を勉強していますか。
+M: 日本語が上手ですね。どのくらい勉強しているんですか。
+F: 国の大学で二年勉強しました。日本に来てからは、まだ半年です。
+1: 二年半
+2: 二年
+3: 半年
+4: 三年
+e: Two years at home plus six months in Japan.
+
+## n4-p08 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人は、どうして新しいパソコンを買いましたか。
+F: 新しいパソコンを買ったんですね。{前|まえ}のは壊れたんですか。
+M: いいえ、まだ使えるんですが、重いので、旅行に持っていけなかったんです。今度のはとても軽いんですよ。
+1: 前のパソコンが重かったから
+2: 前のパソコンが壊れたから
+3: 安かったから
+4: 仕事で使うから
+e: The old one still works but was too heavy to take travelling.
+
+## n4-p09 | point | exam
+i: ラジオで天気予報を聞いています。
+q: 明日の午後の天気はどうですか。
+F: 明日の天気です。午前中は晴れますが、午後から雲が多くなり、夕方から雨が降るでしょう。夜には雨が強くなるでしょう。
+1: 曇り
+2: 晴れ
+3: 雨
+4: 雪
+e: Sunny in the morning, cloudy from the afternoon; the rain only starts in the evening.
+
+## n4-p10 | point | exam
+i: 男の人と女の人が電話で話しています。
+q: 二人は、どこで会いますか。
+M: 明日、駅の北口で会おうか。
+F: 北口は工事中で、出られないよ。南口にしない？
+M: 南口は人が多いから、南口を出たところの本屋の前はどう？
+F: いいよ。
+1: 南口を出たところの本屋の前
+2: 北口
+3: 南口
+4: 駅の中の本屋
+e: The north exit is closed for work and the south exit is crowded, so the bookshop just outside it.
+
+## n4-p11 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人のお姉さんは、今、何をしていますか。
+F: 田中さんのお姉さんは、銀行で働いているんですよね。
+M: 前は銀行で働いていましたが、去年やめて、今は大学で英語を勉強しています。
+F: へえ、すごいですね。
+M: 英語の先生になりたいそうです。
+1: 大学で勉強している
+2: 銀行で働いている
+3: 英語を教えている
+4: 会社を探している
+e: She left the bank last year and is studying English at university; teaching is her plan.
+
+## n4-p12 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、誕生日に何が欲しいと言っていますか。
+M: もうすぐ誕生日だね。何か欲しいものある？時計は？
+F: 時計は去年もらったよ。そうだな、最近料理を始めたから、新しいフライパンが欲しいな。
+M: 料理の本じゃなくていいの？
+F: 本はたくさんあるから。
+1: フライパン
+2: 時計
+3: 料理の本
+4: ケーキ
+e: She got a watch last year and has plenty of books; she wants a frying pan.
+
+## n4-p13 | point | exam
+i: 会社で女の人と男の人が話しています。
+q: 男の人は、どうして会社に遅れましたか。
+F: 今日はどうして遅れたんですか。寝坊ですか。
+M: いいえ、いつもの電車に乗ったんですが、事故で電車が止まってしまったんです。
+F: そうでしたか。大変でしたね。
+1: 電車が事故で止まったから
+2: 寝坊したから
+3: いつもの電車に乗れなかったから
+4: 道が込んでいたから
+e: He caught his usual train, but an accident stopped it.
+
+## n4-p14 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、どうしてこのアパートに決めましたか。
+M: 新しいアパート、どうして決めたの？駅から近いの？
+F: ううん、駅からは歩いて{二十分|にじゅっぷん}もかかるの。でも、窓から海が見えるのよ。それで、すぐ決めちゃった。
+M: 家賃は？
+F: 前のアパートと同じくらい。
+1: 窓から海が見えるから
+2: 駅から近いから
+3: 家賃が安いから
+4: 部屋が広いから
+e: It's a long walk from the station and the rent is the same; the sea view decided it.
+
+## n4-p15 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人は、夏休みにどこへ行きますか。
+F: 夏休み、どこか行くの？
+M: 北海道へ行きたかったんだけど、飛行機のチケットが高くて。
+F: じゃあ、どうするの？
+M: 近くの山で友達とキャンプをすることにしたよ。
+1: 近くの山
+2: 北海道
+3: 海
+4: 友達の家
+e: Hokkaido was too expensive, so he is camping in the nearby mountains.
+
+## n4-p16 | point | exam
+i: 会社で男の人と女の人が話しています。
+q: 女の人は、部長に何を聞きますか。
+M: 来週の会議、月曜日だったよね。
+F: それが、部長が月曜日に出張することになって、水曜日に変わったんです。
+M: 水曜日は僕、休みなんだけど。
+F: あ、じゃあ、木曜日にできるか、部長に聞いてみます。
+1: 木曜日に会議ができるか
+2: 月曜日に会議ができるか
+3: 水曜日に休めるか
+4: いつ出張するか
+e: He is off on Wednesday, so she will ask about Thursday.
+
+## n4-p17 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、毎朝何を飲んでいますか。
+M: 毎朝コーヒーを飲みますか。
+F: 前は飲んでいましたが、夜眠れなくなるので、やめました。今は毎朝、温かい牛乳を飲んでいます。
+M: 紅茶も飲まないんですか。
+F: 紅茶は、昼ご飯の後に時々飲みます。
+1: 温かい牛乳
+2: コーヒー
+3: 紅茶
+4: 冷たい牛乳
+e: She gave up coffee; mornings are warm milk, and tea is only after lunch.
+
+## n4-p18 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人が日本でまだしていないことは{何|なん}ですか。
+F: 日本に来て一年ですね。いろいろな所へ行きましたか。
+M: ええ。京都も大阪も行きました。富士山にも登りましたよ。
+F: すごいですね。温泉は？
+M: 温泉はまだなんです。今度行きたいと思っています。
+1: 温泉に行くこと
+2: 京都に行くこと
+3: 富士山に登ること
+4: 大阪に行くこと
+e: He has been to Kyoto, Osaka and up Mt. Fuji, but not yet to a hot spring.
+
+## n4-s01 | say | listen4-say
+s: You want your boss to look over a document.
+n: 部長に書類を見てほしいです。なんと言いますか。
+v: F
+1: この書類を見ていただけませんか。
+2: この書類を見てさしあげましょうか。
+3: この書類をご覧になりましたか。
+e: ていただけませんか politely asks your boss to look at it.
+
+## n4-s02 | say | listen4-say
+s: A visitor has arrived at your home.
+n: お客さんが来ました。なんと言いますか。
+v: M
+1: どうぞお上がりください。
+2: おじゃまします。
+3: いってらっしゃい。
+e: お上がりください invites the guest in; おじゃまします is what the guest says.
+
+## n4-s03 | say | listen4-say
+s: You are leaving work while your coworkers are still there.
+n: 会社から帰ります。まだ仕事をしている人になんと言いますか。
+v: F
+1: お先に失礼します。
+2: お帰りなさい。
+3: いただきます。
+e: お先に失礼します is said when leaving before others.
+
+## n4-s04 | say | listen4-say
+s: In a shop, you want to try on a shirt.
+n: 店でシャツを着てみたいです。店の人になんと言いますか。
+v: M
+1: これ、着てみてもいいですか。
+2: これ、着てみてください。
+3: これ、着てもらえますか。
+e: てもいいですか asks permission for yourself.
+
+## n4-s05 | say | exam
+s: Your friend has a cold.
+n: 友達が風邪をひいています。なんと言いますか。
+v: F
+1: お大事に。
+2: お元気で。
+3: おめでとう。
+e: お大事に is said to someone who is ill.
+
+## n4-s06 | say | exam
+s: You are on a crowded train and need to get off.
+n: 込んでいる電車から降りたいです。なんと言いますか。
+v: M
+1: すみません、降ります。
+2: すみません、乗ります。
+3: すみません、降りてください。
+e: You let people know you are getting off.
+
+## n4-s07 | say | exam
+s: You want your friend to wait a moment.
+n: 友達に少し待ってほしいです。なんと言いますか。
+v: F
+1: ちょっと待ってて。
+2: ちょっと待とうか。
+3: ちょっと待ってあげる。
+e: 待ってて asks the friend to wait; the other two offer to wait yourself.
+
+## n4-s08 | say | exam
+s: Your teacher has given you a present.
+n: 先生からプレゼントをもらいました。なんと言いますか。
+v: M
+1: ありがとうございます。大切にします。
+2: どういたしまして。
+3: つまらないものですが。
+e: つまらないものですが is said when giving a present, not receiving one.
+
+## n4-s09 | say | exam
+s: You want to borrow a coworker's umbrella.
+n: 同じ会社の人の傘を借りたいです。なんと言いますか。
+v: F
+1: 傘を貸していただけませんか。
+2: 傘を借りていただけませんか。
+3: 傘を貸してあげましょうか。
+e: You ask the other person to lend it: 貸して.
+
+## n4-s10 | say | exam
+s: You arrive late for a meeting.
+n: 会議に遅れて来ました。なんと言いますか。
+v: M
+1: 遅れて申し訳ありません。
+2: お先に失礼します。
+3: 少々お待ちください。
+e: 遅れて申し訳ありません apologises for being late.
+
+## n4-s11 | say | exam
+s: You want to know when the shop closes.
+n: 店の人に、店が閉まる時間を聞きたいです。なんと言いますか。
+v: F
+1: なんじまで開いていますか。
+2: なんじから開いていますか。
+3: なんじに開けますか。
+e: まで asks until when it is open.
+
+## n4-s12 | say | exam
+s: A friend has passed an exam.
+n: 友達が試験に合格しました。なんと言いますか。
+v: M
+1: おめでとう。よかったね。
+2: 残念だったね。
+3: 頑張ってね。
+e: おめでとう congratulates; 頑張ってね is said before an exam.
+
+## n4-s13 | say | exam
+s: The room is hot and you want to open the window.
+n: 部屋が暑いです。窓を開けたいです。周りの人になんと言いますか。
+v: F
+1: 窓を開けてもいいですか。
+2: 窓が開いていますか。
+3: 窓を開けてくれてありがとう。
+e: てもいいですか asks permission to open it.
+
+## n4-s14 | say | exam
+s: A friend is going abroad and you won't see her for a long time.
+n: 友達が外国へ行きます。しばらく会えません。なんと言いますか。
+v: M
+1: 元気でね。
+2: お大事に。
+3: お帰りなさい。
+e: 元気でね is a goodbye to someone you won't see for a while.
+
+## n4-r01 | reply | listen4-reply
+M: 明日の会議は、なんじからですか。
+1: {十時|じゅうじ}からです。
+2: 会議室でします。
+3: 一時間ぐらいです。
+e: なんじから asks the starting time.
+
+## n4-r02 | reply | listen4-reply
+F: このお菓子、一つ食べてもいい？
+1: うん、どうぞ。
+2: うん、食べたよ。
+3: うん、おいしそうだね。
+e: てもいい asks permission, and どうぞ gives it.
+
+## n4-r03 | reply | listen4-reply
+M: 先週はお世話になりました。
+1: いいえ、こちらこそ。
+2: はい、お世話します。
+3: いいえ、どういたしましょう。
+e: こちらこそ returns the thanks.
+
+## n4-r04 | reply | listen4-reply
+F: 窓、閉めましょうか。
+1: あ、お願いします。
+2: はい、閉めました。
+3: いいえ、閉めません。
+e: ましょうか is an offer; お願いします accepts it.
+
+## n4-r05 | reply | exam
+M: 山田さん、もう帰りましたか。
+1: いいえ、まだ会社にいますよ。
+2: はい、まだ帰りません。
+3: いいえ、もう帰りました。
+e: いいえ with まだ…います says he is still here.
+
+## n4-r06 | reply | exam
+F: 田中さん、顔色が悪いですよ。
+1: ちょっと頭が痛いんです。
+2: ありがとうございます。
+3: はい、いいですよ。
+e: She says he looks unwell; he explains why.
+
+## n4-r07 | reply | exam
+M: すみません、この席、空いていますか。
+1: ええ、どうぞ。
+2: ええ、すいていません。
+3: いいえ、座ります。
+e: どうぞ tells him the seat is free.
+
+## n4-r08 | reply | exam
+F: 明日、一緒に映画を見に行かない？
+1: いいね。なんじにする？
+2: うん、見に行かなかった。
+3: 映画はおもしろかったよ。
+e: ない？ is an invitation, and いいね accepts it.
+
+## n4-r09 | reply | exam
+M: 駅までどのくらいかかりますか。
+1: 歩いて{十分|じゅっぷん}ぐらいです。
+2: 駅の前です。
+3: {二百円|にひゃくえん}です。
+e: どのくらいかかりますか asks how long it takes.
+
+## n4-r10 | reply | exam
+F: このパソコン、使ってもいいですか。
+1: すみません、今使っているんです。
+2: はい、使いませんでした。
+3: いいえ、使いましょう。
+e: He explains that he is using it right now.
+
+## n4-r11 | reply | exam
+M: お昼、もう食べた？
+1: ううん、まだ。
+2: ううん、食べる。
+3: うん、まだ食べてない。
+e: ううん、まだ means "not yet".
+
+## n4-r12 | reply | exam
+F: 遅くなってすみません。
+1: いえ、わたしも今来たところです。
+2: はい、遅いですね。
+3: いいえ、すみません。
+e: He reassures her that he has only just arrived too.
+
+## n4-r13 | reply | exam
+M: 傘、持ってる？
+1: うん、{一本|いっぽん}あるよ。
+2: うん、雨だよ。
+3: ううん、降ってないよ。
+e: He asks whether she has an umbrella.
+
+## n4-r14 | reply | exam
+F: 来週の旅行、楽しみですね。
+1: ええ、本当に。
+2: ええ、楽しかったです。
+3: いいえ、行きました。
+e: 楽しみ looks forward, so a past-tense answer doesn't fit.
+
+## n4-r15 | reply | exam
+M: 先生、ちょっとよろしいですか。
+1: はい、何ですか。
+2: はい、よろしくお願いします。
+3: はい、いいですね。
+e: ちょっとよろしいですか asks for a moment of someone's time.
+
+## n4-r16 | reply | exam
+F: その荷物、重そうですね。
+1: 大丈夫です。一人で持てます。
+2: ええ、軽いですよ。
+3: いいえ、重かったです。
+e: He reassures her that he can manage.
+
+## n4-r17 | reply | exam
+M: 日曜日、何をしていましたか。
+1: 家で掃除をしていました。
+2: 日曜日は休みです。
+3: 来週の日曜日です。
+e: He asks what she was doing, so she names a past activity.
+
+## n4-r18 | reply | exam
+F: お茶とコーヒー、どちらがいいですか。
+1: じゃ、お茶をお願いします。
+2: はい、お願いします。
+3: コーヒーはいかがですか。
+e: どちら asks you to choose one.
+
+## n4-r19 | reply | exam
+M: 試験、どうだった？
+1: 思ったより簡単だったよ。
+2: 来週受けるよ。
+3: 試験は難しいよね。
+e: どうだった asks how it went, so she gives her impression.
+
+## n4-r20 | reply | exam
+F: お先に失礼します。
+1: お疲れさまでした。
+2: いってらっしゃい。
+3: お帰りなさい。
+e: お疲れさまでした answers a colleague leaving work.

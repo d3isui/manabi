@@ -1,0 +1,1381 @@
+# Japanese N4 vocabulary. Format: see docs/AUTHORING.md ("vocab.txt").
+
+# feelings | Feelings and opinions
+## vocab-feelings-1 | Feelings and opinions 1
+iken|意見|いけん|opinion|n
+= {私|わたし}の[[{意見|いけん}]]を{聞|き}いてください。 | Please listen to my opinion.
+kimochi|気持ち|きもち|feeling|n
+= {今日|きょう}は[[{気持|きも}ち]]がいい{天気|てんき}です。 | The weather feels pleasant today.
+ureshii|嬉しい|うれしい|glad; happy|ai
+= {友達|ともだち}に{会|あ}えて、とても[[{嬉|うれ}しい]]です。 | I am very glad I could meet my friend.
+kanashii|悲しい|かなしい|sad|ai
+= この{映画|えいが}は[[{悲|かな}しい]]{話|はなし}です。 | This movie is a sad story.
+anshin|安心|あんしん|relief; peace of mind|ns
+= {母|はは}の{声|こえ}を{聞|き}いて、[[{安心|あんしん}]]しました。 | I felt relieved when I heard my mother's voice.
+sabishii|寂しい|さびしい|lonely|ai
+= {一人|ひとり}で{住|す}んでいて、[[{寂|さび}しい]]です。 | I live alone and I feel lonely.
+hazukashii|恥ずかしい|はずかしい|embarrassed; shy|ai
+= みんなの{前|まえ}で{歌|うた}うのは[[{恥|は}ずかしい]]です。 | Singing in front of everyone is embarrassing.
+kowai|怖い|こわい|scary; afraid|ai
+= {夜|よる}の{山|やま}は[[{怖|こわ}い]]です。 | The mountains are scary at night.
+## vocab-feelings-2 | Feelings and opinions 2
+shinpai|心配|しんぱい|worry|ns
+= {母|はは}が{病気|びょうき}なので、[[{心配|しんぱい}]]です。 | My mother is ill, so I'm worried.
+zannen|残念|ざんねん|a pity; disappointing|ana
+= {雨|あめ}で{試合|しあい}がなくなって、[[{残念|ざんねん}]]です。 | It's a pity the match was called off because of rain.
+kyoumi|興味|きょうみ|interest (in something)
+= {日本|にほん}の{歴史|れきし}に[[{興味|きょうみ}]]があります。 | I'm interested in Japanese history.
+shumi|趣味|しゅみ|hobby
+= {私|わたし}の[[{趣味|しゅみ}]]は{写真|しゃしん}を{撮|と}ることです。 | My hobby is taking photos.
+yume|夢|ゆめ|dream
+= {昨日|きのう}、{怖|こわ}い[[{夢|ゆめ}]]を{見|み}ました。 | I had a scary dream last night.
+tanoshimi|楽しみ|たのしみ|something to look forward to
+= {来週|らいしゅう}の{旅行|りょこう}が[[{楽|たの}しみ]]です。 | I'm looking forward to next week's trip.
+tanoshimu|楽しむ|たのしむ|to enjoy|v5
+= {休|やす}みの{日|ひ}は{料理|りょうり}を[[{楽|たの}しんで]]います。 | On my days off I enjoy cooking.
+yorokobu|喜ぶ|よろこぶ|to be delighted|v5
+= プレゼントをあげたら、{妹|いもうと}はとても[[{喜|よろこ}びました]]。 | When I gave my sister the present, she was delighted.
+odoroku|驚く|おどろく|to be surprised|v5
+= {値段|ねだん}を{聞|き}いて[[{驚|おどろ}きました]]。 | I was surprised when I heard the price.
+bikkurisuru|びっくりする||to be startled|vi
+= {急|きゅう}に{犬|いぬ}が{鳴|な}いて、[[びっくりしました]]。 | The dog barked suddenly and gave me a start.
+## vocab-feelings-3 | Feelings and opinions 3
+warau|笑う|わらう|to laugh; to smile|v5
+= {赤|あか}ちゃんが[[{笑|わら}って]]います。 | The baby is smiling.
+naku-cry|泣く|なく|to cry|v5
+= {映画|えいが}を{見|み}て、[[{泣|な}いて]]しまいました。 | I ended up crying at the movie.
+okoru|怒る|おこる|to get angry|v5
+= {遅|おく}れて{帰|かえ}ったら、{父|ちち}が[[{怒|おこ}りました]]。 | My father got angry when I came home late.
+kokoro|心|こころ|heart; mind
+= {祖母|そぼ}は[[{心|こころ}]]の{優|やさ}しい{人|ひと}です。 | My grandmother is a kind-hearted person.
+ki-spirit|気|き|spirit; mood
+= {田中|たなか}さんは[[{気|き}]]が{強|つよ}いです。 | Ms. Tanaka is strong-willed.
+kibun|気分|きぶん|how you feel (mood, health)
+= {今日|きょう}は[[{気分|きぶん}]]がいいです。 | I feel good today.
+hantai|反対|はんたい|opposition; the opposite|ns
+= {父|ちち}は{私|わたし}の{計画|けいかく}に[[{反対|はんたい}]]しています。 | My father is against my plan.
+enryo|遠慮|えんりょ|holding back (out of politeness)|ns
+= [[{遠慮|えんりょ}]]しないで、たくさん{食|た}べてください。 | Don't hold back, please eat plenty.
+
+# travel | Travel and transport
+## vocab-travel-1 | Travel 1
+yotei|予定|よてい|plan; schedule|n
+= {週末|しゅうまつ}の[[{予定|よてい}]]はまだありません。 | I have no plans for the weekend yet.
+yoyaku|予約|よやく|reservation|ns
+= レストランを[[{予約|よやく}]]しました。 | I made a restaurant reservation.
+kuukou|空港|くうこう|airport|n
+= [[{空港|くうこう}]]までバスで{行|い}きます。 | I go to the airport by bus.
+ryokan|旅館|りょかん|Japanese inn|n
+= {京都|きょうと}で{古|ふる}い[[{旅館|りょかん}]]に{泊|と}まりました。 | I stayed at an old inn in Kyoto.
+todoku|届く|とどく|to arrive; to be delivered|v5
+= {荷物|にもつ}は{明日|あした}[[{届|とど}きます]]。 | The package will arrive tomorrow.
+hikoujou|飛行場|ひこうじょう|airfield
+= {町|まち}の{近|ちか}くに{小|ちい}さい[[{飛行場|ひこうじょう}]]があります。 | There's a small airfield near the town.
+minato|港|みなと|port; harbour
+= [[{港|みなと}]]に{大|おお}きい{船|ふね}が{止|と}まっています。 | A big ship is in the harbour.
+fune|船|ふね|ship; boat
+= [[{船|ふね}]]で{島|しま}へ{行|い}きました。 | We went to the island by boat.
+## vocab-travel-2 | Travel 2
+kyuukou|急行|きゅうこう|express train
+= [[{急行|きゅうこう}]]はこの{駅|えき}に{止|と}まりません。 | The express doesn't stop at this station.
+tokkyuu|特急|とっきゅう|limited express
+= [[{特急|とっきゅう}]]に{乗|の}れば、{一時間|いちじかん}で{着|つ}きます。 | If you take the limited express, you'll be there in an hour.
+norimono|乗り物|のりもの|vehicle; ride
+= {子|こ}どもは[[{乗|の}り{物|もの}]]が{大好|だいす}きです。 | Children love anything with wheels.
+norikaeru|乗り換える|のりかえる|to change (trains)|v1
+= {次|つぎ}の{駅|えき}で{地下鉄|ちかてつ}に[[{乗|の}り{換|か}えて]]ください。 | Please change to the subway at the next station.
+ootobai|オートバイ||motorbike
+= {兄|あに}は[[オートバイ]]で{会社|かいしゃ}に{通|かよ}っています。 | My older brother rides a motorbike to work.
+gasorin|ガソリン||petrol
+= [[ガソリン]]が{高|たか}くなりました。 | Petrol has become expensive.
+gasorinsutando|ガソリンスタンド||petrol station
+= [[ガソリンスタンド]]に{寄|よ}ってから{行|い}きましょう。 | Let's stop at a petrol station on the way.
+chuushajou|駐車場|ちゅうしゃじょう|car park
+= この{店|みせ}には[[{駐車場|ちゅうしゃじょう}]]がありません。 | This shop has no car park.
+## vocab-travel-3 | On the road
+koutsuu|交通|こうつう|traffic; transport
+= {東京|とうきょう}は[[{交通|こうつう}]]が{便利|べんり}です。 | Getting around Tokyo is easy.
+jiko|事故|じこ|accident
+= {駅|えき}の{前|まえ}で[[{事故|じこ}]]がありました。 | There was an accident in front of the station.
+unten|運転|うんてん|driving|ns
+= {父|ちち}は[[{運転|うんてん}]]が{上手|じょうず}です。 | My father is a good driver.
+toori|通り|とおり|street; avenue
+= この[[{通|とお}り]]には{店|みせ}がたくさんあります。 | There are lots of shops on this street.
+saka|坂|さか|slope; hill
+= この[[{坂|さか}]]を{上|のぼ}ると、{海|うみ}が{見|み}えます。 | At the top of this slope you can see the sea.
+tochuu|途中|とちゅう|on the way
+= {学校|がっこう}へ{行|い}く[[{途中|とちゅう}]]で{友達|ともだち}に{会|あ}いました。 | I met a friend on the way to school.
+shuppatsu|出発|しゅっぱつ|departure|ns
+= バスは{九時|くじ}に[[{出発|しゅっぱつ}]]します。 | The bus leaves at nine.
+suutsukeesu|スーツケース||suitcase
+= [[スーツケース]]に{服|ふく}を{入|い}れました。 | I packed my clothes into the suitcase.
+tomaru-stay|泊まる|とまる|to stay (the night)|v5
+= {友達|ともだち}の{家|いえ}に{二晩|ふたばん}[[{泊|と}まりました]]。 | I stayed two nights at a friend's house.
+## vocab-travel-4 | Sightseeing
+kenbutsu|見物|けんぶつ|sightseeing|ns
+= {京都|きょうと}でお{寺|てら}を[[{見物|けんぶつ}]]しました。 | I went to see the temples in Kyoto.
+annai|案内|あんない|showing around; guidance|ns
+= {友達|ともだち}に{町|まち}を[[{案内|あんない}]]してもらいました。 | A friend showed me around the town.
+keshiki|景色|けしき|scenery
+= {山|やま}の{上|うえ}からの[[{景色|けしき}]]は{素晴|すば}らしかったです。 | The view from the top of the mountain was wonderful.
+hanami|花見|はなみ|cherry-blossom viewing
+= {週末|しゅうまつ}、{公園|こうえん}へ[[{花見|はなみ}]]に{行|い}きます。 | This weekend I'm going to the park to see the cherry blossoms.
+omatsuri|お祭り|おまつり|festival
+= {夏|なつ}には{町|まち}で[[お{祭|まつ}り]]があります。 | There's a festival in town in summer.
+konsaato|コンサート||concert
+= {昨日|きのう}の[[コンサート]]はとてもよかったです。 | Yesterday's concert was very good.
+tenrankai|展覧会|てんらんかい|exhibition
+= {美術館|びじゅつかん}で{絵|え}の[[{展覧会|てんらんかい}]]をしています。 | There's a painting exhibition on at the art museum.
+bijutsukan|美術館|びじゅつかん|art museum
+= [[{美術館|びじゅつかん}]]は{月曜日|げつようび}が{休|やす}みです。 | The art museum is closed on Mondays.
+doubutsuen|動物園|どうぶつえん|zoo
+= {子|こ}どもを[[{動物園|どうぶつえん}]]に{連|つ}れて{行|い}きました。 | I took the children to the zoo.
+
+# people | People and family
+## vocab-people-1 | People 1
+boku|僕|ぼく|I (used by men)|pn
+= [[{僕|ぼく}]]は{大学生|だいがくせい}です。 | I'm a university student.
+kimi|君|きみ|you (to a friend or junior)|pn
+= [[{君|きみ}]]の{名前|なまえ}は{何|なん}ですか。 | What's your name?
+kare|彼|かれ|he; boyfriend|pn
+= [[{彼|かれ}]]は{私|わたし}の{友達|ともだち}です。 | He's my friend.
+kanojo|彼女|かのじょ|she; girlfriend|pn
+= [[{彼女|かのじょ}]]はピアノが{上手|じょうず}です。 | She plays the piano well.
+karera|彼ら|かれら|they|pn
+= [[{彼|かれ}ら]]は{同|おな}じクラスの{学生|がくせい}です。 | They're students in the same class.
+mina|皆|みな|all (the people)|pn
+= [[{皆|みな}]]{元気|げんき}です。 | Everyone is well.
+dansei|男性|だんせい|man (formal)
+= この{会社|かいしゃ}は[[{男性|だんせい}]]が{多|おお}いです。 | There are a lot of men at this company.
+josei|女性|じょせい|woman (formal)
+= [[{女性|じょせい}]]の{社長|しゃちょう}が{増|ふ}えています。 | There are more and more women running companies.
+kanemochi|お金持ち|おかねもち|rich person
+= {彼|かれ}のお{父|とう}さんは[[お{金持|かねも}ち]]です。 | His father is rich.
+## vocab-people-2 | Family 1
+oya|親|おや|parent
+= {毎週|まいしゅう}[[{親|おや}]]に{電話|でんわ}します。 | I phone my parents every week.
+otto|夫|おっと|(my) husband
+= [[{夫|おっと}]]は{料理|りょうり}が{好|す}きです。 | My husband likes cooking.
+tsuma|妻|つま|(my) wife
+= [[{妻|つま}]]は{病院|びょういん}で{働|はたら}いています。 | My wife works at a hospital.
+kanai|家内|かない|(my) wife (humble)
+= [[{家内|かない}]]がよろしくと{言|い}っていました。 | My wife sends her regards.
+goshujin|ご主人|ごしゅじん|(someone else's) husband
+= [[ご{主人|しゅじん}]]はお{元気|げんき}ですか。 | How is your husband?
+musuko|息子|むすこ|(my) son
+= [[{息子|むすこ}]]は{今年|ことし}{高校生|こうこうせい}になりました。 | My son started high school this year.
+musume|娘|むすめ|(my) daughter
+= [[{娘|むすめ}]]は{大学|だいがく}で{医学|いがく}を{勉強|べんきょう}しています。 | My daughter studies medicine at university.
+okosan|お子さん|おこさん|(someone else's) child
+= [[お{子|こ}さん]]は{何歳|なんさい}ですか。 | How old is your child?
+ojousan|お嬢さん|おじょうさん|(someone else's) daughter; young lady
+= [[お{嬢|じょう}さん]]はもう{大学生|だいがくせい}ですか。 | Is your daughter at university already?
+## vocab-people-3 | Family 2
+akachan|赤ちゃん|あかちゃん|baby
+= [[{赤|あか}ちゃん]]が{寝|ね}ています。 | The baby is asleep.
+akanbou|赤ん坊|あかんぼう|baby (plain word)
+= [[{赤|あか}ん{坊|ぼう}]]が{泣|な}いています。 | A baby is crying.
+sofu|祖父|そふ|(my) grandfather
+= [[{祖父|そふ}]]は{八十歳|はちじゅっさい}です。 | My grandfather is eighty.
+sobo|祖母|そぼ|(my) grandmother
+= [[{祖母|そぼ}]]は{一人|ひとり}で{田舎|いなか}に{住|す}んでいます。 | My grandmother lives on her own in the countryside.
+papa|パパ||dad
+= [[パパ]]、{早|はや}く{帰|かえ}ってきてね。 | Dad, come home soon, OK?
+senpai|先輩|せんぱい|senior (at school or work)
+= [[{先輩|せんぱい}]]に{仕事|しごと}を{教|おし}えてもらいました。 | A senior colleague taught me the job.
+kyaku|客|きゃく|customer; guest
+= {店|みせ}に[[{客|きゃく}]]が{大勢|おおぜい}{来|き}ました。 | Lots of customers came to the shop.
+kinjo|近所|きんじょ|neighbourhood
+= [[{近所|きんじょ}]]に{新|あたら}しいスーパーができました。 | A new supermarket opened in my neighbourhood.
+## vocab-people-4 | People 2
+chan|～ちゃん||(after a child's name)|suf
+= ゆき[[ちゃん]]は{五歳|ごさい}です。 | Little Yuki is five.
+kun|～君|くん|(after a boy's name)|suf
+= {田中|たなか}[[{君|くん}]]、ちょっと{来|き}てください。 | Tanaka, come here a moment.
+sama|～様|さま|Mr.; Ms. (very polite)|suf
+= お{客|きゃく}[[{様|さま}]]、こちらへどうぞ。 | This way, please, sir.
+in-member|～員|いん|member; staff (of)|suf
+= {兄|あに}は{銀行|ぎんこう}[[{員|いん}]]です。 | My older brother is a bank clerk.
+dorobou|泥棒|どろぼう|thief
+= {昨日|きのう}、{隣|となり}の{家|いえ}に[[{泥棒|どろぼう}]]が{入|はい}りました。 | A burglar broke into the house next door yesterday.
+suri|すり||pickpocket
+= {電車|でんしゃ}の{中|なか}で[[すり]]に{財布|さいふ}を{取|と}られました。 | A pickpocket took my wallet on the train.
+keisatsu|警察|けいさつ|the police
+= すぐ[[{警察|けいさつ}]]に{電話|でんわ}してください。 | Please call the police at once.
+shimin|市民|しみん|citizen
+= この{公園|こうえん}は[[{市民|しみん}]]が{作|つく}りました。 | Local people made this park.
+
+# time | Time
+## vocab-time-1 | Time 1
+mukashi|昔|むかし|long ago
+= [[{昔|むかし}]]、ここは{海|うみ}でした。 | Long ago, this was the sea.
+saikin|最近|さいきん|recently
+= [[{最近|さいきん}]]、{寒|さむ}くなりましたね。 | It's got cold recently, hasn't it?
+konogoro|この頃|このごろ|these days
+= [[この{頃|ごろ}]]、よく{眠|ねむ}れません。 | I can't sleep well these days.
+konoaida|この間|このあいだ|the other day
+= [[この{間|あいだ}]]はありがとうございました。 | Thank you for the other day.
+kondo|今度|こんど|next time; this time
+= [[{今度|こんど}]]、{一緒|いっしょ}に{映画|えいが}を{見|み}ませんか。 | Shall we see a movie together sometime?
+konya|今夜|こんや|this evening (formal)
+= [[{今夜|こんや}]]は{雪|ゆき}が{降|ふ}るでしょう。 | It will probably snow this evening.
+hiruma|昼間|ひるま|daytime (while it is light)
+= [[{昼間|ひるま}]]は{暖|あたた}かいですが、{夜|よる}は{冷|ひ}えます。 | It's warm during the day, but it gets cold at night.
+hiruyasumi|昼休み|ひるやすみ|lunch break
+= [[{昼休|ひるやす}み]]に{公園|こうえん}を{散歩|さんぽ}します。 | I take a walk in the park on my lunch break.
+## vocab-time-2 | Time 2
+saraishuu|再来週|さらいしゅう|the week after next
+= [[{再来週|さらいしゅう}]]、{試験|しけん}があります。 | I have an exam the week after next.
+saraigetsu|再来月|さらいげつ|the month after next
+= [[{再来月|さらいげつ}]]に{引|ひ}っ{越|こ}します。 | I'm moving house the month after next.
+shougatsu|正月|しょうがつ|New Year
+= お[[{正月|しょうがつ}]]に{田舎|いなか}へ{帰|かえ}ります。 | I go back to my hometown at New Year.
+jidai|時代|じだい|era; period
+= {学生|がくせい}[[{時代|じだい}]]はよく{旅行|りょこう}しました。 | I travelled a lot in my student days.
+shourai|将来|しょうらい|the future (your future)
+= [[{将来|しょうらい}]]、{医者|いしゃ}になりたいです。 | In the future, I want to be a doctor.
+saisho|最初|さいしょ|the very first
+= [[{最初|さいしょ}]]は{日本語|にほんご}が{全然|ぜんぜん}{分|わ}かりませんでした。 | At first I didn't understand Japanese at all.
+saigo|最後|さいご|the last; the end
+= [[{最後|さいご}]]に{電気|でんき}を{消|け}してください。 | Please turn off the lights at the very end.
+owari|終わり|おわり|end; close
+= {映画|えいが}の[[{終|お}わり]]は{悲|かな}しかったです。 | The end of the movie was sad.
+## vocab-time-3 | Time 3
+sakki|さっき||a moment ago
+= [[さっき]]{田中|たなか}さんから{電話|でんわ}がありました。 | Mr. Tanaka called a moment ago.
+shibaraku|しばらく||for a while
+= [[しばらく]]ここで{待|ま}っていてください。 | Please wait here for a while.
+sorosoro|そろそろ||it's about time
+= [[そろそろ]]{帰|かえ}りましょう。 | It's about time we went home.
+mousugu|もうすぐ||soon
+= [[もうすぐ]]{夏休|なつやす}みです。 | The summer holiday is almost here.
+korekara|これから||from now on
+= [[これから]]{毎日|まいにち}{運動|うんどう}します。 | From now on I'll exercise every day.
+kaeri|帰り|かえり|the way back; return
+= [[{帰|かえ}り]]にパンを{買|か}ってきてください。 | Please buy some bread on your way back.
+hisashiburi|久しぶり|ひさしぶり|after a long time|ana
+= [[{久|ひさ}しぶり]]に{友達|ともだち}に{会|あ}いました。 | I saw a friend for the first time in ages.
+
+# home | Home life
+## vocab-home-1 | Home life 1
+tatami|畳|たたみ|tatami mat
+= [[{畳|たたみ}]]の{部屋|へや}で{寝|ね}ています。 | I sleep in a tatami room.
+futon|布団|ふとん|futon
+= {天気|てんき}がいいので、[[{布団|ふとん}]]を{外|そと}に{干|ほ}しました。 | The weather was nice, so I aired the futon outside.
+oshiire|押し入れ|おしいれ|closet (for futons)
+= {布団|ふとん}を[[{押|お}し{入|い}れ]]にしまいました。 | I put the futon away in the closet.
+hikidashi|引き出し|ひきだし|drawer
+= はさみは{机|つくえ}の[[{引|ひ}き{出|だ}し]]に{入|はい}っています。 | The scissors are in the desk drawer.
+tana|棚|たな|shelf
+= {本|ほん}を[[{棚|たな}]]に{並|なら}べました。 | I lined the books up on the shelf.
+kagami|鏡|かがみ|mirror
+= [[{鏡|かがみ}]]で{顔|かお}を{見|み}ました。 | I looked at my face in the mirror.
+kabe|壁|かべ|wall
+= [[{壁|かべ}]]にカレンダーが{掛|か}けてあります。 | A calendar is hanging on the wall.
+kaaten|カーテン||curtain
+= {朝|あさ}になったら、[[カーテン]]を{開|あ}けます。 | When morning comes, I open the curtains.
+okujou|屋上|おくじょう|rooftop
+= デパートの[[{屋上|おくじょう}]]から{町|まち}が{見|み}えます。 | You can see the town from the roof of the department store.
+## vocab-home-2 | Home life 2
+suidou|水道|すいどう|water supply; tap water
+= [[{水道|すいどう}]]の{水|みず}は{飲|の}めますか。 | Can you drink the tap water?
+gasu|ガス||gas
+= {出|で}かける{前|まえ}に[[ガス]]を{消|け}してください。 | Please turn off the gas before you go out.
+dentou|電灯|でんとう|electric light
+= {部屋|へや}の[[{電灯|でんとう}]]が{暗|くら}いです。 | The light in the room is dim.
+danbou|暖房|だんぼう|heating
+= {寒|さむ}いので、[[{暖房|だんぼう}]]をつけましょう。 | It's cold, so let's turn the heating on.
+reibou|冷房|れいぼう|air conditioning
+= この{部屋|へや}は[[{冷房|れいぼう}]]が{強|つよ}すぎます。 | The air conditioning in this room is too strong.
+juusho|住所|じゅうしょ|address
+= ここに[[{住所|じゅうしょ}]]と{名前|なまえ}を{書|か}いてください。 | Please write your address and name here.
+rusu|留守|るす|being away from home
+= {田中|たなか}さんの{家|いえ}に{行|い}きましたが、[[{留守|るす}]]でした。 | I went to Mr. Tanaka's house, but he was out.
+hikkosu|引っ越す|ひっこす|to move house|v5
+= {来月|らいげつ}、{大阪|おおさか}に[[{引|ひ}っ{越|こ}します]]。 | I'm moving to Osaka next month.
+katazukeru|片付ける|かたづける|to tidy up|v1
+= {遊|あそ}んだ{後|あと}は、おもちゃを[[{片付|かたづ}けて]]ください。 | Please put the toys away after you play.
+## vocab-home-3 | Daily life
+seikatsu|生活|せいかつ|daily life; living|ns
+= {日本|にほん}の[[{生活|せいかつ}]]にもう{慣|な}れました。 | I've got used to life in Japan.
+shuukan-habit|習慣|しゅうかん|habit; custom
+= {毎朝|まいあさ}{走|はし}るのが{私|わたし}の[[{習慣|しゅうかん}]]です。 | Running every morning is my habit.
+nebou|寝坊|ねぼう|oversleeping|ns
+= [[{寝坊|ねぼう}]]して、{授業|じゅぎょう}に{遅|おく}れました。 | I overslept and was late for class.
+gomi|ごみ||rubbish
+= [[ごみ]]は{火曜日|かようび}に{出|だ}してください。 | Please put the rubbish out on Tuesday.
+dougu|道具|どうぐ|tool
+= {料理|りょうり}の[[{道具|どうぐ}]]を{買|か}いました。 | I bought some cooking utensils.
+ito|糸|いと|thread
+= {赤|あか}い[[{糸|いと}]]でボタンをつけました。 | I sewed the button on with red thread.
+garasu|ガラス||glass (the material)
+= [[ガラス]]のコップが{割|わ}れました。 | The glass tumbler broke.
+wasuremono|忘れ物|わすれもの|thing left behind
+= [[{忘|わす}れ{物|もの}]]をしないように{気|き}をつけてください。 | Be careful not to leave anything behind.
+## vocab-home-4 | Toys and goods
+ningyou|人形|にんぎょう|doll
+= {娘|むすめ}に[[{人形|にんぎょう}]]を{買|か}ってあげました。 | I bought my daughter a doll.
+omocha|おもちゃ||toy
+= {弟|おとうと}の[[おもちゃ]]が{部屋|へや}にたくさんあります。 | My little brother's toys are all over the room.
+shinamono|品物|しなもの|goods; article
+= この{店|みせ}の[[{品物|しなもの}]]はみんな{安|やす}いです。 | Everything this shop sells is cheap.
+## vocab-home-5 | Machines and media
+pasokon|パソコン||personal computer
+= [[パソコン]]でレポートを{書|か}きます。 | I write reports on my computer.
+konpyuutaa|コンピューター||computer
+= {会社|かいしゃ}の[[コンピューター]]が{動|うご}きません。 | The office computer isn't working.
+sofuto|ソフト||software
+= {新|あたら}しい[[ソフト]]を{使|つか}ってみました。 | I tried out some new software.
+fakkusu|ファックス||fax
+= {地図|ちず}を[[ファックス]]で{送|おく}ってください。 | Please send me the map by fax.
+bangumi|番組|ばんぐみ|programme (TV, radio)
+= この[[{番組|ばんぐみ}]]は{毎週|まいしゅう}{見|み}ています。 | I watch this programme every week.
+housou|放送|ほうそう|broadcast|ns
+= その{試合|しあい}はテレビで[[{放送|ほうそう}]]されます。 | The match will be shown on TV.
+sukuriin|スクリーン||screen
+= {大|おお}きい[[スクリーン]]で{映画|えいが}を{見|み}ました。 | I watched the movie on a big screen.
+beru|ベル||bell
+= [[ベル]]が{鳴|な}ったら、{教室|きょうしつ}に{入|はい}ってください。 | When the bell rings, please go into the classroom.
+chekkusuru|チェックする||to check|vi
+= {出|だ}す{前|まえ}に、もう{一度|いちど}[[チェックして]]ください。 | Please check it once more before you hand it in.
+
+# food | Food and shopping
+## vocab-food-1 | Food 1
+shokuji|食事|しょくじ|meal|ns
+= [[{食事|しょくじ}]]の{前|まえ}に{手|て}を{洗|あら}いましょう。 | Let's wash our hands before the meal.
+gochisou|ごちそう||feast; treat
+= {誕生日|たんじょうび}に{母|はは}が[[ごちそう]]を{作|つく}ってくれました。 | My mother made a feast for my birthday.
+aji|味|あじ|taste; flavour
+= このスープは[[{味|あじ}]]が{薄|うす}いです。 | This soup has little flavour.
+nioi|匂い|におい|smell
+= {台所|だいどころ}からいい[[{匂|にお}い]]がします。 | There's a nice smell coming from the kitchen.
+kome|米|こめ|rice (uncooked)
+= {日本|にほん}の[[{米|こめ}]]はおいしいです。 | Japanese rice is delicious.
+miso|味噌|みそ|miso
+= [[{味噌|みそ}]]を{使|つか}ってスープを{作|つく}ります。 | I make soup with miso.
+sarada|サラダ||salad
+= {毎朝|まいあさ}[[サラダ]]を{食|た}べます。 | I eat a salad every morning.
+suteeki|ステーキ||steak
+= {誕生日|たんじょうび}に[[ステーキ]]を{食|た}べました。 | I had steak on my birthday.
+hanbaagu|ハンバーグ||hamburger steak
+= {子|こ}どもは[[ハンバーグ]]が{大好|だいす}きです。 | Children love hamburger steak.
+## vocab-food-2 | Food 2
+sandoicchi|サンドイッチ||sandwich
+= {昼|ひる}ご{飯|はん}に[[サンドイッチ]]を{作|つく}りました。 | I made sandwiches for lunch.
+keeki|ケーキ||cake
+= {駅|えき}の{前|まえ}の{店|みせ}の[[ケーキ]]はおいしいです。 | The cakes at the shop in front of the station are delicious.
+jamu|ジャム||jam
+= パンに[[ジャム]]を{塗|ぬ}って{食|た}べます。 | I spread jam on bread and eat it.
+budou|ぶどう||grapes
+= この[[ぶどう]]はとても{甘|あま}いです。 | These grapes are very sweet.
+yu|湯|ゆ|hot water
+= [[お{湯|ゆ}]]を{沸|わ}かしてお{茶|ちゃ}を{入|い}れます。 | I boil water and make tea.
+arukooru|アルコール||alcohol (the substance)
+= [[アルコール]]は{飲|の}めません。 | I can't drink alcohol.
+shokuryouhin|食料品|しょくりょうひん|groceries
+= [[{食料品|しょくりょうひん}]]は{地下|ちか}で{売|う}っています。 | Groceries are sold in the basement.
+## vocab-food-3 | Taste and texture
+nigai|苦い|にがい|bitter|ai
+= この{薬|くすり}はとても[[{苦|にが}い]]です。 | This medicine is very bitter.
+yawarakai|柔らかい|やわらかい|soft|ai
+= このパンは[[{柔|やわ}らかくて]]おいしいです。 | This bread is soft and delicious.
+katai|固い|かたい|hard|ai
+= この{肉|にく}は[[{固|かた}くて]]{食|た}べにくいです。 | This meat is tough and hard to eat.
+umai|うまい||tasty; skilful|ai
+= この{店|みせ}のラーメンは[[うまい]]ね。 | The ramen at this place is great, isn't it?
+## vocab-food-4 | Cooking
+waku|沸く|わく|to boil (by itself)|v5
+= お{湯|ゆ}が[[{沸|わ}きました]]よ。 | The water's boiled.
+wakasu|沸かす|わかす|to boil (something)|v5
+= お{風呂|ふろ}を[[{沸|わ}かして]]ください。 | Please heat the bath.
+yaku|焼く|やく|to grill; to bake|v5
+= {魚|さかな}を[[{焼|や}いて]]{食|た}べました。 | I grilled the fish and ate it.
+yakeru|焼ける|やける|to be grilled; to burn|v1
+= パンが[[{焼|や}けました]]。 | The bread is ready.
+tsukeru-pickle|漬ける|つける|to pickle; to soak|v1
+= {野菜|やさい}を{塩|しお}で[[{漬|つ}けました]]。 | I pickled the vegetables in salt.
+nuru|塗る|ぬる|to spread; to paint|v5
+= {壁|かべ}を{白|しろ}く[[{塗|ぬ}りました]]。 | I painted the wall white.
+kamu|噛む|かむ|to bite; to chew|v5
+= よく[[{噛|か}んで]]{食|た}べてください。 | Please chew your food well.
+## vocab-food-5 | Shopping and gifts
+uriba|売り場|うりば|sales floor (in a shop)
+= {靴|くつ}の[[{売|う}り{場|ば}]]は{三階|さんがい}です。 | The shoe department is on the third floor.
+nedan|値段|ねだん|price
+= この{店|みせ}は[[{値段|ねだん}]]が{高|たか}いです。 | The prices at this shop are high.
+otsuri|おつり||change (money back)
+= [[おつり]]は{二百円|にひゃくえん}です。 | Your change is 200 yen.
+reji|レジ||cash register
+= [[レジ]]の{前|まえ}に{人|ひと}が{並|なら}んでいます。 | People are queueing at the cash register.
+suupaa|スーパー||supermarket
+= [[スーパー]]で{野菜|やさい}を{買|か}いました。 | I bought vegetables at the supermarket.
+harau|払う|はらう|to pay|v5
+= カードで[[{払|はら}って]]もいいですか。 | May I pay by card?
+## vocab-food-6 | Presents
+omiyage|お土産|おみやげ|souvenir
+= {京都|きょうと}で[[お{土産|みやげ}]]を{買|か}いました。 | I bought souvenirs in Kyoto.
+okurimono|贈り物|おくりもの|gift
+= [[{贈|おく}り{物|もの}]]をきれいな{紙|かみ}で{包|つつ}みました。 | I wrapped the gift in pretty paper.
+purezento|プレゼント||present
+= {誕生日|たんじょうび}に[[プレゼント]]をもらいました。 | I got a present for my birthday.
+oiwai|お祝い|おいわい|celebration; congratulatory gift
+= {姉|あね}の{結婚|けっこん}の[[お{祝|いわ}い]]をしました。 | We celebrated my older sister's wedding.
+orei|お礼|おれい|thanks; thank-you gift
+= [[お{礼|れい}]]の{手紙|てがみ}を{書|か}きました。 | I wrote a thank-you letter.
+omimai|お見舞い|おみまい|visit to someone who is ill
+= {病院|びょういん}へ{友達|ともだち}の[[お{見舞|みま}い]]に{行|い}きました。 | I went to the hospital to visit a friend who was ill.
+
+# body | Clothes, body and health
+## vocab-clothes-1 | Clothes
+kimono|着物|きもの|kimono
+= {成人式|せいじんしき}で[[{着物|きもの}]]を{着|き}ました。 | I wore a kimono at the coming-of-age ceremony.
+shitagi|下着|したぎ|underwear
+= {旅行|りょこう}に[[{下着|したぎ}]]を{三枚|さんまい}{持|も}っていきます。 | I'm taking three sets of underwear on the trip.
+tebukuro|手袋|てぶくろ|gloves
+= {寒|さむ}いので[[{手袋|てぶくろ}]]をしています。 | It's cold, so I'm wearing gloves.
+yubiwa|指輪|ゆびわ|ring (jewellery)
+= {妻|つま}に[[{指輪|ゆびわ}]]をあげました。 | I gave my wife a ring.
+akusesarii|アクセサリー||accessory (jewellery)
+= {姉|あね}は[[アクセサリー]]を{作|つく}るのが{趣味|しゅみ}です。 | My older sister's hobby is making jewellery.
+suutsu|スーツ||suit
+= {面接|めんせつ}には[[スーツ]]を{着|き}て{行|い}きます。 | I'll wear a suit to the interview.
+sandaru|サンダル||sandals
+= {夏|なつ}は[[サンダル]]をはきます。 | I wear sandals in summer.
+kinu|絹|きぬ|silk
+= これは[[{絹|きぬ}]]のネクタイです。 | This is a silk tie.
+momen|木綿|もめん|cotton
+= [[{木綿|もめん}]]のシャツは{洗|あら}いやすいです。 | Cotton shirts are easy to wash.
+kakkou|格好|かっこう|appearance; how you look
+= その[[{格好|かっこう}]]で{出|で}かけるんですか。 | Are you going out dressed like that?
+## vocab-body-1 | The body
+kami-hair|髪|かみ|hair (on the head)
+= {妹|いもうと}は[[{髪|かみ}]]が{長|なが}いです。 | My younger sister has long hair.
+hige|ひげ||beard; moustache
+= {父|ちち}は{毎朝|まいあさ}[[ひげ]]をそります。 | My father shaves every morning.
+kubi|首|くび|neck
+= {長|なが}い{時間|じかん}パソコンを{使|つか}って、[[{首|くび}]]が{痛|いた}いです。 | I've used the computer for so long that my neck hurts.
+nodo|喉|のど|throat
+= [[{喉|のど}]]が{渇|かわ}きました。 | I'm thirsty.
+senaka|背中|せなか|back (of the body)
+= [[{背中|せなか}]]が{痛|いた}くて{眠|ねむ}れません。 | My back hurts so much I can't sleep.
+ude|腕|うで|arm
+= {重|おも}い{荷物|にもつ}を{持|も}って、[[{腕|うで}]]が{疲|つか}れました。 | My arms are tired from carrying heavy bags.
+yubi|指|ゆび|finger
+= ナイフで[[{指|ゆび}]]を{切|き}ってしまいました。 | I cut my finger with a knife.
+ke|毛|け|hair (on the body); fur
+= うちの{猫|ねこ}は[[{毛|け}]]が{長|なが}いです。 | Our cat has long fur.
+chi|血|ち|blood
+= {転|ころ}んで、{足|あし}から[[{血|ち}]]が{出|で}ました。 | I fell over and my leg was bleeding.
+## vocab-health-1 | Health
+netsu|熱|ねつ|fever; heat
+= [[{熱|ねつ}]]があるので、{今日|きょう}は{休|やす}みます。 | I have a fever, so I'm staying home today.
+chuusha|注射|ちゅうしゃ|injection|ns
+= {病院|びょういん}で[[{注射|ちゅうしゃ}]]をしてもらいました。 | I got an injection at the hospital.
+nyuuin|入院|にゅういん|going into hospital|ns
+= {祖父|そふ}は{先週|せんしゅう}から[[{入院|にゅういん}]]しています。 | My grandfather has been in hospital since last week.
+taiin|退院|たいいん|leaving hospital|ns
+= {母|はは}は{明日|あした}[[{退院|たいいん}]]します。 | My mother is coming out of hospital tomorrow.
+kega|けが||injury|ns
+= サッカーをして{足|あし}に[[けが]]をしました。 | I hurt my leg playing football.
+guai|具合|ぐあい|condition (how you are)
+= お{体|からだ}の[[{具合|ぐあい}]]はいかがですか。 | How are you feeling?
+naoru-heal|治る|なおる|to get better (illness)|v5
+= {風邪|かぜ}はもう[[{治|なお}りました]]。 | My cold is better now.
+yaseru|痩せる|やせる|to lose weight|v1
+= {毎日|まいにち}{歩|ある}いて、{三|さん}キロ[[{痩|や}せました]]。 | I lost three kilos by walking every day.
+futoru|太る|ふとる|to put on weight|v5
+= {甘|あま}い{物|もの}を{食|た}べすぎて[[{太|ふと}りました]]。 | I put on weight from eating too many sweets.
+nemui|眠い|ねむい|sleepy|ai
+= {昨日|きのう}{遅|おそ}く{寝|ね}たので、[[{眠|ねむ}い]]です。 | I went to bed late last night, so I'm sleepy.
+nemuru|眠る|ねむる|to fall asleep; to sleep soundly|v5
+= {赤|あか}ちゃんはぐっすり[[{眠|ねむ}って]]います。 | The baby is sound asleep.
+
+# town | Town and places
+## vocab-town-1 | Town 1
+shi-city|市|し|city
+= {横浜|よこはま}[[{市|し}]]に{住|す}んでいます。 | I live in Yokohama City.
+ku-ward|区|く|ward (of a city)
+= {私|わたし}の{会社|かいしゃ}は{東京|とうきょう}の{港|みなと}[[{区|く}]]にあります。 | My company is in Minato Ward, Tokyo.
+to-metropolis|都|と|metropolis (Tokyo)
+= {東京|とうきょう}[[{都|と}]]の{人口|じんこう}は{多|おお}いです。 | Tokyo has a large population.
+kougai|郊外|こうがい|suburbs
+= {家族|かぞく}と[[{郊外|こうがい}]]の{家|いえ}に{住|す}んでいます。 | I live with my family in a house in the suburbs.
+inaka|田舎|いなか|the countryside; hometown
+= {夏休|なつやす}みに[[{田舎|いなか}]]へ{帰|かえ}ります。 | I'm going back to my hometown for the summer holiday.
+biru|ビル||building (multi-storey)
+= {駅|えき}の{前|まえ}に{新|あたら}しい[[ビル]]が{建|た}ちました。 | A new building has gone up in front of the station.
+jinja|神社|じんじゃ|Shinto shrine
+= お{正月|しょうがつ}に[[{神社|じんじゃ}]]へ{行|い}きました。 | I went to a shrine at New Year.
+tera|寺|てら|Buddhist temple
+= {京都|きょうと}には{古|ふる}いお[[{寺|てら}]]がたくさんあります。 | Kyoto has many old temples.
+kyoukai|教会|きょうかい|church
+= {日曜日|にちようび}に[[{教会|きょうかい}]]へ{行|い}きます。 | I go to church on Sundays.
+## vocab-town-2 | Town 2
+kaijou|会場|かいじょう|venue
+= コンサートの[[{会場|かいじょう}]]は{人|ひと}でいっぱいでした。 | The concert venue was packed.
+shinbunsha|新聞社|しんぶんしゃ|newspaper company
+= {兄|あに}は[[{新聞社|しんぶんしゃ}]]で{働|はたら}いています。 | My older brother works for a newspaper.
+tokoya|床屋|とこや|barber
+= [[{床屋|とこや}]]で{髪|かみ}を{切|き}ってもらいました。 | I had my hair cut at the barber's.
+esukareetaa|エスカレーター||escalator
+= [[エスカレーター]]で{二階|にかい}へ{上|あ}がりました。 | I went up to the second floor on the escalator.
+basho|場所|ばしょ|location; site
+= パーティーの[[{場所|ばしょ}]]を{教|おし}えてください。 | Please tell me where the party is.
+kaigan|海岸|かいがん|coast; seashore
+= [[{海岸|かいがん}]]を{散歩|さんぽ}しました。 | I took a walk along the coast.
+shima|島|しま|island
+= この[[{島|しま}]]には{車|くるま}がありません。 | There are no cars on this island.
+mizuumi|湖|みずうみ|lake
+= [[{湖|みずうみ}]]で{魚|さかな}を{釣|つ}りました。 | I caught fish in the lake.
+## vocab-town-3 | The wider world
+amerika|アメリカ||America
+= {兄|あに}は[[アメリカ]]に{留学|りゅうがく}しています。 | My older brother is studying in America.
+ajia|アジア||Asia
+= [[アジア]]の{国|くに}をいろいろ{旅行|りょこう}しました。 | I travelled around various countries in Asia.
+afurika|アフリカ||Africa
+= [[アフリカ]]で{動物|どうぶつ}の{写真|しゃしん}を{撮|と}りたいです。 | I want to take photos of animals in Africa.
+seiyou|西洋|せいよう|the West (Europe and America)
+= この{町|まち}には[[{西洋|せいよう}]]の{古|ふる}い{建物|たてもの}があります。 | This town has old Western-style buildings.
+sekai|世界|せかい|world
+= [[{世界|せかい}]]で{一番|いちばん}{高|たか}い{山|やま}はどこですか。 | Where is the highest mountain in the world?
+kokusai|国際|こくさい|international
+= {大阪|おおさか}で[[{国際|こくさい}]]{会議|かいぎ}がありました。 | There was an international conference in Osaka.
+toukyou|東京|とうきょう|Tokyo
+= [[{東京|とうきょう}]]には{人|ひと}がたくさん{住|す}んでいます。 | Lots of people live in Tokyo.
+kyouto|京都|きょうと|Kyoto
+= {秋|あき}の[[{京都|きょうと}]]はとてもきれいです。 | Kyoto is lovely in autumn.
+
+# nature | Nature and weather
+## vocab-nature-1 | Weather
+tenkiyohou|天気予報|てんきよほう|weather forecast
+= [[{天気予報|てんきよほう}]]によると、{明日|あした}は{雨|あめ}です。 | According to the weather forecast, it will rain tomorrow.
+taifuu|台風|たいふう|typhoon
+= [[{台風|たいふう}]]で{電車|でんしゃ}が{止|と}まりました。 | The trains stopped because of the typhoon.
+jishin|地震|じしん|earthquake
+= {昨日|きのう}の{夜|よる}、[[{地震|じしん}]]がありました。 | There was an earthquake last night.
+kaji|火事|かじ|fire (a building on fire)
+= {近所|きんじょ}で[[{火事|かじ}]]がありました。 | There was a fire in my neighbourhood.
+kumo|雲|くも|cloud
+= {空|そら}に[[{雲|くも}]]が{一|ひと}つもありません。 | There isn't a single cloud in the sky.
+hoshi|星|ほし|star
+= {田舎|いなか}では[[{星|ほし}]]がたくさん{見|み}えます。 | In the countryside you can see lots of stars.
+hikari|光|ひかり|light (rays)
+= {窓|まど}から{月|つき}の[[{光|ひかり}]]が{入|はい}ってきます。 | Moonlight is coming in through the window.
+kuuki|空気|くうき|air
+= {山|やま}の[[{空気|くうき}]]はきれいです。 | The mountain air is clean.
+kisetsu|季節|きせつ|season
+= どの[[{季節|きせつ}]]が{一番|いちばん}{好|す}きですか。 | Which season do you like best?
+## vocab-nature-2 | Nature
+mori|森|もり|forest
+= [[{森|もり}]]の{中|なか}を{歩|ある}きました。 | I walked through the forest.
+hayashi|林|はやし|woods
+= {家|いえ}の{後|うし}ろに{小|ちい}さい[[{林|はやし}]]があります。 | There's a small wood behind the house.
+ishi|石|いし|stone
+= {川|かわ}に[[{石|いし}]]を{投|な}げました。 | I threw a stone into the river.
+suna|砂|すな|sand
+= {靴|くつ}の{中|なか}に[[{砂|すな}]]が{入|はい}りました。 | I got sand in my shoes.
+kusa|草|くさ|grass
+= {庭|にわ}の[[{草|くさ}]]を{取|と}りました。 | I pulled the weeds in the garden.
+ha-leaf|葉|は|leaf
+= {秋|あき}になると、[[{葉|は}]]が{赤|あか}くなります。 | In autumn the leaves turn red.
+eda|枝|えだ|branch
+= {風|かぜ}で{木|き}の[[{枝|えだ}]]が{折|お}れました。 | A branch snapped off the tree in the wind.
+mushi|虫|むし|insect
+= {夏|なつ}の{夜|よる}は[[{虫|むし}]]が{鳴|な}いています。 | Insects chirp on summer nights.
+kotori|小鳥|ことり|small bird
+= {木|き}の{上|うえ}で[[{小鳥|ことり}]]が{歌|うた}っています。 | Little birds are singing in the tree.
+hi-fire|火|ひ|fire; flame
+= ガスの[[{火|ひ}]]を{小|ちい}さくしてください。 | Please turn the gas flame down.
+## vocab-nature-3 | What the weather does
+hieru|冷える|ひえる|to get cold|v1
+= {夜|よる}になって、{急|きゅう}に[[{冷|ひ}えて]]きました。 | It suddenly got cold once night fell.
+kureru-dark|暮れる|くれる|to get dark|v1
+= {冬|ふゆ}は{早|はや}く{日|ひ}が[[{暮|く}れます]]。 | It gets dark early in winter.
+hikaru|光る|ひかる|to shine|v5
+= {空|そら}で{何|なに}か[[{光|ひか}って]]います。 | Something is shining in the sky.
+yureru|揺れる|ゆれる|to shake; to sway|v1
+= {地震|じしん}で{家|いえ}が[[{揺|ゆ}れました]]。 | The house shook in the earthquake.
+yamu|止む|やむ|to stop (rain, wind)|v5
+= {雨|あめ}が[[{止|や}んだら]]、{出|で}かけましょう。 | Let's go out when the rain stops.
+kawaku|乾く|かわく|to dry|v5
+= {洗濯物|せんたくもの}がもう[[{乾|かわ}きました]]。 | The washing has already dried.
+nureru|濡れる|ぬれる|to get wet|v1
+= {傘|かさ}がなくて、[[{濡|ぬ}れて]]しまいました。 | I didn't have an umbrella, so I got wet.
+
+# describing | Describing things
+## vocab-describing-1 | Describing 1
+utsukushii|美しい|うつくしい|beautiful|ai
+= この{島|しま}の{海|うみ}はとても[[{美|うつく}しい]]です。 | The sea around this island is very beautiful.
+subarashii|素晴らしい|すばらしい|wonderful|ai
+= {昨日|きのう}のコンサートは[[{素晴|すば}らしかった]]です。 | Yesterday's concert was wonderful.
+sugoi|すごい||amazing|ai
+= {一日|いちにち}で{本|ほん}を{三冊|さんさつ}も{読|よ}んだんですか。[[すごい]]ですね。 | You read three books in one day? That's amazing.
+hidoi|ひどい||terrible; cruel|ai
+= {昨日|きのう}は[[ひどい]]{雨|あめ}でした。 | There was terrible rain yesterday.
+okashii|おかしい||strange; funny|ai
+= この{機械|きかい}は{音|おと}が[[おかしい]]です。 | This machine is making a strange noise.
+mezurashii|珍しい|めずらしい|rare; unusual|ai
+= {東京|とうきょう}で{雪|ゆき}が{降|ふ}るのは[[{珍|めずら}しい]]です。 | It's unusual for it to snow in Tokyo.
+kibishii|厳しい|きびしい|strict; severe|ai
+= {田中|たなか}{先生|せんせい}はとても[[{厳|きび}しい]]です。 | Mr. Tanaka is a very strict teacher.
+yasashii-kind|優しい|やさしい|kind; gentle|ai
+= {祖母|そぼ}はいつも[[{優|やさ}しい]]です。 | My grandmother is always kind.
+tadashii|正しい|ただしい|correct|ai
+= [[{正|ただ}しい]]{答|こた}えを{選|えら}んでください。 | Please choose the correct answer.
+## vocab-describing-2 | Describing 2
+komakai|細かい|こまかい|fine; detailed|ai
+= [[{細|こま}かい]]お{金|かね}がありません。 | I don't have any small change.
+fukai|深い|ふかい|deep|ai
+= この{川|かわ}は[[{深|ふか}い]]ので、{泳|およ}がないでください。 | This river is deep, so please don't swim in it.
+asai|浅い|あさい|shallow|ai
+= {子|こ}どもは[[{浅|あさ}い]]プールで{遊|あそ}んでいます。 | The children are playing in the shallow pool.
+shinsetsu|親切|しんせつ|kind (helpful)|ana
+= {駅|えき}の{人|ひと}が[[{親切|しんせつ}]]に{道|みち}を{教|おし}えてくれました。 | The station staff kindly showed me the way.
+teinei|丁寧|ていねい|polite; careful|ana
+= {先生|せんせい}は[[{丁寧|ていねい}]]に{説明|せつめい}してくれました。 | The teacher explained it carefully.
+nesshin|熱心|ねっしん|keen; enthusiastic|ana
+= {弟|おとうと}は[[{熱心|ねっしん}]]にピアノを{練習|れんしゅう}しています。 | My younger brother practises the piano keenly.
+majime|真面目|まじめ|serious; diligent|ana
+= {山田|やまだ}さんは[[{真面目|まじめ}]]な{学生|がくせい}です。 | Mr. Yamada is a hard-working student.
+sakan|盛ん|さかん|thriving; popular|ana
+= この{町|まち}はサッカーが[[{盛|さか}ん]]です。 | Football is very popular in this town.
+ippai|一杯|いっぱい|full; a lot|adv
+= {冷蔵庫|れいぞうこ}は{食|た}べ{物|もの}で[[{一杯|いっぱい}]]です。 | The fridge is full of food.
+## vocab-describing-3 | Describing 3
+daiji|大事|だいじ|important (to look after)|ana
+= これは{祖父|そふ}にもらった[[{大事|だいじ}]]な{時計|とけい}です。 | This is a precious watch my grandfather gave me.
+hitsuyou|必要|ひつよう|necessary|ana
+= {旅行|りょこう}にパスポートが[[{必要|ひつよう}]]です。 | You need a passport to travel.
+fukuzatsu|複雑|ふくざつ|complicated|ana
+= この{問題|もんだい}は[[{複雑|ふくざつ}]]です。 | This problem is complicated.
+kantan|簡単|かんたん|simple (not complicated)|ana
+= この{料理|りょうり}は[[{簡単|かんたん}]]に{作|つく}れます。 | This dish is simple to make.
+tokubetsu|特別|とくべつ|special|ana
+= {今日|きょう}は[[{特別|とくべつ}]]な{日|ひ}です。 | Today is a special day.
+futsuu|普通|ふつう|ordinary; usual|ana
+= [[{普通|ふつう}]]は{七時|しちじ}に{起|お}きます。 | I usually get up at seven.
+jiyuu|自由|じゆう|free (to choose)|ana
+= {午後|ごご}は[[{自由|じゆう}]]に{見物|けんぶつ}してください。 | Feel free to go sightseeing in the afternoon.
+anzen|安全|あんぜん|safe|ana
+= この{町|まち}は{夜|よる}も[[{安全|あんぜん}]]です。 | This town is safe even at night.
+kiken|危険|きけん|danger; hazard|ana
+= この{川|かわ}で{泳|およ}ぐのは[[{危険|きけん}]]です。 | Swimming in this river is dangerous.
+## vocab-describing-4 | Describing 4
+muri|無理|むり|impossible; unreasonable|ana
+= {一日|いちにち}で{全部|ぜんぶ}{読|よ}むのは[[{無理|むり}]]です。 | It's impossible to read it all in one day.
+tekitou|適当|てきとう|suitable; half-hearted|ana
+= [[{適当|てきとう}]]な{言葉|ことば}を{選|えら}んでください。 | Please choose a suitable word.
+tashika|確か|たしか|certain; if I remember right|ana
+= [[{確|たし}か]]、{会議|かいぎ}は{三時|さんじ}からです。 | If I remember right, the meeting starts at three.
+hen-strange|変|へん|strange; odd|ana
+= この{牛乳|ぎゅうにゅう}は[[{変|へん}]]な{味|あじ}がします。 | This milk tastes strange.
+fuben|不便|ふべん|inconvenient|ana
+= {駅|えき}から{遠|とお}くて[[{不便|ふべん}]]です。 | It's far from the station, which is inconvenient.
+juubun|十分|じゅうぶん|enough|ana
+= お{金|かね}は[[{十分|じゅうぶん}]]あります。 | I have enough money.
+jama|邪魔|じゃま|in the way; a nuisance|ana
+= ここに{自転車|じてんしゃ}を{置|お}くと[[{邪魔|じゃま}]]です。 | A bicycle left here gets in the way.
+kyuu-sudden|急|きゅう|sudden; urgent|ana
+= [[{急|きゅう}]]に{雨|あめ}が{降|ふ}ってきました。 | It suddenly started to rain.
+betsu|別|べつ|separate; different|ana
+= これとは[[{別|べつ}]]のかばんを{見|み}せてください。 | Please show me a different bag from this one.
+dame|だめ||no good; not allowed|ana
+= ここで{写真|しゃしん}を{撮|と}っては[[だめ]]です。 | You're not allowed to take photos here.
+
+# verbs-move | Verbs: moving
+## vocab-verbs-move-1 | Moving 1
+modoru|戻る|もどる|to go back|v5
+= {忘|わす}れ{物|もの}をしたので、{家|いえ}に[[{戻|もど}りました]]。 | I'd forgotten something, so I went back home.
+kayou|通う|かよう|to commute; to attend|v5
+= {妹|いもうと}は{自転車|じてんしゃ}で{学校|がっこう}に[[{通|かよ}って]]います。 | My younger sister cycles to school.
+tooru|通る|とおる|to pass through|v5
+= この{道|みち}は{車|くるま}が[[{通|とお}れません]]。 | Cars can't get through on this road.
+sugiru|過ぎる|すぎる|to pass (time, a place)|v1
+= {約束|やくそく}の{時間|じかん}をもう{十分|じゅっぷん}[[{過|す}ぎました]]。 | It's already ten minutes past the time we agreed.
+susumu|進む|すすむ|to go forward|v5
+= {工事|こうじ}が{予定|よてい}どおりに[[{進|すす}んで]]います。 | The work is going ahead as planned.
+mukau|向かう|むかう|to head for|v5
+= {今|いま}、{駅|えき}に[[{向|む}かって]]います。 | I'm on my way to the station now.
+yoru-dropin|寄る|よる|to drop in|v5
+= {帰|かえ}りに{本屋|ほんや}に[[{寄|よ}りました]]。 | I dropped in at a bookshop on the way home.
+utsuru|移る|うつる|to move (to another place)|v5
+= {来年|らいねん}、{大阪|おおさか}の{会社|かいしゃ}に[[{移|うつ}ります]]。 | Next year I'm moving to a company in Osaka.
+## vocab-verbs-move-2 | Moving 2
+hakobu|運ぶ|はこぶ|to carry|v5
+= この{箱|はこ}を{二階|にかい}に[[{運|はこ}んで]]ください。 | Please carry this box up to the second floor.
+okuru|送る|おくる|to send; to see off|v5
+= {国|くに}の{母|はは}に{荷物|にもつ}を[[{送|おく}りました]]。 | I sent a parcel to my mother back home.
+todokeru|届ける|とどける|to deliver|v1
+= {落|お}ちていた{財布|さいふ}を{交番|こうばん}に[[{届|とど}けました]]。 | I took a wallet I found to the police box.
+mukaeru|迎える|むかえる|to meet (someone arriving)|v1
+= {空港|くうこう}まで{友達|ともだち}を[[{迎|むか}えに]]{行|い}きます。 | I'm going to the airport to meet a friend.
+tsureru|連れる|つれる|to take (someone) along|v1
+= {犬|いぬ}を[[{連|つ}れて]]{散歩|さんぽ}します。 | I take the dog for a walk.
+nigeru|逃げる|にげる|to run away|v1
+= {泥棒|どろぼう}は{車|くるま}で[[{逃|に}げました]]。 | The thief got away by car.
+isogu|急ぐ|いそぐ|to hurry|v5
+= {時間|じかん}がないので、[[{急|いそ}いで]]ください。 | There's no time, so please hurry.
+okureru|遅れる|おくれる|to be late|v1
+= {電車|でんしゃ}が[[{遅|おく}れて]]います。 | The train is running late.
+maniau|間に合う|まにあう|to be in time|v5
+= {走|はし}ったので、{電車|でんしゃ}に[[{間|ま}に{合|あ}いました]]。 | I ran, so I made the train.
+## vocab-verbs-move-3 | Moving 3
+suberu|滑る|すべる|to slip; to ski|v5
+= {雪|ゆき}の{道|みち}で[[{滑|すべ}って]]{転|ころ}びました。 | I slipped and fell on the snowy road.
+agaru|上がる|あがる|to go up; to rise|v5
+= {物|もの}の{値段|ねだん}が[[{上|あ}がって]]います。 | Prices are going up.
+sagaru|下がる|さがる|to go down; to fall|v5
+= {夜|よる}になって{気温|きおん}が[[{下|さ}がりました]]。 | The temperature fell when night came.
+sageru|下げる|さげる|to lower|v1
+= エアコンの{温度|おんど}を{少|すこ}し[[{下|さ}げて]]ください。 | Please turn the air conditioner down a little.
+ugoku|動く|うごく|to move; to work (machine)|v5
+= この{時計|とけい}は[[{動|うご}いて]]いません。 | This clock has stopped.
+mawaru|回る|まわる|to turn round|v5
+= {地球|ちきゅう}は{太陽|たいよう}の{周|まわ}りを[[{回|まわ}って]]います。 | The earth goes round the sun.
+mawasu|回す|まわす|to turn (something)|v5
+= かぎを{右|みぎ}に[[{回|まわ}して]]ください。 | Please turn the key to the right.
+komu|込む|こむ|to be crowded|v5
+= {朝|あさ}の{電車|でんしゃ}はとても[[{込|こ}んで]]います。 | Morning trains are very crowded.
+suku|空く|すく|to become less crowded|v5
+= お{昼|ひる}を{過|す}ぎると、{店|みせ}が[[{空|す}いて]]きます。 | The shop gets quieter after lunchtime.
+aku-vacant|空く|あく|to become free (seat, room)|v5
+= {隣|となり}の{席|せき}は[[{空|あ}いて]]いますか。 | Is the seat next to you free?
+
+# verbs-change | Verbs: changing, breaking, fixing
+## vocab-verbs-change-1 | Change 1
+kawaru|変わる|かわる|to change (by itself)|v5
+= {住所|じゅうしょ}が[[{変|か}わりました]]。 | My address has changed.
+kaeru-change|変える|かえる|to change (something)|v1
+= {髪|かみ}の{色|いろ}を[[{変|か}えました]]。 | I changed my hair colour.
+fueru|増える|ふえる|to increase|v1
+= {日本|にほん}に{来|く}る{外国人|がいこくじん}が[[{増|ふ}えて]]います。 | More and more foreigners are coming to Japan.
+nakunaru-lose|無くなる|なくなる|to be lost; to run out|v5
+= {冷蔵庫|れいぞうこ}の{牛乳|ぎゅうにゅう}が[[{無|な}くなりました]]。 | We've run out of milk.
+nakunaru-die|亡くなる|なくなる|to pass away|v5
+= {去年|きょねん}、{祖父|そふ}が[[{亡|な}くなりました]]。 | My grandfather passed away last year.
+nokoru|残る|のこる|to remain|v5
+= {料理|りょうり}がたくさん[[{残|のこ}って]]います。 | There's a lot of food left over.
+tariru|足りる|たりる|to be enough|v1
+= {千円|せんえん}で[[{足|た}りますか]]。 | Will 1,000 yen be enough?
+tasu|足す|たす|to add|v5
+= {塩|しお}を{少|すこ}し[[{足|た}して]]ください。 | Please add a little more salt.
+## vocab-verbs-change-2 | Change 2
+tsuzuku|続く|つづく|to continue (by itself)|v5
+= {雨|あめ}が{一週間|いっしゅうかん}[[{続|つづ}いて]]います。 | It has been raining for a week.
+tsuzukeru|続ける|つづける|to continue (something)|v1
+= {日本語|にほんご}の{勉強|べんきょう}を[[{続|つづ}けて]]います。 | I'm keeping up my Japanese studies.
+kimaru|決まる|きまる|to be decided|v5
+= {旅行|りょこう}の{日|ひ}が[[{決|き}まりました]]。 | The date of the trip has been fixed.
+kimeru|決める|きめる|to decide|v1
+= {夏休|なつやす}みにどこへ{行|い}くか[[{決|き}めましょう]]。 | Let's decide where to go for the summer holiday.
+hajimeru|始める|はじめる|to begin (something)|v1
+= {九時|くじ}に{会議|かいぎ}を[[{始|はじ}めます]]。 | We'll start the meeting at nine.
+yameru|止める|やめる|to quit; to give up|v1
+= {父|ちち}はたばこを[[{止|や}めました]]。 | My father gave up smoking.
+tomeru|止める|とめる|to stop (something)|v1
+= {家|いえ}の{前|まえ}に{車|くるま}を[[{止|と}めないで]]ください。 | Please don't park in front of the house.
+sumu-finish|済む|すむ|to be finished|v5
+= {宿題|しゅくだい}が[[{済|す}んだら]]、{遊|あそ}びに{行|い}ってもいいです。 | Once your homework is done, you can go out to play.
+## vocab-verbs-change-3 | Breaking and fixing
+naoru-fix|直る|なおる|to be repaired|v5
+= パソコンがやっと[[{直|なお}りました]]。 | The computer has finally been fixed.
+naosu|直す|なおす|to repair; to correct|v5
+= {先生|せんせい}が{作文|さくぶん}を[[{直|なお}して]]くれました。 | The teacher corrected my essay.
+kowareru|壊れる|こわれる|to break (by itself)|v1
+= {時計|とけい}が[[{壊|こわ}れて]]しまいました。 | My watch has broken.
+kowasu|壊す|こわす|to break (something)|v5
+= {弟|おとうと}が{私|わたし}のカメラを[[{壊|こわ}しました]]。 | My younger brother broke my camera.
+wareru|割れる|われる|to crack; to shatter|v1
+= {窓|まど}のガラスが[[{割|わ}れました]]。 | The window pane cracked.
+oreru|折れる|おれる|to snap (bones, sticks)|v1
+= {強|つよ}い{風|かぜ}で{木|き}が[[{折|お}れました]]。 | The tree snapped in the strong wind.
+oru|折る|おる|to fold; to break (a bone)|v5
+= {紙|かみ}を{半分|はんぶん}に[[{折|お}って]]ください。 | Please fold the paper in half.
+taoreru|倒れる|たおれる|to fall over|v1
+= {地震|じしん}で{本棚|ほんだな}が[[{倒|たお}れました]]。 | The bookshelf fell over in the earthquake.
+koshou|故障|こしょう|breakdown (machine)|ns
+= エレベーターが[[{故障|こしょう}]]しています。 | The elevator is out of order.
+## vocab-verbs-change-4 | Falling, ringing, waking
+yogoreru|汚れる|よごれる|to get dirty|v1
+= {雨|あめ}の{中|なか}を{歩|ある}いて、{靴|くつ}が[[{汚|よご}れました]]。 | My shoes got dirty walking in the rain.
+ochiru|落ちる|おちる|to fall; to drop|v1
+= {机|つくえ}からペンが[[{落|お}ちました]]。 | A pen fell off the desk.
+otosu|落とす|おとす|to drop (something)|v5
+= どこかで{財布|さいふ}を[[{落|お}として]]しまいました。 | I've dropped my wallet somewhere.
+naru-ring|鳴る|なる|to ring; to sound|v5
+= {電話|でんわ}が[[{鳴|な}って]]いますよ。 | The phone is ringing.
+tsuku-light|点く|つく|to come on (light)|v5
+= {部屋|へや}の{電気|でんき}が[[{点|つ}いて]]います。 | The light in the room is on.
+okosu|起こす|おこす|to wake (someone)|v5
+= {明日|あした}は{六時|ろくじ}に[[{起|お}こして]]ください。 | Please wake me at six tomorrow.
+ikiru|生きる|いきる|to live (be alive)|v1
+= {祖母|そぼ}は{百歳|ひゃくさい}まで[[{生|い}きました]]。 | My grandmother lived to a hundred.
+okonau|行う|おこなう|to hold; to carry out|v5
+= {試験|しけん}は{三階|さんがい}の{教室|きょうしつ}で[[{行|おこな}います]]。 | The exam will be held in a classroom on the third floor.
+
+# verbs-hands | Verbs: using your hands
+## vocab-verbs-hands-1 | Hands 1
+hirou|拾う|ひろう|to pick up|v5
+= {道|みち}で{百円|ひゃくえん}を[[{拾|ひろ}いました]]。 | I found 100 yen in the street.
+suteru|捨てる|すてる|to throw away|v1
+= {古|ふる}い{雑誌|ざっし}を[[{捨|す}てました]]。 | I threw away some old magazines.
+atsumeru|集める|あつめる|to collect|v1
+= {弟|おとうと}は{切手|きって}を[[{集|あつ}めて]]います。 | My younger brother collects stamps.
+atsumaru|集まる|あつまる|to gather (come together)|v5
+= {九時|くじ}に{駅|えき}の{前|まえ}に[[{集|あつ}まって]]ください。 | Please gather in front of the station at nine.
+tsutsumu|包む|つつむ|to wrap|v5
+= プレゼントをきれいな{紙|かみ}で[[{包|つつ}みました]]。 | I wrapped the present in pretty paper.
+kazaru|飾る|かざる|to decorate|v5
+= {部屋|へや}に{花|はな}を[[{飾|かざ}りました]]。 | I decorated the room with flowers.
+ueru|植える|うえる|to plant|v1
+= {庭|にわ}に{木|き}を[[{植|う}えました]]。 | I planted a tree in the garden.
+sodateru|育てる|そだてる|to bring up; to grow|v1
+= {祖母|そぼ}は{野菜|やさい}を[[{育|そだ}てて]]います。 | My grandmother grows vegetables.
+## vocab-verbs-hands-2 | Hands 2
+tateru-build|建てる|たてる|to build|v1
+= {父|ちち}は{田舎|いなか}に{家|いえ}を[[{建|た}てました]]。 | My father built a house in the countryside.
+tateru-stand|立てる|たてる|to stand (something) up|v1
+= {夏休|なつやす}みの{計画|けいかく}を[[{立|た}てました]]。 | I made plans for the summer holiday.
+nageru|投げる|なげる|to throw|v1
+= ボールを[[{投|な}げて]]ください。 | Please throw the ball.
+utsu|打つ|うつ|to hit|v5
+= {転|ころ}んで{頭|あたま}を[[{打|う}ちました]]。 | I fell and hit my head.
+utsusu|写す|うつす|to copy|v5
+= {友達|ともだち}のノートを[[{写|うつ}させて]]もらいました。 | My friend let me copy her notes.
+torikaeru|取り替える|とりかえる|to exchange; to replace|v1
+= {電池|でんち}を{新|あたら}しいのと[[{取|と}り{替|か}えました]]。 | I replaced the batteries with new ones.
+sawaru|触る|さわる|to touch|v5
+= {作品|さくひん}に[[{触|さわ}らないで]]ください。 | Please don't touch the exhibits.
+tsuru|釣る|つる|to fish|v5
+= {父|ちち}と{川|かわ}で{魚|さかな}を[[{釣|つ}りました]]。 | I went fishing in the river with my father.
+fumu|踏む|ふむ|to step on|v5
+= {電車|でんしゃ}で{足|あし}を[[{踏|ふ}まれました]]。 | Someone stepped on my foot on the train.
+nusumu|盗む|ぬすむ|to steal|v5
+= {自転車|じてんしゃ}を[[{盗|ぬす}まれました]]。 | My bicycle was stolen.
+tsukamaeru|捕まえる|つかまえる|to catch|v1
+= {警察|けいさつ}が{泥棒|どろぼう}を[[{捕|つか}まえました]]。 | The police caught the thief.
+
+# verbs-mind | Verbs: thinking and noticing
+## vocab-verbs-mind-1 | Thinking 1
+omou|思う|おもう|to think|v5
+= {明日|あした}は{晴|は}れると[[{思|おも}います]]。 | I think it will be sunny tomorrow.
+kangaeru|考える|かんがえる|to think about; to consider|v1
+= {将来|しょうらい}のことをよく[[{考|かんが}えて]]ください。 | Please think carefully about your future.
+omoidasu|思い出す|おもいだす|to recall|v5
+= この{歌|うた}を{聞|き}くと、{子|こ}どもの{頃|ころ}を[[{思|おも}い{出|だ}します]]。 | This song reminds me of my childhood.
+shiraberu|調べる|しらべる|to look up; to investigate|v1
+= {分|わ}からない{言葉|ことば}を{辞書|じしょ}で[[{調|しら}べました]]。 | I looked up the words I didn't know in a dictionary.
+kuraberu|比べる|くらべる|to compare|v1
+= {二|ふた}つの{店|みせ}の{値段|ねだん}を[[{比|くら}べました]]。 | I compared the prices at the two shops.
+erabu|選ぶ|えらぶ|to choose|v5
+= {好|す}きな{色|いろ}を[[{選|えら}んで]]ください。 | Please pick the colour you like.
+machigaeru|間違える|まちがえる|to make a mistake|v1
+= {電車|でんしゃ}を[[{間違|まちが}えて]]しまいました。 | I got on the wrong train.
+niru|似る|にる|to look like|v1
+= {娘|むすめ}は{母親|ははおや}によく[[{似|に}て]]います。 | My daughter looks a lot like her mother.
+## vocab-verbs-mind-2 | Noticing
+au-fit|合う|あう|to fit; to match|v5
+= このシャツはあなたに[[{合|あ}います]]ね。 | This shirt suits you.
+nareru|慣れる|なれる|to get used to|v1
+= {新|あたら}しい{仕事|しごと}にもう[[{慣|な}れました]]か。 | Have you got used to your new job yet?
+mieru|見える|みえる|to be visible|v1
+= {窓|まど}から{富士山|ふじさん}が[[{見|み}えます]]。 | You can see Mt. Fuji from the window.
+kikoeru|聞こえる|きこえる|to be audible|v1
+= {隣|となり}の{部屋|へや}から{音楽|おんがく}が[[{聞|き}こえます]]。 | I can hear music from the room next door.
+mitsukeru|見つける|みつける|to find|v1
+= {公園|こうえん}で{小|ちい}さい{猫|ねこ}を[[{見|み}つけました]]。 | I found a little cat in the park.
+mitsukaru|見つかる|みつかる|to be found|v5
+= なくしたかぎが[[{見|み}つかりました]]。 | The key I lost has been found.
+sagasu|探す|さがす|to look for|v5
+= {駅|えき}の{近|ちか}くでアパートを[[{探|さが}して]]います。 | I'm looking for an apartment near the station.
+yakunitatsu|役に立つ|やくにたつ|to be useful|v5
+= この{辞書|じしょ}はとても[[{役|やく}に{立|た}ちます]]。 | This dictionary is very useful.
+inoru|祈る|いのる|to pray|v5
+= {試験|しけん}に{合格|ごうかく}するように[[{祈|いの}りました]]。 | I prayed that I would pass the exam.
+
+# verbs-people | Verbs: with other people
+## vocab-verbs-people-1 | With people 1
+tsutaeru|伝える|つたえる|to pass on (a message)|v1
+= {田中|たなか}さんに{会議|かいぎ}の{時間|じかん}を[[{伝|つた}えて]]ください。 | Please tell Mr. Tanaka what time the meeting is.
+shiraseru|知らせる|しらせる|to let (someone) know|v1
+= {結果|けっか}が{分|わ}かったら、すぐ[[{知|し}らせて]]ください。 | Let me know as soon as you hear the results.
+tazuneru-ask|尋ねる|たずねる|to ask (a question)|v1
+= {駅|えき}の{人|ひと}に{道|みち}を[[{尋|たず}ねました]]。 | I asked the station staff for directions.
+tazuneru-visit|訪ねる|たずねる|to visit|v1
+= {週末|しゅうまつ}に{先生|せんせい}のお{宅|たく}を[[{訪|たず}ねました]]。 | I visited my teacher's home at the weekend.
+ayamaru|謝る|あやまる|to apologise|v5
+= {友達|ともだち}に[[{謝|あやま}りました]]。 | I apologised to my friend.
+homeru|褒める|ほめる|to praise|v1
+= {先生|せんせい}に{作文|さくぶん}を[[{褒|ほ}められました]]。 | The teacher praised my essay.
+shikaru|叱る|しかる|to scold|v5
+= {子|こ}どもの{頃|ころ}、よく{母|はは}に[[{叱|しか}られました]]。 | My mother often scolded me when I was a child.
+ganbaru|頑張る|がんばる|to do your best|v5
+= {試験|しけん}まで[[{頑張|がんば}ります]]。 | I'll do my best until the exam.
+tetsudau|手伝う|てつだう|to help|v5
+= {母|はは}の{料理|りょうり}を[[{手伝|てつだ}いました]]。 | I helped my mother with the cooking.
+## vocab-verbs-people-2 | With people 2
+sewa|世話|せわ|looking after|ns
+= {旅行|りょこう}の{間|あいだ}、{友達|ともだち}が{猫|ねこ}の[[{世話|せわ}]]をしてくれました。 | A friend looked after my cat while I was away.
+shoukai|紹介|しょうかい|introduction|ns
+= {友達|ともだち}に{兄|あに}を[[{紹介|しょうかい}]]しました。 | I introduced my older brother to my friend.
+shoutai|招待|しょうたい|invitation|ns
+= {結婚式|けっこんしき}に[[{招待|しょうたい}]]されました。 | I've been invited to a wedding.
+aisatsu|挨拶|あいさつ|greeting|ns
+= {朝|あさ}、{近所|きんじょ}の{人|ひと}に[[{挨拶|あいさつ}]]しました。 | I said good morning to a neighbour.
+henji|返事|へんじ|reply|ns
+= {手紙|てがみ}の[[{返事|へんじ}]]を{書|か}きました。 | I wrote a reply to the letter.
+uso|嘘|うそ|lie (untruth)
+= [[{嘘|うそ}]]をついてはいけません。 | You mustn't tell lies.
+wakareru|別れる|わかれる|to part; to break up|v1
+= {駅|えき}で{友達|ともだち}と[[{別|わか}れました]]。 | I said goodbye to my friend at the station.
+kamau|構う|かまう|to mind; to care|v5
+= {私|わたし}は{窓|まど}を{開|あ}けても[[{構|かま}いません]]。 | I don't mind if you open the window.
+## vocab-verbs-people-3 | With people 3
+katsu|勝つ|かつ|to win|v5
+= {昨日|きのう}の{試合|しあい}に[[{勝|か}ちました]]。 | We won yesterday's match.
+makeru|負ける|まける|to lose (a game)|v1
+= {一点|いってん}{差|さ}で[[{負|ま}けました]]。 | We lost by one point.
+sawagu|騒ぐ|さわぐ|to make a noise|v5
+= {夜|よる}は[[{騒|さわ}がないで]]ください。 | Please don't make a noise at night.
+ijimeru|いじめる||to bully|v1
+= {弱|よわ}い{子|こ}を[[いじめて]]はいけません。 | You mustn't bully weaker children.
+kenka|けんか||quarrel; fight|ns
+= {兄弟|きょうだい}で[[けんか]]をしてはいけません。 | Brothers shouldn't fight.
+morau|もらう||to receive|v5
+= {友達|ともだち}に{本|ほん}を[[もらいました]]。 | I got a book from a friend.
+kureru-give|くれる||to give (to me)|v1
+= {祖母|そぼ}がお{菓子|かし}を[[くれました]]。 | My grandmother gave me some sweets.
+ukeru|受ける|うける|to take (an exam); to receive|v1
+= {来月|らいげつ}、{日本語|にほんご}の{試験|しけん}を[[{受|う}けます]]。 | I'm taking a Japanese exam next month.
+## vocab-sport-1 | Sport and fun
+odoru|踊る|おどる|to dance|v5
+= パーティーでみんなで[[{踊|おど}りました]]。 | We all danced at the party.
+odori|踊り|おどり|dance
+= お{祭|まつ}りで{日本|にほん}の[[{踊|おど}り]]を{見|み}ました。 | I watched Japanese dancing at the festival.
+asobi|遊び|あそび|play; fun
+= {今度|こんど}、うちに[[{遊|あそ}び]]に{来|き}てください。 | Come round to my place sometime.
+shiai|試合|しあい|match; game
+= {明日|あした}はサッカーの[[{試合|しあい}]]があります。 | There's a football match tomorrow.
+kyousou|競争|きょうそう|competition|ns
+= {兄|あに}と{走|はし}る[[{競争|きょうそう}]]をしました。 | I raced my older brother.
+suiei|水泳|すいえい|swimming
+= [[{水泳|すいえい}]]は{体|からだ}にいいです。 | Swimming is good for you.
+juudou|柔道|じゅうどう|judo
+= {弟|おとうと}は{毎週|まいしゅう}[[{柔道|じゅうどう}]]を{習|なら}っています。 | My younger brother has judo lessons every week.
+tenisu|テニス||tennis
+= {週末|しゅうまつ}に[[テニス]]をしませんか。 | Would you like to play tennis this weekend?
+undou|運動|うんどう|exercise|ns
+= {毎日|まいにち}{少|すこ}し[[{運動|うんどう}]]したほうがいいです。 | You should get a little exercise every day.
+piano|ピアノ||piano
+= {娘|むすめ}は[[ピアノ]]を{習|なら}っています。 | My daughter has piano lessons.
+
+# study | School and study
+## vocab-study-1 | School and study 1
+shiken|試験|しけん|examination
+= {来週|らいしゅう}、{英語|えいご}の[[{試験|しけん}]]があります。 | I have an English exam next week.
+yoshuu|予習|よしゅう|preparing for a lesson|ns
+= {授業|じゅぎょう}の{前|まえ}に[[{予習|よしゅう}]]をしておきます。 | I prepare before each class.
+fukushuu|復習|ふくしゅう|going over a lesson again|ns
+= {家|いえ}に{帰|かえ}ってから、[[{復習|ふくしゅう}]]しました。 | I went over the lesson after I got home.
+shusseki|出席|しゅっせき|attendance|ns
+= {明日|あした}の{会議|かいぎ}に[[{出席|しゅっせき}]]します。 | I'll attend tomorrow's meeting.
+nyuugaku|入学|にゅうがく|entering a school|ns
+= {弟|おとうと}は{四月|しがつ}に{小学校|しょうがっこう}に[[{入学|にゅうがく}]]します。 | My younger brother starts elementary school in April.
+sotsugyou|卒業|そつぎょう|graduation|ns
+= {来年|らいねん}、{大学|だいがく}を[[{卒業|そつぎょう}]]します。 | I'll graduate from university next year.
+shougakkou|小学校|しょうがっこう|elementary school
+= {妹|いもうと}は[[{小学校|しょうがっこう}]]の{三年生|さんねんせい}です。 | My younger sister is in the third year of elementary school.
+chuugakkou|中学校|ちゅうがっこう|junior high school
+= [[{中学校|ちゅうがっこう}]]で{英語|えいご}を{習|なら}い{始|はじ}めました。 | I started learning English at junior high school.
+koukou|高校|こうこう|high school
+= [[{高校|こうこう}]]まで{自転車|じてんしゃ}で{二十分|にじゅっぷん}です。 | It's twenty minutes to my high school by bike.
+koukousei|高校生|こうこうせい|high school student
+= {兄|あに}は[[{高校生|こうこうせい}]]です。 | My older brother is a high school student.
+## vocab-study-2 | School and study 2
+daigakusei|大学生|だいがくせい|university student
+= [[{大学生|だいがくせい}]]になったら、{一人|ひとり}で{住|す}みたいです。 | When I'm at university, I want to live on my own.
+kougi|講義|こうぎ|lecture
+= {午後|ごご}は{経済|けいざい}の[[{講義|こうぎ}]]があります。 | I have an economics lecture in the afternoon.
+koudou|講堂|こうどう|auditorium
+= {入学式|にゅうがくしき}は[[{講堂|こうどう}]]で{行|おこな}います。 | The entrance ceremony is held in the auditorium.
+kenkyuu|研究|けんきゅう|research|ns
+= {兄|あに}は{大学|だいがく}で{日本|にほん}の{文化|ぶんか}を[[{研究|けんきゅう}]]しています。 | My older brother researches Japanese culture at university.
+kenkyuushitsu|研究室|けんきゅうしつ|professor's office; laboratory
+= {先生|せんせい}の[[{研究室|けんきゅうしつ}]]は{三階|さんがい}です。 | The professor's office is on the third floor.
+senmon|専門|せんもん|speciality; major
+= {私|わたし}の[[{専門|せんもん}]]は{歴史|れきし}です。 | My major is history.
+gakubu|～学部|がくぶ|faculty (of a university)|suf
+= {姉|あね}は{医|い}[[{学部|がくぶ}]]の{学生|がくせい}です。 | My older sister is a medical student.
+seki|席|せき|seat
+= この[[{席|せき}]]に{座|すわ}ってもいいですか。 | May I sit in this seat?
+geshuku|下宿|げしゅく|lodging (a rented room)|ns
+= {大学|だいがく}の{近|ちか}くに[[{下宿|げしゅく}]]しています。 | I rent a room near the university.
+## vocab-study-3 | Subjects
+igaku|医学|いがく|medicine (the science)
+= [[{医学|いがく}]]の{本|ほん}は{難|むずか}しいです。 | Medical books are difficult.
+kagaku|科学|かがく|science
+= {弟|おとうと}は[[{科学|かがく}]]の{雑誌|ざっし}をよく{読|よ}みます。 | My younger brother often reads science magazines.
+suugaku|数学|すうがく|mathematics
+= [[{数学|すうがく}]]の{試験|しけん}は{難|むずか}しかったです。 | The maths exam was hard.
+bungaku|文学|ぶんがく|literature
+= {大学|だいがく}で{日本|にほん}の[[{文学|ぶんがく}]]を{勉強|べんきょう}したいです。 | I want to study Japanese literature at university.
+rekishi|歴史|れきし|history
+= この{町|まち}には{長|なが}い[[{歴史|れきし}]]があります。 | This town has a long history.
+chiri|地理|ちり|geography
+= [[{地理|ちり}]]の{授業|じゅぎょう}で{世界|せかい}の{地図|ちず}を{見|み}ました。 | We looked at a world map in geography class.
+bunpou|文法|ぶんぽう|grammar
+= {日本語|にほんご}の[[{文法|ぶんぽう}]]はそれほど{難|むずか}しくないです。 | Japanese grammar isn't that difficult.
+hatsuon|発音|はつおん|pronunciation|ns
+= {先生|せんせい}に[[{発音|はつおん}]]を{直|なお}してもらいました。 | The teacher corrected my pronunciation.
+kaiwa|会話|かいわ|conversation|ns
+= {毎週|まいしゅう}、{日本人|にほんじん}と[[{会話|かいわ}]]の{練習|れんしゅう}をしています。 | Every week I practise conversation with a Japanese person.
+honyaku|翻訳|ほんやく|translation|ns
+= この{手紙|てがみ}を{英語|えいご}に[[{翻訳|ほんやく}]]してください。 | Please translate this letter into English.
+## vocab-study-4 | Reading and writing
+shousetsu|小説|しょうせつ|novel
+= {寝|ね}る{前|まえ}に[[{小説|しょうせつ}]]を{読|よ}みます。 | I read novels before bed.
+manga|漫画|まんが|comic
+= {電車|でんしゃ}の{中|なか}で[[{漫画|まんが}]]を{読|よ}んでいる{人|ひと}が{多|おお}いです。 | Lots of people read comics on the train.
+nikki|日記|にっき|diary
+= {毎晩|まいばん}[[{日記|にっき}]]をつけています。 | I keep a diary every night.
+jiten|辞典|じてん|reference dictionary
+= {図書館|としょかん}には{大|おお}きい[[{辞典|じてん}]]があります。 | The library has a big reference dictionary.
+ji-letter|字|じ|letter; handwriting
+= {田中|たなか}さんは[[{字|じ}]]がきれいです。 | Ms. Tanaka has neat handwriting.
+ten|点|てん|point; mark (score)
+= {試験|しけん}で{九十|きゅうじゅう}[[{点|てん}]]を{取|と}りました。 | I got 90 points in the test.
+sen-line|線|せん|line
+= {名前|なまえ}の{下|した}に[[{線|せん}]]を{引|ひ}いてください。 | Please draw a line under your name.
+kotae|答え|こたえ|answer (noun)
+= [[{答|こた}え]]を{紙|かみ}に{書|か}いてください。 | Please write your answers on the paper.
+setsumei|説明|せつめい|explanation|ns
+= {使|つか}い{方|かた}を[[{説明|せつめい}]]してください。 | Please explain how to use it.
+tekisuto|テキスト||textbook
+= [[テキスト]]を{忘|わす}れないでください。 | Don't forget your textbook.
+repooto|レポート||report (written)
+= {金曜日|きんようび}までに[[レポート]]を{出|だ}してください。 | Please hand in your report by Friday.
+keshigomu|消しゴム|けしゴム|eraser
+= [[{消|け}しゴム]]を{貸|か}してくれませんか。 | Could you lend me an eraser?
+
+# work | Work and society
+## vocab-work-1 | Jobs
+shachou|社長|しゃちょう|company president
+= [[{社長|しゃちょう}]]は{今|いま}{会議|かいぎ}{中|ちゅう}です。 | The president is in a meeting at the moment.
+buchou|部長|ぶちょう|head of department
+= [[{部長|ぶちょう}]]に{書類|しょるい}を{見|み}せました。 | I showed the papers to the head of department.
+kachou|課長|かちょう|section chief
+= [[{課長|かちょう}]]は{明日|あした}から{出張|しゅっちょう}です。 | The section chief is away on business from tomorrow.
+tenin|店員|てんいん|shop assistant
+= [[{店員|てんいん}]]に{値段|ねだん}を{聞|き}きました。 | I asked the shop assistant the price.
+untenshu|運転手|うんてんしゅ|driver
+= タクシーの[[{運転手|うんてんしゅ}]]に{道|みち}を{教|おし}えました。 | I told the taxi driver the way.
+koumuin|公務員|こうむいん|civil servant
+= {父|ちち}は[[{公務員|こうむいん}]]です。 | My father is a civil servant.
+anaunsaa|アナウンサー||announcer
+= [[アナウンサー]]がニュースを{読|よ}んでいます。 | The announcer is reading the news.
+kangoshi|看護師|かんごし|nurse
+= [[{看護師|かんごし}]]が{注射|ちゅうしゃ}をしてくれました。 | The nurse gave me an injection.
+haisha|歯医者|はいしゃ|dentist
+= {歯|は}が{痛|いた}いので、[[{歯医者|はいしゃ}]]に{行|い}きます。 | My tooth hurts, so I'm going to the dentist.
+kouchou|校長|こうちょう|head teacher
+= [[{校長|こうちょう}]]{先生|せんせい}の{話|はなし}は{長|なが}かったです。 | The head teacher's speech was long.
+## vocab-work-2 | At work
+kaigi|会議|かいぎ|meeting
+= [[{会議|かいぎ}]]は{二時|にじ}から{始|はじ}まります。 | The meeting starts at two.
+kaigishitsu|会議室|かいぎしつ|meeting room
+= [[{会議室|かいぎしつ}]]には{誰|だれ}もいません。 | There's nobody in the meeting room.
+jimusho|事務所|じむしょ|office
+= [[{事務所|じむしょ}]]は{駅|えき}の{近|ちか}くにあります。 | The office is near the station.
+uketsuke|受付|うけつけ|reception desk
+= [[{受付|うけつけ}]]で{名前|なまえ}を{書|か}いてください。 | Please write your name at reception.
+arubaito|アルバイト||part-time job
+= {週末|しゅうまつ}はレストランで[[アルバイト]]をしています。 | I work part-time at a restaurant at weekends.
+paato|パート||part-time work (shifts)
+= {母|はは}はスーパーで[[パート]]をしています。 | My mother works shifts at a supermarket.
+youji|用事|ようじ|errand; something to do
+= {今日|きょう}は[[{用事|ようじ}]]があるので、{早|はや}く{帰|かえ}ります。 | I have something to do today, so I'm leaving early.
+you-business|用|よう|business; matter to attend to
+= {何|なに}か[[{用|よう}]]ですか。 | Is there something you need?
+tsugou|都合|つごう|convenience (whether it suits you)
+= {明日|あした}の{午後|ごご}は[[{都合|つごう}]]がいいです。 | Tomorrow afternoon suits me.
+shikata|仕方|しかた|way (of doing)
+= {雨|あめ}だから、[[{仕方|しかた}]]がありません。 | It's raining, so it can't be helped.
+riyou|利用|りよう|use (of a service)|ns
+= {毎日|まいにち}{図書館|としょかん}を[[{利用|りよう}]]しています。 | I use the library every day.
+## vocab-work-3 | Plans and promises
+keikaku|計画|けいかく|plan|ns
+= {夏休|なつやす}みの[[{計画|けいかく}]]はもう{決|き}まりましたか。 | Have you decided your plans for the summer holiday?
+junbi|準備|じゅんび|preparation|ns
+= {旅行|りょこう}の[[{準備|じゅんび}]]をしています。 | I'm getting ready for the trip.
+youi|用意|ようい|getting ready|ns
+= {晩|ばん}ご{飯|はん}の[[{用意|ようい}]]ができました。 | Dinner is ready.
+shitaku|支度|したく|getting ready (to go out)|ns
+= {早|はや}く[[{支度|したく}]]をしないと、{遅|おく}れますよ。 | If you don't get ready quickly, you'll be late.
+renraku|連絡|れんらく|getting in touch|ns
+= {着|つ}いたら、[[{連絡|れんらく}]]してください。 | Please get in touch when you arrive.
+soudan|相談|そうだん|talking it over; advice|ns
+= {将来|しょうらい}のことを{先生|せんせい}に[[{相談|そうだん}]]しました。 | I talked to my teacher about my future.
+yakusoku|約束|やくそく|promise; appointment|ns
+= {今晩|こんばん}は{友達|ともだち}と{会|あ}う[[{約束|やくそく}]]があります。 | I've arranged to meet a friend tonight.
+keiken|経験|けいけん|experience|ns
+= {外国|がいこく}で{働|はたら}いた[[{経験|けいけん}]]があります。 | I have experience of working abroad.
+shippai|失敗|しっぱい|failure; mistake|ns
+= {一度|いちど}[[{失敗|しっぱい}]]しても、またやってみます。 | Even if I fail once, I'll try again.
+shouchi|承知|しょうち|understanding (I see, sir)|ns
+= 「{明日|あした}{十時|じゅうじ}に{来|き}てください。」「[[{承知|しょうち}]]しました。」 | "Please come at ten tomorrow." "Certainly."
+chuui|注意|ちゅうい|care; warning|ns
+= {車|くるま}に[[{注意|ちゅうい}]]してください。 | Please watch out for cars.
+## vocab-work-4 | Industry
+gijutsu|技術|ぎじゅつ|technology; skill
+= この{会社|かいしゃ}は{新|あたら}しい[[{技術|ぎじゅつ}]]を{持|も}っています。 | This company has new technology.
+koujou|工場|こうじょう|factory
+= {父|ちち}は{車|くるま}の[[{工場|こうじょう}]]で{働|はたら}いています。 | My father works at a car factory.
+seisan|生産|せいさん|production|ns
+= この{工場|こうじょう}ではテレビを[[{生産|せいさん}]]しています。 | This factory makes televisions.
+boueki|貿易|ぼうえき|trade (between countries)
+= {兄|あに}は[[{貿易|ぼうえき}]]の{会社|かいしゃ}に{勤|つと}めています。 | My older brother works for a trading company.
+yushutsu|輸出|ゆしゅつ|export|ns
+= {日本|にほん}は{車|くるま}をたくさん[[{輸出|ゆしゅつ}]]しています。 | Japan exports a lot of cars.
+yunyuu|輸入|ゆにゅう|import|ns
+= この{国|くに}は{米|こめ}を[[{輸入|ゆにゅう}]]しています。 | This country imports rice.
+sangyou|産業|さんぎょう|industry
+= この{町|まち}の{主|おも}な[[{産業|さんぎょう}]]は{観光|かんこう}です。 | The town's main industry is tourism.
+kougyou|工業|こうぎょう|manufacturing
+= この{辺|へん}は[[{工業|こうぎょう}]]が{盛|さか}んです。 | Manufacturing is thriving around here.
+keizai|経済|けいざい|economy
+= {大学|だいがく}で[[{経済|けいざい}]]を{勉強|べんきょう}しています。 | I'm studying economics at university.
+## vocab-work-5 | Society
+shakai|社会|しゃかい|society
+= [[{社会|しゃかい}]]に{出|で}て、もう{三年|さんねん}です。 | It's three years now since I started working.
+seiji|政治|せいじ|politics
+= {父|ちち}は[[{政治|せいじ}]]の{話|はなし}が{好|す}きです。 | My father likes talking about politics.
+houritsu|法律|ほうりつ|law
+= [[{法律|ほうりつ}]]を{守|まも}らなければなりません。 | We must obey the law.
+kisoku|規則|きそく|rule; regulation
+= {学校|がっこう}の[[{規則|きそく}]]は{厳|きび}しいです。 | The school rules are strict.
+bunka|文化|ぶんか|culture
+= {日本|にほん}の[[{文化|ぶんか}]]をもっと{知|し}りたいです。 | I want to know more about Japanese culture.
+sensou|戦争|せんそう|war
+= {祖父|そふ}は[[{戦争|せんそう}]]の{話|はなし}をしてくれました。 | My grandfather told me about the war.
+jinkou|人口|じんこう|population
+= この{町|まち}の[[{人口|じんこう}]]は{減|へ}っています。 | The population of this town is falling.
+kyouiku|教育|きょういく|education
+= {子|こ}どもの[[{教育|きょういく}]]は{大切|たいせつ}です。 | Children's education is important.
+
+# abstract | Ideas, amounts and positions
+## vocab-abstract-1 | Ideas and reasons
+riyuu|理由|りゆう|reason
+= {遅|おく}れた[[{理由|りゆう}]]を{話|はな}してください。 | Please tell me why you were late.
+genin|原因|げんいん|cause
+= {事故|じこ}の[[{原因|げんいん}]]はまだ{分|わ}かりません。 | The cause of the accident is still unknown.
+wake|訳|わけ|why (the reason behind it)
+= {彼|かれ}が{怒|おこ}っている[[{訳|わけ}]]が{分|わ}かりません。 | I don't understand why he's angry.
+baai|場合|ばあい|case; situation
+= {雨|あめ}の[[{場合|ばあい}]]は、{試合|しあい}は{中止|ちゅうし}です。 | If it rains, the match is cancelled.
+kikai|機会|きかい|opportunity
+= {日本語|にほんご}を{話|はな}す[[{機会|きかい}]]があまりありません。 | I don't get many chances to speak Japanese.
+kankei|関係|かんけい|relationship; connection
+= {私|わたし}はその{事故|じこ}と[[{関係|かんけい}]]がありません。 | I have nothing to do with the accident.
+katachi|形|かたち|shape
+= この{石|いし}は{面白|おもしろ}い[[{形|かたち}]]をしています。 | This stone has an interesting shape.
+kawari|代わり|かわり|substitute; instead
+= {父|ちち}の[[{代|か}わり]]に{私|わたし}が{行|い}きます。 | I'll go instead of my father.
+koto|事|こと|thing; matter (abstract)
+= {大切|たいせつ}な[[{事|こと}]]を{話|はな}します。 | I'm going to tell you something important.
+okage|お陰|おかげ|thanks to
+= {先生|せんせい}の[[お{陰|かげ}]]で、{試験|しけん}に{合格|ごうかく}しました。 | Thanks to my teacher, I passed the exam.
+## vocab-abstract-2 | Amounts and limits
+ryouhou|両方|りょうほう|both
+= コーヒーも{紅茶|こうちゃ}も[[{両方|りょうほう}]]{好|す}きです。 | I like both coffee and tea.
+wariai|割合|わりあい|proportion; rate
+= このクラスは{女性|じょせい}の[[{割合|わりあい}]]が{高|たか}いです。 | This class has a high proportion of women.
+bai|倍|ばい|double; ... times as much
+= {値段|ねだん}が{二|に}[[{倍|ばい}]]になりました。 | The price has doubled.
+oku-hundred-million|億|おく|hundred million|num
+= {日本|にほん}の{人口|じんこう}は{約|やく}{一|いち}[[{億|おく}]]{二千万人|にせんまんにん}です。 | Japan's population is about 120 million.
+ijou|以上|いじょう|or more; above
+= {二十歳|はたち}[[{以上|いじょう}]]の{人|ひと}はお{酒|さけ}が{飲|の}めます。 | People aged twenty and over can drink alcohol.
+ika|以下|いか|or less; below
+= {六歳|ろくさい}[[{以下|いか}]]の{子|こ}どもは{無料|むりょう}です。 | Children aged six and under go free.
+inai|以内|いない|within
+= {三十分|さんじゅっぷん}[[{以内|いない}]]に{来|き}てください。 | Please come within thirty minutes.
+igai|以外|いがい|except; other than
+= {日曜日|にちようび}[[{以外|いがい}]]は{毎日|まいにち}{働|はたら}いています。 | I work every day except Sunday.
+## vocab-abstract-3 | Positions
+aida|間|あいだ|between; during
+= {銀行|ぎんこう}と{本屋|ほんや}の[[{間|あいだ}]]に{喫茶店|きっさてん}があります。 | There's a coffee shop between the bank and the bookshop.
+uchi-inside|内|うち|inside; within
+= {明|あか}るい[[{内|うち}]]に{帰|かえ}りましょう。 | Let's go home while it's still light.
+sumi|隅|すみ|corner (inside)
+= {部屋|へや}の[[{隅|すみ}]]に{机|つくえ}を{置|お}きました。 | I put the desk in the corner of the room.
+mannaka|真ん中|まんなか|the very middle
+= {町|まち}の[[{真|ま}ん{中|なか}]]に{公園|こうえん}があります。 | There's a park right in the middle of town.
+mawari|周り|まわり|surroundings; around
+= {家|いえ}の[[{周|まわ}り]]に{木|き}を{植|う}えました。 | I planted trees around the house.
+omote|表|おもて|front; surface
+= {封筒|ふうとう}の[[{表|おもて}]]に{住所|じゅうしょ}を{書|か}いてください。 | Please write the address on the front of the envelope.
+ura|裏|うら|back; reverse side
+= {紙|かみ}の[[{裏|うら}]]に{名前|なまえ}を{書|か}いてください。 | Please write your name on the back of the paper.
+tooku|遠く|とおく|far away; distance
+= [[{遠|とお}く]]に{山|やま}が{見|み}えます。 | You can see mountains in the distance.
+## vocab-abstract-4 | Sound, strength and suffixes
+oto|音|おと|sound
+= {外|そと}で{大|おお}きい[[{音|おと}]]がしました。 | There was a loud noise outside.
+chikara|力|ちから|strength; power
+= {兄|あに}は[[{力|ちから}]]が{強|つよ}いです。 | My older brother is strong.
+ichido|一度|いちど|once
+= {京都|きょうと}へは[[{一度|いちど}]]{行|い}ったことがあります。 | I've been to Kyoto once.
+oki|～おき||every other ...|suf
+= この{薬|くすり}は{一日|いちにち}[[おき]]に{飲|の}んでください。 | Please take this medicine every other day.
+sei-made|～製|せい|made in; made of|suf
+= これは{日本|にほん}[[{製|せい}]]のカメラです。 | This camera was made in Japan.
+dai-fee|～代|だい|charge (for)|suf
+= {今月|こんげつ}は{電気|でんき}[[{代|だい}]]が{高|たか}かったです。 | The electricity bill was high this month.
+kai-meeting|～会|かい|meeting; party|suf
+= {明日|あした}、{会社|かいしゃ}の{飲|の}み[[{会|かい}]]があります。 | There's a work drinks party tomorrow.
+shiki|～式|しき|ceremony; style|suf
+= {来週|らいしゅう}、{姉|あね}の{結婚|けっこん}[[{式|しき}]]があります。 | My older sister's wedding is next week.
+date|～建て|だて|... storeys (building)|suf
+= {駅|えき}の{前|まえ}に{十階|じゅっかい}[[{建|だ}て]]のビルがあります。 | There's a ten-storey building in front of the station.
+ken-houses|～軒|けん|counter for houses|ctr
+= この{道|みち}には{店|みせ}が{三|さん}[[{軒|げん}]]あります。 | There are three shops on this street.
+
+# adverbs | Adverbs and connecting words
+## vocab-adverbs-1 | Adverbs 1
+kanarazu|必ず|かならず|without fail
+= {明日|あした}は[[{必|かなら}ず]]{来|き}てください。 | Please be sure to come tomorrow.
+kitto|きっと||surely
+= {明日|あした}は[[きっと]]{晴|は}れるでしょう。 | It will surely be sunny tomorrow.
+mochiron|もちろん||of course
+= 「{一緒|いっしょ}に{来|き}ますか。」「[[もちろん]]です。」 | "Are you coming with us?" "Of course."
+zehi|是非|ぜひ|by all means
+= [[{是非|ぜひ}]]うちに{遊|あそ}びに{来|き}てください。 | Do come round to our place.
+narubeku|なるべく||as much as possible
+= [[なるべく]]{早|はや}く{帰|かえ}ってきてください。 | Please come back as early as you can.
+dekirudake|できるだけ||as much as you can
+= [[できるだけ]]{毎日|まいにち}{日本語|にほんご}を{話|はな}すようにしています。 | I try to speak Japanese every day as much as I can.
+isshoukenmei|一生懸命|いっしょうけんめい|as hard as you can|adv
+= {試験|しけん}のために[[{一生懸命|いっしょうけんめい}]]{勉強|べんきょう}しました。 | I studied as hard as I could for the exam.
+shikkari|しっかり||firmly; properly
+= [[しっかり]]{食|た}べて、よく{寝|ね}てください。 | Eat properly and get plenty of sleep.
+hakkiri|はっきり||clearly
+= もう{少|すこ}し[[はっきり]]{話|はな}してください。 | Please speak a little more clearly.
+## vocab-adverbs-2 | Adverbs 2
+sukkari|すっかり||completely
+= {約束|やくそく}を[[すっかり]]{忘|わす}れていました。 | I'd completely forgotten our appointment.
+daitai|大体|だいたい|roughly; mostly
+= {話|はなし}は[[{大体|だいたい}]]{分|わ}かりました。 | I understood most of what was said.
+taitei|大抵|たいてい|usually
+= {日曜日|にちようび}は[[{大抵|たいてい}]]{家|いえ}にいます。 | I'm usually at home on Sundays.
+hotondo|ほとんど||almost; hardly (with negative)
+= {宿題|しゅくだい}は[[ほとんど]]{終|お}わりました。 | I've almost finished my homework.
+tokuni|特に|とくに|especially
+= {果物|くだもの}が{好|す}きです。[[{特|とく}に]]りんごが{好|す}きです。 | I like fruit, especially apples.
+hijouni|非常に|ひじょうに|extremely
+= {今日|きょう}は[[{非常|ひじょう}に]]{寒|さむ}いです。 | It's extremely cold today.
+zuibun|随分|ずいぶん|quite (more than expected)
+= [[{随分|ずいぶん}]]{日本語|にほんご}が{上手|じょうず}になりましたね。 | Your Japanese has got a lot better.
+daibu|大分|だいぶ|considerably
+= {病気|びょうき}は[[{大分|だいぶ}]]よくなりました。 | I'm feeling a good deal better.
+nakanaka|中々|なかなか|quite; not easily (with negative)
+= この{問題|もんだい}は[[{中々|なかなか}]]{分|わ}かりません。 | I just can't work this problem out.
+## vocab-adverbs-3 | Adverbs 3
+zenzen|全然|ぜんぜん|(not) at all
+= {昨日|きのう}は[[{全然|ぜんぜん}]]{寝|ね}られませんでした。 | I couldn't sleep at all last night.
+chittomo|ちっとも||(not) one bit
+= この{映画|えいが}は[[ちっとも]]{面白|おもしろ}くないです。 | This movie isn't the least bit interesting.
+kesshite|決して|けっして|never (with negative)
+= この{日|ひ}のことは[[{決|けっ}して]]{忘|わす}れません。 | I will never forget this day.
+sorehodo|それほど||(not) that much
+= {今日|きょう}は[[それほど]]{寒|さむ}くないです。 | It isn't that cold today.
+sonnani|そんなに||(not) so very
+= [[そんなに]]{高|たか}くなかったです。 | It wasn't so very expensive.
+toutou|とうとう||at last; in the end
+= ずっと{待|ま}っていましたが、[[とうとう]]{彼|かれ}は{来|き}ませんでした。 | I waited and waited, but in the end he didn't come.
+yatto|やっと||finally (after effort)
+= [[やっと]]{仕事|しごと}が{終|お}わりました。 | I've finally finished work.
+yahari|やはり|やはり/やっぱり|as expected; after all
+= [[やはり]]{母|はは}の{料理|りょうり}が{一番|いちばん}おいしいです。 | My mother's cooking is the best after all.
+## vocab-adverbs-4 | Adverbs 4
+tatoeba|例えば|たとえば|for example
+= {日本|にほん}の{料理|りょうり}、[[{例|たと}えば]]すしが{好|す}きです。 | I like Japanese food, sushi for example.
+mazu|まず||first of all
+= [[まず]]{手|て}を{洗|あら}ってください。 | First of all, wash your hands.
+dondon|どんどん||rapidly; one after another
+= {日本語|にほんご}が[[どんどん]]{上手|じょうず}になっています。 | My Japanese is improving quickly.
+tamani|たまに||once in a while
+= [[たまに]]{外|そと}で{食事|しょくじ}をします。 | Once in a while I eat out.
+mottomo|最も|もっとも|most
+= {富士山|ふじさん}は{日本|にほん}で[[{最|もっと}も]]{高|たか}い{山|やま}です。 | Mt. Fuji is the highest mountain in Japan.
+moshi|もし||if (by any chance)|adv
+= [[もし]]{雨|あめ}が{降|ふ}ったら、{家|いえ}にいます。 | If it rains, I'll stay at home.
+## vocab-connect-1 | Connecting words
+suruto|すると||and then (at that moment)|conj
+= ボタンを{押|お}しました。[[すると]]、ドアが{開|あ}きました。 | I pressed the button. Then the door opened.
+sorede|それで||so; and then|conj
+= {電車|でんしゃ}が{遅|おく}れました。[[それで]]、{会議|かいぎ}に{遅|おく}れました。 | The train was late. So I was late for the meeting.
+soreni|それに||besides|conj
+= この{部屋|へや}は{広|ひろ}いです。[[それに]]、{駅|えき}から{近|ちか}いです。 | This room is spacious. Besides, it's close to the station.
+dakara|だから||so; therefore|conj
+= {明日|あした}は{試験|しけん}です。[[だから]]、{今晩|こんばん}は{勉強|べんきょう}します。 | I have an exam tomorrow. So I'm studying tonight.
+matawa|または||or (in writing)|conj
+= {黒|くろ}[[または]]{青|あお}のペンで{書|か}いてください。 | Please write in black or blue pen.
+keredo|けれど|けれど/けれども|though (joining sentences)|conj
+= {高|たか}い[[けれど]]、このかばんを{買|か}います。 | It's expensive, but I'll buy this bag.
+sonna|そんな||that kind of|pren
+= [[そんな]]ことを{言|い}ってはいけません。 | You mustn't say things like that.
+anna|あんな||that kind of (over there)|pren
+= [[あんな]]{家|いえ}に{住|す}みたいです。 | I'd like to live in a house like that.
+kou|こう||like this|adv
+= この{漢字|かんじ}は[[こう]]{書|か}きます。 | You write this kanji like this.
+un|うん||yeah (casual yes)|exp
+= 「{明日|あした}、{行|い}く？」「[[うん]]、{行|い}く。」 | "Are you going tomorrow?" "Yeah, I am."
+naruhodo|なるほど||I see|exp
+= [[なるほど]]、よく{分|わ}かりました。 | I see, that makes sense.
+
+# keigo | Polite language
+## vocab-keigo-1 | Respectful verbs
+irassharu|いらっしゃる||to be; to come; to go (respectful)|v5
+= {先生|せんせい}は{研究室|けんきゅうしつ}に[[いらっしゃいます]]か。 | Is the professor in her office?
+ossharu|おっしゃる||to say (respectful)|v5
+= {先生|せんせい}が[[おっしゃった]]ことを{覚|おぼ}えています。 | I remember what the teacher said.
+nasaru|なさる||to do (respectful)|v5
+= {週末|しゅうまつ}は{何|なに}を[[なさいます]]か。 | What will you be doing at the weekend?
+meshiagaru|召し上がる|めしあがる|to eat; to drink (respectful)|v5
+= どうぞ[[{召|め}し{上|あ}がって]]ください。 | Please help yourself.
+kudasaru|くださる||to give (to me) (respectful)|v5
+= {先生|せんせい}が{辞書|じしょ}を[[くださいました]]。 | My teacher gave me a dictionary.
+goranninaru|ご覧になる|ごらんになる|to see (respectful)|v5
+= この{写真|しゃしん}を[[ご{覧|らん}になりました]]か。 | Have you seen this photo?
+oideninaru|おいでになる||to come; to be (respectful)|v5
+= {社長|しゃちょう}は{三時|さんじ}に[[おいでになります]]。 | The president will be here at three.
+gozonji|ご存じ|ごぞんじ|knowing (respectful)
+= {田中|たなか}さんを[[ご{存|ぞん}じ]]ですか。 | Do you know Mr. Tanaka?
+otaku|お宅|おたく|(someone else's) home
+= {明日|あした}、[[お{宅|たく}]]に{伺|うかが}ってもいいですか。 | May I call at your home tomorrow?
+## vocab-keigo-2 | Humble verbs
+mousu|申す|もうす|to be called; to say (humble)|v5
+= {初|はじ}めまして。{山田|やまだ}と[[{申|もう}します]]。 | How do you do. My name is Yamada.
+moushiageru|申し上げる|もうしあげる|to tell (very humble)|v1
+= {心|こころ}からお{礼|れい}を[[{申|もう}し{上|あ}げます]]。 | I thank you from the bottom of my heart.
+mairu|参る|まいる|to go; to come (humble)|v5
+= {明日|あした}{十時|じゅうじ}に[[{参|まい}ります]]。 | I will come at ten tomorrow.
+itasu|致す|いたす|to do (humble)|v5
+= {荷物|にもつ}は{私|わたし}がお{持|も}ち[[{致|いた}します]]。 | Let me carry your bags.
+oru-humble|おる||to be (humble)|v5
+= {明日|あした}は{一日|いちにち}{家|いえ}に[[おります]]。 | I'll be at home all day tomorrow.
+itadaku|頂く|いただく|to receive; to eat (humble)|v5
+= {先生|せんせい}に{本|ほん}を[[{頂|いただ}きました]]。 | I received a book from my teacher.
+ukagau|伺う|うかがう|to visit; to ask (humble)|v5
+= {明日|あした}、{事務所|じむしょ}に[[{伺|うかが}います]]。 | I'll call at your office tomorrow.
+haiken|拝見|はいけん|looking at (humble)|ns
+= お{手紙|てがみ}を[[{拝見|はいけん}]]しました。 | I have read your letter.
+sashiageru|差し上げる|さしあげる|to give (humble)|v1
+= {先生|せんせい}に{花|はな}を[[{差|さ}し{上|あ}げました]]。 | I gave my teacher some flowers.
+## vocab-keigo-3 | Polite words
+yoroshii|よろしい||fine; all right (polite)|ai
+= ここに{座|すわ}っても[[よろしい]]ですか。 | May I sit here?
+shitsurei|失礼|しつれい|rudeness; excuse me|ana
+= お{先|さき}に[[{失礼|しつれい}]]します。 | Excuse me for leaving before you.
+go-prefix|御～|ご|polite prefix (for kanji words)|pre
+= [[ご]]{家族|かぞく}はお{元気|げんき}ですか。 | How is your family?

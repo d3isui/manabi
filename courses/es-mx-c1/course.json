@@ -1,0 +1,168 @@
+{
+  "id": "es-mx-c1",
+  "language": "es",
+  "language_name": "Spanish",
+  "level": "C1",
+  "title": "Spanish (Mexico) C1",
+  "description": "Chapter 5 of 5: the Spanish of the press, work, study and educated conversation, in its Mexican form, with the main varieties from Spain, the Caribbean and the Río de la Plata for recognition. A mock exam in the shape of the DELE C1.",
+  "version": "0.1.0",
+  "requires": [
+    "es-mx-b2"
+  ],
+  "kana": false,
+  "tracks": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "Formal and press vocabulary, idioms and sayings, and the Spanish of other countries."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "Fine points: subjunctive nuances, emphasis, register, discourse markers and regional grammar."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Essays, reports, contracts and literary prose."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Lectures, interviews, debates and quick exchanges."
+    }
+  ],
+  "credits": [
+    "Speech: Kokoro-82M by hexgrad, Apache-2.0 (voices ef_dora, em_alex), with espeak-ng's Latin American Spanish."
+  ],
+  "exam": {
+    "title": "Spanish C1 mock exam (DELE C1 style)",
+    "real": "DELE C1",
+    "intro": "The real DELE C1 also has integrated writing (80 minutes) and speaking (20 minutes, plus 20 to prepare); the app can't mark those, so they are left out. Language use is extra practice and does not count toward the result.",
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Reading and use of language (Comprensión de lectura y uso de la lengua)",
+        "minutes": 90,
+        "parts": [
+          {
+            "id": "reading-long",
+            "source": "file",
+            "take": 6,
+            "title": "A document",
+            "instructions": "Read the text and answer the questions."
+          },
+          {
+            "id": "reading-fragments",
+            "source": "file",
+            "take": 6,
+            "title": "Missing paragraphs",
+            "instructions": "Read the text. Choose the fragment that fills each gap."
+          },
+          {
+            "id": "reading-article",
+            "source": "file",
+            "take": 6,
+            "title": "An article",
+            "instructions": "Read the text and answer the questions."
+          },
+          {
+            "id": "reading-four",
+            "source": "file",
+            "take": 8,
+            "title": "Four texts",
+            "instructions": "Read the four texts. Choose which one each statement refers to."
+          },
+          {
+            "id": "reading-gaps",
+            "source": "file",
+            "take": 14,
+            "title": "Words in a text",
+            "instructions": "Read the text. Choose the word or words that fill each gap."
+          }
+        ]
+      },
+      {
+        "id": "language",
+        "title": "Language use (practice)",
+        "minutes": 25,
+        "parts": [
+          {
+            "id": "grammar",
+            "source": "generated:grammar",
+            "take": 15,
+            "title": "Grammar",
+            "instructions": "Choose what fits the blank.",
+            "pool": 40
+          },
+          {
+            "id": "context",
+            "source": "file",
+            "take": 10,
+            "title": "Words in context",
+            "instructions": "Choose the word that fits the blank."
+          }
+        ]
+      },
+      {
+        "id": "listening",
+        "title": "Listening and use of language (Comprensión auditiva y uso de la lengua)",
+        "minutes": 50,
+        "parts": [
+          {
+            "id": "talk",
+            "source": "listening:point:talk",
+            "take": 6,
+            "title": "A lecture",
+            "instructions": "Listen to each part of the lecture and answer the question. The audio plays once."
+          },
+          {
+            "id": "conversations",
+            "source": "listening:point:dialogue",
+            "take": 8,
+            "title": "Conversations",
+            "instructions": "Listen to each conversation and answer the question. The audio plays once."
+          },
+          {
+            "id": "interview",
+            "source": "listening:point:interview",
+            "take": 6,
+            "title": "An interview",
+            "instructions": "Listen to each part of the interview and answer the question. The audio plays once."
+          },
+          {
+            "id": "short",
+            "source": "listening:point",
+            "take": 10,
+            "title": "Short exchanges",
+            "instructions": "Listen to each exchange and answer the question. The audio plays once."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 30,
+      "sections": [
+        {
+          "id": "reading",
+          "title": "Reading",
+          "from": [
+            "reading"
+          ],
+          "max": 25,
+          "pass": 15
+        },
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 25,
+          "pass": 15
+        }
+      ]
+    },
+    "note": "Times and question counts follow the DELE C1 (2024 version): reading and use of language 90 min, 40 questions in 5 tasks; listening and use of language 50 min, 30 questions in 4 tasks. The DELE passes you with 30 of 50 in each group; 15 of 25 here is the same proportion. In the real exam each recording is played twice."
+  }
+}

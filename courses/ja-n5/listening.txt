@@ -1,0 +1,708 @@
+# Listening questions in the four N5 formats.
+#   ## id | type | where        type: reply, say, point, task   where: a lesson id, or "exam"
+#   reply  X: the line you hear, then three spoken replies      (first is correct)
+#   say    s: the situation in English (stands in for the picture)
+#          n: the situation as the narrator says it, v: who speaks the options
+#   point  i: narrator's setup, q: the question, then the dialogue, four printed choices
+#   task   same shape as point
+#   e: one line on why the answer is right
+# Write natural Japanese with kanji; readings are added by the build.
+
+# lesson | listen-reply | Quick replies | You hear one short line, then three possible replies. Pick the reply that fits. Nothing is printed, exactly as in the exam.
+# lesson | listen-say | What do you say? | A situation is described, then you hear three things you could say. Pick the one that suits the situation.
+# lesson | listen-point | Listening for one point | The question comes first. Listen to the conversation for that one piece of information; the speakers usually mention the wrong answers too.
+# lesson | listen-task | Listening for what to do | Listen to the conversation and work out what the person will do next. Plans often change part-way through, so wait for the end.
+
+## r01 | reply | listen-reply
+F: すみません、今、なんじですか。
+1: 三時です。
+2: 三時間です。
+3: はい、時計です。
+e: なんじ asks the clock time. 三時間 would be a length of time, three hours.
+
+## r02 | reply | listen-reply
+M: お元気ですか。
+1: はい、元気です。
+2: どういたしまして。
+3: いただきます。
+e: "How are you?" is answered with "I'm well." The others are set phrases for other moments.
+
+## r03 | reply | listen-reply
+F: コーヒー、もう{一杯|いっぱい}いかがですか。
+1: いいえ、けっこうです。
+2: はい、いかがです。
+3: いいえ、どういたしまして。
+e: いかがですか offers something. けっこうです politely turns it down.
+
+## r04 | reply | listen-reply
+M: 日曜日、いっしょに映画を見ませんか。
+1: いいですね。見ましょう。
+2: はい、見ませんでした。
+3: いいえ、映画館です。
+e: ませんか is an invitation, so you accept with ましょう.
+
+## r05 | reply | listen-reply
+F: 山田さんはどこですか。
+1: 教室にいます。
+2: 教室にあります。
+3: 山田さんです。
+e: People take います. あります is for things.
+
+## r06 | reply | listen-reply
+M: このかさ、だれのですか。
+1: わたしのです。
+2: わたしです。
+3: かさです。
+e: だれの asks whose it is, so the answer needs の: "It is mine."
+
+## r07 | reply | exam
+F: いってきます。
+1: いってらっしゃい。
+2: ただいま。
+3: おかえりなさい。
+e: いってきます is said when leaving home; the person staying answers いってらっしゃい.
+
+## r08 | reply | exam
+M: テストはいつですか。
+1: 来週の月曜日です。
+2: 学校でします。
+3: 一時間です。
+e: いつ asks when, so the answer is a day.
+p: 3
+
+## r09 | reply | exam
+F: 駅までどうやって行きますか。
+1: バスで行きます。
+2: 駅に行きます。
+3: あした行きます。
+e: どうやって asks how, so the answer names the means of transport with で.
+
+## r10 | reply | exam
+M: 窓を開けてもいいですか。
+1: ええ、どうぞ。
+2: ええ、開けません。
+3: いいえ、開けてください。
+e: てもいいですか asks permission. どうぞ gives it.
+
+## r11 | reply | exam
+F: 遅くなって、すみません。
+1: いいえ、大丈夫ですよ。
+2: はい、すみません。
+3: おやすみなさい。
+e: She apologises for being late; "No, it's fine" accepts the apology.
+p: 1
+
+## r12 | reply | exam
+M: 昨日のパーティーはどうでしたか。
+1: とても楽しかったです。
+2: 楽しいでしょう。
+3: 友達のうちでした。
+e: どうでしたか asks how it was, so the answer is a past-tense impression.
+
+## s01 | say | listen-say
+s: You are leaving the office before your coworkers.
+n: 会社から帰ります。会社の人に、なんと言いますか。
+v: F
+1: お先に失礼します。
+2: いってきます。
+3: おかえりなさい。
+e: お先に失礼します is the set phrase for leaving work before others.
+
+## s02 | say | listen-say
+s: You want to use your friend's pen.
+n: 友達のペンを使いたいです。なんと言いますか。
+v: M
+1: ちょっとペンを貸してください。
+2: ペンを借りてください。
+3: ペンを貸しましょうか。
+e: You ask the other person to lend (貸す) it. 借りてください would tell them to borrow.
+
+## s03 | say | listen-say
+s: A guest has come to your home and you are serving tea.
+n: うちにお客さんが来ました。お茶を出します。なんと言いますか。
+v: F
+1: お茶をどうぞ。
+2: お茶をください。
+3: お茶をいただきます。
+e: どうぞ offers something. ください would be asking for tea yourself.
+
+## s04 | say | listen-say
+s: You could not catch what the teacher said.
+n: 先生の話がよく分かりませんでした。なんと言いますか。
+v: M
+1: すみません、もう一度お願いします。
+2: すみません、もう一度言いましょうか。
+3: はい、よく分かりました。
+e: もう一度お願いします asks for it once more. 言いましょうか would offer to say it yourself.
+
+## s05 | say | listen-say
+s: You are about to start eating.
+n: これからご飯を食べます。なんと言いますか。
+v: F
+1: いただきます。
+2: ごちそうさまでした。
+3: いらっしゃいませ。
+e: いただきます comes before a meal, ごちそうさまでした after it.
+
+## s06 | say | exam
+s: You meet your teacher at school in the morning.
+n: 朝、学校で先生に会いました。なんと言いますか。
+v: M
+1: おはようございます。
+2: おやすみなさい。
+3: こんばんは。
+e: おはようございます is the morning greeting.
+
+## s07 | say | exam
+s: In a shop, you want to know the price of a bag.
+n: 店でかばんを見ています。ねだんを知りたいです。なんと言いますか。
+v: F
+1: このかばんはいくらですか。
+2: このかばんはいくつですか。
+3: このかばんはどこですか。
+e: いくら asks the price. いくつ asks how many.
+p: 3
+
+## s08 | say | exam
+s: Your friend looks tired. You suggest taking a break.
+n: 友達が疲れています。なんと言いますか。
+v: M
+1: 少し休みませんか。
+2: 少し休んでもいいですか。
+3: 少し休みたいです。
+e: ませんか makes a suggestion to the other person. The others are about yourself.
+
+## s09 | say | exam
+s: You are stepping into a friend's home.
+n: 友達のうちに入ります。なんと言いますか。
+v: F
+1: おじゃまします。
+2: ごめんなさい。
+3: いらっしゃいませ。
+e: おじゃまします is said when entering someone's home.
+
+## s10 | say | exam
+s: A friend has just thanked you.
+n: 友達が「ありがとう」と言いました。なんと言いますか。
+v: M
+1: どういたしまして。
+2: お願いします。
+3: すみませんでした。
+e: どういたしまして is "you're welcome."
+
+## p01 | point | listen-point
+i: 男の人と女の人が話しています。
+q: 女の人は、昨日の午後、なにをしましたか。
+M: 昨日はなにをしましたか。
+F: 午前はうちで掃除をして、午後は友達と映画を見ました。
+M: 買い物はしませんでしたか。
+F: ええ、しませんでした。
+1: 映画を見ました
+2: 掃除をしました
+3: 買い物をしました
+4: 勉強をしました
+e: Cleaning was in the morning; in the afternoon she watched a movie with a friend.
+
+## p02 | point | listen-point
+i: 学校で先生が話しています。
+q: テストはなんようびですか。
+M: みなさん、来週テストがあります。月曜日は休みですから、テストは水曜日です。金曜日じゃありませんよ。
+1: 水曜日
+2: 月曜日
+3: 金曜日
+4: 火曜日
+e: Monday is a holiday and he says it is not Friday: the test is on Wednesday.
+
+## p03 | point | listen-point
+i: 女の人と男の人が話しています。
+q: 男の人の誕生日はいつですか。
+F: 田中さん、誕生日はいつですか。
+M: 四月八日です。
+F: え、四月四日ですか。
+M: いいえ、八日です。
+1: 四月八日
+2: 四月四日
+3: 八月四日
+4: 八月八日
+e: ようか is the 8th, よっか is the 4th. He corrects her: the 8th of April.
+
+## p04 | point | listen-point
+i: 男の人と女の人が話しています。
+q: 女の人は、今日、なんで会社へ行きますか。
+M: 山田さんは毎日電車で会社へ行きますか。
+F: いいえ、電車は高いですから、自転車で行きます。雨の日はバスです。
+M: そうですか。今日はいい天気ですね。
+F: ええ。
+1: 自転車
+2: 電車
+3: バス
+4: 車
+e: She cycles except on rainy days, and today the weather is good.
+
+## p05 | point | exam
+i: 店で女の人と店の人が話しています。
+q: 女の人は、いくら払いますか。
+F: このりんごはいくらですか。
+M: 一つ百円です。
+F: じゃ、三つください。
+M: はい、三つで{三百円|さんびゃくえん}です。
+1: {三百円|さんびゃくえん}
+2: 百円
+3: 二百円
+4: 四百円
+e: One apple is 100 yen and she buys three.
+
+## p06 | point | exam
+i: 男の人と女の人が話しています。
+q: 男の人は、妹がなんにんいますか。
+M: わたしは兄が一人と妹が二人います。
+F: じゃ、{四人|よにん}兄弟ですね。
+M: ええ。
+1: 二人
+2: 一人
+3: 三人
+4: {四人|よにん}
+e: One older brother and two younger sisters.
+
+## p07 | point | exam
+i: 図書館で女の人と男の人が話しています。
+q: 今日、図書館はなんじまでですか。
+F: すみません、図書館はなんじまでですか。
+M: 月曜日から金曜日は八時までです。土曜日と日曜日は五時までですよ。
+F: 今日は土曜日ですね。ありがとうございます。
+1: 五時
+2: 八時
+3: 六時
+4: {九時|くじ}
+e: Today is Saturday, and at weekends it closes at five.
+
+## p08 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、どんな飲み物が好きですか。
+M: 山田さんはコーヒーが好きですか。
+F: いいえ、コーヒーはあまり飲みません。紅茶が好きです。
+M: 冷たい紅茶ですか。
+F: いいえ、熱い紅茶が好きです。
+1: 熱い紅茶
+2: 冷たい紅茶
+3: 熱いコーヒー
+4: 冷たいコーヒー
+e: She rarely drinks coffee and likes her tea hot.
+
+## p09 | point | exam
+i: 男の人が話しています。
+q: 男の人は、日曜日になにをしましたか。
+M: 土曜日は友達とテニスをしました。日曜日は雨でしたから、うちで本を読みました。夜はテレビを見ないで、早く寝ました。
+1: 本を読みました
+2: テニスをしました
+3: テレビを見ました
+4: 買い物をしました
+e: Tennis was on Saturday. On rainy Sunday he read at home and did not watch TV.
+
+## p10 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人の新しい部屋はどうですか。
+F: 新しい部屋はどうですか。
+M: 駅から近くて便利です。でも、ちょっと狭いです。
+F: 明るいですか。
+M: ええ、とても明るいです。
+1: 狭いですが、明るいです
+2: 広くて明るいです
+3: 狭くて暗いです
+4: 広いですが、暗いです
+e: He says it is a little cramped, and very bright.
+
+## t01 | task | listen-task
+i: 女の人と男の人が話しています。
+q: 男の人は、このあとなにを買いますか。
+F: スーパーへ行きますか。じゃ、牛乳と卵をお願いします。
+M: 牛乳と卵ですね。パンは？
+F: パンはまだあります。あ、卵もありました。牛乳だけお願いします。
+1: 牛乳
+2: 牛乳と卵
+3: パン
+4: 卵とパン
+e: She finds there are still eggs, so in the end only milk is needed.
+
+## t02 | task | listen-task
+i: 学校で先生が話しています。
+q: 学生は、明日なにを持ってきますか。
+F: 明日は公園で絵をかきます。鉛筆と紙は学校にあります。みなさんはお弁当を持ってきてください。飲み物は学校であげます。
+1: お弁当
+2: 鉛筆と紙
+3: 飲み物
+4: お弁当と飲み物
+e: Pencils, paper and drinks come from the school. Students bring only a boxed lunch.
+
+## t03 | task | listen-task
+i: 男の人と女の人が話しています。
+q: 二人は、なんじに会いますか。
+M: 明日、映画は三時からです。
+F: じゃ、二時半に駅で会いましょうか。
+M: 映画の前に昼ご飯を食べませんか。
+F: いいですね。じゃ、一時に会いましょう。
+1: 一時
+2: 二時半
+3: 三時
+4: 一時半
+e: They decide to eat lunch first, so they move the meeting to one o'clock.
+
+## t04 | task | listen-task
+i: 女の人と男の人が話しています。
+q: 男の人は、はじめになにをしますか。
+F: すみません、窓を閉めて、電気をつけてください。
+M: はい。あ、その前にこの荷物を机の上に置いてもいいですか。
+F: ええ、どうぞ。
+1: 荷物を置きます
+2: 窓を閉めます
+3: 電気をつけます
+4: ドアを開けます
+e: その前に means "before that": he puts the luggage down first.
+
+## t05 | task | exam
+i: 病院で医者と男の人が話しています。
+q: 男の人は、薬をいつ飲みますか。
+F: この薬は朝と夜、ご飯のあとで飲んでください。
+M: 昼は飲みませんか。
+F: ええ、昼は飲まないでください。
+1: 朝と夜
+2: 朝と昼
+3: 昼と夜
+4: 朝と昼と夜
+e: Morning and night after meals, and not at midday.
+
+## t06 | task | exam
+i: 女の人と男の人が話しています。
+q: 女の人は、どのバスに乗りますか。
+F: すみません、大学へ行きたいです。どのバスですか。
+M: 三番のバスです。五番のバスも行きますが、時間がかかります。
+F: あ、今、五番が来ましたね。
+M: 三番もすぐ来ますよ。
+F: じゃ、待ちます。
+1: 三番のバス
+2: 五番のバス
+3: 八番のバス
+4: 一番のバス
+e: The number 5 is slower, so she waits for the number 3.
+
+## t07 | task | exam
+i: 会社で女の人と男の人が話しています。
+q: 男の人は、今日どこで昼ご飯を食べますか。
+F: 昼ご飯、いっしょに食堂へ行きませんか。
+M: すみません、今日は忙しいですから、お弁当を買って、会社で食べます。
+F: そうですか。じゃ、わたしは喫茶店へ行きます。
+1: 会社
+2: 食堂
+3: 喫茶店
+4: うち
+e: He is busy, so he will buy a boxed lunch and eat at the office.
+
+## t08 | task | exam
+i: 先生と学生が話しています。
+q: 学生は、宿題をいつ出しますか。
+M: 宿題は金曜日に出してください。
+F: 先生、金曜日は休みです。
+M: あ、そうですね。じゃ、木曜日に出してください。
+F: はい、分かりました。
+1: 木曜日
+2: 金曜日
+3: 水曜日
+4: 土曜日
+e: Friday is a holiday, so the teacher changes it to Thursday.
+
+## t09 | task | exam
+i: 店で男の人と店の人が話しています。
+q: 男の人は、どのシャツを買いますか。
+M: この白いシャツはいくらですか。
+F: {三千円|さんぜんえん}です。この青いシャツは二千円ですよ。
+M: 青はちょっと。黒いシャツはありますか。
+F: すみません、黒はありません。
+M: じゃ、白いのをください。
+1: 白いシャツ
+2: 青いシャツ
+3: 黒いシャツ
+4: 赤いシャツ
+e: He does not want blue and there is no black, so he takes the white one.
+
+## t10 | task | exam
+i: 女の人と男の人が話しています。
+q: 女の人は、このあとどこへ行きますか。
+F: すみません、郵便局はどこですか。
+M: 銀行のとなりです。でも、今日は日曜日ですから、休みですよ。
+F: そうですか。切手を買いたいです。
+M: 切手は、あのコンビニにもありますよ。
+F: ありがとうございます。じゃ、行きます。
+1: コンビニ
+2: 郵便局
+3: 銀行
+4: デパート
+e: The post office is closed on Sunday, and the convenience store also sells stamps.
+
+## t11 | task | exam
+i: 男の人と女の人が話しています。
+q: 二人は、明日なにをしますか。
+F: 明日、いっしょに山に登りませんか。
+M: いいですね。でも、明日は雨ですよ。
+F: じゃ、プールで泳ぎませんか。
+M: すみません、泳ぐのはちょっと。うちで映画を見ませんか。
+F: いいですね。そうしましょう。
+1: うちで映画を見ます
+2: 山に登ります
+3: プールで泳ぎます
+4: 買い物をします
+e: Rain rules out the mountain, he does not want to swim, and they settle on a movie at home.
+
+# ---- Second exam paper (two papers per course: see docs/AUTHORING.md) ----
+
+## t12 | task | exam
+i: 女の人と男の人が話しています。
+q: 男の人は、このあと、なにを買いますか。
+F: 晩ご飯はカレーを作りますよ。
+M: じゃ、肉と野菜を買ってきましょうか。
+F: 肉は冷蔵庫にあります。野菜と、それから卵もお願いします。
+M: 分かりました。牛乳はどうですか。
+F: 牛乳はまだありますから、いいです。
+1: 野菜と卵
+2: 肉と野菜
+3: 野菜と牛乳
+4: 肉と卵
+e: The meat and the milk are already at home; she asks for vegetables and eggs.
+
+## t13 | task | exam
+i: 先生が学生に話しています。
+q: 学生は、あした、なにを持っていきますか。
+M: あしたは山へ行きます。お弁当と飲み物を持ってきてください。山の上は寒いですから、上着も持ってきてください。カメラは要りません。
+1: お弁当と飲み物と上着
+2: お弁当と飲み物
+3: お弁当と上着とカメラ
+4: 飲み物とカメラ
+e: Lunch, a drink and a jacket. The teacher says no camera is needed.
+
+## t14 | task | exam
+i: 駅で男の人と女の人が話しています。
+q: 男の人は、どこで電車を降りますか。
+M: すみません、図書館へ行きたいです。どの駅で降りますか。
+F: 図書館ですか。次の駅で降りて、歩いて{十分|じゅっぷん}ぐらいです。
+M: 次の次の駅は近いですか。
+F: いいえ、そこからは遠いですよ。次の駅で降りてください。
+1: 次の駅
+2: 次の次の駅
+3: この駅
+4: 図書館の前の駅
+e: The station after next is further away, so he should get off at the next one.
+
+## t15 | task | exam
+i: 会社で男の人と女の人が話しています。
+q: 女の人は、なんじごろ{会社|かいしゃ}を出ますか。
+M: 田中さん、きょうは五時に帰りますか。
+F: いいえ、{六時|ろくじ}まで仕事があります。
+M: じゃ、{六時|ろくじ}に出ますか。
+F: ええ。でも、{六時半|ろくじはん}に駅で友達に会いますから、{六時十分|ろくじじゅっぷん}ごろ出ます。
+1: {六時十分|ろくじじゅっぷん}ごろ
+2: 五時ごろ
+3: {六時|ろくじ}ごろ
+4: {六時半|ろくじはん}ごろ
+e: Work ends at six and she meets a friend at half past, so she leaves at about ten past.
+
+## t16 | task | exam
+i: 男の人と女の人が電話で話しています。
+q: 二人は、どこで会いますか。
+M: もしもし、今、駅に着きました。駅の前で待っていますね。
+F: あ、すみません。駅の前は人が多いですから、駅の中の喫茶店で会いませんか。
+M: 喫茶店ですか。分かりました。じゃ、喫茶店に入って待っています。
+1: 駅の中の喫茶店
+2: 駅の前
+3: 駅の出口
+4: 喫茶店の前
+e: The front of the station is crowded, so they meet in the coffee shop inside it.
+
+## t17 | task | exam
+i: 女の人と男の人が話しています。
+q: 男の人は、日曜日になにをしますか。
+F: 日曜日、いっしょに映画を見ませんか。
+M: すみません、日曜日は弟の誕生日ですから、うちで家族とパーティーをします。
+F: そうですか。じゃ、土曜日はどうですか。
+M: 土曜日はいいですよ。
+1: 家族とパーティーをします
+2: 女の人と映画を見ます
+3: 弟と買い物をします
+4: 土曜日に会います
+e: Sunday is his brother's birthday party at home; the film moves to Saturday.
+
+## t18 | task | exam
+i: 学校で先生と女の学生が話しています。
+q: 女の学生は、このあと、まず、なにをしますか。
+F: 先生、作文を書きました。
+M: そうですか。じゃ、名前を書いて、ここに出してください。
+F: あ、まだ名前を書いていません。
+M: じゃ、書いてから、出してください。それから、帰る前に、教室の電気を消してくださいね。
+1: 名前を書きます
+2: 作文を出します
+3: 電気を消します
+4: うちへ帰ります
+e: She has not written her name yet, and that comes before handing the essay in.
+
+## p11 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人の誕生日はいつですか。
+M: 林さんの誕生日はいつですか。
+F: {四月|しがつ}{八日|ようか}です。
+M: {四月|しがつ}{四日|よっか}ですか。
+F: いいえ、{八日|ようか}です。
+1: {四月|しがつ}{八日|ようか}
+2: {四月|しがつ}{四日|よっか}
+3: {八月|はちがつ}{四日|よっか}
+4: {八月|はちがつ}{八日|ようか}
+e: He mishears it as yokka, the fourth; she corrects him: yōka, the eighth.
+
+## p12 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人は、きのう、どこへ行きましたか。
+F: きのうはなにをしましたか。
+M: 午前は図書館へ行きたかったですが、休みでしたから、公園を散歩しました。午後は友達とデパートへ行きました。
+1: 公園とデパート
+2: 図書館とデパート
+3: 図書館と公園
+4: 公園だけ
+e: The library was closed, so he walked in the park; in the afternoon he went to a department store.
+
+## p13 | point | exam
+i: 店で男の人と店の人が話しています。
+q: 男の人は、ぜんぶでいくら払いますか。
+M: このノートはいくらですか。
+F: {一冊|いっさつ}{二百円|にひゃくえん}です。
+M: じゃ、{二冊|にさつ}ください。それから、このボールペンも。
+F: ボールペンは{百円|ひゃくえん}です。ぜんぶで{五百円|ごひゃくえん}です。
+1: {五百円|ごひゃくえん}
+2: {四百円|よんひゃくえん}
+3: {三百円|さんびゃくえん}
+4: {二百円|にひゃくえん}
+e: Two notebooks at 200 yen and a 100-yen pen make 500 yen.
+
+## p14 | point | exam
+i: 男の人と女の人が話しています。
+q: 女の人は、なにで会社へ行きますか。
+M: 山田さんは毎朝、電車で会社へ行きますか。
+F: いいえ、電車は人が多いですから、乗りません。
+M: じゃ、バスですか。
+F: バスも乗りません。うちから会社まで近いですから、自転車で行きます。
+1: 自転車
+2: 電車
+3: バス
+4: 車
+e: The train is too crowded and she doesn't take the bus either; she cycles.
+
+## p15 | point | exam
+i: 女の人と男の人が話しています。
+q: 男の人の家族は、なんにんですか。
+F: 田中さんの家族は、なんにんですか。
+M: 両親と姉とわたしです。
+F: お兄さんはいませんか。
+M: ええ、兄はいません。
+1: {四人|よにん}
+2: {三人|さんにん}
+3: {五人|ごにん}
+4: {二人|ふたり}
+e: His parents, his older sister and himself make four.
+
+## p16 | point | exam
+i: 学校で男の学生と女の学生が話しています。
+q: 女の学生は、どうしてきのう学校を休みましたか。
+M: きのう、どうして休みましたか。風邪ですか。
+F: いいえ、風邪じゃありません。母が病気でしたから、いっしょに病院へ行きました。
+M: そうですか。お母さんは大丈夫ですか。
+F: ええ、もう元気です。
+1: お母さんが病気でしたから
+2: 風邪をひきましたから
+3: お母さんが病院で働いていますから
+4: 友達と遊びましたから
+e: She was not ill herself; she went to the hospital with her sick mother.
+
+## s11 | say | exam
+s: You want to borrow a pen from a classmate.
+n: 友達のペンを借りたいです。なんと言いますか。
+v: F
+1: ペンを貸してください。
+2: ペンを借りてください。
+3: ペンを貸しましょうか。
+e: 貸してください asks someone to lend you something. 貸しましょうか offers to lend.
+p: 1
+
+## s12 | say | exam
+s: You have just arrived home.
+n: うちに帰りました。家族に、なんと言いますか。
+v: M
+1: ただいま。
+2: いってきます。
+3: おかえりなさい。
+e: ただいま is said on getting home; おかえりなさい is the family's answer.
+
+## s13 | say | exam
+s: At a restaurant, you want to order a coffee.
+n: レストランでコーヒーを頼みます。なんと言いますか。
+v: F
+1: コーヒーをお願いします。
+2: コーヒーはいかがですか。
+3: コーヒーをどうぞ。
+e: お願いします asks for something. The other two offer coffee to someone.
+
+## s14 | say | exam
+s: You are handing a friend a present.
+n: 友達にプレゼントをあげます。なんと言いますか。
+v: M
+1: これ、どうぞ。
+2: これ、ください。
+3: これ、いただきます。
+e: どうぞ offers something. ください asks for it, and いただきます is said before eating.
+
+## s15 | say | exam
+s: You arrive at class after it has started.
+n: 授業に遅く来ました。先生に、なんと言いますか。
+v: F
+1: 遅くなって、すみません。
+2: いってらっしゃい。
+3: どういたしまして。
+e: 遅くなって、すみません apologises for being late.
+
+## r13 | reply | exam
+F: すみません、トイレはどこですか。
+1: あそこです。
+2: トイレです。
+3: はい、そうです。
+e: どこ asks where, so the answer is a place.
+
+## r14 | reply | exam
+M: 日曜日、いっしょに映画を見ませんか。
+1: いいですね。見ましょう。
+2: はい、見ませんでした。
+3: いいえ、映画です。
+e: ませんか is an invitation; いいですね accepts it.
+
+## r15 | reply | exam
+F: これ、だれのかさですか。
+1: 田中さんのです。
+2: 田中さんがいます。
+3: 黒いかさです。
+e: だれの asks whose, so the answer names the owner.
+
+## r16 | reply | exam
+M: きょうは寒いですね。
+1: ええ、本当に寒いですね。
+2: いいえ、寒いです。
+3: はい、寒くありませんでした。
+e: ね asks you to agree, and ええ…ですね agrees.
+p: 3
+
+## r17 | reply | exam
+F: お国はどちらですか。
+1: アメリカです。
+2: あちらです。
+3: 国へ帰ります。
+e: Here どちら politely asks which country you are from.
+
+## r18 | reply | exam
+M: あしたは何時に来ますか。
+1: {九時|くじ}に来ます。
+2: あした来ます。
+3: {九時間|くじかん}です。
+e: 何時 asks the clock time. 九時間 would be a length of time.

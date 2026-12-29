@@ -1,0 +1,82 @@
+# N3 reading lessons. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Japanese, as in the JLPT; the explanations (!) are in English.
+
+## read-n3-notes-1 | Messages at work | Emails and notes of about 150 to 200 characters
+@ mail-meeting-change | {営業|えいぎょう}{部|ぶ}の{皆|みな}さん / {来週|らいしゅう}の{会議|かいぎ}について、お{知|し}らせします。{会議|かいぎ}{室|しつ}の{工事|こうじ}のため、{場所|ばしょ}が{三階|さんがい}の{第|だい}{一|いち}{会議|かいぎ}{室|しつ}から、{五階|ごかい}の{大|だい}{会議|かいぎ}{室|しつ}に{変更|へんこう}になりました。{時間|じかん}は{予定|よてい}どおり{月曜日|げつようび}の{午前|ごぜん}{十時|じゅうじ}からです。また、{資料|しりょう}は{前|まえ}もってメールで{送|おく}りますので、{会議|かいぎ}の{前日|ぜんじつ}までに{目|め}を{通|とお}しておいてください。{印刷|いんさつ}は{必要|ひつよう}ありません。 / {総務|そうむ}{部|ぶ} {山本|やまもと}
+t: To everyone in Sales. About next week's meeting: because of building work in the meeting room, the venue has changed from Meeting Room 1 on the third floor to the Main Meeting Room on the fifth floor. The time is unchanged: Monday at 10 a.m. The materials will be emailed in advance, so please look through them by the day before the meeting. There is no need to print them. General Affairs, Yamamoto
+? {会議|かいぎ}について、{変|か}わったことは{何|なん}ですか。 | {会議|かいぎ}をする{場所|ばしょ} | {会議|かいぎ}の{日|ひ};{会議|かいぎ}の{時間|じかん};{資料|しりょう}の{送|おく}り{方|かた}
+! {場所|ばしょ}が…{変更|へんこう}になりました: only the venue has changed; the time is {予定|よてい}どおり (as planned).
+? {営業|えいぎょう}{部|ぶ}の{人|ひと}は、{会議|かいぎ}の{前|まえ}に{何|なに}をしなければなりませんか。 | メールの{資料|しりょう}を{読|よ}んでおく | {資料|しりょう}を{印刷|いんさつ}しておく;{会議|かいぎ}{室|しつ}を{準備|じゅんび}しておく;{山本|やまもと}さんに{返事|へんじ}をする
+! {目|め}を{通|とお}しておいてください means "please look through it"; {印刷|いんさつ}は{必要|ひつよう}ありません rules out printing.
+@ note-shift | {木村|きむら}さんへ / {来週|らいしゅう}の{土曜日|どようび}のアルバイトですが、{急|きゅう}に{家族|かぞく}の{用事|ようじ}ができてしまいました。{申|もう}し{訳|わけ}ないのですが、{日曜日|にちようび}と{替|か}わってもらえないでしょうか。{日曜日|にちようび}は{午後|ごご}{一時|いちじ}から{六時|ろくじ}までなので、{土曜日|どようび}と{同|おな}じ{時間|じかん}です。{無理|むり}なら、{店長|てんちょう}に{相談|そうだん}してみます。{今夜|こんや}{中|ちゅう}に{返事|へんじ}をもらえるとうれしいです。 / {佐藤|さとう}
+t: To Ms. Kimura. About my shift next Saturday: something has suddenly come up with my family. I'm sorry, but could you swap with me for Sunday? Sunday is 1 to 6 p.m., the same hours as Saturday. If that's not possible, I'll talk to the manager. I'd be grateful for an answer tonight. Sato
+? {佐藤|さとう}さんは、{木村|きむら}さんに{何|なに}を{頼|たの}んでいますか。 | {働|はたら}く{日|ひ}を{替|か}えること | {店長|てんちょう}に{相談|そうだん}すること;{日曜日|にちようび}に{休|やす}むこと;{土曜日|どようび}に{長|なが}く{働|はたら}くこと
+! {日曜日|にちようび}と{替|か}わってもらえないでしょうか: Sato is asking Kimura to swap shifts.
+? {木村|きむら}さんが{無理|むり}な{場合|ばあい}、{佐藤|さとう}さんはどうしますか。 | {店長|てんちょう}に{話|はな}してみる | {家族|かぞく}の{用事|ようじ}をやめる;{日曜日|にちようび}に{働|はたら}く;{木村|きむら}さんの{家|いえ}に{行|い}く
+! {無理|むり}なら、{店長|てんちょう}に{相談|そうだん}してみます: if not, Sato will talk to the manager.
+
+## read-n3-notices-1 | Notices and information | Finding what you need in a notice
+@ notice-gym | {市民|しみん}スポーツセンター {利用|りよう}{案内|あんない} / {開館|かいかん}{時間|じかん}：{平日|へいじつ} 9:00～21:00、{土日|どにち}・{祝日|しゅくじつ} 9:00～17:00 / {休館|きゅうかん}{日|び}：{毎月|まいつき}{第|だい}{二|に}{月曜日|げつようび}（{祝日|しゅくじつ}の{場合|ばあい}は{次|つぎ}の{日|ひ}） / {料金|りょうきん}：{一回|いっかい} {大人|おとな}400{円|えん}、{中学生|ちゅうがくせい}{以下|いか}200{円|えん}。{市内|しない}に{住|す}んでいる65{歳|さい}{以上|いじょう}の{方|かた}は{無料|むりょう}（{住所|じゅうしょ}が{分|わ}かるものを{見|み}せてください）。 / プールを{利用|りよう}する{方|かた}は、{水泳|すいえい}{帽|ぼう}を{必|かなら}ずかぶってください。タオルの{貸|か}し{出|だ}しはしていません。
+t: City Sports Centre. Opening hours: weekdays 9 a.m.–9 p.m.; weekends and holidays 9 a.m.–5 p.m. Closed on the second Monday of every month (the next day if it's a holiday). Fees per visit: adults 400 yen, junior-high students and under 200 yen. Free for city residents aged 65 and over (please show proof of address). Swimming caps must be worn in the pool. We don't lend towels.
+? {土曜日|どようび}の{夕方|ゆうがた}{六時|ろくじ}にスポーツセンターに{行|い}くとどうなりますか。 | もう{閉|し}まっている | {無料|むりょう}で{入|い}れる;プールだけ{使|つか}える;{四百円|よんひゃくえん}で{入|い}れる
+! On weekends it closes at 17:00, so at six it's already closed.
+? {市内|しない}に{住|す}んでいる{七十歳|ななじゅっさい}の{人|ひと}が{無料|むりょう}で{利用|りよう}するには、{何|なに}が{必要|ひつよう}ですか。 | {住所|じゅうしょ}が{分|わ}かるもの | {水泳|すいえい}{帽|ぼう};タオル;{中学生|ちゅうがくせい}の{家族|かぞく}
+! {住所|じゅうしょ}が{分|わ}かるものを{見|み}せてください: they must show something with their address.
+@ notice-recycle | ごみの{出|だ}し{方|かた}が{変|か}わります / {四月|しがつ}から、プラスチックごみは{燃|も}えるごみと{分|わ}けて、{毎週|まいしゅう}{水曜日|すいようび}に{出|だ}してください。ペットボトルはキャップとラベルを{外|はず}して、{中|なか}を{軽|かる}く{洗|あら}ってから{出|だ}してください。{燃|も}えるごみは{今|いま}までどおり、{月曜日|げつようび}と{木曜日|もくようび}です。ごみは{当日|とうじつ}の{朝|あさ}{八時|はちじ}までに{出|だ}してください。{前|まえ}の{日|ひ}の{夜|よる}に{出|だ}すのはやめてください。
+t: Changes to rubbish collection. From April, please separate plastic rubbish from burnable rubbish and put it out every Wednesday. Remove caps and labels from PET bottles and rinse them lightly first. Burnable rubbish is still Monday and Thursday. Put rubbish out by 8 a.m. on the day. Please don't put it out the night before.
+? {四月|しがつ}から{何|なに}が{変|か}わりますか。 | プラスチックごみを{出|だ}す{日|ひ} | {燃|も}えるごみを{出|だ}す{日|ひ};ごみを{出|だ}す{時間|じかん};ペットボトルを{出|だ}す{場所|ばしょ}
+! プラスチックごみは{燃|も}えるごみと{分|わ}けて、{毎週|まいしゅう}{水曜日|すいようび}に: plastic now goes out separately on Wednesdays.
+? してはいけないことは{何|なん}ですか。 | {前|まえ}の{日|ひ}の{夜|よる}にごみを{出|だ}すこと | {朝|あさ}{七時|しちじ}にごみを{出|だ}すこと;ペットボトルを{洗|あら}うこと;ラベルを{外|はず}すこと
+! {前|まえ}の{日|ひ}の{夜|よる}に{出|だ}すのはやめてください.
+
+## read-n3-essay-1 | Short essays | Opinions and experiences of about 200 characters
+@ essay-walk | {私|わたし}は{毎朝|まいあさ}、{会社|かいしゃ}まで{一|いち}{駅|えき}{分|ぶん}{歩|ある}くことにしている。{最初|さいしょ}は{運動|うんどう}のために{始|はじ}めたのだが、{続|つづ}けているうちに、ほかにもいいことがあると{気|き}がついた。{季節|きせつ}によって{変|か}わる{花|はな}や{空|そら}の{色|いろ}を{見|み}ると、{気持|きも}ちが{明|あか}るくなるのだ。{満員|まんいん}{電車|でんしゃ}に{乗|の}る{時間|じかん}が{短|みじか}くなったことも{大|おお}きい。{忙|いそが}しい{人|ひと}にこそ、{少|すこ}し{歩|ある}くことを{勧|すす}めたい。
+t: Every morning I make a point of walking one station's distance to work. I started for the exercise, but as I kept it up I realised there were other benefits. Seeing the flowers and the colour of the sky change with the seasons cheers me up. Spending less time on packed trains matters a lot too. It's the busy people I'd most like to recommend a little walking to.
+? この{人|ひと}が{歩|ある}き{始|はじ}めたのはなぜですか。 | {運動|うんどう}をするため | {電車|でんしゃ}が{嫌|きら}いだから;{花|はな}を{見|み}るため;{会社|かいしゃ}が{近|ちか}いから
+! {最初|さいしょ}は{運動|うんどう}のために{始|はじ}めた.
+? この{人|ひと}が{言|い}いたいことは{何|なん}ですか。 | {忙|いそが}しい{人|ひと}も{少|すこ}し{歩|ある}くといい | {満員|まんいん}{電車|でんしゃ}に{乗|の}るべきではない;{季節|きせつ}の{花|はな}は{美|うつく}しい;{運動|うんどう}は{毎日|まいにち}するべきだ
+! {忙|いそが}しい{人|ひと}にこそ…{勧|すす}めたい: こそ stresses that busy people especially should try it.
+@ essay-no-phone | {最近|さいきん}、{電車|でんしゃ}の{中|なか}でスマホを{見|み}ていない{人|ひと}はほとんどいない。{私|わたし}も{以前|いぜん}はずっと{画面|がめん}を{見|み}ていたが、ある{日|ひ}、スマホを{家|いえ}に{忘|わす}れて{出|で}かけた。{初|はじ}めは{不安|ふあん}だったが、{窓|まど}の{外|そと}の{景色|けしき}を{眺|なが}めたり、{考|かんが}えごとをしたりしているうちに、{時間|じかん}がゆっくり{流|なが}れるように{感|かん}じた。それ{以来|いらい}、{週|しゅう}に{一度|いちど}はスマホを{持|も}たずに{出|で}かけている。
+t: These days hardly anyone on the train isn't looking at their phone. I used to stare at the screen the whole time too, but one day I left my phone at home. At first I was anxious, but as I gazed out of the window and let my thoughts wander, time seemed to flow slowly. Since then I go out without my phone once a week.
+? この{人|ひと}がスマホを{持|も}たずに{出|で}かけるようになったきっかけは{何|なん}ですか。 | スマホを{忘|わす}れた{日|ひ}の{経験|けいけん} | スマホが{壊|こわ}れたこと;{電車|でんしゃ}で{注意|ちゅうい}されたこと;{本|ほん}で{読|よ}んだこと
+! ある{日|ひ}、スマホを{家|いえ}に{忘|わす}れて{出|で}かけた… それ{以来|いらい}.
+? スマホを{持|も}たずに{出|で}かけたとき、この{人|ひと}はどう{感|かん}じましたか。 | {最初|さいしょ}は{不安|ふあん}だったが、{時間|じかん}がゆっくりに{感|かん}じた | ずっと{不安|ふあん}だった;とても{退屈|たいくつ}だった;{仕事|しごと}が{早|はや}く{終|お}わった
+! {初|はじ}めは{不安|ふあん}だったが…{時間|じかん}がゆっくり{流|なが}れるように{感|かん}じた.
+
+## read-n3-mid-1 | Mid-length texts | Articles of about 350 characters
+@ mid-library | {駅前|えきまえ}の{市立|しりつ}{図書館|としょかん}が、{来月|らいげつ}から{夜|よる}{九時|くじ}まで{開|あ}くことになった。これまでは{午後|ごご}{六時|ろくじ}に{閉|し}まっていたため、{仕事|しごと}{帰|がえ}りの{人|ひと}が{利用|りよう}できないという{声|こえ}が{多|おお}かった。{市|し}が{去年|きょねん}{行|おこな}ったアンケートでも、{利用|りよう}{者|しゃ}の{半分|はんぶん}{以上|いじょう}が「{夜|よる}も{開|あ}けてほしい」と{答|こた}えている。{図書館|としょかん}の{担当|たんとう}{者|しゃ}は「{本|ほん}を{借|か}りるだけでなく、{静|しず}かに{勉強|べんきょう}や{仕事|しごと}ができる{場所|ばしょ}として{使|つか}ってほしい」と{話|はな}す。{一方|いっぽう}で、{夜|よる}{遅|おそ}くまで{開|あ}くと、{働|はたら}く{職員|しょくいん}の{数|かず}が{足|た}りなくなるという{問題|もんだい}もある。そのため、{夜|よる}の{受付|うけつけ}はしばらくの{間|あいだ}、{機械|きかい}で{本|ほん}を{借|か}りる{方法|ほうほう}だけになる{予定|よてい}だ。
+t: The city library in front of the station will stay open until 9 p.m. from next month. Until now it closed at 6 p.m., and many people said those coming home from work couldn't use it. In the city's survey last year, more than half of users also answered "we'd like it open in the evening". The person in charge says, "We'd like people to use it not just to borrow books but as a quiet place to study or work." On the other hand, staying open late means there aren't enough staff. So for a while, evening service will be limited to borrowing books by machine.
+? {図書館|としょかん}が{夜|よる}も{開|あ}くことになった{理由|りゆう}は{何|なん}ですか。 | {仕事|しごと}の{後|あと}で{使|つか}いたい{人|ひと}が{多|おお}かったから | {職員|しょくいん}が{増|ふ}えたから;{本|ほん}が{増|ふ}えたから;{駅前|えきまえ}に{新|あたら}しい{建物|たてもの}ができたから
+! {仕事|しごと}{帰|がえ}りの{人|ひと}が{利用|りよう}できないという{声|こえ}が{多|おお}かった, backed by the survey.
+? {夜|よる}の{図書館|としょかん}について、{正|ただ}しいものはどれですか。 | {本|ほん}を{借|か}りるときは{機械|きかい}を{使|つか}う | {職員|しょくいん}に{相談|そうだん}できる;{勉強|べんきょう}はできない;{六時|ろくじ}に{閉|し}まる
+! {夜|よる}の{受付|うけつけ}は…{機械|きかい}で{本|ほん}を{借|か}りる{方法|ほうほう}だけになる.
+? 「{問題|もんだい}」とは{何|なん}ですか。 | {職員|しょくいん}の{数|かず}が{足|た}りなくなること | {利用|りよう}{者|しゃ}が{少|すく}ないこと;{機械|きかい}が{古|ふる}いこと;{静|しず}かに{勉強|べんきょう}できないこと
+! {働|はたら}く{職員|しょくいん}の{数|かず}が{足|た}りなくなるという{問題|もんだい}.
+@ mid-volunteer | {大学|だいがく}{一年|いちねん}の{夏|なつ}、{私|わたし}は{地域|ちいき}の{子供|こども}たちに{勉強|べんきょう}を{教|おし}えるボランティアに{参加|さんか}した。{最初|さいしょ}は{人|ひと}に{教|おし}えることがこんなに{難|むずか}しいとは{思|おも}わなかった。{自分|じぶん}では{分|わ}かっていることでも、{子供|こども}に{分|わ}かるように{説明|せつめい}しようとすると、{言葉|ことば}が{出|で}てこないのだ。そこで、{毎回|まいかい}{授業|じゅぎょう}の{前|まえ}に、{説明|せつめい}の{仕方|しかた}をノートに{書|か}いて{準備|じゅんび}するようにした。すると、{子供|こども}たちの{反応|はんのう}が{少|すこ}しずつ{変|か}わってきた。「{分|わ}かった！」と{言|い}われたときのうれしさは、{今|いま}も{忘|わす}れられない。この{経験|けいけん}を{通|とお}して、{私|わたし}は{教師|きょうし}になりたいと{思|おも}うようになった。
+t: In the summer of my first year at university, I volunteered teaching local children. At first I hadn't imagined teaching would be so hard. Even things I understood myself, when I tried to explain them so a child could follow, the words wouldn't come. So before every class I started writing out how I'd explain things in a notebook. Then the children's reactions gradually changed. I still can't forget the joy of hearing "I get it!". Through this experience I came to want to be a teacher.
+? この{人|ひと}にとって、ボランティアで{難|むずか}しかったことは{何|なん}ですか。 | {子供|こども}に{分|わ}かるように{説明|せつめい}すること | {子供|こども}と{遊|あそ}ぶこと;{毎日|まいにち}{休|やす}まないこと;ノートを{書|か}くこと
+! {子供|こども}に{分|わ}かるように{説明|せつめい}しようとすると、{言葉|ことば}が{出|で}てこない.
+? この{人|ひと}は、{問題|もんだい}をどうやって{解決|かいけつ}しましたか。 | {授業|じゅぎょう}の{前|まえ}に{説明|せつめい}を{準備|じゅんび}した | ほかの{先生|せんせい}に{聞|き}いた;{子供|こども}に{質問|しつもん}させた;{教|おし}える{時間|じかん}を{短|みじか}くした
+! {毎回|まいかい}{授業|じゅぎょう}の{前|まえ}に、{説明|せつめい}の{仕方|しかた}をノートに{書|か}いて{準備|じゅんび}するようにした.
+? この{経験|けいけん}の{結果|けっか}、この{人|ひと}はどうなりましたか。 | {教師|きょうし}になりたいと{思|おも}うようになった | ボランティアをやめた;{子供|こども}が{苦手|にがて}になった;{大学|だいがく}を{変|か}えた
+! {教師|きょうし}になりたいと{思|おも}うようになった.
+
+## read-n3-long-1 | A long text | An article of about 550 characters with four questions
+@ long-sleep | {日本人|にほんじん}の{睡眠|すいみん}{時間|じかん}は、{世界|せかい}の{中|なか}でも{短|みじか}いと{言|い}われている。ある{調査|ちょうさ}によると、{日本|にほん}の{大人|おとな}の{平均|へいきん}{睡眠|すいみん}{時間|じかん}は{七時間|ななじかん}に{届|とど}かず、{調査|ちょうさ}した{国|くに}の{中|なか}で{最|もっと}も{短|みじか}かった。{睡眠|すいみん}が{足|た}りないと、{集中|しゅうちゅう}{力|りょく}が{下|さ}がるだけでなく、{病気|びょうき}にもかかりやすくなる。では、なぜ{日本人|にほんじん}は{眠|ねむ}らないのだろうか。{理由|りゆう}の{一|ひと}つは、{働|はたら}く{時間|じかん}の{長|なが}さだ。{仕事|しごと}の{後|あと}で{家事|かじ}や{勉強|べんきょう}をすると、{寝|ね}る{時間|じかん}がどうしても{遅|おそ}くなる。また、{通勤|つうきん}に{時間|じかん}がかかる{人|ひと}が{多|おお}いことも{関係|かんけい}しているようだ。さらに{最近|さいきん}では、{寝|ね}る{前|まえ}にスマホを{見|み}る{習慣|しゅうかん}も{問題|もんだい}になっている。{画面|がめん}の{光|ひかり}が{脳|のう}を{刺激|しげき}して、{眠|ねむ}りにくくなるのだ。{専門家|せんもんか}は、まず{寝|ね}る{一時間|いちじかん}{前|まえ}にはスマホを{置|お}くこと、そして{休|やす}みの{日|ひ}も{起|お}きる{時間|じかん}をなるべく{変|か}えないことを{勧|すす}めている。{休|やす}みの{日|ひ}に{昼|ひる}まで{寝|ね}ると、{体|からだ}のリズムが{崩|くず}れて、かえって{月曜日|げつようび}がつらく�
+t: Japanese people are said to sleep less than almost anyone in the world. According to one survey, the average adult in Japan sleeps under seven hours, the shortest of the countries surveyed. Lack of sleep not only lowers concentration but also makes you more likely to fall ill. So why don't Japanese people sleep? One reason is long working hours. If you do housework or study after work, bedtime inevitably gets later. Long commutes seem to be a factor too. And recently the habit of looking at phones before bed has become a problem: the light from the screen stimulates the brain and makes it harder to fall asleep. Experts recommend first putting the phone down an hour before bed, and keeping the same wake-up time on days off as far as possible. Sleeping till noon on days off upsets the body's rhythm and actually makes Monday harder. To sleep well even for a short time, it's important to look again at small daily habits.
+? {調査|ちょうさ}で{分|わ}かったことは{何|なん}ですか。 | {日本|にほん}の{大人|おとな}の{睡眠|すいみん}{時間|じかん}は{調査|ちょうさ}した{国|くに}で{一番|いちばん}{短|みじか}い | {日本人|にほんじん}は{七時間|ななじかん}{以上|いじょう}{寝|ね}ている;{日本人|にほんじん}は{世界|せかい}で{一番|いちばん}{働|はたら}く;{睡眠|すいみん}が{短|みじか}いと{病気|びょうき}になる
+! {調査|ちょうさ}した{国|くに}の{中|なか}で{最|もっと}も{短|みじか}かった.
+? {寝|ね}る{前|まえ}にスマホを{見|み}るとよくないのはなぜですか。 | {画面|がめん}の{光|ひかり}で{眠|ねむ}りにくくなるから | {目|め}が{悪|わる}くなるから;{寝|ね}る{時間|じかん}を{忘|わす}れるから;{朝|あさ}{起|お}きられないから
+! {画面|がめん}の{光|ひかり}が{脳|のう}を{刺激|しげき}して、{眠|ねむ}りにくくなる.
+? {専門家|せんもんか}が{勧|すす}めていることはどれですか。 | {休|やす}みの{日|ひ}も{同|おな}じ{時間|じかん}に{起|お}きる | {休|やす}みの{日|ひ}はゆっくり{寝|ね}る;{仕事|しごと}を{早|はや}くやめる;{寝|ね}る{前|まえ}に{勉強|べんきょう}をする
+! {休|やす}みの{日|ひ}も{起|お}きる{時間|じかん}をなるべく{変|か}えない.
+? この{文章|ぶんしょう}で{一番|いちばん}{言|い}いたいことは{何|なん}ですか。 | よく{眠|ねむ}るには{毎日|まいにち}の{習慣|しゅうかん}を{見直|みなお}すことが{大切|たいせつ}だ | {日本人|にほんじん}はもっと{長|なが}く{寝|ね}るべきだ;スマホは{使|つか}わないほうがいい;{仕事|しごと}の{時間|じかん}を{短|みじか}くするべきだ
+! The last sentence: {毎日|まいにち}の{小|ちい}さな{習慣|しゅうかん}を{見直|みなお}すことが{大切|たいせつ}だ.
+
+## read-n3-info-1 | Finding information | Leaflets and timetables of about 600 characters
+@ info-classes | さくら{市民|しみん}センター {秋|あき}の{教室|きょうしつ}（{十月|じゅうがつ}～{十二月|じゅうにがつ}） / ①やさしい{料理|りょうり}{教室|きょうしつ}：{毎週|まいしゅう}{火曜日|かようび} 10:00～12:00 {料金|りょうきん} {全|ぜん}{十回|じゅっかい} 8,000{円|えん}（{材料|ざいりょう}{費|ひ}を{含|ふく}む） {定員|ていいん} 16{名|めい} / ②はじめてのパソコン：{毎週|まいしゅう}{木曜日|もくようび} 19:00～20:30 {料金|りょうきん} {全|ぜん}{八回|はっかい} 6,000{円|えん} {定員|ていいん} 12{名|めい} ※パソコンは{貸|か}し{出|だ}します / ③{親子|おやこ}で{楽|たの}しむ{英語|えいご}：{第|だい}{一|いち}・{第|だい}{三|さん}{土曜日|どようび} 10:00～11:00 {料金|りょうきん} {一回|いっかい} 500{円|えん}（{親子|おやこ}{一|いち}{組|くみ}） {対象|たいしょう} 4{歳|さい}～6{歳|さい}の{子|こ}どもと{保護|ほご}{者|しゃ} / ④ヨガ{教室|きょうしつ}：{毎週|まいしゅう}{金曜日|きんようび} 19:30～20:30 {料金|りょうきん} {全|ぜん}{十回|じゅっかい} 7,000{円|えん} {定員|ていいん} 20{名|めい} ※マットを{持|も}ってきてください / {申|もう}し{込|こ}み：{九月|くがつ}{二十日|はつか}までに、センターの{受付|うけつけ}か{電話|でんわ}で。{定員|ていいん}を{超|こ}えた{場合|ばあい}は{抽選|ちゅうせん}になります。
+t: Sakura Community Centre, autumn classes (October–December). 1) Easy cooking: Tuesdays 10:00–12:00, 10 sessions 8,000 yen including ingredients, 16 places. 2) Computers for beginners: Thursdays 19:00–20:30, 8 sessions 6,000 yen, 12 places, computers provided. 3) English for parents and children: first and third Saturdays 10:00–11:00, 500 yen per session per parent-child pair, for children aged 4–6 with a parent. 4) Yoga: Fridays 19:30–20:30, 10 sessions 7,000 yen, 20 places, bring a mat. Apply by 20 September at reception or by phone. If places are exceeded, there will be a draw.
+? {平日|へいじつ}は{会社|かいしゃ}で{六|ろく}{時半|じはん}まで{働|はたら}いている{人|ひと}が{参加|さんか}できるのはどれですか。 | ④ヨガ{教室|きょうしつ} | ①やさしい{料理|りょうり}{教室|きょうしつ};②はじめてのパソコン;③{親子|おやこ}で{楽|たの}しむ{英語|えいご}
+! Cooking is a weekday morning and the computer class starts at 19:00, when this person is still at work; English is for parents of small children. Yoga starts at 19:30.
+? {参加|さんか}するために{道具|どうぐ}を{持|も}っていく{必要|ひつよう}があるのはどれですか。 | ④ヨガ{教室|きょうしつ} | ①やさしい{料理|りょうり}{教室|きょうしつ};②はじめてのパソコン;③{親子|おやこ}で{楽|たの}しむ{英語|えいご}
+! ※マットを{持|も}ってきてください; computers are lent for the PC class.

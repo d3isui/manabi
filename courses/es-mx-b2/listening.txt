@@ -1,0 +1,859 @@
+# Spanish (Mexico) B2 listening. Format: docs/AUTHORING.md ("listening.txt").
+# Exam pools follow the five DELE B2 listening tasks: point (short conversations), exam:dialogue
+# (who says it), exam:interview, exam:opinion, exam:talk.
+# Numbers are written as words, so the recording says what the script says.
+
+# lesson | listen4-reply | Quick replies | One line, then three replies. Pick the one that fits. Nothing is printed.
+# lesson | listen4-say | What do you say? | A situation is described, then three things you could say. Pick the one that suits it.
+# lesson | listen4-point | Conversations | The question comes first. Listen for attitudes and reasons, not just facts.
+# lesson | listen4-interview | Interviews | Someone is interviewed on the radio. Follow what they say and why.
+# lesson | listen4-talk | Talks | Part of a talk or lecture. Listen for the main idea.
+
+## b2-r01 | reply | listen4-reply
+F: Si hubiera sabido que venías, te habría hecho de cenar.
+1: No te preocupes, ya cené.
+2: Sí, vengo mañana.
+3: ¡Qué rica estuvo la cena!
+e: She regrets not knowing; the polite reply plays it down.
+
+## b2-r02 | reply | listen4-reply
+M: ¿Te importaría que lo dejáramos para otro día?
+1: Para nada, ¿cuándo te queda bien?
+2: Sí, me importa el otro día.
+3: No, ya lo dejamos ayer.
+e: ¿Te importaría que…? asks politely; para nada agrees.
+
+## b2-r03 | reply | listen4-reply
+F: Por más que lo intento, no me sale.
+1: Échale ganas, ya casi lo tienes.
+2: Qué bueno que te salió.
+3: Entonces sal tú primero.
+e: However hard she tries, it won't work: encourage her.
+
+## b2-r04 | reply | listen4-reply
+M: Me dijeron que te ibas a cambiar de trabajo.
+1: Sí, todavía no es seguro, pero puede ser.
+2: Sí, me cambié de ropa.
+3: No, no te lo dijeron.
+e: He's checking a rumour: confirm or deny it.
+
+## b2-s01 | say | listen4-say
+s: You want to politely interrupt a meeting.
+n: Usted está en una reunión y quiere decir algo mientras otra persona habla. ¿Qué dice?
+v: F
+1: Perdón que te interrumpa, pero quería comentar algo.
+2: ¡Cállate, que voy yo!
+3: No me interrumpas.
+e: Perdón que te interrumpa is the polite way in.
+
+## b2-s02 | say | listen4-say
+s: You turn down an invitation politely.
+n: Un compañero lo invita a su boda, pero usted no puede ir. ¿Qué le dice?
+v: M
+1: Muchas gracias por la invitación, pero ese día tengo un compromiso.
+2: No quiero ir a tu boda.
+3: ¡Qué bueno que no me invitaste!
+e: Thank them, then give a reason: tengo un compromiso.
+
+## b2-s03 | say | listen4-say
+s: You give a friend advice about a job offer.
+n: Su amiga no sabe si aceptar un trabajo en otra ciudad. ¿Qué le dice usted?
+v: F
+1: Yo que tú, lo aceptaría; es una gran oportunidad.
+2: Yo acepté un trabajo ayer.
+3: Si aceptas, te habría ido mejor.
+e: Yo que tú + conditional is the classic advice.
+
+## b2-s04 | say | listen4-say
+s: You complain politely in a restaurant.
+n: En un restaurante, le traen un platillo frío. ¿Qué le dice al mesero?
+v: M
+1: Disculpe, la sopa está fría. ¿Me la podría calentar?
+2: ¡Qué sopa tan rica!
+3: Tráigame la cuenta y una propina.
+e: A polite complaint with a request: ¿me la podría calentar?
+
+## b2-p01 | point | listen4-point
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Qué opina la mujer del nuevo horario?
+M: ¿Ya viste el nuevo horario? Entramos a las ocho y salimos a las cinco.
+F: Sí. Al principio me pareció pésimo, porque tengo que salir de casa a las seis y media, pero la verdad es que me conviene: llego a tiempo por mis hijos a la escuela.
+1: Al final le parece conveniente.
+2: Le parece pésimo.
+3: Prefiere el horario anterior.
+4: No le afecta.
+e: "Al principio me pareció pésimo… pero me conviene."
+
+## b2-p02 | point | listen4-point
+i: Escuche la conversación entre dos amigos.
+q: ¿Por qué no fue el hombre al concierto?
+F: Oye, te estuve buscando en el concierto. ¿No ibas a ir?
+M: Iba, pero mi jefe me pidió que me quedara a terminar un informe. Y como el informe era para el día siguiente, no pude decirle que no.
+1: Tuvo que trabajar hasta tarde.
+2: No consiguió boletos.
+3: Se le olvidó.
+4: Estaba enfermo.
+e: His boss asked him to stay and finish a report.
+
+## b2-p03 | point | listen4-point
+i: Escuche la conversación entre una pareja.
+q: ¿Qué deciden hacer con el dinero?
+M: Con el aguinaldo podríamos cambiar el carro, ¿no?
+F: El carro todavía funciona. Yo preferiría que pagáramos la tarjeta; los intereses nos están comiendo.
+M: Tienes razón. Primero la tarjeta y luego vemos.
+1: Pagar la tarjeta de crédito.
+2: Cambiar el carro.
+3: Irse de viaje.
+4: Ahorrarlo.
+e: She convinces him: first the card.
+
+## b2-p04 | point | listen4-point
+i: Escuche la conversación entre dos vecinas.
+q: ¿Qué le molesta a la mujer mayor?
+F: Fíjese que ya no aguanto a los del cuatro. No es por el ruido, eh, que es poco. Es que dejan la basura en el pasillo toda la noche y huele horrible.
+M: Mejor hable con la administradora; ella les puede llamar la atención.
+1: Que los vecinos dejen la basura en el pasillo.
+2: El ruido de los vecinos.
+3: Que la administradora no haga nada.
+4: El olor de la comida.
+e: "No es por el ruido… Es que dejan la basura en el pasillo."
+
+## b2-i01 | point | listen4-interview
+i: Escuche la entrevista con una chef.
+q: ¿Por qué decidió abrir su restaurante en su pueblo?
+M: ¿Por qué decidió abrir su restaurante en Oaxaca y no en la capital, donde trabajó tantos años?
+F: Porque quería cocinar con los productos de aquí, con los maíces de los campesinos que conozco. En la capital todo llega de lejos. Y también, la verdad, porque quería que mis hijos crecieran cerca de sus abuelos.
+1: Para usar productos locales y estar cerca de su familia.
+2: Porque en la capital era muy caro.
+3: Porque no encontró trabajo en la capital.
+4: Porque sus hijos se lo pidieron.
+e: Local produce and her children near their grandparents.
+
+## b2-i02 | point | listen4-interview
+i: Escuche la entrevista con un atleta.
+q: ¿Qué ha sido lo más difícil para el atleta?
+F: ¿Qué ha sido lo más difícil de tu carrera?
+M: Las lesiones, sin duda. Hace dos años me rompí el tobillo y los doctores me dijeron que quizás no volvería a competir. Fue durísimo, más en lo mental que en lo físico. Tuve que ir a terapia para recuperar la confianza.
+1: Recuperarse mentalmente de una lesión.
+2: Entrenar todos los días.
+3: Viajar a competencias.
+4: Ganar dinero con el deporte.
+e: "Más en lo mental que en lo físico."
+
+## b2-i03 | point | listen4-interview
+i: Escuche la entrevista con una escritora.
+q: ¿De dónde saca las historias para sus novelas?
+M: ¿De dónde salen las historias de sus novelas?
+F: Casi siempre de conversaciones que escucho en el camión o en el mercado. La gente cuenta cosas increíbles sin darse cuenta. Yo solo tomo notas y luego invento el resto.
+1: De lo que escucha en lugares públicos.
+2: De su propia vida.
+3: De las noticias.
+4: De otros libros.
+e: Conversations she overhears on the bus or at the market.
+
+## b2-i04 | point | listen4-interview
+i: Escuche la entrevista con un empresario.
+q: ¿Qué consejo da el empresario a los jóvenes?
+F: ¿Qué le recomendaría a un joven que quiere emprender?
+M: Que no tenga miedo a equivocarse. Mi primer negocio quebró al año y aprendí más de ese fracaso que de cualquier curso. Eso sí, que no se endeude más de lo que puede pagar.
+1: No tener miedo al fracaso, pero no endeudarse demasiado.
+2: Estudiar una maestría primero.
+3: Pedir prestado todo lo posible.
+4: Trabajar en una empresa grande antes.
+e: Don't fear mistakes, but don't borrow more than you can repay.
+
+## b2-k01 | point | listen4-talk
+i: Escuche un fragmento de una conferencia.
+q: ¿Cuál es la idea principal del fragmento?
+F: Solemos pensar que la memoria funciona como una cámara que graba todo. Nada más lejos de la realidad. Cada vez que recordamos algo, lo reconstruimos, y en ese proceso cambiamos detalles sin darnos cuenta. Por eso dos personas pueden recordar el mismo hecho de forma muy distinta.
+1: Los recuerdos cambian cada vez que los recordamos.
+2: La memoria funciona como una cámara.
+3: Hay que tomar fotos para recordar.
+4: Las personas mienten sobre el pasado.
+e: "Cada vez que recordamos algo, lo reconstruimos."
+
+## b2-k02 | point | listen4-talk
+i: Escuche un fragmento de una plática sobre ciudades.
+q: ¿Qué propone el conferencista?
+M: Durante décadas, nuestras ciudades se diseñaron para los coches. El resultado está a la vista: tráfico, contaminación y calles donde nadie quiere caminar. Yo propongo invertir la pirámide: primero el peatón, luego la bicicleta y el transporte público, y al final el automóvil.
+1: Dar prioridad a peatones y transporte público.
+2: Construir más avenidas.
+3: Prohibir los coches.
+4: Bajar el precio de la gasolina.
+e: "Primero el peatón… y al final el automóvil."
+
+## b2-k03 | point | listen4-talk
+i: Escuche un fragmento de una conferencia sobre educación.
+q: Según la conferencista, ¿qué es lo más importante en el aprendizaje?
+F: Hemos invertido mucho en computadoras y pizarrones electrónicos, y está bien. Pero las investigaciones son claras: lo que más influye en lo que aprende un niño no es la tecnología, sino la relación con su maestro.
+1: La relación entre el alumno y el maestro.
+2: La tecnología en el aula.
+3: El número de alumnos.
+4: Las tareas en casa.
+e: "No es la tecnología, sino la relación con su maestro."
+
+## b2-k04 | point | listen4-talk
+i: Escuche un fragmento de una plática sobre alimentación.
+q: ¿Qué critica la conferencista?
+M: Durante años nos dijeron que la grasa era el enemigo. Las empresas llenaron los supermercados de productos "light", sin grasa… pero con muchísima azúcar. Hoy sabemos que ese cambio contribuyó al aumento de la obesidad.
+1: Los productos sin grasa con mucha azúcar.
+2: La comida casera.
+3: Los supermercados pequeños.
+4: Las frutas y verduras.
+e: Low-fat products full of sugar contributed to obesity.
+
+# --- Exam task 1: short conversations (point, exam)
+
+## b2-x01 | point | exam
+i: Escuche la conversación.
+q: ¿Qué le pasa a la mujer?
+M: Te veo cansada. ¿Todo bien?
+F: Más o menos. No es el trabajo, ¿eh? Es que el bebé ya no me deja dormir; se despierta cada dos horas.
+1: No duerme bien por su bebé.
+2: Tiene mucho trabajo.
+3: Está enferma.
+4: Se peleó con su pareja.
+e: "No es el trabajo… el bebé ya no me deja dormir."
+
+## b2-x02 | point | exam
+i: Escuche la conversación.
+q: ¿Qué va a hacer el hombre?
+F: ¿Por fin vas a aceptar el trabajo en Querétaro?
+M: Lo estuve pensando mucho. Pagan mejor, pero tendría que dejar a mi familia. Les dije que no, pero que si me dejan trabajar desde aquí, lo pienso.
+1: Rechazar la oferta por ahora.
+2: Mudarse a Querétaro.
+3: Aceptar el trabajo.
+4: Pedir más dinero.
+e: He turned it down, unless they let him work remotely.
+
+## b2-x03 | point | exam
+i: Escuche la conversación.
+q: ¿Qué opina la mujer de la película?
+M: ¿Qué tal la película?
+F: Pues los actores muy bien, la fotografía preciosa, pero la historia… se me hizo larguísima. A la mitad ya quería irme.
+1: Le pareció lenta y larga.
+2: Le encantó.
+3: No le gustaron los actores.
+4: La fotografía era mala.
+e: Good acting and photography, but the story dragged.
+
+## b2-x04 | point | exam
+i: Escuche la conversación.
+q: ¿Por qué llama el hombre?
+M: Buenas tardes, llamo porque me llegó un cobro de dos mil pesos en mi tarjeta de una tienda en la que nunca he comprado.
+F: Permítame revisar. Sí, efectivamente, parece un cargo no reconocido. Vamos a bloquear su tarjeta.
+1: Para reportar un cargo que no hizo.
+2: Para pedir una tarjeta nueva.
+3: Para pagar una deuda.
+4: Para hacer una compra.
+e: A charge he doesn't recognise.
+
+## b2-x05 | point | exam
+i: Escuche la conversación.
+q: ¿Qué le recomienda el doctor?
+F: Doctor, ¿entonces tengo que operarme?
+M: No necesariamente. Antes de pensar en una cirugía, vamos a intentar con terapia física durante dos meses. Si no mejora, lo volvemos a considerar.
+1: Hacer terapia física antes de operarse.
+2: Operarse de inmediato.
+3: Descansar dos meses sin hacer nada.
+4: Tomar analgésicos.
+e: Physiotherapy first; surgery only if it doesn't improve.
+
+## b2-x06 | point | exam
+i: Escuche la conversación.
+q: ¿Dónde van a celebrar el cumpleaños?
+M: ¿Hacemos la fiesta en el salón que vimos?
+F: Está carísimo. Mejor en la casa de mi mamá, que tiene jardín. Ella ya me dijo que sí.
+M: Va, pero yo pago la comida.
+1: En casa de la mamá de ella.
+2: En un salón de fiestas.
+3: En un restaurante.
+4: En su propia casa.
+e: The hall is too expensive; her mother's house with a garden.
+
+## b2-x07 | point | exam
+i: Escuche la conversación.
+q: ¿Cómo se siente el hombre?
+F: ¿Cómo te fue en la entrevista?
+M: Ni bien ni mal. Me hicieron preguntas que no esperaba y no sé si contesté bien. Ahora a esperar.
+1: Inseguro sobre el resultado.
+2: Muy contento.
+3: Enojado.
+4: Seguro de que lo van a contratar.
+e: "Ni bien ni mal… no sé si contesté bien."
+
+## b2-x08 | point | exam
+i: Escuche la conversación.
+q: ¿Qué problema tiene la mujer con el departamento?
+M: ¿Y qué tal el departamento nuevo?
+F: Muy bonito y con mucha luz, pero no hay dónde estacionarse. Todos los días le doy tres vueltas a la cuadra.
+1: No tiene estacionamiento.
+2: Es muy oscuro.
+3: Es muy caro.
+4: Está lejos del trabajo.
+e: "No hay dónde estacionarse."
+
+## b2-x09 | point | exam
+i: Escuche la conversación.
+q: ¿Qué decide hacer la pareja?
+F: ¿Y si este año no vamos a la playa y nos quedamos?
+M: ¿Para qué? ¿Para ver la tele?
+F: No, para pintar la casa y arreglar el jardín. Y con lo que ahorremos, nos vamos en Semana Santa.
+M: Bueno, me convenciste.
+1: Quedarse en casa a arreglarla.
+2: Ir a la playa.
+3: Ir de viaje en verano.
+4: Vender la casa.
+e: She convinces him: stay home, fix the house, travel at Easter.
+
+## b2-x10 | point | exam
+i: Escuche la conversación.
+q: ¿Qué piensa el hombre de su nuevo jefe?
+F: ¿Qué tal tu jefe nuevo?
+M: Exigente, eso sí. Pero es justo: si haces bien tu trabajo, te lo reconoce. No como el anterior.
+1: Es exigente, pero justo.
+2: Es injusto.
+3: Es igual que el anterior.
+4: No le exige nada.
+e: "Exigente… Pero es justo."
+
+## b2-x11 | point | exam
+i: Escuche la conversación.
+q: ¿Por qué la mujer no compró el vestido?
+M: ¿No que te ibas a comprar el vestido rojo?
+F: Me lo probé y me quedaba perfecto, y el precio estaba bien. Pero al final pensé: ¿para qué?, si no tengo ninguna fiesta.
+1: Porque no lo necesitaba.
+2: Porque estaba caro.
+3: Porque no le quedaba.
+4: Porque no le gustó el color.
+e: It fitted and the price was fine, but she had no party to wear it to.
+
+## b2-x12 | point | exam
+i: Escuche la conversación.
+q: ¿Qué le pide la mujer al hombre?
+F: Oye, ¿te puedo pedir un favor? Mañana tengo cita en el banco a las diez. ¿Podrías llevar a los niños a la escuela?
+M: Claro, no hay problema. ¿Y los recojo también?
+F: No, de eso se encarga mi mamá.
+1: Que lleve a los niños a la escuela.
+2: Que vaya al banco por ella.
+3: Que recoja a los niños.
+4: Que llame a su mamá.
+e: Only to take them; her mother picks them up.
+
+# --- Exam task 2: who says it? (exam:dialogue)
+
+## b2-d01 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién piensa que vivir solo es caro?
+M: Ya me quiero independizar, pero con lo que cuestan las rentas…
+F: Pues yo llevo dos años sola y no es tan caro si compartes departamento.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He worries about rents; she thinks it's manageable.
+
+## b2-d02 | point | exam:dialogue
+i: Escuche la conversación entre dos compañeros.
+q: ¿Quién estuvo en la reunión?
+F: ¿Qué se decidió en la reunión de ayer?
+M: Ni idea. Yo no fui porque estaba con un cliente. Pregúntale a Mónica.
+1: Ninguno de los dos.
+2: La mujer.
+3: El hombre.
+4: Los dos.
+e: She asks what happened; he wasn't there either.
+
+## b2-d03 | point | exam:dialogue
+i: Escuche la conversación entre una pareja.
+q: ¿Quién quiere tener otro hijo?
+F: ¿Has pensado en tener otro bebé?
+M: La verdad, sí. Me encantaría que Sofía tuviera un hermanito.
+F: A mí también. Pero esperemos a que yo termine la maestría.
+1: Los dos.
+2: La mujer.
+3: El hombre.
+4: Ninguno de los dos.
+e: Both want one; she'd like to wait until she finishes her master's.
+
+## b2-d04 | point | exam:dialogue
+i: Escuche la conversación entre dos amigas.
+q: ¿Quién ha estado en Japón?
+F: Este año quiero ir a Japón. ¿Tú has ido?
+M: No, pero mi hermano vivió allá dos años. Te puedo pasar su número para que te dé recomendaciones.
+1: Ninguno de los dos.
+2: La mujer.
+3: El hombre.
+4: Los dos.
+e: Neither of them; his brother has.
+
+## b2-d05 | point | exam:dialogue
+i: Escuche la conversación entre dos vecinos.
+q: ¿Quién propone hacer una junta?
+M: Esto del agua ya no puede seguir así. Una semana sin agua otra vez.
+F: Yo creo que deberíamos juntar a todos los vecinos y hablar con la administración.
+M: Sí, tienes razón.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: She suggests gathering the neighbours; he agrees.
+
+## b2-d06 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién ya leyó el libro?
+M: ¿Ya leíste la novela que te presté?
+F: Todavía no la termino. Voy a la mitad. ¿Y a ti qué te pareció el final?
+M: No te lo voy a contar.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He lent it and knows the ending; she's halfway.
+
+## b2-d07 | point | exam:dialogue
+i: Escuche la conversación entre dos compañeros de trabajo.
+q: ¿Quién está a favor del cambio de oficina?
+F: ¿Ya supiste que nos cambian de oficina al sur?
+M: Sí, y me parece terrible. Voy a tardar el doble en llegar.
+F: A mí tampoco me gusta nada. Yo vivo en el norte.
+1: Ninguno de los dos.
+2: La mujer.
+3: El hombre.
+4: Los dos.
+e: Neither likes it.
+
+## b2-d08 | point | exam:dialogue
+i: Escuche la conversación entre dos hermanos.
+q: ¿Quién se va a encargar de la comida?
+M: Para la fiesta de mamá, ¿quién hace la comida?
+F: Yo me encargo de la comida. Tú consigue el pastel y las flores.
+M: Va.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: "Yo me encargo de la comida."
+
+## b2-d09 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién ha dejado de usar redes sociales?
+F: Te mandé un mensaje por Instagram y no me contestaste.
+M: Es que borré todas mis redes hace un mes. Me estaban quitando mucho tiempo.
+F: ¡Qué envidia! Yo no podría.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He deleted his accounts; she couldn't.
+
+## b2-d10 | point | exam:dialogue
+i: Escuche la conversación entre dos compañeras.
+q: ¿Quién va a pedir un aumento?
+F: Estoy pensando en pedir un aumento. Llevo tres años con el mismo sueldo.
+M: Yo también debería, pero me da miedo que me digan que no.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: She's going to; he's afraid to.
+
+## b2-d11 | point | exam:dialogue
+i: Escuche la conversación entre una pareja.
+q: ¿Quién prefiere vivir en el centro?
+M: ¿Y si nos mudamos a las afueras? Las casas son más grandes y más baratas.
+F: Ni loca. Yo quiero seguir en el centro, cerca de todo.
+1: La mujer.
+2: El hombre.
+3: Los dos.
+4: Ninguno de los dos.
+e: He suggests the outskirts; she wants the centre.
+
+## b2-d12 | point | exam:dialogue
+i: Escuche la conversación entre dos amigos.
+q: ¿Quién cree que el equipo va a ganar el campeonato?
+M: Este año sí ganamos el campeonato, ya verás.
+F: Eso dices todos los años. Yo creo que ni siquiera pasamos a la liguilla.
+1: El hombre.
+2: La mujer.
+3: Los dos.
+4: Ninguno de los dos.
+e: He's optimistic; she isn't.
+
+# --- Exam task 3: an interview (exam:interview)
+
+## b2-v01 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una arquitecta.
+q: ¿Qué tipo de casas diseña la arquitecta?
+M: ¿Qué la hace diferente de otros arquitectos?
+F: Yo diseño casas con materiales de la región, como el adobe y el bambú. Son más baratas, más frescas en verano y contaminan mucho menos que el concreto.
+1: Casas con materiales locales.
+2: Edificios de concreto.
+3: Casas de lujo.
+4: Oficinas modernas.
+e: Adobe and bamboo, materials from the region.
+
+## b2-v02 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un maestro rural.
+q: ¿Cuál es el mayor problema de su escuela?
+F: ¿Cuál es el principal reto de dar clases en la sierra?
+M: Mucha gente piensa que es la falta de internet, y sí, es un problema. Pero lo más grave es que muchos niños dejan la escuela a los doce años para trabajar en el campo con sus papás.
+1: Que muchos niños abandonan la escuela para trabajar.
+2: La falta de internet.
+3: Que no hay maestros.
+4: Que la escuela está lejos.
+e: "Lo más grave es que muchos niños dejan la escuela."
+
+## b2-v03 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una científica.
+q: ¿Qué estudia la científica?
+M: ¿En qué consiste su investigación?
+F: Estudio el ajolote, un animal que solo existe en los canales de Xochimilco. Tiene una capacidad increíble: puede regenerar partes de su cuerpo, incluso del corazón. Queremos entender cómo lo hace.
+1: Cómo el ajolote regenera su cuerpo.
+2: La contaminación de Xochimilco.
+3: Las enfermedades del corazón.
+4: Los canales de la ciudad.
+e: The axolotl's ability to regenerate.
+
+## b2-v04 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un músico.
+q: ¿Por qué el músico canta en zapoteco?
+F: ¿Por qué decidiste cantar en zapoteco y no en español?
+M: Porque es la lengua de mi abuela, y cuando era niño me daba vergüenza hablarla. Ahora quiero que los jóvenes vean que es algo de lo que podemos estar orgullosos.
+1: Para que los jóvenes se sientan orgullosos de su lengua.
+2: Porque no habla bien español.
+3: Porque vende más discos.
+4: Porque su abuela se lo pidió.
+e: So young people can be proud of the language.
+
+## b2-v05 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una enfermera.
+q: ¿Qué es lo que más le gusta de su trabajo?
+M: Después de veinte años en urgencias, ¿qué es lo que más disfruta?
+F: Los turnos son largos y a veces muy tristes, pero cuando un paciente que llegó grave regresa a darte las gracias, sientes que todo vale la pena.
+1: El agradecimiento de los pacientes.
+2: Los turnos largos.
+3: El sueldo.
+4: Trabajar de noche.
+e: When a patient comes back to thank you.
+
+## b2-v06 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un fotógrafo.
+q: ¿Qué piensa el fotógrafo de los celulares?
+F: Hoy todo el mundo toma fotos con el celular. ¿Eso le quita trabajo?
+M: Al contrario. Mucha gente se interesó por la fotografía gracias al celular, y después quieren aprender en serio. Mis talleres nunca habían estado tan llenos.
+1: Han hecho que más gente se interese por la fotografía.
+2: Le han quitado mucho trabajo.
+3: Toman mejores fotos que las cámaras.
+4: Deberían prohibirse en los museos.
+e: "Al contrario… Mis talleres nunca habían estado tan llenos."
+
+## b2-v07 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una alcaldesa.
+q: ¿Qué hizo la alcaldesa con el presupuesto?
+M: ¿Cuál fue la decisión más polémica de su gobierno?
+F: Les pedimos a los vecinos que decidieran en qué gastar una parte del presupuesto. Muchos políticos me criticaron, pero los vecinos eligieron arreglar escuelas y alumbrado, cosas que de verdad necesitaban.
+1: Dejó que los vecinos decidieran en qué gastar una parte.
+2: Lo gastó todo en escuelas.
+3: Lo redujo a la mitad.
+4: Se lo dio a los políticos.
+e: Residents decided how to spend part of it.
+
+## b2-v08 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un ciclista.
+q: ¿Por qué empezó a usar la bicicleta?
+F: ¿Cómo empezó tu historia con la bicicleta?
+M: Por necesidad. Me robaron el carro y no tenía dinero para comprar otro. Al principio la odiaba, pero en un mes ya me sentía mejor que nunca y ahorraba muchísimo.
+1: Porque le robaron el carro.
+2: Por recomendación de su doctor.
+3: Para proteger el medio ambiente.
+4: Porque le gustaba desde niño.
+e: "Por necesidad. Me robaron el carro."
+
+## b2-v09 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una traductora.
+q: ¿Qué es lo más difícil de traducir, según ella?
+M: ¿Qué es lo más complicado de su trabajo?
+F: Sin duda el humor. Puedes traducir un contrato o una novela, pero un chiste mexicano, con sus dobles sentidos… eso casi nunca funciona en otro idioma.
+1: El humor.
+2: Los contratos.
+3: Las novelas.
+4: Los nombres propios.
+e: "Sin duda el humor."
+
+## b2-v10 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un agricultor.
+q: ¿Qué cambio ha notado el agricultor?
+F: ¿Cómo ha cambiado el campo en los últimos años?
+M: Antes sabíamos cuándo iba a llover; sembrábamos en mayo y listo. Ahora las lluvias llegan tarde o no llegan, y cuando llegan, caen de golpe y se llevan todo.
+1: Las lluvias son cada vez más irregulares.
+2: Hay más trabajadores.
+3: Se vende más caro el maíz.
+4: Llueve menos en mayo, pero más en junio.
+e: Rain comes late, not at all, or all at once.
+
+## b2-v11 | point | exam:interview
+i: Escuche un fragmento de una entrevista con una psicóloga.
+q: ¿Qué recomienda la psicóloga a los padres?
+M: ¿Qué deben hacer los padres si su hijo pasa demasiado tiempo en el celular?
+F: Lo primero es dar el ejemplo. Si los papás están todo el día con el celular, no pueden pedirle al niño que lo deje. Y en lugar de prohibir, es mejor acordar reglas juntos.
+1: Dar el ejemplo y acordar reglas juntos.
+2: Prohibir el celular.
+3: Quitarle el internet.
+4: Llevarlo a terapia.
+e: Set an example and agree rules together.
+
+## b2-v12 | point | exam:interview
+i: Escuche un fragmento de una entrevista con un cocinero.
+q: ¿Qué opina el cocinero de la comida rápida?
+F: ¿Usted come comida rápida?
+M: Claro, de vez en cuando unos tacos de la esquina. Para mí el problema no es la comida rápida, sino la comida ultraprocesada. Unos tacos bien hechos son comida rápida y son comida de verdad.
+1: El problema son los productos ultraprocesados.
+2: Nunca hay que comer comida rápida.
+3: Los tacos son poco saludables.
+4: Solo come en restaurantes caros.
+e: "El problema no es la comida rápida, sino la comida ultraprocesada."
+
+# --- Exam task 4: what do they think? (exam:opinion)
+
+## b2-o01 | point | exam:opinion
+i: Escuche a una persona que habla del trabajo desde casa.
+q: ¿Qué opina esta persona?
+F: Lo que nadie te dice del home office es lo solo que te sientes. Al principio me encantaba, pero después de un año extrañaba hasta las juntas. Ahora voy a la oficina dos días y estoy mucho mejor.
+1: Trabajar siempre en casa la hacía sentir sola.
+2: El home office es perfecto.
+3: Odia las juntas.
+4: Quiere renunciar.
+e: She felt lonely and now goes in two days a week.
+
+## b2-o02 | point | exam:opinion
+i: Escuche a una persona que habla de la comida mexicana.
+q: ¿Qué opina esta persona?
+M: Me molesta que fuera de México piensen que nuestra comida es solo tacos y nachos con queso amarillo. Cada estado tiene su cocina, y hay platillos que la mayoría de los mexicanos ni conoce.
+1: La comida mexicana es mucho más variada de lo que se cree.
+2: Los nachos son lo mejor de la cocina mexicana.
+3: Todos los mexicanos conocen todos los platillos.
+4: La comida mexicana es igual en todo el país.
+e: Every state has its own cuisine.
+
+## b2-o03 | point | exam:opinion
+i: Escuche a una persona que habla de las bodas.
+q: ¿Qué opina esta persona?
+F: Mis papás se endeudaron para pagar mi fiesta de quince años y tardaron tres años en pagarla. Por eso yo me casé solo por el civil, con una comida en casa. No me arrepiento para nada.
+1: No vale la pena endeudarse por una fiesta.
+2: Las fiestas de quince años son lo más importante.
+3: Se arrepiente de no haber hecho una gran boda.
+4: Sus papás deberían haberle pagado la boda.
+e: Her parents got into debt; she chose a simple wedding.
+
+## b2-o04 | point | exam:opinion
+i: Escuche a una persona que habla de los idiomas.
+q: ¿Qué opina esta persona?
+M: Mucha gente dice que con la inteligencia artificial ya no hace falta aprender idiomas. No estoy de acuerdo. Una máquina te puede traducir, pero no te hace entender cómo piensa la otra persona.
+1: Aprender idiomas sigue siendo necesario.
+2: La inteligencia artificial traduce mal.
+3: Ya no hace falta aprender idiomas.
+4: Las máquinas piensan como las personas.
+e: A machine translates, but doesn't help you understand how others think.
+
+## b2-o05 | point | exam:opinion
+i: Escuche a una persona que habla de su barrio.
+q: ¿Qué opina esta persona?
+F: Desde que llegaron los cafés y los restaurantes caros, la colonia está más bonita y más segura, eso no lo niego. Pero la mitad de mis vecinos se tuvieron que ir porque ya no podían pagar la renta.
+1: Los cambios tienen un lado bueno y uno malo.
+2: La colonia está peor que antes.
+3: Le encantan los restaurantes nuevos.
+4: Sus vecinos se fueron por la inseguridad.
+e: Prettier and safer, but neighbours were priced out.
+
+## b2-o06 | point | exam:opinion
+i: Escuche a una persona que habla del deporte.
+q: ¿Qué opina esta persona?
+M: Yo nunca fui bueno para el deporte en la escuela, y los maestros de educación física me hacían sentir fatal. Hoy, a los cuarenta, corro maratones. Creo que en la escuela deberían enseñar a disfrutar el ejercicio, no solo a competir.
+1: La escuela debería enseñar a disfrutar el ejercicio.
+2: Los maestros de educación física son excelentes.
+3: Competir es lo más importante.
+4: Ya no hace ejercicio.
+e: "Deberían enseñar a disfrutar el ejercicio, no solo a competir."
+
+## b2-o07 | point | exam:opinion
+i: Escuche a una persona que habla de los libros.
+q: ¿Qué opina esta persona?
+F: Siempre me dicen que los jóvenes ya no leen. No es verdad: leen todo el día, en el celular. Lo que pasa es que no leen lo que los adultos quisieran que leyeran.
+1: Los jóvenes sí leen, pero otras cosas.
+2: Los jóvenes no leen nada.
+3: Hay que prohibir el celular.
+4: Los adultos leen más que los jóvenes.
+e: "No leen lo que los adultos quisieran que leyeran."
+
+## b2-o08 | point | exam:opinion
+i: Escuche a una persona que habla del turismo.
+q: ¿Qué opina esta persona?
+M: Viajar está muy bien, pero me parece absurdo ir a un país para quedarte encerrado en un hotel todo incluido. Si no comes en la calle ni hablas con la gente, ¿para qué viajas?
+1: Viajar debe servir para conocer a la gente y el lugar.
+2: Los hoteles todo incluido son la mejor opción.
+3: No le gusta viajar.
+4: La comida de la calle es peligrosa.
+e: Staying shut in an all-inclusive misses the point.
+
+## b2-o09 | point | exam:opinion
+i: Escuche a una persona que habla de la jubilación.
+q: ¿Qué opina esta persona?
+F: Me jubilé hace un año y pensé que me iba a aburrir. Al contrario: tomo clases de pintura, cuido a mis nietos y hago voluntariado. Nunca había estado tan ocupada ni tan contenta.
+1: La jubilación le ha dado una vida activa y feliz.
+2: Se aburre mucho.
+3: Quiere volver a trabajar.
+4: No tiene tiempo para sus nietos.
+e: "Nunca había estado tan ocupada ni tan contenta."
+
+## b2-o10 | point | exam:opinion
+i: Escuche a una persona que habla de las compras.
+q: ¿Qué opina esta persona?
+M: El Buen Fin es una trampa. La gente compra cosas que no necesita solo porque están en oferta, y a meses sin intereses. Al final terminan pagando todo el año algo que ni usan.
+1: Las ofertas hacen que la gente compre sin necesidad.
+2: El Buen Fin es una buena oportunidad.
+3: Los meses sin intereses son lo mejor.
+4: Hay que comprar todo en oferta.
+e: People buy what they don't need because it's on offer.
+
+## b2-o11 | point | exam:opinion
+i: Escuche a una persona que habla de la ciudad.
+q: ¿Qué opina esta persona?
+F: Mucha gente se queja del tráfico, pero sigue usando el carro para todo, hasta para ir a la tienda de la esquina. Si queremos que las cosas cambien, tenemos que empezar por nosotros.
+1: Cada persona debe cambiar sus hábitos.
+2: El gobierno tiene toda la culpa.
+3: El tráfico no es un problema.
+4: Hay que construir más calles.
+e: "Tenemos que empezar por nosotros."
+
+## b2-o12 | point | exam:opinion
+i: Escuche a una persona que habla de la familia.
+q: ¿Qué opina esta persona?
+M: En México se dice que la familia es lo primero, y para mí es verdad. Pero eso no significa que tengas que hacer todo lo que tu familia quiera. Yo estudié lo que quise, aunque a mi papá no le gustó.
+1: La familia es importante, pero hay que tomar decisiones propias.
+2: Siempre hay que obedecer a la familia.
+3: La familia no es importante.
+4: Se arrepiente de lo que estudió.
+e: Family first, but not doing everything they want.
+
+# --- Exam task 5: a talk (exam:talk)
+
+## b2-k05 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el agua.
+q: ¿Qué dato menciona la conferencista?
+F: México es uno de los países que más agua embotellada consume en el mundo. No porque nos guste, sino porque durante años nos acostumbramos a no confiar en el agua de la llave, aunque en muchas ciudades ya se puede beber.
+1: En México se consume mucha agua embotellada por desconfianza.
+2: El agua de la llave nunca se puede beber.
+3: A los mexicanos no les gusta el agua.
+4: El agua embotellada es muy barata.
+e: People are used to distrusting tap water.
+
+## b2-k06 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el trabajo.
+q: ¿Cuál es la idea principal del fragmento?
+M: Durante el siglo veinte, la gente trabajaba en la misma empresa toda su vida. Hoy, un joven cambiará de trabajo, en promedio, más de diez veces. Por eso lo más importante ya no es lo que sabes, sino tu capacidad para seguir aprendiendo.
+1: Hoy es esencial seguir aprendiendo toda la vida.
+2: Hay que quedarse en la misma empresa.
+3: Los jóvenes no quieren trabajar.
+4: Cambiar de trabajo es un error.
+e: "Lo más importante… tu capacidad para seguir aprendiendo."
+
+## b2-k07 | point | exam:talk
+i: Escuche un fragmento de una plática sobre la felicidad.
+q: Según la conferencista, ¿qué nos hace más felices?
+F: Los estudios coinciden: a partir de cierto nivel de ingresos, tener más dinero no nos hace mucho más felices. Lo que de verdad influye es la calidad de nuestras relaciones: amigos, familia, comunidad.
+1: Las buenas relaciones con otras personas.
+2: Tener mucho dinero.
+3: Trabajar más horas.
+4: Vivir en una ciudad grande.
+e: "Lo que de verdad influye es la calidad de nuestras relaciones."
+
+## b2-k08 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el maíz.
+q: ¿Qué destaca el conferencista sobre el maíz en México?
+M: En México existen más de cincuenta y nueve razas de maíz nativo, de todos los colores: blanco, amarillo, azul, rojo. Esa diversidad no es casualidad: es el resultado de miles de años de trabajo de los campesinos, que seleccionaron las mejores semillas generación tras generación.
+1: Su enorme diversidad, gracias a los campesinos.
+2: Que solo hay maíz amarillo.
+3: Que se importa de otros países.
+4: Que es un cultivo reciente.
+e: Over fifty-nine native varieties, the work of generations of farmers.
+
+## b2-k09 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la lectura.
+q: ¿Qué recomienda la conferencista a los padres?
+F: Si quieren que sus hijos lean, no los obliguen a leer los libros que ustedes eligen. Déjenlos escoger, aunque sean cómics o libros de videojuegos. Lo importante es que descubran que leer es un placer, no un castigo.
+1: Dejar que los niños elijan qué leer.
+2: Obligar a los niños a leer clásicos.
+3: Prohibir los cómics.
+4: Leer en voz alta todas las noches.
+e: "Déjenlos escoger… que descubran que leer es un placer."
+
+## b2-k10 | point | exam:talk
+i: Escuche un fragmento de una plática sobre los temblores.
+q: ¿Qué es lo más importante en caso de sismo, según el conferencista?
+M: Cuando suena la alerta sísmica, mucha gente sale corriendo a la calle. Es un error. Si no puede salir en los primeros segundos, lo más seguro es quedarse en una zona segura dentro del edificio, lejos de ventanas, y no usar el elevador.
+1: Ir a una zona segura y no usar el elevador.
+2: Salir corriendo a la calle.
+3: Usar el elevador para bajar rápido.
+4: Acercarse a las ventanas.
+e: Stay in a safe area away from windows; never the lift.
+
+## b2-k11 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre la tecnología.
+q: ¿Qué advierte la conferencista?
+F: Las aplicaciones gratuitas no son realmente gratis. Cuando no pagas por un producto, el producto eres tú: tus datos, tus gustos, tu tiempo. Las empresas ganan dinero vendiendo esa información a los anunciantes.
+1: Las aplicaciones gratuitas se pagan con nuestros datos.
+2: Las aplicaciones gratuitas son las mejores.
+3: Hay que pagar por todas las aplicaciones.
+4: Los anunciantes no usan datos.
+e: "Cuando no pagas por un producto, el producto eres tú."
+
+## b2-k12 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre las abejas.
+q: ¿Por qué son importantes las abejas, según el conferencista?
+M: Sin abejas no solo nos quedaríamos sin miel. Las abejas polinizan una gran parte de los cultivos que comemos: frutas, verduras, café, aguacate. Si desaparecieran, nuestra alimentación cambiaría por completo.
+1: Porque polinizan muchos de los alimentos que comemos.
+2: Porque producen miel.
+3: Porque son peligrosas.
+4: Porque se comen las plagas.
+e: They pollinate a large share of our crops.
+
+## b2-k13 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el sueño.
+q: ¿Qué recomienda la conferencista?
+F: Muchas personas creen que pueden recuperar el sueño perdido durmiendo de más el fin de semana. No funciona así. El cuerpo necesita horarios regulares: acostarse y levantarse a la misma hora todos los días, incluso los domingos.
+1: Mantener los mismos horarios de sueño toda la semana.
+2: Dormir mucho más los fines de semana.
+3: Dormir la siesta todos los días.
+4: Acostarse más tarde los domingos.
+e: "Acostarse y levantarse a la misma hora todos los días."
+
+## b2-k14 | point | exam:talk
+i: Escuche un fragmento de una plática sobre el dinero.
+q: ¿Cuál es el consejo principal del conferencista?
+M: El error más común no es ganar poco, sino no saber en qué se nos va el dinero. Les propongo un ejercicio sencillo: durante un mes, anoten todos sus gastos, hasta el más pequeño. Se van a sorprender.
+1: Anotar todos los gastos durante un mes.
+2: Buscar un trabajo mejor pagado.
+3: No usar tarjetas de crédito.
+4: Invertir en la bolsa.
+e: Write down every expense for a month.
+
+## b2-k15 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre las lenguas indígenas.
+q: Según la conferencista, ¿por qué se están perdiendo las lenguas indígenas?
+F: Muchas lenguas indígenas se están perdiendo, y no porque sean difíciles. Durante décadas, los niños que las hablaban fueron castigados en la escuela y discriminados. Por eso muchos padres decidieron no enseñarlas a sus hijos.
+1: Por la discriminación que sufrieron sus hablantes.
+2: Porque son muy difíciles.
+3: Porque nadie las quiere aprender.
+4: Porque no tienen escritura.
+e: Speakers were punished and discriminated against, so parents stopped passing them on.
+
+## b2-k16 | point | exam:talk
+i: Escuche un fragmento de una conferencia sobre el reciclaje.
+q: ¿Qué idea defiende el conferencista?
+M: Reciclar está muy bien, pero no es la solución. De todo el plástico que se ha producido, solo una pequeña parte se ha reciclado. Lo verdaderamente importante es reducir: comprar menos productos con empaque y reutilizar lo que ya tenemos.
+1: Es más importante reducir que reciclar.
+2: Reciclar resuelve el problema del plástico.
+3: Hay que producir más plástico.
+4: Los empaques son necesarios.
+e: "Lo verdaderamente importante es reducir."

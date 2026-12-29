@@ -1,0 +1,12 @@
+[package]
+name = "manabi-core"
+description = "Content packs, progress storage and spaced repetition for Manabi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.37", features = ["bundled"] }
+fastrand = "2"

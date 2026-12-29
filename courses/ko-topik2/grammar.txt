@@ -1,0 +1,544 @@
+# Korean TOPIK 2 grammar. Format: docs/AUTHORING.md ("grammar.txt").
+# ? question with ＿＿ | answer | wrong;wrong;wrong | English
+
+## aya-hada | 아/어야 하다 · 아/어야 되다 | Having to: must, need to
+p: 가야 해요 · 먹어야 해요 · 공부해야 돼요 · 가야 했어요 (had to)
+> Add 아야/어야 to the stem (the same vowel rule as 아요/어요), then 하다 or 되다. 내일 일찍 일어나야 해요 = I have to get up early tomorrow. 해야 돼요 and 해야 해요 mean the same; 돼요 is a little more spoken.
+> For "had to", put the past on the end: 가야 했어요. For "don't have to", use 안 -아/어도 되다 (later in this chapter): 안 가도 돼요.
+= 내일까지 보고서를 내야 해요. | I have to hand in the report by tomorrow.
+= 비자를 받으려면 서류가 많이 있어야 돼요. | You need lots of documents to get a visa.
+= 어제는 늦게까지 일해야 했어요. | I had to work late yesterday.
+? 시험이 있어서 공부＿＿ 해요. | 해야 | 해서;하면;하고 | I have an exam, so I have to study.
+? 약은 하루에 세 번 먹＿＿ 해요. | 어야 | 아야;어서;으면 | You have to take the medicine three times a day.
+? 비행기가 아침 일곱 시라서 다섯 시에 일어나＿＿. | 야 돼요 | 지 마세요;지 않아도 돼요;면 안 돼요 | The plane is at seven, so I have to get up at five.
+? 이 서류에 이름을 써야 ＿＿? | 해요 | 봐요;줘요;있어요 | Do I have to write my name on this form?
+? 어제 버스를 놓쳐서 택시를 타＿＿ 했어요. | 야 | 고;서;면 | I missed the bus yesterday, so I had to take a taxi.
+
+## eunikka | (으)니까 | Because (and so do this)
+p: after a vowel: 비싸니까 · after a consonant: 많으니까 · past: 왔으니까 · noun: 주말이니까
+> (으)니까 gives a reason, like 아서/어서 (chapter 1). The difference: after (으)니까 you can ask, suggest or tell someone to do something. 비가 오니까 우산을 가져가세요 is fine; 비가 와서 우산을 가져가세요 is wrong.
+> (으)니까 also takes the past directly: 밥을 먹었으니까 (I've eaten, so…), where 아서/어서 never does.
+> On its own at the end of a sentence it sounds like "because, you see": 내일 해요. 오늘은 바쁘니까요.
+= 늦었으니까 택시를 탑시다. | We're late, so let's take a taxi.
+= 날씨가 추우니까 따뜻하게 입으세요. | It's cold, so dress warmly.
+= 지금은 회의 중이니까 나중에 전화할게요. | I'm in a meeting now, so I'll call you later.
+? 길이 막히＿＿ 지하철을 타세요. | 니까 | 어서;지만;면서 | The roads are jammed, so take the subway.
+? 시간이 많＿＿ 천천히 하세요. | 으니까 | 아서;니까;지만 | There's plenty of time, so take it slowly.
+? 벌써 열두 시가 넘었＿＿ 이제 자요. | 으니까 | 어서;지만;는데도 | It's already past midnight, so let's go to bed.
+? 내일은 주말＿＿ 같이 영화 볼까요? | 이니까 | 이어서;이지만;이면서 | Tomorrow's the weekend, so shall we watch a film?
+? 그 식당은 사람이 많으니까 미리 ＿＿. | 예약하세요 | 예약해서;예약하니까;예약하지만 | That restaurant gets busy, so book in advance.
+
+## eumyeon | (으)면 | If, when
+p: after a vowel: 가면 · after a consonant: 먹으면 · ㄹ stem: 살면 · noun: 학생이면
+> (으)면 makes a condition: "if" or "whenever". 비가 오면 집에 있을 거예요 = if it rains, I'll stay home. Add 으면 after a consonant, 면 after a vowel or ㄹ.
+> It also covers "when" for things that will happen: 한국에 도착하면 연락하세요 = get in touch when you arrive.
+> 시간이 있으면 = if I have time; 시간이 없으면 = if I don't.
+= 시간이 있으면 같이 저녁 먹어요. | If you're free, let's have dinner together.
+= 봄이 되면 꽃이 피어요. | When spring comes, the flowers bloom.
+= 모르는 단어가 있으면 사전을 찾아보세요. | If there's a word you don't know, look it up in the dictionary.
+? 돈이 많＿＿ 세계 여행을 하고 싶어요. | 으면 | 면;는데;을래요 | If I had lots of money, I'd like to travel the world.
+? 집에 도착하＿＿ 문자 보내 주세요. | 면 | 지만;는데도;려고 | Send me a text when you get home.
+? 이 약을 먹＿＿ 졸릴 거예요. | 으면 | 면;지만;으려고 | If you take this medicine you'll get sleepy.
+? 서울에 살＿＿ 지하철을 자주 타요. | 면 | 으면;려고;던데 | If you live in Seoul you take the subway a lot.
+? 배가 고프＿＿ 냉장고에서 뭐 꺼내 먹어. | 면 | 으면;고;지만 | If you're hungry, take something from the fridge.
+
+## neunde | 는데 · (으)ㄴ데 | And so, but: setting the scene
+p: verb: 가는데 · 먹는데 · adjective: 비싼데 · 좋은데 · 있다/없다: 있는데 · noun: 학생인데 · past: 갔는데
+> 는데 gives background before the main point: 지금 마트에 가는데 뭐 필요해요? (I'm going to the supermarket now — do you need anything?). It sets the scene for a question, a request or a contrast.
+> It is often a soft "but": 이 옷은 예쁜데 좀 비싸요 (this is pretty, but a bit expensive).
+> Forms: verbs and 있다/없다 take 는데; adjectives take (으)ㄴ데; nouns take 인데. In the past, everything takes 았/었는데.
+= 배가 고픈데 뭐 먹으러 갈까요? | I'm hungry; shall we go and get something to eat?
+= 어제 그 식당에 갔는데 문을 닫았어요. | I went to that restaurant yesterday, but it was closed.
+= 저는 회사원인데 주말에는 그림을 그려요. | I'm an office worker, but at weekends I paint.
+? 지금 비가 오＿＿ 우산 있어요? | 는데 | 은데;인데;니까요 | It's raining now — do you have an umbrella?
+? 이 가방은 좋＿＿ 너무 무거워요. | 은데 | 는데;인데;아서 | This bag is nice, but it's too heavy.
+? 오늘은 일요일＿＿ 회사에 가요? | 인데 | 는데;은데;이고 | It's Sunday today, and you're going to work?
+? 어제 친구한테 전화했＿＿ 안 받았어요. | 는데 | 은데;니까;지요 | I called my friend yesterday, but he didn't answer.
+? 시간이 있＿＿ 커피 한잔할래요? | 는데 | 은데;인데;어서 | I've got time — want to grab a coffee?
+
+## euryeogo | (으)려고 · (으)려고 하다 | In order to; planning to
+p: 가려고 · 먹으려고 · 만들려고 (ㄹ stem) · 가려고 해요 (I'm planning to go)
+> (으)려고 says why you do something: 한국 회사에 취직하려고 한국어를 배워요 = I'm learning Korean to get a job at a Korean company. Both halves must have the same person doing them.
+> With 하다 it is a plan or intention: 내일부터 운동하려고 해요 = I'm going to start exercising tomorrow. In the past it means you were about to: 나가려고 했는데 비가 왔어요.
+> Unlike (으)러 (chapter 1), (으)려고 works with any verb, not just 가다 and 오다, and can't be followed by a command.
+= 돈을 아끼려고 점심을 싸 와요. | I bring a packed lunch to save money.
+= 이번 방학에 제주도에 가려고 해요. | I'm planning to go to Jeju this holiday.
+= 전화하려고 했는데 잊어버렸어요. | I meant to call, but I forgot.
+? 살을 빼＿＿ 매일 걸어요. | 려고 | 으려고;러;면 | I walk every day to lose weight.
+? 친구에게 주＿＿ 케이크를 만들었어요. | 려고 | 러;면;려면 | I made a cake to give to my friend.
+? 사진을 찍＿＿ 카메라를 샀어요. | 으려고 | 려고;으면;으러 | I bought a camera to take photos.
+? 다음 달에 이사하려고 ＿＿. | 해요 | 돼요;있어요;봐요 | I'm planning to move next month.
+? 한국 음식을 만들＿＿ 요리 수업에 등록했어요. | 려고 | 으려고;으면;러 | I signed up for a cooking class to make Korean food.
+
+## a-boda | 아/어 보다 | Trying something; have you ever
+p: 가 보세요 · 먹어 봤어요 · 입어 봐도 돼요? · 해 볼게요
+> 아/어 보다 means "try doing": 이 김치 먹어 보세요 = try this kimchi. It is how Koreans suggest things politely.
+> In the past it means you have had the experience: 제주도에 가 봤어요 = I've been to Jeju.
+> 입어 보다 (try on clothes), 신어 보다 (shoes) and 물어보다 (ask, written as one word) are everyday uses.
+= 이 옷 한번 입어 보세요. | Try this on.
+= 한국 소설을 읽어 봤어요? | Have you ever read a Korean novel?
+= 잘 모르겠어요. 선생님께 물어볼게요. | I'm not sure. I'll ask the teacher.
+? 이 떡 맛있어요. 한번 먹＿＿ 보세요. | 어 | 아;게;으러 | This rice cake is good. Have a try.
+? 부산에 가 ＿＿? 정말 좋아요. | 봤어요 | 보고;봐서;보려고 | Have you been to Busan? It's really nice.
+? 이 신발 신＿＿ 봐도 돼요? | 어 | 아;게;으러 | Can I try these shoes on?
+? 모르면 선생님께 물어＿＿. | 보세요 | 봤어요;보고;보니까 | If you don't know, ask the teacher.
+? 제주도 여행이요? 저도 꼭 가 ＿＿ 싶어요. | 보고 | 봐서;보면;봤어 | A trip to Jeju? I'd love to go too.
+
+## mod-neun | 는 + noun | Verbs before a noun: the person who…, the thing I…
+p: 가는 사람 (a person who goes) · 먹는 음식 (food I eat) · 내가 좋아하는 노래 · 있는/없는
+> To describe a noun with a verb, put 는 on the verb stem and place it before the noun. 커피를 마시는 사람 = the person (who is) drinking coffee. 제가 사는 동네 = the neighbourhood I live in (ㄹ drops before 는: 살다 → 사는).
+> This is how Korean says "who", "which" and "that" in relative clauses: the description always comes first.
+> 있다 and 없다 also take 는, even though they look like adjectives: 맛있는 음식, 재미없는 영화.
+= 저기 노래하는 사람이 제 동생이에요. | The person singing over there is my younger sibling.
+= 요즘 제가 읽는 책은 한국 소설이에요. | The book I'm reading at the moment is a Korean novel.
+= 맛있는 식당을 알아요? | Do you know a good restaurant?
+? 지금 듣＿＿ 노래가 뭐예요? | 는 | 은;을;던 | What's the song you're listening to now?
+? 제가 ＿＿ 동네는 조용해요. | 사는 | 살는;살은;사은 | The neighbourhood I live in is quiet.
+? 이건 제가 제일 좋아하＿＿ 음식이에요. | 는 | 은;하는데;고 | This is my favourite food.
+? 재미있＿＿ 영화를 추천해 주세요. | 는 | 은;게;어서 | Please recommend a fun film.
+? 한국어를 가르치＿＿ 선생님이 누구예요? | 는 | 고;지만;어서 | Who's the teacher who teaches Korean?
+
+## mod-adj | (으)ㄴ + noun | Adjectives before a noun
+p: after a vowel: 큰 가방 · 예쁜 꽃 · after a consonant: 작은 방 · 좋은 사람 · ㅂ: 추운 날 · ㄹ: 긴 머리 · noun: 학생인 친구
+> Adjectives describing a noun take (으)ㄴ: 비싼 옷 (expensive clothes), 넓은 방 (a big room). After a vowel add ㄴ; after a consonant add 은.
+> ㅂ-stems change: 춥다 → 추운, 어렵다 → 어려운, 가깝다 → 가까운. ㄹ-stems drop ㄹ: 길다 → 긴, 멀다 → 먼.
+> 있다/없다 words take 는 (맛있는). Nouns take 인: 의사인 언니 = my sister, who is a doctor.
+= 더 싼 거 없어요? | Isn't there a cheaper one?
+= 추운 날에는 따뜻한 국을 먹고 싶어요. | On cold days I want warm soup.
+= 저는 머리가 긴 사람이에요. | I'm the one with long hair.
+? 저는 조용＿＿ 카페를 좋아해요. | 한 | 하는;해;하고 | I like quiet cafés.
+? 이건 너무 어려＿＿ 문제예요. | 운 | 운데;워요;워서 | This is too difficult a question.
+? 학교에서 먼 곳에 살아요. 학교가 ＿＿ 곳에 살고 싶어요. | 가까운 | 가깝은;가깝는;가까워 | I live far from school. I want to live somewhere close to school.
+? 작＿＿ 가방이 필요해요. | 은 | 는;을;아서 | I need a small bag.
+? 바쁜 사람, 착＿＿ 사람, 재미있는 사람. | 한 | 하는;할;해 | A busy person, a kind person, a fun person.
+
+## mod-past | (으)ㄴ + noun (past) | Verbs before a noun: what happened
+p: 어제 본 영화 (the film I saw) · 아까 먹은 빵 · 만든 음식 (ㄹ stem: 만들다 → 만든)
+> On a verb, (으)ㄴ is the past: 어제 본 영화 = the film I saw yesterday; 지난주에 산 옷 = the clothes I bought last week. Compare 보는 영화 (the film I'm watching).
+> ㄹ-stems drop ㄹ: 만들다 → 만든, 살다 → 산 (where I lived).
+> On an adjective the same ending is the present (작은 방); only verbs read it as the past.
+= 어제 본 영화가 정말 재미있었어요. | The film I saw yesterday was really good.
+= 엄마가 만든 김치가 제일 맛있어요. | The kimchi my mum makes is the best.
+= 작년에 산 코트를 아직도 입어요. | I'm still wearing the coat I bought last year.
+? 지난주에 읽＿＿ 책 이름이 뭐예요? | 은 | 는;을;을래 | What was the book you read last week called?
+? 아까 만＿＿ 사람이 누구예요? | 난 | 나는;날;나고 | Who was the person you met just now?
+? 이건 제가 직접 만＿＿ 케이크예요. | 든 | 들은;들어;들 | This is a cake I made myself.
+? 어제 ＿＿ 옷을 오늘 바꾸고 싶어요. | 산 | 사는;살;사서 | I want to exchange the clothes I bought yesterday.
+? 어렸을 때 ＿＿ 동네에 다시 가 봤어요. | 산 | 사는;살은;살는 | I went back to the neighbourhood where I lived as a child.
+
+## mod-eul | (으)ㄹ + noun | Verbs before a noun: what is to come
+p: 내일 입을 옷 (clothes to wear tomorrow) · 먹을 것 (something to eat) · 갈 곳 · 할 일 (things to do)
+> (으)ㄹ before a noun points forward: things not done yet. 할 일이 많아요 = I have a lot to do. 마실 것 좀 주세요 = give me something to drink.
+> It is the same ㄹ you already know from (으)ㄹ 거예요 and (으)ㄹ 수 있다: 거 is 것 (thing) and 수 is a noun too.
+> Fixed uses: (으)ㄹ 때 (when), (으)ㄹ 것 같다 (seems), both later in this chapter.
+= 오늘 할 일이 너무 많아요. | I have so much to do today.
+= 여행 갈 때 입을 옷을 샀어요. | I bought clothes to wear on the trip.
+= 냉장고에 먹을 게 하나도 없어요. | There's nothing to eat in the fridge.
+? 집에 마＿＿ 게 있어요? | 실 | 셨;시고;셔 | Is there anything to drink at home?
+? 이번 주말에 만＿＿ 사람이 있어요. | 날 | 나고;났;나서 | There's someone I'm meeting this weekend.
+? 이사 갈 집을 아직 못 찾았어요. 살 ＿＿을 찾고 있어요. | 곳 | 때;수;거예요 | I haven't found a house to move to yet. I'm looking for a place to live.
+? 내일 발표＿＿ 자료를 준비해야 해요. | 할 | 한;해;하고 | I have to prepare the material I'm presenting tomorrow.
+? 내일 가지고 ＿＿ 책을 가방에 넣었어요. | 갈 | 간;가고;가서 | I put the books I'm taking tomorrow in my bag.
+
+## banmal | 반말 | Casual speech
+p: 해요 → 해 · 먹어요 → 먹어 · 학생이에요 → 학생이야 · 의사예요 → 의사야 · 네 → 응 · 아니요 → 아니
+> 반말 is the casual style for close friends, younger family and children. Drop 요 from the polite 해요 style: 가요 → 가, 먹었어요 → 먹었어. Nouns take 야 after a vowel and 이야 after a consonant.
+> 네 becomes 응 or 어, and 아니요 becomes 아니. 저 becomes 나 and 제 becomes 내.
+> Let's: 가자, 먹자. Don't use 반말 with strangers, older people or at work until someone suggests it (말 놓으세요 = "talk casually with me").
+= 지금 어디야? | Where are you now?
+= 배고파. 뭐 먹자. | I'm hungry. Let's eat something.
+= 응, 나도 그 영화 봤어. | Yeah, I saw that film too.
+? (to a friend) 내일 뭐 ＿＿? | 해 | 해요;합니다;하세요 | What are you doing tomorrow?
+? (to a friend) 이건 내 ＿＿. | 책이야 | 책야;책이에요;책입니다 | This is my book.
+? (to a friend) 저 사람은 우리 ＿＿. | 오빠야 | 오빠이야;오빠예요;오빠입니다 | That's my older brother.
+? (to a friend) 같이 영화 보러 ＿＿. | 가자 | 가요;갑시다;가세요 | Let's go and see a film.
+? (to a friend) 밥 먹었어? — ＿＿, 먹었어. | 응 | 네;예;아니요 | Have you eaten? — Yeah, I have.
+
+## gi-jeone | 기 전에 | Before doing
+p: 자기 전에 · 먹기 전에 · 수업 전에 (noun + 전에)
+> 기 전에 = "before doing": 자기 전에 이를 닦아요 = I brush my teeth before bed. Put 기 on the stem whatever the tense; the past goes on the main verb at the end.
+> With a noun just use 전에: 식사 전에, 회의 전에. 일 년 전에 = a year ago.
+= 밥을 먹기 전에 손을 씻으세요. | Wash your hands before you eat.
+= 한국에 오기 전에 한국어를 조금 배웠어요. | I learned a little Korean before I came to Korea.
+= 수업 전에 커피를 마셨어요. | I had a coffee before class.
+? 자＿＿ 전에 샤워해요. | 기 | 는;고;을 | I shower before going to bed.
+? 출발하기 ＿＿ 연락할게요. | 전에 | 후에;동안;때 | I'll get in touch before we set off.
+? 수술 ＿＿ 아무것도 먹으면 안 돼요. | 전에 | 기 전에;전으로;앞으로 | You can't eat anything before the operation.
+? 시험을 보＿＿ 전에 긴장했어요. | 기 | 는;은;고 | I was nervous before the exam.
+? 밥을 먹기 ＿＿ 손을 씻으세요. | 전에 | 후에;다음에;동안 | Wash your hands before you eat.
+
+## eun-hue | (으)ㄴ 후에 · (으)ㄴ 다음에 · 고 나서 | After doing
+p: 먹은 후에 · 본 다음에 · 끝난 후에 · 끝나고 나서 · 식사 후에 (noun)
+> (으)ㄴ 후에 and (으)ㄴ 다음에 mean "after doing": 밥을 먹은 후에 산책해요. They use the past modifier (으)ㄴ, whatever the tense of the sentence.
+> 고 나서 says the same with a stronger "once that's done": 숙제를 하고 나서 놀아요.
+> With a noun: 수업 후에, 졸업 후에.
+= 수업이 끝난 후에 도서관에 갔어요. | I went to the library after class finished.
+= 영화를 본 다음에 저녁을 먹을 거예요. | We're going to have dinner after the film.
+= 일을 다 하고 나서 쉬세요. | Rest once you've finished your work.
+? 졸업＿＿ 후에 무엇을 할 거예요? | 한 | 하는;할;하기 | What will you do after you graduate?
+? 밥을 먹＿＿ 다음에 약을 드세요. | 은 | 는;을;기 | Take the medicine after you eat.
+? 샤워를 하고 ＿＿ 잤어요. | 나서 | 다음에;후에;전에 | I went to bed after having a shower.
+? 회의 ＿＿ 점심을 먹어요. | 후에 | 후로;뒤면;하기 후에 | We'll have lunch after the meeting.
+? 표를 산 ＿＿ 들어가세요. | 다음에 | 전에;동안;때 | Buy your ticket, then go in.
+
+## eul-ttae | (으)ㄹ 때 | When
+p: 갈 때 · 먹을 때 · 어릴 때 · 어렸을 때 (when I was young) · 왔을 때 · 학생 때 (noun)
+> (으)ㄹ 때 = "when (doing)": 길을 건널 때 조심하세요. It works with verbs and adjectives: 아플 때, 바쁠 때.
+> For something completed in the past use 았을/었을 때: 한국에 처음 왔을 때 (when I first came to Korea). 어렸을 때 = when I was a child.
+> With a noun, just 때: 방학 때, 학생 때, 점심 때.
+= 심심할 때 뭐 해요? | What do you do when you're bored?
+= 처음 만났을 때 정말 긴장했어요. | I was really nervous when we first met.
+= 대학생 때 기숙사에서 살았어요. | I lived in a dorm when I was at university.
+? 밥을 먹＿＿ 때 텔레비전을 봐요. | 을 | 는;은;기 | I watch TV when I eat.
+? 기분이 안 좋＿＿ 때 음악을 들어요. | 을 | 는데;는;아서 | I listen to music when I'm in a bad mood.
+? 어렸＿＿ 때 시골에서 살았어요. | 을 | 는;던데;어서 | I lived in the countryside when I was a child.
+? 방학 ＿＿ 고향에 갈 거예요. | 때 | 할 때;동안에서;적에 | I'm going home during the holidays.
+? 한국에 처음 ＿＿ 때 한국어를 전혀 몰랐어요. | 왔을 | 오는;와서;온 | When I first came to Korea, I didn't know any Korean.
+
+## gesseoyo | 겠어요 · 겠습니다 | I will; it must be
+p: 하겠습니다 (I will) · 맛있겠어요 (that must be tasty) · 알겠습니다 (understood) · 모르겠어요 (I'm not sure)
+> 겠 on the stem has two everyday jobs. With "I", it is a firm intention, often formal: 열심히 하겠습니다 = I'll do my best.
+> About something you see or hear, it is a guess: 맛있겠어요! (that looks delicious), 힘들겠어요 (that must be hard).
+> Set phrases: 알겠습니다 / 알겠어요 (I understand, will do), 잘 모르겠어요 (I'm not sure), 처음 뵙겠습니다 (nice to meet you), 잘 먹겠습니다.
+= 내일부터 일찍 오겠습니다. | I'll come in early from tomorrow.
+= 와, 이 케이크 정말 맛있겠어요. | Wow, this cake looks delicious.
+= 매일 야근해요? 정말 피곤하겠어요. | You work late every day? You must be exhausted.
+? 친구가 다리를 다쳤어요. — 아프＿＿. | 겠어요 | 고 싶어요;려고 해요;세요 | My friend hurt his leg. — That must hurt.
+? 네, ＿＿. 바로 보내 드릴게요. | 알겠습니다 | 알았습니까;압니까;알겠어요? | Certainly. I'll send it right away.
+? 이 단어 뜻을 잘 모르＿＿. | 겠어요 | 겠어요?;려고 해요;을게요 | I'm not sure what this word means.
+? 다음 주부터 휴가예요? 좋＿＿! | 겠어요 | 을게요;을래요;읍시다 | You're on holiday from next week? That'll be nice!
+? 다음부터는 늦지 않＿＿. | 겠습니다 | 겠어요?;을까요;으세요 | I won't be late again.
+
+## jiyo | 지요 · 죠 | …, right? Isn't it?
+p: 덥지요? · 맛있죠? · 학생이지요? · 갔죠? · 그렇죠
+> 지요 (usually said 죠) checks something you think the listener agrees with: 오늘 날씨 좋죠? = Nice weather today, isn't it?
+> As a statement it means "of course" or "you know": 그럼요, 알죠 = of course I know.
+> It works on any stem and tense: 갔죠?, 학생이죠?, 그렇죠.
+= 이 노래 알죠? | You know this song, don't you?
+= 한국 음식은 좀 맵지요? | Korean food is a bit spicy, isn't it?
+= 어제 많이 피곤했죠? | You were really tired yesterday, weren't you?
+? 이 식당 정말 맛있＿＿? | 죠 | 네요;을게요;으세요 | This restaurant is really good, isn't it?
+? 민수 씨는 학생＿＿? | 이지요 | 지요;있지요;인지요 | Minsu, you're a student, aren't you?
+? 어제 친구 결혼식에 갔＿＿? 어땠어요? | 죠 | 을게요;으세요;을래요 | You went to your friend's wedding yesterday, didn't you? How was it?
+? 그럼요. 한국 사람이니까 김치를 잘 먹＿＿. | 죠 | 을까요;을래요;으세요 | Of course. I'm Korean, so I eat kimchi happily.
+? 서울은 물가가 비싸＿＿? — 네, 좀 비싸요. | 죠 | 려고요;을게요;세요 | Prices in Seoul are high, aren't they? — Yes, a bit.
+
+## neyo | 네요 | Oh, it's…! (noticing)
+p: 좋네요 · 맛있네요 · 잘하네요 · 왔네요 · 학생이네요 · ㄹ stem: 머네요 (멀다), 기네요 (길다)
+> 네요 reacts to something you've just noticed or found out: 한국어를 정말 잘하네요! = You speak Korean really well! It carries a little surprise or admiration.
+> ㄹ-stems drop ㄹ: 멀다 → 머네요, 살다 → 사네요.
+> Compare 지요 (I think you agree) with 네요 (I've just realised).
+= 와, 경치가 정말 아름답네요. | Wow, the view is really beautiful.
+= 벌써 열 시네요. 가야겠어요. | It's already ten. I'd better go.
+= 한국어를 정말 잘하시네요. | You speak Korean really well.
+? (tasting) 와, 이 국 정말 맛있＿＿! | 네요 | 죠?;을게요;을래요 | Wow, this soup is really good!
+? (looking outside) 어, 눈이 오＿＿. | 네요 | 세요;자;고요 | Oh, it's snowing.
+? (on the map) 집에서 회사까지 정말 머＿＿. | 네요 | 는요;어요;을래요 | It's really far from home to the office.
+? (seeing a photo) 이게 동생이에요? 정말 귀엽＿＿. | 네요 | 을게요;읍시다;으세요 | Is this your little brother? He's so cute.
+? (meeting again) 오랜만이＿＿! 잘 지냈어요? | 네요 | 을까요;세요;려고요 | Long time no see! How have you been?
+
+## eulgeyo | (으)ㄹ게요 | I'll… (a promise to you)
+p: 갈게요 · 먹을게요 · 만들게요 · 연락할게요 · 기다릴게요
+> (으)ㄹ게요 is "I'll do it", said to the listener as a promise or offer: 제가 할게요 = I'll do it. 도착하면 연락할게요 = I'll call you when I arrive.
+> It is only for "I" (or "we"), and you can't ask with it. For plans in general, use (으)ㄹ 거예요.
+> Said 할께요; written 할게요.
+= 잠깐만요. 금방 올게요. | Just a moment. I'll be right back.
+= 제가 계산할게요. | I'll get the bill.
+= 내일 다시 전화할게요. | I'll call again tomorrow.
+? 제가 문을 열＿＿. | 게요 | 을게요;으세요;을래요 | I'll open the door.
+? 걱정하지 마세요. 약속을 꼭 지킬＿＿. | 게요 | 래요?;까요?;세요 | Don't worry. I'll definitely keep my promise.
+? 짐이 무거우면 제가 들어 ＿＿. | 드릴게요 | 드리세요;주세요;주실래요 | If your bags are heavy, I'll carry them for you.
+? 다음부터는 일찍 ＿＿. 죄송해요. | 올게요 | 오세요;올까요;와요? | I'll come early from now on. Sorry.
+? 먼저 ＿＿. 내일 봐요! | 갈게요 | 가세요?;갈까요?;가요? | I'll head off first. See you tomorrow!
+
+## ado-dwaeyo | 아/어도 되다 | May I…? It's all right to…
+p: 앉아도 돼요? · 먹어도 돼요 · 안 와도 돼요 (you don't have to come)
+> 아/어도 되다 asks or gives permission: 여기 앉아도 돼요? = May I sit here? 네, 앉아도 돼요 = Yes, you may.
+> 괜찮다 can replace 되다: 사진 찍어도 괜찮아요?
+> With 안 in front, it means "don't have to": 내일은 회사에 안 가도 돼요 = I don't have to go to work tomorrow.
+= 창문을 열어도 돼요? | May I open the window?
+= 여기서 사진을 찍어도 괜찮아요. | It's fine to take photos here.
+= 오늘은 숙제를 안 해도 돼요. | You don't have to do homework today.
+? 이 컴퓨터 좀 써＿＿ 돼요? | 도 | 서;고;면 | May I use this computer?
+? 피곤하면 집에 가＿＿ 돼요. | 도 | 고;서;려고 | If you're tired, you can go home.
+? 내일은 일찍 안 일어나도 ＿＿. | 돼요 | 해요;안 돼요;있어요 | I don't have to get up early tomorrow.
+? 들어가＿＿ 괜찮아요? | 도 | 고;야;려고 | Is it all right if I go in?
+? 카드로 계산＿＿ 돼요? | 해도 | 하러;해서;하고 | Can I pay by card?
+
+## eumyeon-an-dwaeyo | (으)면 안 되다 | You mustn't
+p: 가면 안 돼요 · 먹으면 안 돼요 · 찍으면 안 돼요?
+> (으)면 안 되다 forbids: 여기서 담배를 피우면 안 돼요 = You mustn't smoke here. Literally "if you do it, it won't do".
+> As a question it asks permission politely, almost begging: 조금만 더 있으면 안 돼요? = Can't I stay a little longer?
+> Compare: 아/어도 돼요 (you may) ↔ (으)면 안 돼요 (you mustn't); 아/어야 해요 (you must) ↔ 안 아/어도 돼요 (you don't have to).
+= 박물관 안에서는 음식을 먹으면 안 돼요. | You mustn't eat inside the museum.
+= 수술 후에 술을 마시면 안 돼요. | You mustn't drink after the operation.
+= 오늘 일찍 가면 안 돼요? | Could I possibly leave early today?
+? 도서관에서 떠들＿＿ 안 돼요. | 면 | 으면;고;어야 | You mustn't make noise in the library.
+? 여기에 차를 세우＿＿ 안 돼요. | 면 | 으면;어도;고 | You can't park here.
+? 이 물은 마시면 ＿＿. | 안 돼요 | 안 해요;해요;있어요 | You mustn't drink this water.
+? 공연 중에 사진을 찍＿＿ 안 돼요. | 으면 | 면;어서;고 | You mustn't take photos during the performance.
+? 다른 사람 일기를 읽＿＿ 안 돼요. | 으면 | 어야;으러;고 | You mustn't read other people's diaries.
+
+## ji-maseyo | 지 마세요 · 지 말다 | Don't…
+p: 가지 마세요 · 먹지 마세요 · 걱정하지 마세요 · 가지 말자 (let's not) · 가지 마 (casual)
+> 지 마세요 tells someone politely not to do something: 걱정하지 마세요 = Don't worry. It goes on the stem of any verb.
+> Let's not: 지 맙시다 / 지 말자. Casual "don't": 지 마.
+> It is only for verbs. With adjectives, say 너무 슬퍼하지 마세요 (don't be so sad) — the verb 슬퍼하다.
+= 늦지 마세요. | Don't be late.
+= 여기에 쓰레기를 버리지 마세요. | Don't throw rubbish here.
+= 오늘은 술 마시지 말자. | Let's not drink tonight.
+? 수업 시간에 휴대폰을 보＿＿ 마세요. | 지 | 고;면;어도 | Don't look at your phone in class.
+? 걱정하지 ＿＿. 다 괜찮을 거예요. | 마세요 | 없어요;안 돼요;못 해요 | Don't worry. It'll all be fine.
+? 문을 열지 ＿＿. 추워요. | 마세요 | 없어요;안 돼요;말고 | Don't open the door. It's cold.
+? (to a friend) 울지 ＿＿. | 마 | 마세요;않아;없어 | Don't cry.
+? 비가 오니까 오늘은 나가지 ＿＿. | 맙시다 | 마세요?;말아요?;않읍시다 | It's raining, so let's not go out today.
+
+## ji-anta | 지 않다 · 지 못하다 | Not, can't (the long forms)
+p: 가지 않아요 = 안 가요 · 먹지 못해요 = 못 먹어요 · 크지 않아요 · 하지 않았어요
+> Chapter 1 had the short forms 안 and 못 before the verb. The long forms 지 않다 and 지 못하다 go after the stem and mean the same.
+> The long forms sound more careful and are normal in writing and formal speech. They are also easier with long 하다 words: 공부하지 않아요 (rather than 공부 안 해요).
+> Adjectives take 지 않다 only: 비싸지 않아요 (it's not expensive).
+= 그 영화는 재미있지 않았어요. | That film wasn't good.
+= 어제는 너무 바빠서 점심을 먹지 못했어요. | I was so busy yesterday that I couldn't have lunch.
+= 이 식당은 비싸지 않아요. | This restaurant isn't expensive.
+? 저는 고기를 먹지 ＿＿. 채식을 해요. | 않아요 | 마세요;말아요;안 해요 | I don't eat meat. I'm vegetarian.
+? 오늘은 별로 춥＿＿ 않아요. | 지 | 고;어;게 | It's not very cold today.
+? 감기 때문에 회사에 가지 ＿＿. | 못했어요 | 마세요;말았어요;안 했어요 | I couldn't go to work because of my cold.
+? 이 문제는 어렵지 않아요. = 이 문제는 ＿＿ 어려워요. | 안 | 못;지;않 | This question isn't difficult.
+? 시간이 없어서 숙제를 하＿＿ 못했어요. | 지 | 고;어;게 | I didn't have time, so I couldn't do my homework.
+
+## eun-jeogi-itda | (으)ㄴ 적이 있다 / 없다 | Have you ever…?
+p: 가 본 적이 있어요 · 먹은 적이 없어요 · 들은 적이 있어요? (듣다 → 들은)
+> (으)ㄴ 적이 있다 = "have done before" (적 = a time, an occasion). 일본에 간 적이 있어요 = I've been to Japan. 없다 makes it "never": 그 영화를 본 적이 없어요.
+> It is very often joined with 아/어 보다: 가 본 적이 있어요, 먹어 본 적이 없어요.
+> Don't use it for everyday things you do all the time: not 밥을 먹은 적이 있어요.
+= 한국 드라마를 본 적이 있어요? | Have you ever watched a Korean drama?
+= 저는 비행기를 타 본 적이 없어요. | I've never been on a plane.
+= 어렸을 때 다리가 부러진 적이 있어요. | I broke my leg once as a child.
+? 제주도에 가 본 ＿＿ 있어요? | 적이 | 것을;때가;수가 | Have you ever been to Jeju?
+? 저는 한복을 입어 본 적이 ＿＿. 꼭 입어 보고 싶어요. | 없어요 | 있어요;아니에요;안 돼요 | I've never worn hanbok. I'd really like to try.
+? 그 노래는 들＿＿ 적이 있어요. | 은 | 는;을;던데 | I've heard that song before.
+? 예전에 서울에서 산 ＿＿ 있어요. | 적이 | 동안;다음에;후에 | I've lived in Seoul before.
+? 김치를 만들어 ＿＿ 적이 있어요? | 본 | 보는;볼;봐 | Have you ever made kimchi?
+
+## ttaemune | 기 때문에 · 때문에 | Because of
+p: 바쁘기 때문에 · 비가 왔기 때문에 · 감기 때문에 (noun) · 일 때문에
+> 기 때문에 gives a reason, a little more firmly and formally than 아서/어서: 시간이 없기 때문에 택시를 탔어요. Like 아서, it is not used before a command or suggestion.
+> After a noun, just 때문에: 감기 때문에 학교에 못 갔어요 = I couldn't go to school because of a cold.
+> To end a sentence with the reason: 기 때문이에요. 왜 늦었어요? — 길이 막혔기 때문이에요.
+= 내일 시험이 있기 때문에 오늘은 못 나가요. | I've got an exam tomorrow, so I can't go out today.
+= 태풍 때문에 비행기가 취소됐어요. | The flight was cancelled because of the typhoon.
+= 한국어를 배워요. 한국 회사에서 일하고 싶기 때문이에요. | I'm learning Korean. It's because I want to work at a Korean company.
+? 길이 막혔＿＿ 때문에 늦었어요. | 기 | 는;은;을 | I was late because the roads were jammed.
+? 스트레스 ＿＿ 잠을 못 자요. | 때문에 | 기 때문에;때문이에요;해서 | I can't sleep because of stress.
+? 왜 회사를 그만뒀어요? — 월급이 너무 적＿＿. | 기 때문이에요 | 기 때문에요;어서예요;으니까예요 | Why did you quit your job? — Because the pay was too low.
+? 일이 많＿＿ 때문에 주말에도 일해요. | 기 | 은;는;아서 | I work weekends too because there's so much work.
+? 동생 ＿＿ 화가 났어요. | 때문에 | 때문이에요;이기 때문;이라서요 | I got angry because of my little brother.
+
+## geot-gatda | 는 것 같다 · (으)ㄴ 것 같다 · (으)ㄹ 것 같다 | It seems, I think
+p: 비가 오는 것 같아요 (now) · 비가 온 것 같아요 (it's rained) · 비가 올 것 같아요 (it's going to) · 좋은 것 같아요 (adjective) · 학생인 것 같아요
+> 것 같다 is "it seems", and Koreans use it constantly to soften an opinion: 이게 더 좋은 것 같아요 = I think this one's better.
+> The modifier before 것 sets the time: 는 for verbs now, (으)ㄴ for verbs in the past, (으)ㄹ for a guess about the future or something you can't see. Adjectives take (으)ㄴ for now and (으)ㄹ for a guess.
+> 것 같아요 is often said 거 같아요.
+= 밖에 비가 오는 것 같아요. | It seems to be raining outside.
+= 민수 씨는 벌써 집에 간 것 같아요. | I think Minsu has already gone home.
+= 이 옷은 좀 작을 것 같아요. | I think this will be a bit small.
+? 하늘이 어두워요. 곧 비가 ＿＿ 것 같아요. | 올 | 온;오고;와서 | The sky is dark. It's going to rain soon.
+? 이 가방이 더 예＿＿ 것 같아요. | 쁜 | 쁘는;뻐서;쁘고 | I think this bag is prettier.
+? 지금 옆방에서 누가 노래하＿＿ 것 같아요. | 는 | 고;지만;어서 | Someone seems to be singing in the next room right now.
+? 길이 젖었어요. 어젯밤에 비가 ＿＿ 것 같아요. | 온 | 오는;와서;오고 | The road is wet. It must have rained last night.
+? 저 사람은 학생＿＿ 것 같아요. | 인 | 일까;이고;이라서 | I think that person's a student.
+
+## neun-geot | 는 것 · 기 | Doing (verbs as nouns)
+p: 요리하는 것을 좋아해요 · 수영하는 게 재미있어요 · 한국어는 듣기가 어려워요 · 만나기 쉬워요
+> To use a verb as a noun ("cooking", "to cook"), add 는 것: 요리하는 것 = cooking. With particles: 는 것을 → 는 걸, 는 것이 → 는 게. 제 취미는 사진을 찍는 거예요.
+> 기 does the same in set patterns: 기가 어렵다/쉽다 (hard/easy to do), 기 싫다 (don't want to), 기 좋다 (good for doing), and in lists of tasks: 듣기, 말하기, 읽기, 쓰기.
+> 기 전에, 기 때문에 and 기로 하다 in this chapter are built the same way.
+= 저는 혼자 여행하는 것을 좋아해요. | I like travelling alone.
+= 한국어는 발음하기가 어려워요. | Korean is hard to pronounce.
+= 이 신발은 걷기 편해요. | These shoes are comfortable to walk in.
+? 제 취미는 그림을 그리＿＿ 거예요. | 는 | 기;고;면 | My hobby is drawing.
+? 아침에 일찍 일어나＿＿ 힘들어요. | 는 게 | 는 걸;기를;고 | It's hard to get up early in the morning.
+? 이 책은 글씨가 커서 읽＿＿ 좋아요. | 기 | 는;고;어서 | This book has big print, so it's easy to read.
+? 저는 사람들 앞에서 노래하＿＿ 싫어요. | 기 | 는;고;러 | I don't like singing in front of people.
+? 운동하＿＿ 건강에 좋아요. | 는 것이 | 는 것을;기를;기로 | Exercising is good for your health.
+
+## ge | 게 | -ly: making adverbs
+p: 예쁘게 · 맛있게 · 깨끗하게 · 늦게 · 크게 · 재미있게 · 따뜻하게 입으세요
+> 게 on an adjective stem makes an adverb: 깨끗하다 → 깨끗하게 (cleanly), 늦다 → 늦게 (late). 맛있게 드세요 = enjoy your meal.
+> It often comes with 하다 or 만들다: 방을 따뜻하게 했어요 (made the room warm).
+> Some common words also have their own adverb: 빨리, 많이, 잘.
+= 크게 말해 주세요. | Please speak up.
+= 머리를 짧게 잘랐어요. | I had my hair cut short.
+= 주말 즐겁게 보내세요. | Have a great weekend.
+? 맛있＿＿ 드세요. | 게 | 고;어서;는 | Enjoy your meal.
+? 추우니까 따뜻하＿＿ 입으세요. | 게 | 고;면;지만 | It's cold, so dress warmly.
+? 방을 깨끗하＿＿ 청소했어요. | 게 | 고;면;지 | I cleaned the room thoroughly.
+? 늦＿＿ 와서 미안해요. | 게 | 어;지만;으면 | Sorry I came late.
+? 글씨를 좀 더 크＿＿ 써 주세요. | 게 | 고;면;서 | Please write a bit bigger.
+
+## ajida | 아/어지다 | Becoming, getting (adjective + 지다)
+p: 추워져요 · 예뻐졌어요 · 좋아졌어요 · 따뜻해지면 · 많아져요
+> 아/어지다 on an adjective means "become": 날씨가 따뜻해졌어요 = the weather has got warmer. 한국어 실력이 좋아졌어요 = your Korean has got better.
+> It is written as one word: 좋아지다, 커지다, 바빠지다.
+> With 점점 (gradually) it is very common: 점점 추워져요.
+= 날씨가 점점 추워져요. | It's getting colder and colder.
+= 한국에 온 후에 한국 친구가 많아졌어요. | I've made lots more Korean friends since coming to Korea.
+= 약을 먹고 좋아졌어요. | I got better after taking the medicine.
+? 봄이 되면 날씨가 따뜻해＿＿. | 져요 | 해요;있어요;봐요 | When spring comes, the weather gets warmer.
+? 운동을 해서 건강이 좋아＿＿. | 졌어요 | 했어요;있어요;봤어요 | I got healthier because I exercised.
+? 요즘 일이 많아서 바＿＿. | 빠졌어요 | 쁘졌어요;빠했어요;쁘해요 | I've got busy because there's so much work lately.
+? 동생이 키가 많이 ＿＿. | 커졌어요 | 크졌어요;커했어요;크했어요 | My little brother has got a lot taller.
+? 화장을 하니까 더 예＿＿. | 뻐졌네요 | 쁘졌네요;뻐했네요;쁘하네요 | You look even prettier with make-up on.
+
+## ge-doeda | 게 되다 | Ending up, getting to (it happened)
+p: 가게 됐어요 · 알게 됐어요 · 좋아하게 됐어요 · 일하게 될 거예요
+> 게 되다 on a verb says something came about, not entirely by your own choice: 회사 일 때문에 부산에 가게 됐어요 = I've ended up going to Busan for work.
+> It is also how Koreans say "came to" or "got to": 그 사람을 좋아하게 됐어요 (I came to like him), 한국에 대해서 많이 알게 됐어요 (I've learned a lot about Korea).
+> Compare 아/어지다, which is for adjectives: 좋아졌어요 (it got better) vs 좋아하게 됐어요 (I came to like it).
+= 다음 달부터 서울에서 일하게 됐어요. | I'm going to be working in Seoul from next month.
+= 한국 드라마를 보고 한국어를 배우게 됐어요. | Watching Korean dramas got me learning Korean.
+= 처음에는 김치를 못 먹었는데 지금은 좋아하게 됐어요. | At first I couldn't eat kimchi, but now I've come to like it.
+? 회사 일 때문에 미국에 가＿＿ 됐어요. | 게 | 고;서;려고 | I've ended up going to America because of work.
+? 친구 소개로 남편을 만나게 ＿＿. | 됐어요 | 줬어요;졌어요;봤어요 | I met my husband through a friend.
+? 한국에 살면서 한국 문화를 많이 알게 ＿＿. | 됐어요 | 졌어요;봤어요;있어요 | Living in Korea, I've learned a lot about Korean culture.
+? 처음에는 매운 음식을 싫어했는데 지금은 좋아하＿＿ 됐어요. | 게 | 고;지;어 | At first I didn't like spicy food, but now I've come to like it.
+? 다음 학기부터 장학금을 받＿＿ 됐어요. | 게 | 고;지;아 | I'm going to get a scholarship from next term.
+
+## eumyeonseo | (으)면서 | While (doing two things at once)
+p: 음악을 들으면서 · 걸으면서 (걷다) · 운전하면서 · 일하면서 공부해요
+> (으)면서 joins two things done by the same person at the same time: 음악을 들으면서 공부해요 = I study while listening to music.
+> It can also join two states of one thing: 이 식당은 싸면서 맛있어요 = this restaurant is cheap and tasty at the same time.
+> Watch the stem changes: 듣다 → 들으면서, 걷다 → 걸으면서, 만들다 → 만들면서.
+= 커피를 마시면서 이야기했어요. | We talked over coffee.
+= 운전하면서 전화하면 안 돼요. | You mustn't use the phone while driving.
+= 저는 낮에는 일하면서 밤에 학교에 다녀요. | I work during the day and go to school at night.
+? 저는 밥을 먹＿＿ 텔레비전을 봐요. | 으면서 | 면서;어서;으러 | I watch TV while I eat.
+? 길을 걸＿＿ 휴대폰을 보지 마세요. | 으면서 | 어서;고서;을래 | Don't look at your phone while walking.
+? 노래를 부르＿＿ 요리해요. | 면서 | 으면서;어서;려면 | I sing while I cook.
+? 아르바이트를 하＿＿ 대학교에 다녀요. | 면서 | 으면서;어서;자 | I go to university while working a part-time job.
+? 이 옷은 가벼우＿＿ 따뜻해요. | 면서 | 으면서;어서;니까요 | This coat is light and warm at the same time.
+
+## geona | 거나 · (이)나 | Or
+p: 영화를 보거나 쉬어요 · 친구를 만나거나 집에 있어요 · 커피나 차 (noun after a vowel) · 빵이나 밥 (noun after a consonant)
+> 거나 joins two verbs or adjectives with "or": 주말에는 책을 읽거나 산책해요 = at weekends I read or go for a walk.
+> Between nouns, use (이)나: 커피나 차, 빵이나 밥. 이나 after a consonant, 나 after a vowel.
+> For a question "A or B?" between two whole sentences, use 아니면: 커피 마실래요? 아니면 차 마실래요?
+= 심심할 때는 게임을 하거나 영화를 봐요. | When I'm bored I play games or watch films.
+= 주말에 등산을 가거나 집에서 쉴 거예요. | At the weekend I'll go hiking or rest at home.
+= 버스나 지하철을 타세요. | Take a bus or the subway.
+? 저녁에는 운동을 하＿＿ 책을 읽어요. | 거나 | 나;이나;든지요 | In the evening I exercise or read.
+? 커피＿＿ 주스 주세요. | 나 | 이나;거나;하고나 | Coffee or juice, please.
+? 비빔밥＿＿ 불고기를 먹을래요. | 이나 | 나;거나;이거나서 | I'll have bibimbap or bulgogi.
+? 모르는 게 있으면 선생님께 묻＿＿ 사전을 찾아보세요. | 거나 | 으나;어나;아나 | If there's something you don't know, ask the teacher or look it up.
+? 아프＿＿ 피곤하면 쉬세요. | 거나 | 나;이나;으나 | If you're ill or tired, rest.
+
+## boda | 보다 · 처럼 · 같이 | Than; like
+p: 지하철이 버스보다 빨라요 · 버스보다 지하철이 더 빨라요 · 가수처럼 노래해요 · 눈같이 하얘요
+> 보다 means "than". Put it on the thing you're comparing against: 동생이 저보다 키가 커요 = my younger brother is taller than me. 더 (more) is often added but isn't needed.
+> 처럼 and 같이 mean "like": 한국 사람처럼 한국어를 잘해요 = you speak Korean like a Korean. 같이 here is attached to the noun; on its own, 같이 means "together".
+> "The most" is 가장 or 제일 (chapter 1).
+= 오늘이 어제보다 더 추워요. | Today is colder than yesterday.
+= 서울은 부산보다 사람이 많아요. | Seoul has more people than Busan.
+= 동생은 아이돌처럼 춤을 잘 춰요. | My little sister dances like an idol.
+? 비행기가 기차＿＿ 빨라요. | 보다 | 마다;까지;한테 | Planes are faster than trains.
+? 언니는 모델＿＿ 키가 커요. | 처럼 | 마다;에게;한테서 | My older sister is tall like a model.
+? 저는 고기＿＿ 생선을 더 좋아해요. | 보다 | 마다;처럼;까지 | I like fish more than meat.
+? 그 사람은 한국 사람＿＿ 한국어를 잘해요. | 처럼 | 에서;한테;까지 | He speaks Korean as well as a Korean.
+? 오늘은 어제＿＿ 덜 더워요. | 보다 | 에;까지;마다 | Today is less hot than yesterday.
+
+## mada-bakke | 마다 · 밖에 | Every; only (with a negative)
+p: 주말마다 · 날마다 · 사람마다 · 천 원밖에 없어요 · 한 시간밖에 못 잤어요
+> 마다 means "every": 아침마다 운동해요 = I exercise every morning. 사람마다 생각이 달라요 = everyone thinks differently.
+> 밖에 means "only", but it must be followed by a negative: 돈이 천 원밖에 없어요 = I only have a thousand won. It feels like "nothing but… / no more than…", often with a sense of "not enough". 만 (chapter 1) is a neutral "only" with a positive verb.
+> 밖에 also means "outside" as a place word; the "only" sense is attached to the noun.
+= 일요일마다 교회에 가요. | I go to church every Sunday.
+= 어제 세 시간밖에 못 잤어요. | I only got three hours' sleep last night.
+= 교실에 학생이 두 명밖에 없어요. | There are only two students in the classroom.
+? 저는 아침＿＿ 커피를 마셔요. | 마다 | 밖에;에서;처럼 | I have coffee every morning.
+? 지갑에 돈이 오천 원밖에 ＿＿. | 없어요 | 있어요;많아요;남았어요 | I've only got five thousand won in my wallet.
+? 시험이 일주일＿＿ 안 남았어요. | 밖에 | 마다;만;보다 | There's only a week left until the exam.
+? 이 버스는 십 분＿＿ 와요. | 마다 | 밖에;처럼;보다 | This bus comes every ten minutes.
+? 저는 한국어를 조금＿＿ 못해요. | 밖에 | 만;마다;보다 | I can only speak a little Korean.
+
+## a-itda | 아/어 있다 | Is (in a state): the door is open
+p: 문이 열려 있어요 · 앉아 있어요 · 서 있어요 · 불이 켜져 있어요 · 남아 있어요
+> 아/어 있다 describes a state that continues after something happened: 문이 열려 있어요 = the door is open (someone opened it, and it stays open). 의자에 앉아 있어요 = he's sitting in the chair.
+> Compare 고 있다 (chapter 1), the action in progress: 앉고 있어요 is "in the middle of sitting down". For states, use 아/어 있다.
+> Common verbs: 앉다, 서다, 눕다 (누워 있다), 가다 (가 있다), 오다, 남다, 붙다, and passives like 열리다, 닫히다, 켜지다, 꺼지다.
+= 교실 문이 닫혀 있어요. | The classroom door is closed.
+= 할머니가 소파에 앉아 계세요. | Grandma is sitting on the sofa.
+= 냉장고에 케이크가 조금 남아 있어요. | There's a bit of cake left in the fridge.
+? 창문이 열＿＿ 있어서 추워요. | 려 | 리러;어;려서 | It's cold because the window is open.
+? 버스에 자리가 없어서 서 ＿＿. | 있었어요 | 했어요;봤어요;줬어요 | There were no seats on the bus, so I stood.
+? 방에 불이 켜져 ＿＿. 누가 있어요? | 있어요 | 봐요;줘요;해요 | The light is on in the room. Is someone there?
+? 벽에 지도가 붙＿＿ 있어요. | 어 | 고;아;으러 | There's a map stuck on the wall.
+? 친구는 벌써 공항에 가 ＿＿. | 있어요 | 해요;봐요;줘요 | My friend is already at the airport.
+
+## giro-hada | 기로 하다 | Deciding to; agreeing to
+p: 가기로 했어요 · 만나기로 했어요 · 담배를 끊기로 했어요 · 안 가기로 했어요
+> 기로 하다 says a decision or an agreement: 내일부터 운동하기로 했어요 = I've decided to start exercising tomorrow. 친구와 세 시에 만나기로 했어요 = I've arranged to meet my friend at three.
+> It is usually in the past (했어요), because the decision has already been made.
+> To decide not to: 안 가기로 했어요 or 가지 않기로 했어요.
+= 올해부터 술을 끊기로 했어요. | I've decided to give up drinking from this year.
+= 우리는 다음 달에 결혼하기로 했어요. | We've decided to get married next month.
+= 비가 와서 소풍을 안 가기로 했어요. | It was raining, so we decided not to go on the picnic.
+? 내일 친구하고 영화를 보＿＿ 했어요. | 기로 | 거나;러;고 | I've arranged to see a film with a friend tomorrow.
+? 건강을 위해서 매일 걷기로 ＿＿. | 했어요 | 줬어요;봤어요;있어요 | I've decided to walk every day for my health.
+? 회의에서 다음 주에 다시 이야기하＿＿ 했어요. | 기로 | 려면;면서;러 | At the meeting we agreed to talk again next week.
+? 돈을 아끼려고 택시를 안 타＿＿ 했어요. | 기로 | 려고요;게요;면 | I've decided not to take taxis, to save money.
+? 이번 휴가에는 집에서 쉬＿＿ 했어요. | 기로 | 려면;면서;러 | I've decided to rest at home this holiday.
+
+## euryeomyeon | (으)려면 | If you want to; to (do this, you need…)
+p: 가려면 · 먹으려면 · 살려면 (ㄹ stem) · 비자를 받으려면 서류가 필요해요
+> (으)려면 = "if you intend to": 시청에 가려면 이 호선을 타세요 = to get to City Hall, take line two. The second half says what is needed or what to do.
+> It is (으)려고 (intending) + (으)면 (if). It is very common with 아/어야 하다 and 필요하다.
+= 한국 회사에 취직하려면 한국어를 잘해야 해요. | If you want to work for a Korean company, you need good Korean.
+= 도서관 책을 빌리려면 학생증이 있어야 돼요. | You need a student card to borrow library books.
+= 거기에 가려면 얼마나 걸려요? | How long does it take to get there?
+? 살을 빼＿＿ 운동을 해야 해요. | 려면 | 려고요;니까;지만 | If you want to lose weight you need to exercise.
+? 병원에 가＿＿ 버스를 두 번 갈아타야 돼요. | 려면 | 러;지만;는데도 | To get to the hospital you have to change buses twice.
+? 표를 사＿＿ 매표소로 가세요. | 려면 | 려고;니까요;지만 | To buy a ticket, go to the ticket office.
+? 이 책을 읽＿＿ 한자를 많이 알아야 해요. | 으려면 | 려면;으러;지만 | You need to know a lot of Chinese characters to read this book.
+? 좋은 자리에 앉＿＿ 일찍 가야 해요. | 으려면 | 려면;아서;으면서 | You have to go early to get a good seat.
+
+## eullaeyo | (으)ㄹ래요 | Want to? I'd like to (casual choice)
+p: 갈래요? · 먹을래요? · 저는 커피 마실래요 · 안 갈래요
+> (으)ㄹ래요 asks what someone wants to do, in a friendly way: 같이 영화 볼래요? = Want to watch a film together? In answers it says what you feel like: 저는 비빔밥 먹을래요.
+> It is more casual than (으)ㄹ까요 and is about the listener's wish. You can't use it for a third person.
+> With 안: 저는 안 갈래요 = I don't feel like going.
+= 주말에 같이 등산 갈래요? | Do you want to go hiking at the weekend?
+= 뭐 마실래요? — 저는 녹차 마실래요. | What do you want to drink? — I'll have green tea.
+= 피곤해서 오늘은 그냥 집에 있을래요. | I'm tired, so I'll just stay home today.
+? 배고파요? 같이 뭐 먹＿＿? | 을래요 | 래요;을게요;읍시다 | Are you hungry? Want to get something to eat?
+? 저는 따뜻한 커피 마실＿＿. | 래요 | 까요?;세요;었어요 | I'll have a hot coffee.
+? 이번 주말에 우리 집에 놀러 올＿＿? | 래요 | 게요;세요;었어요 | Want to come over to my place this weekend?
+? 너무 추워서 오늘은 안 나갈＿＿. | 래요 | 까요?;세요;었어요 | It's so cold I don't feel like going out today.
+? 같이 사진 찍＿＿? | 을래요 | 래요;을게요;읍시다 | Shall we take a photo together?
+
+## eun-ji | (으)ㄴ 지 ~ 되다 | It's been… since
+p: 한국에 온 지 일 년 됐어요 · 결혼한 지 오 년 됐어요 · 밥을 먹은 지 한 시간 됐어요
+> (으)ㄴ 지 + time + 되다 says how long it has been since something happened: 한국어를 배운 지 육 개월 됐어요 = I've been learning Korean for six months (it's been six months since I started).
+> 되다 is usually in the past (됐어요), and 넘다 (to be over) also fits: 이 년이 넘었어요.
+> Ask with 얼마나: 서울에 산 지 얼마나 됐어요? = How long have you lived in Seoul?
+= 한국에 온 지 삼 년 됐어요. | I've been in Korea for three years.
+= 그 친구를 만난 지 오래됐어요. | It's been a long time since I saw that friend.
+= 한국어를 공부한 지 얼마나 됐어요? | How long have you been studying Korean?
+? 이 회사에서 일한 ＿＿ 이 년 됐어요. | 지 | 적;때;동안 | I've been working at this company for two years.
+? 담배를 끊＿＿ 지 일 년이 넘었어요. | 은 | 는;을;기 | It's been over a year since I gave up smoking.
+? 서울에 이사 온 지 얼마나 ＿＿? | 됐어요 | 했어요;있어요;걸렸어요 | How long has it been since you moved to Seoul?
+? 저녁을 먹＿＿ 지 한 시간밖에 안 됐어요. | 은 | 는;을;고 | It's only been an hour since I had dinner.
+? 두 사람이 사귄 지 백 일이 ＿＿. | 됐어요 | 했어요;있어요;왔어요 | It's been a hundred days since they started going out.
+
+## neun-dongan | 는 동안 · 동안 | While; during
+p: 자는 동안 · 기다리는 동안 · 방학 동안 · 삼 년 동안 (for three years)
+> 는 동안 = "while (something is going on)": 제가 요리하는 동안 청소 좀 해 주세요 = while I cook, please do a bit of cleaning. Unlike (으)면서, the two halves can have different people.
+> With a noun or a length of time, just 동안: 방학 동안 (during the holidays), 두 시간 동안 (for two hours).
+= 제가 없는 동안 고양이 좀 봐 주세요. | Please look after my cat while I'm away.
+= 기다리는 동안 커피를 마셨어요. | I had a coffee while I waited.
+= 일주일 동안 휴가예요. | I'm on holiday for a week.
+? 아기가 자＿＿ 동안 빨래를 했어요. | 는 | 은;을;고 | I did the washing while the baby slept.
+? 여름 방학 ＿＿ 아르바이트를 했어요. | 동안 | 는 동안;하는 동안;동안에서 | I had a part-time job over the summer holidays.
+? 제가 전화하는 ＿＿ 잠깐 기다려 주세요. | 동안 | 때문에;마다;후에 | Please wait a moment while I make a call.
+? 한국에 있＿＿ 동안 많은 곳을 여행했어요. | 는 | 은;을;기 | While I was in Korea, I travelled to lots of places.
+? 세 시간 ＿＿ 공부했어요. | 동안 | 는 동안;때문에;에서 | I studied for three hours.

@@ -1,0 +1,108 @@
+# Korean TOPIK 1 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Korean, as in the TOPIK; the explanations (!) are in English.
+# The TOPIK's question words: 무엇에 대한 내용입니까? (what is it about?), 내용과 같은 것 (what matches),
+# 맞지 않는 것 (what is NOT true), 중심 생각 (the main idea), ㉠에 들어갈 말 (what fills the gap).
+
+## read-intro-1 | About me | Short texts in which people introduce themselves
+@ intro-minsu | 안녕하세요. 저는 김민수예요. 한국 사람이에요. 스물여덟 살이에요. 저는 회사원이에요. 회사는 서울에 있어요. 제 취미는 등산이에요. 주말마다 친구들과 산에 가요.
+? 민수 씨는 무슨 일을 합니까? | 회사원입니다. | 학생입니다.;선생님입니다.;의사입니다.
+! "저는 회사원이에요": he's an office worker.
+? 민수 씨는 주말에 무엇을 합니까? | 산에 갑니다. | 회사에 갑니다.;집에서 쉽니다.;서울에 갑니다.
+! "주말마다 친구들과 산에 가요": hiking every weekend.
+t: Hello. I'm Kim Minsu. I'm Korean. I'm twenty-eight. I'm an office worker. My company is in Seoul. My hobby is hiking. Every weekend I go to the mountains with friends.
+
+@ intro-anna | 제 이름은 안나예요. 독일에서 왔어요. 지금 한국 대학교에서 한국어를 공부해요. 기숙사에 살아요. 제 룸메이트는 일본 사람이에요. 우리는 한국어로 이야기해요.
+? 이 글의 내용과 같은 것은 무엇입니까? | 안나 씨는 기숙사에 삽니다. | 안나 씨는 일본 사람입니다.;안나 씨는 회사에 다닙니다.;룸메이트는 독일 사람입니다.
+! "기숙사에 살아요": she lives in the dormitory. Her roommate is Japanese; Anna is from Germany.
+? 안나 씨와 룸메이트는 무슨 말로 이야기합니까? | 한국어 | 독일어;일본어;영어
+! "우리는 한국어로 이야기해요": they speak Korean together.
+t: My name is Anna. I'm from Germany. I'm studying Korean at a Korean university now. I live in the dormitory. My roommate is Japanese. We talk in Korean.
+
+## read-family-1 | Family | Texts about the people at home
+@ family-jisu | 우리 가족은 다섯 명이에요. 아버지, 어머니, 오빠, 남동생 그리고 저예요. 아버지는 은행에서 일하세요. 어머니는 고등학교 선생님이세요. 오빠는 군인이에요. 남동생은 중학생이에요. 저는 대학생이에요.
+? 무엇에 대한 내용입니까? | 가족 | 직업;학교;나이
+! The whole text is about the writer's family.
+? 이 글의 내용과 같은 것은 무엇입니까? | 어머니는 선생님입니다. | 아버지는 군인입니다.;남동생은 대학생입니다.;가족은 네 명입니다.
+! "어머니는 고등학교 선생님이세요." There are five in the family; the father works at a bank.
+t: There are five people in my family: my father, my mother, my older brother, my younger brother and me. My father works at a bank. My mother is a high-school teacher. My older brother is a soldier. My younger brother is in middle school. I'm a university student.
+
+@ family-grandma | 우리 할머니는 올해 여든 살이세요. 할머니는 매일 아침 공원에서 걸으세요. 그래서 아주 건강하세요. 할머니는 요리를 잘하세요. 할머니가 만든 김치가 제일 맛있어요.
+? 할머니는 왜 건강하십니까? | 매일 걸으셔서 | 요리를 잘하셔서;김치를 드셔서;공원 근처에 사셔서
+! "매일 아침 공원에서 걸으세요. 그래서 아주 건강하세요": 그래서 links the walking to her health.
+? 이 글의 내용과 같은 것은 무엇입니까? | 할머니는 김치를 맛있게 만드십니다. | 할머니는 일흔 살이십니다.;할머니는 저녁에 공원에 가십니다.;할머니는 요리를 못하십니다.
+! "할머니가 만든 김치가 제일 맛있어요."
+t: My grandmother turns eighty this year. Every morning she walks in the park, so she's very healthy. She's a good cook. The kimchi she makes is the best.
+
+## read-signs-1 | Signs and notices | Short public texts with times and prices
+@ sign-cafe | 하늘 카페 / 영업시간: 08:00 ~ 22:00 / 아메리카노 3,000원 / 카페라테 3,500원 / 케이크 5,000원 / 매주 일요일 쉽니다.
+? 맞지 않는 것은 무엇입니까? | 일요일에 문을 엽니다. | 아침 여덟 시에 문을 엽니다.;케이크는 오천 원입니다.;카페라테가 아메리카노보다 비쌉니다.
+! "매주 일요일 쉽니다": closed every Sunday.
+? 커피 두 잔(아메리카노 하나, 카페라테 하나)은 모두 얼마입니까? | 육천오백 원 | 육천 원;칠천 원;팔천오백 원
+! 3,000 + 3,500 = 6,500: 육천오백 원.
+t: Sky Café. Open 8 a.m.–10 p.m. Americano 3,000 won, café latte 3,500 won, cake 5,000 won. Closed every Sunday.
+
+@ sign-hospital | 행복 병원 / 진료 시간: 월~금 09:00~18:00, 토 09:00~13:00 / 점심시간: 13:00~14:00 / 일요일, 공휴일은 쉽니다.
+? 토요일에 병원은 몇 시에 문을 닫습니까? | 오후 한 시 | 오후 여섯 시;오후 두 시;오전 아홉 시
+! 토 09:00~13:00: Saturdays until 1 p.m.
+? 맞지 않는 것은 무엇입니까? | 오후 한 시 반에 진료를 받을 수 있습니다. | 일요일에는 쉽니다.;평일에는 여섯 시까지 합니다.;아침 아홉 시에 시작합니다.
+! 1–2 p.m. is the lunch break, so there's no surgery at half past one.
+t: Happiness Clinic. Surgery hours Mon–Fri 9 a.m.–6 p.m., Sat 9 a.m.–1 p.m. Lunch break 1–2 p.m. Closed Sundays and public holidays.
+
+@ sign-sale | 봄맞이 세일! / 3월 10일 ~ 3월 20일 / 모든 옷 30% 할인 / 신발은 20% 할인 / 서울 백화점 5층
+? 무엇에 대한 안내입니까? | 백화점 세일 | 백화점 이사;봄 옷 만들기;신발 수리
+! 세일 and 할인: a department-store sale.
+? 맞지 않는 것은 무엇입니까? | 신발은 삼십 퍼센트 할인합니다. | 세일은 열하루 동안 합니다.;옷은 삼십 퍼센트 할인합니다.;오 층에서 세일을 합니다.
+! Shoes are 20% off; clothes are 30%.
+t: Spring sale! March 10–20. 30% off all clothes, 20% off shoes. Seoul Department Store, 5th floor.
+
+## read-messages-1 | Messages | Texts and notes between friends
+@ msg-yuna | 민호 씨, 오늘 저녁에 시간 있어요? 제가 영화표가 두 장 있어요. 일곱 시 영화예요. 같이 볼까요? 영화 보기 전에 저녁도 같이 먹어요. 여섯 시에 영화관 앞에서 만나요. - 유나
+? 유나 씨는 왜 이 글을 썼습니까? | 같이 영화를 보고 싶어서 | 영화표를 사고 싶어서;저녁을 만들고 싶어서;약속을 바꾸고 싶어서
+! "같이 볼까요?": she's inviting him to the film.
+? 두 사람은 몇 시에 만납니까? | 여섯 시 | 일곱 시;다섯 시;여덟 시
+! The film is at seven, but they meet at six to eat first.
+t: Minho, are you free this evening? I have two film tickets. It's the seven o'clock film. Shall we watch it together? Let's have dinner together before the film too. Let's meet in front of the cinema at six. – Yuna
+
+@ msg-mom | 지수야, 엄마는 할머니 댁에 가. 저녁 늦게 올 거야. 냉장고에 김밥하고 과일이 있어. 저녁에 먹어. 그리고 숙제 꼭 해! - 엄마
+? 지수는 저녁에 무엇을 먹을 겁니까? | 김밥 | 라면;할머니 음식;빵
+! "냉장고에 김밥하고 과일이 있어. 저녁에 먹어."
+? 이 글의 내용과 같은 것은 무엇입니까? | 엄마는 늦게 집에 옵니다. | 엄마는 지금 집에 있습니다.;지수가 할머니 댁에 갑니다.;냉장고에 아무것도 없습니다.
+! "저녁 늦게 올 거야." This note is in 반말, the casual style family members use.
+t: Jisu, Mum's going to Grandma's. I'll be back late this evening. There's gimbap and fruit in the fridge. Have it for dinner. And make sure you do your homework! – Mum
+
+## read-day-1 | A day and a weekend | Texts about what people do
+@ day-routine | 저는 아침 일곱 시에 일어나요. 일어나서 샤워를 하고 아침을 먹어요. 여덟 시에 집에서 나가요. 회사까지 버스로 삼십 분 걸려요. 회사는 아홉 시에 시작하고 여섯 시에 끝나요. 퇴근 후에는 헬스장에 가요.
+? 이 사람은 몇 시에 회사에 도착합니까? | 여덟 시 삼십 분쯤 | 일곱 시;아홉 시 삼십 분;여섯 시
+! Leaves at eight, thirty minutes by bus: about half past eight.
+? 이 글의 내용과 같은 것은 무엇입니까? | 퇴근하고 운동을 합니다. | 지하철을 타고 회사에 갑니다.;아침을 먹지 않습니다.;회사는 여덟 시에 시작합니다.
+! "퇴근 후에는 헬스장에 가요": the gym after work.
+t: I get up at seven in the morning. After I get up I shower and have breakfast. I leave home at eight. It takes thirty minutes by bus to the office. Work starts at nine and finishes at six. After work I go to the gym.
+
+@ day-weekend | 지난 주말에 친구와 같이 경복궁에 갔어요. 경복궁에서 한복을 입고 사진을 많이 찍었어요. 한복을 입으면 입장료가 무료예요. 그 다음에 인사동에서 전통차를 마셨어요. 날씨가 좋아서 정말 즐거웠어요.
+? 무엇에 대한 내용입니까? | 주말에 한 일 | 한복 가게;경복궁 역사;차 만드는 방법
+! The text tells what the writer did last weekend.
+? 이 글의 내용과 같은 것은 무엇입니까? | 한복을 입으면 돈을 안 내도 됩니다. | 혼자 경복궁에 갔습니다.;비가 와서 사진을 못 찍었습니다.;경복궁에서 차를 마셨습니다.
+! "한복을 입으면 입장료가 무료예요": free entry in hanbok. The tea was in Insadong.
+t: Last weekend I went to Gyeongbokgung Palace with a friend. We wore hanbok there and took lots of photos. If you wear hanbok, entry is free. After that we had traditional tea in Insadong. The weather was lovely, so it was great fun.
+
+## read-long-1 | Longer texts | A paragraph with a gap to fill, as in the second half of the TOPIK reading paper
+@ long-market | 우리 동네에는 큰 전통 시장이 있어요. 시장에는 과일, 야채, 고기, 생선 등 여러 가지 물건이 있어요. 마트보다 값이 싸고 물건도 신선해요. 그리고 시장 사람들이 아주 친절해요. 그래서 저는 마트보다 시장에 (㉠) 가요.
+? ㉠에 들어갈 알맞은 말은 무엇입니까? | 자주 | 전혀;별로;아직
+! Everything before 그래서 praises the market, so the writer goes there often.
+? 이 글의 내용과 같은 것은 무엇입니까? | 시장 물건이 마트보다 쌉니다. | 시장에는 과일만 있습니다.;시장 사람들이 불친절합니다.;시장 물건은 신선하지 않습니다.
+! "마트보다 값이 싸고": cheaper than the supermarket.
+t: There's a big traditional market in my neighbourhood. It has all sorts of things: fruit, vegetables, meat, fish. Prices are cheaper than at the supermarket and things are fresh. And the people at the market are very kind. So I go to the market more often than the supermarket.
+
+@ long-korean | 저는 한국어를 배운 지 여섯 달이 됐어요. 처음에는 한글도 몰랐어요. 그래서 매일 한 시간씩 한글을 연습했어요. 지금은 한글을 잘 읽고 쓸 수 있어요. 하지만 아직 말하기는 (㉠). 한국 사람이 빨리 말하면 잘 못 알아들어요.
+? ㉠에 들어갈 알맞은 말은 무엇입니까? | 어려워요 | 쉬워요;재미있어요;좋아요
+! 하지만 turns from what's going well to what isn't: speaking is still hard.
+? 이 사람에 대한 내용으로 맞는 것은 무엇입니까? | 지금은 한글을 읽을 수 있습니다. | 한국어를 배운 지 일 년이 됐습니다.;처음부터 한글을 알았습니다.;한국 사람 말을 다 알아듣습니다.
+! "지금은 한글을 잘 읽고 쓸 수 있어요."
+t: It's been six months since I started learning Korean. At first I didn't even know Hangul, so I practised it for an hour every day. Now I can read and write Hangul well. But speaking is still hard. When Koreans talk fast, I can't really follow.
+
+@ long-cold | 어제부터 감기에 걸렸어요. 머리가 아프고 열도 났어요. 그래서 오늘은 학교에 가지 않고 병원에 갔어요. 의사 선생님이 약을 주시고 푹 쉬라고 하셨어요. 집에 와서 약을 먹고 하루 종일 잤어요. 지금은 (㉠).
+? ㉠에 들어갈 알맞은 말은 무엇입니까? | 많이 괜찮아졌어요 | 학교에 갔어요;더 아프기 시작했어요;약을 사러 가요
+! After medicine and a day's sleep, the natural ending is that the writer feels much better.
+? 이 사람은 오늘 무엇을 했습니까? | 병원에 갔습니다. | 학교에 갔습니다.;친구를 만났습니다.;약국에서 일했습니다.
+! "오늘은 학교에 가지 않고 병원에 갔어요."
+t: I've had a cold since yesterday. I had a headache and a fever. So today I didn't go to school; I went to the doctor's. The doctor gave me some medicine and told me to get plenty of rest. I came home, took the medicine and slept all day. Now I feel much better.

@@ -1,0 +1,119 @@
+# Spanish (Mexico) A1 mock exam questions. Format: docs/AUTHORING.md ("exam.txt").
+# Reading parts follow the four DELE A1 reading tasks; questions are in Spanish, as in the real exam.
+# Two papers' worth of every part: no text or question is shared between sittings.
+
+# part: context
+? Tengo mucha ＿＿. ¿Hay agua? | sed | hambre;frío;sueño
+? Mi hermano trabaja en un hospital. Es ＿＿. | enfermero | mesero;maestro;cocinero
+? Hoy hace mucho ＿＿. Necesito mi chamarra. | frío | calor;sol;viento
+? Para pagar en el mercado necesito ＿＿. | efectivo | tarjeta de crédito;un boleto;una cuenta
+? Me levanto a las seis. Me ＿＿ a las once. | acuesto | levanto;despierto;baño
+? El ＿＿ de mi mamá es el diez de mayo. | cumpleaños | año;mes;día de la semana
+? Los niños comen sopa con una ＿＿. | cuchara | taza;botella;servilleta
+? El camión no pasa por aquí. La ＿＿ está en la otra calle. | parada | estación de tren;esquina;avenida
+? En la ＿＿ tengo una cama y un clóset. | recámara | cocina;sala;cochera
+? No veo bien sin mis ＿＿. | lentes | zapatos;llaves;tenis
+? Mi abuela tiene ochenta años. Es muy ＿＿. | mayor | joven;menor;nueva
+? Hoy es lunes. Mañana es ＿＿. | martes | domingo;miércoles;jueves
+? ¿Me trae la ＿＿, por favor? Ya terminamos de comer. | cuenta | carta de vinos;propina;mesa
+? La farmacia está ＿＿ banco. | al lado del | al lado de el;a lado del;al lado el
+? No me gusta la salsa roja. Es muy ＿＿. | picante | dulce;barata;limpia
+? El ＿＿ sale a las ocho de la mañana. Hay que estar en el aeropuerto a las seis. | avión | metro;camión;taxi
+
+# part: reading-email
+@ ¡Hola, Mariana! / Te escribo desde Oaxaca. Estoy aquí con mi esposo y mis dos hijos por una semana. Nuestro hotel está en el centro, cerca del zócalo. Es pequeño pero muy bonito, y el desayuno es delicioso. / Ayer visitamos Monte Albán, unas ruinas muy antiguas en una montaña. Hoy vamos al mercado para comer tlayudas y comprar chocolate para mi mamá. Mañana queremos ir a una playa de la costa, pero el camión tarda seis horas, entonces vamos a tomar un avión pequeño. / Regresamos a Monterrey el domingo. ¿Comemos juntas el lunes? / Besos, / Claudia
+? ¿Con quién está Claudia en Oaxaca? | Con su familia. | Con Mariana.;Con su mamá.;Sola.
+? ¿Cómo es el hotel? | Pequeño y bonito. | Grande y caro.;Lejos del centro.;Sin desayuno.
+? ¿Qué van a hacer hoy? | Ir al mercado. | Visitar Monte Albán.;Ir a la playa.;Regresar a Monterrey.
+? ¿Cómo van a ir a la costa? | En avión. | En camión.;En carro.;En tren.
+? ¿Qué quiere hacer Claudia el lunes? | Comer con Mariana. | Ir a la playa.;Comprar chocolate.;Visitar a su mamá.
+
+@ Hola, Tom: / Gracias por tu correo. Te cuento de mi nuevo trabajo. Trabajo en una escuela de idiomas en Querétaro. Doy clases de inglés a adultos, de lunes a viernes, de cuatro a nueve de la noche. En las mañanas estudio para mi examen de español. / Vivo en un departamento con dos compañeros: Lucía, que es de Chile, y Raúl, que es de aquí. El departamento tiene tres recámaras, una cocina pequeña y una terraza. Los domingos cocinamos juntos: Raúl hace unos chilaquiles muy ricos. / ¿Cuándo vienes a México? Puedes dormir en el sofá. / Un abrazo, / Ben
+? ¿Qué hace Ben en Querétaro? | Es maestro de inglés. | Estudia en una escuela de idiomas.;Es cocinero.;Trabaja en un hotel.
+? ¿Cuándo trabaja Ben? | En las tardes y noches. | En las mañanas.;Los fines de semana.;Todo el día.
+? ¿Quién es Lucía? | Una compañera de departamento. | Una estudiante de Ben.;La novia de Raúl.;Una maestra de español.
+? ¿Qué hacen los domingos? | Cocinan juntos. | Estudian español.;Van a la terraza.;Comen en un restaurante.
+? ¿Dónde puede dormir Tom? | En el sofá. | En la terraza.;En la recámara de Raúl.;En un hotel.
+
+# part: reading-short
+@ Lupita: la comida está en el refri. Solo tienes que calentarla. Regreso a las ocho. Mamá
+? ¿Qué tiene que hacer Lupita? | Calentar la comida. | Cocinar la comida.;Comprar comida.;Regresar a las ocho.
+
+@ SE BUSCA MESERO O MESERA / Restaurante El Patio. Horario: sábados y domingos, de 12:00 a 20:00. Llamar al 55 4321 1234.
+? ¿Qué días es el trabajo? | El fin de semana. | De lunes a viernes.;Todos los días.;Solo los sábados.
+
+@ Chicos: la clase de mañana es en el salón 5, no en el salón 2. ¡No olviden su libro! Maestra Rosa
+? ¿Qué cambia? | El salón de la clase. | La hora de la clase.;El libro de la clase.;La maestra.
+
+@ Hola, Pedro. El carro está en el taller hasta el jueves. Hoy voy al trabajo en metro. ¿Me recoges en la estación a las seis? Gaby
+? ¿Dónde quiere ver Gaby a Pedro? | En la estación del metro. | En el taller.;En el trabajo.;En su casa.
+
+@ MUSEO DE ARTE MODERNO / Abierto de martes a domingo, de 10:00 a 18:00. Entrada general: $80. Estudiantes y maestros: $40. Domingos: entrada libre.
+? ¿Cuánto paga un estudiante el domingo? | Nada. | Cuarenta pesos.;Ochenta pesos.;No puede entrar.
+
+@ Vecinos: el agua se va a cortar el miércoles de 9:00 a 14:00 por trabajos en la calle. Administración
+? ¿Qué pasa el miércoles? | No hay agua unas horas. | Cierran la calle todo el día.;Hay una fiesta de vecinos.;Limpian el edificio.
+
+@ Abuela: ¡muchas gracias por el suéter! Es muy bonito y calientito. Lo uso todos los días. Te quiero mucho. Sofi
+? ¿Para qué escribe Sofi? | Para dar las gracias. | Para pedir un suéter.;Para invitar a su abuela.;Para decir que tiene frío.
+
+@ ¿Tienes perro? Paseamos a tu perro en el parque, una hora, de lunes a viernes. $100 por día. Llama a Iván: 33 1122 3344.
+? ¿Qué ofrece Iván? | Sacar a pasear perros. | Vender perros.;Cuidar niños en el parque.;Limpiar casas.
+
+@ Carlos, no puedo ir al cine hoy. Tengo mucho trabajo en la oficina. ¿Vamos el sábado? Te llamo en la noche. Fer
+? ¿Por qué no va Fer al cine hoy? | Porque tiene que trabajar. | Porque está enfermo.;Porque no le gusta el cine.;Porque va el sábado con otra persona.
+
+@ CLÍNICA DENTAL SONRISAS / Consulta de lunes a viernes, de 9:00 a 19:00, y sábados de 9:00 a 13:00. Pida su cita por teléfono.
+? ¿Cuándo NO hay consulta? | El domingo. | El sábado en la mañana.;El lunes.;El viernes en la tarde.
+
+@ Hola, Ana. Estoy en el súper. No hay jitomates, ¿compro tomates verdes? ¿Y cuántos litros de leche necesitamos? Contéstame rápido. Beto
+? ¿Qué necesita saber Beto? | Qué comprar. | Dónde está el súper.;Cuánto cuesta la leche.;A qué hora llega Ana.
+
+@ ¡OFERTA! Toda la ropa de niños con 30% de descuento. Solo este fin de semana. Tienda La Moda, Av. Hidalgo 120.
+? ¿Qué está más barato? | La ropa de niños. | Toda la ropa de la tienda.;Los zapatos.;La ropa de adultos.
+
+# part: reading-notice
+@ GIMNASIO VIDA SANA / Horario: lunes a viernes de 6:00 a 22:00, sábados de 8:00 a 14:00. Domingos cerrado. / Mensualidad: $450. Estudiantes: $350 (con credencial). / Clases gratis: yoga (martes y jueves, 19:00) y baile (sábados, 10:00). / Es obligatorio traer toalla.
+? ¿A qué hora cierra el gimnasio el sábado? | A las dos de la tarde. | A las diez de la noche.;A las ocho de la mañana.;No abre el sábado.
+? ¿Qué necesita un estudiante para pagar menos? | Su credencial. | Una toalla.;Ir a clases de yoga.;Pagar en efectivo.
+? ¿Cuándo hay clase de baile? | El sábado en la mañana. | El martes y el jueves.;El domingo.;Todos los días.
+
+@ BIBLIOTECA MUNICIPAL / Abierta de lunes a sábado, de 9:00 a 20:00. / Puede llevar a casa hasta 3 libros por dos semanas. Necesita su credencial de la biblioteca. / En la biblioteca no se puede comer ni hablar por teléfono. / Internet gratis en la sala de computadoras.
+? ¿Cuántos libros puede llevar a casa? | Tres. | Dos.;Uno.;Los que quiera.
+? ¿Qué NO se puede hacer en la biblioteca? | Hablar por teléfono. | Usar internet.;Leer.;Usar las computadoras.
+? ¿Por cuánto tiempo puede tener los libros? | Dos semanas. | Tres semanas.;Un mes.;Un fin de semana.
+
+@ CURSO DE COCINA MEXICANA / Aprenda a preparar mole, tamales y salsas. / Todos los miércoles de 18:00 a 20:00, durante un mes. / Precio: $1,200 (incluye los ingredientes). / Máximo 10 personas. / Informes e inscripciones: Casa de Cultura, calle Morelos 15.
+? ¿Cuántas veces a la semana es el curso? | Una vez. | Dos veces.;Todos los días.;Cuatro veces.
+? ¿Qué incluye el precio? | Los ingredientes. | La comida y la bebida.;Un libro de cocina.;Un mes de clases y un mole.
+? ¿Dónde se inscriben las personas? | En la Casa de Cultura. | En un restaurante.;Por teléfono.;En el mercado.
+
+@ TRANSPORTE: AEROPUERTO - CENTRO / El camión sale cada 30 minutos, de 5:00 a 23:00. / Boleto: $60. Se compra en la máquina, junto a la puerta 3. / El viaje dura 45 minutos, más o menos. / Las maletas grandes van abajo, en el camión.
+? ¿Cada cuánto sale el camión? | Cada media hora. | Cada hora.;Cada cuarenta y cinco minutos.;Tres veces al día.
+? ¿Dónde se compra el boleto? | En una máquina. | En el camión.;En la puerta tres, con el chofer.;Por internet.
+? ¿Dónde van las maletas grandes? | Abajo, en el camión. | Con el pasajero.;En la puerta tres.;En otro camión.
+
+# part: reading-long
+@ Me llamo Esteban y vivo en Mérida, en Yucatán. Soy profesor de historia en una preparatoria. Mi día empieza muy temprano porque en Mérida hace mucho calor. Me levanto a las cinco y media y camino media hora en el parque, cuando todavía hace fresco. / Mis clases empiezan a las siete. Al mediodía regreso a casa y como con mi esposa, Rocío, y con nuestra hija, Elena. Rocío es doctora y trabaja en las tardes en una clínica. / En las tardes descanso, leo o preparo mis clases. Los fines de semana vamos a la playa de Progreso, que está a cuarenta minutos en carro. A Elena le encanta nadar en el mar.
+? ¿Por qué se levanta temprano Esteban? | Porque en Mérida hace mucho calor. | Porque sus clases empiezan a las cinco.;Porque su hija va a la escuela.;Porque vive lejos de la preparatoria.
+? ¿Qué hace en las mañanas antes de trabajar? | Camina en el parque. | Nada en el mar.;Prepara sus clases.;Lleva a Elena a la escuela.
+? ¿Qué trabajo tiene Rocío? | Es doctora. | Es profesora.;Es estudiante.;Es enfermera.
+? ¿Qué hacen los fines de semana? | Van a la playa. | Descansan en casa.;Trabajan en la clínica.;Visitan a la familia en Progreso.
+
+@ La comida en México / En México, la comida más importante del día es la comida, entre las dos y las cuatro de la tarde. Muchas familias comen juntas en casa. Una comida típica tiene sopa, arroz o pasta, un plato fuerte con tortillas y agua fresca. / El desayuno puede ser grande o pequeño. Algunas personas desayunan chilaquiles o huevos con frijoles; otras, solo café y pan dulce. / La cena es normalmente ligera, entre las ocho y las diez de la noche: unos tacos, quesadillas, pan dulce con leche o un tamal. / En las calles hay muchos puestos de comida: tacos, elotes, tortas y fruta con chile y limón.
+? ¿Cuál es la comida más importante del día? | La comida, en la tarde. | El desayuno.;La cena.;La comida de la calle.
+? ¿Qué NO tiene normalmente una comida típica? | Pan dulce. | Sopa.;Tortillas.;Agua fresca.
+? ¿Cómo es la cena? | Ligera. | Muy grande.;A las seis.;Siempre en la calle.
+? ¿Qué se vende en los puestos de la calle? | Tacos, elotes y fruta. | Solo tamales.;Sopa y arroz.;Café y pan dulce.
+
+@ Hola, soy Valeria. Tengo veinticinco años y soy de Monterrey, pero ahora vivo en la Ciudad de México porque estudio diseño en la universidad. Vivo con mi tía Gloria en la colonia Coyoacán. Su casa es vieja, grande y tiene un jardín con muchas plantas. / Mi tía es muy simpática y cocina muy bien. Los viernes en la noche vemos películas juntas. / Voy a la universidad en metro. El viaje es de cuarenta minutos y siempre hay mucha gente, pero es barato. En el metro escucho música o leo. / Extraño a mis papás, pero hablo con ellos por teléfono todos los domingos.
+? ¿Por qué vive Valeria en la Ciudad de México? | Porque estudia en la universidad. | Porque trabaja con su tía.;Porque sus papás viven ahí.;Porque le gusta el metro.
+? ¿Cómo es la casa de la tía? | Vieja y grande. | Nueva y pequeña.;Un departamento moderno.;Lejos de Coyoacán.
+? ¿Qué hacen Valeria y su tía los viernes? | Ven películas. | Cocinan juntas.;Trabajan en el jardín.;Van a la universidad.
+? ¿Cuándo habla Valeria con sus papás? | Los domingos. | Los viernes.;En el metro.;Todos los días.
+
+@ El parque de Chapultepec / Chapultepec es el parque más grande de la Ciudad de México. Tiene lagos, árboles, museos y un zoológico. En el parque está el Castillo de Chapultepec, un edificio muy antiguo en un cerro, con una vista muy bonita de la ciudad. / El parque abre de martes a domingo, de cinco de la mañana a seis de la tarde. Los lunes está cerrado para limpiarlo. La entrada al parque es gratis, pero los museos cuestan. / Los domingos hay mucha gente: familias que comen en el pasto, niños en bicicleta y personas que venden globos, helados y elotes. Muchas personas rentan una lancha en el lago.
+? ¿Qué hay en el parque? | Lagos, museos y un zoológico. | Una playa y hoteles.;Un mercado y una iglesia.;Una universidad.
+? ¿Por qué cierran el parque los lunes? | Para limpiarlo. | Porque no hay gente.;Para cuidar a los animales.;Porque los museos cierran.
+? ¿Cuánto cuesta entrar al parque? | Nada. | Lo mismo que un museo.;Sesenta pesos.;Solo es gratis el domingo.
+? ¿Qué hacen muchas personas en el lago? | Pasean en lancha. | Nadan.;Venden helados.;Comen en el pasto.

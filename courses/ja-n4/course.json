@@ -1,0 +1,203 @@
+{
+  "id": "ja-n4",
+  "language": "ja",
+  "language_name": "Japanese",
+  "level": "N4",
+  "title": "Japanese JLPT N4",
+  "description": "JLPT N4, in progress: kanji, vocabulary, grammar, reading, listening and the mock exam are written; still being proofread.",
+  "version": "0.3.0",
+  "requires": [
+    "ja-n5"
+  ],
+  "kana": false,
+  "tracks": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "The words the N4 adds to N5."
+    },
+    {
+      "id": "kanji",
+      "title": "Kanji",
+      "description": "The characters the N4 adds to N5."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "N4 verb forms and sentence patterns."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Short texts with questions, graded for N4."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Exam-style listening in the N4 question formats."
+    }
+  ],
+  "credits": [
+    "Stroke order data: KanjiVG, © Ulrich Apel, CC BY-SA 3.0 (kanjivg.tagaini.net)."
+  ],
+  "exam": {
+    "title": "JLPT N4 mock exam",
+    "sections": [
+      {
+        "id": "vocab",
+        "title": "Language Knowledge (Vocabulary)",
+        "minutes": 25,
+        "parts": [
+          {
+            "id": "kanji-reading",
+            "source": "generated:kanji-reading",
+            "pool": 20,
+            "take": 7,
+            "title": "Kanji reading",
+            "instructions": "How is the underlined word read?"
+          },
+          {
+            "id": "orthography",
+            "source": "generated:writing",
+            "pool": 14,
+            "take": 5,
+            "title": "Writing",
+            "instructions": "How is the underlined word written?"
+          },
+          {
+            "id": "context",
+            "source": "file",
+            "take": 8,
+            "title": "Words in context",
+            "instructions": "Choose the word that fits the blank."
+          },
+          {
+            "id": "paraphrase",
+            "source": "file",
+            "take": 4,
+            "title": "Same meaning",
+            "instructions": "Choose the sentence that means about the same."
+          },
+          {
+            "id": "usage",
+            "source": "file",
+            "take": 4,
+            "title": "Using the word",
+            "instructions": "Choose the sentence that uses the word correctly."
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "Language Knowledge (Grammar) and Reading",
+        "minutes": 55,
+        "parts": [
+          {
+            "id": "grammar",
+            "source": "generated:grammar",
+            "pool": 40,
+            "take": 13,
+            "title": "Grammar",
+            "instructions": "Choose what fits the blank."
+          },
+          {
+            "id": "composition",
+            "source": "file",
+            "take": 4,
+            "title": "Sentence building",
+            "instructions": "The four pieces go in the four slots. Which piece goes in the ★ slot?"
+          },
+          {
+            "id": "text-grammar",
+            "source": "file",
+            "take": 4,
+            "title": "Grammar in a text",
+            "instructions": "Read the text and choose what fits the numbered blank."
+          },
+          {
+            "id": "reading-short",
+            "source": "file",
+            "take": 3,
+            "title": "Short texts",
+            "instructions": "Read the text and answer the question."
+          },
+          {
+            "id": "reading-mid",
+            "source": "file",
+            "take": 3,
+            "title": "A longer text",
+            "instructions": "Read the text and answer the questions."
+          },
+          {
+            "id": "reading-info",
+            "source": "file",
+            "take": 2,
+            "notice": true,
+            "title": "Finding information",
+            "instructions": "Look at the notice and answer the question."
+          }
+        ]
+      },
+      {
+        "id": "listening",
+        "title": "Listening",
+        "minutes": 35,
+        "parts": [
+          {
+            "id": "task",
+            "source": "listening:task",
+            "take": 8,
+            "title": "What to do",
+            "instructions": "Listen to the question and the conversation. Choose what the person will do. The audio plays once."
+          },
+          {
+            "id": "point",
+            "source": "listening:point",
+            "take": 7,
+            "title": "One point",
+            "instructions": "Listen to the question and the conversation. Choose the answer. The audio plays once."
+          },
+          {
+            "id": "say",
+            "source": "listening:say",
+            "take": 5,
+            "title": "What do you say?",
+            "instructions": "Read the situation, listen to the three options and choose what to say. The audio plays once."
+          },
+          {
+            "id": "reply",
+            "source": "listening:reply",
+            "take": 8,
+            "title": "Quick reply",
+            "instructions": "Listen to the line and the three replies. Choose the reply that fits. The audio plays once."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 90,
+      "sections": [
+        {
+          "id": "language",
+          "title": "Language Knowledge (Vocabulary/Grammar) and Reading",
+          "from": [
+            "vocab",
+            "grammar"
+          ],
+          "max": 120,
+          "pass": 38
+        },
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 60,
+          "pass": 19
+        }
+      ]
+    },
+    "note": "Section times follow the 2020 change (25, 55 and 35 minutes). Question counts are the usual N4 figures; check them against jlpt.jp ('Test sections and test times') when the site is back."
+  }
+}

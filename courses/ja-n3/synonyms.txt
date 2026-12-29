@@ -1,0 +1,62 @@
+# Words that mean nearly the same thing, one group per line, by id.
+# A word is never offered as a wrong answer for another word in its group.
+# Only N3 words can be listed; where an N3 word overlaps an N4 or N5 word,
+# its meaning in vocab.txt says how it differs.
+zei zeikin
+fushigi kimyou myou
+shibashiba tabitabi
+kichinto chanto
+shokuhin shokuryou shokumotsu
+toshi tokai
+daimei taitoru dai-topic
+dengon messeeji
+shirase tayori
+monku fuhei
+an puran teian
+menbaa kaiin
+misu machigai
+totsuzen kyuuni futo
+shinrai shinyou
+kashikoi rikou
+shomei sain
+chuuou chuushin
+reberu suijun
+tsumari youisuruni
+reigi gyougi
+touzen atarimae
+mendou yakkai
+maaketto shijou
+kibou nozomi
+konomu kiniiru
+akiraka meikaku
+riron setsu
+kangae shisou
+sansei icchi
+toreeningu kunren
+yaburu yabureru saku
+moeru moyasu
+koboreru kobosu
+hazureru toreru
+hanareru saru-leave
+sumaseru oeru
+sasou maneku
+ukabu uku
+itaru tassuru
+kumu awaseru matomeru
+tamaru tsumu kasaneru
+yaku-role yakuwari
+dantai guruupu
+hanzai tsumi
+higai songai
+gakushuu gakumon
+nagame fuukei
+koeru kosu
+henkou henka
+hatten hattatsu
+shinkou-progress shinpo
+jouken joutai choushi
+ichibu bubun
+sorezore koko-each
+genjitsu jissai
+hokori jiman
+odayaka reisei

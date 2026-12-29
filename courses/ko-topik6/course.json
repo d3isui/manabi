@@ -1,0 +1,168 @@
+{
+  "id": "ko-topik6",
+  "language": "ko",
+  "language_name": "Korean",
+  "level": "TOPIK 6",
+  "title": "Korean TOPIK 6",
+  "description": "Chapter 6 of 6: the top TOPIK level, about 500 words, 40 grammar lessons, reading and listening, and a mock exam in the shape of TOPIK II (without the writing paper).",
+  "version": "0.1.0",
+  "requires": [
+    "ko-topik5"
+  ],
+  "kana": false,
+  "tracks": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "The words TOPIK level 6 adds: diplomacy and politics, finance, health and care, technology and the media, academic Korean, crime and disasters, working life, formal verbs, proverbs and four-character expressions."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "The last connectives and set phrases: concession, inevitability, news and report language, and spoken shortcuts."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Long editorials, research articles, reviews and essays."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Academic lectures, panel debates, documentaries and interviews."
+    }
+  ],
+  "credits": [
+    "Speech: MeloTTS by MyShell.ai, MIT licence (Korean voice), with g2pkk (Apache-2.0) for pronunciation."
+  ],
+  "exam": {
+    "title": "Korean TOPIK 6 mock exam (TOPIK II style)",
+    "real": "TOPIK II",
+    "intro": "The real TOPIK II has three papers: listening (듣기), writing (쓰기) and reading (읽기). The app can't mark writing, so this mock is listening and reading only, with the real times and question counts. Level 6 needs 230 of 300; here that is scaled to 153 of 200.",
+    "sections": [
+      {
+        "id": "listening",
+        "title": "Listening (듣기)",
+        "minutes": 60,
+        "parts": [
+          {
+            "id": "reply",
+            "source": "listening:reply",
+            "take": 5,
+            "title": "What comes next",
+            "instructions": "Listen and choose the reply that fits. The audio plays once."
+          },
+          {
+            "id": "next",
+            "source": "listening:task",
+            "take": 4,
+            "title": "What will they do?",
+            "instructions": "Listen and choose what the woman or the man will do next. The audio plays once."
+          },
+          {
+            "id": "point",
+            "source": "listening:point",
+            "take": 25,
+            "title": "Conversations and announcements",
+            "instructions": "Read the question, then listen. Choose the answer. The audio plays once."
+          },
+          {
+            "id": "main",
+            "source": "listening:point:main",
+            "take": 16,
+            "title": "The speaker's point",
+            "instructions": "Listen and choose the speaker's main idea, purpose or attitude. The audio plays once."
+          }
+        ]
+      },
+      {
+        "id": "reading",
+        "title": "Reading (읽기)",
+        "minutes": 70,
+        "parts": [
+          {
+            "id": "reading-blank",
+            "source": "generated:grammar",
+            "take": 2,
+            "title": "Fill the blank",
+            "instructions": "Choose what fits the blank.",
+            "pool": 40
+          },
+          {
+            "id": "reading-similar",
+            "source": "file",
+            "take": 2,
+            "title": "Similar meaning",
+            "instructions": "Choose the expression closest in meaning to the part in 「 」."
+          },
+          {
+            "id": "reading-topic",
+            "source": "file",
+            "take": 4,
+            "title": "What is it about?",
+            "instructions": "무엇에 대한 글인지 고르십시오. Choose what the advert or notice is about."
+          },
+          {
+            "id": "reading-match",
+            "source": "file",
+            "take": 4,
+            "title": "Notices and short texts",
+            "instructions": "Read and choose the statement that matches."
+          },
+          {
+            "id": "reading-order",
+            "source": "file",
+            "take": 3,
+            "title": "Sentence order",
+            "instructions": "Choose the order that makes a natural text."
+          },
+          {
+            "id": "reading-headline",
+            "source": "file",
+            "take": 3,
+            "title": "Headlines",
+            "instructions": "Choose the sentence that best explains the news headline."
+          },
+          {
+            "id": "reading-gap",
+            "source": "file",
+            "take": 2,
+            "title": "The missing part",
+            "instructions": "Choose what best fills the gap."
+          },
+          {
+            "id": "reading-long",
+            "source": "file",
+            "take": 30,
+            "title": "Longer texts",
+            "instructions": "Read the text and answer both questions."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 153,
+      "sections": [
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 100,
+          "pass": 0
+        },
+        {
+          "id": "reading",
+          "title": "Reading",
+          "from": [
+            "reading"
+          ],
+          "max": 100,
+          "pass": 0
+        }
+      ]
+    },
+    "note": "Times and question counts follow the paper TOPIK II: listening 60 min, 50 questions; reading 70 min, 50 questions; 100 points each. Writing (50 min, 100 points) is left out. There is no minimum per paper: level 6 is 230 of 300, which this mock scales to 153 of 200."
+  }
+}

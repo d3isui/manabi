@@ -1,0 +1,696 @@
+# JLPT N1 kanji, grouped into lessons by how often they appear in print. Kanji taught in ja-n5 to ja-n2 are not repeated.
+# Only practical kanji: those in this course's words and the common ones (newspaper frequency rank up to 1,500).
+# Line format:  kanji|meanings (first is primary)|on readings|kun readings ("." marks okurigana)
+# Lesson header:  # lesson-id | Title
+
+# n1-k01 | family name, target, unite…
+氏|family name, last name, surname|シ|うじ
+的|target, al, like|テキ|まと
+統|unite|トウ|す.べる ほび.る
+保|preserve, guarantee|ホ ホウ|たも.つ
+第|ordinal number prefix, ordinal prefix, number|ダイ テイ|
+結|bind, tie|ケツ ケチ|むす.ぶ ゆ.う ゆ.わえる
+派|sect|ハ|
+案|plan|アン|つくえ
+策|plan|サク|
+基|foundation|キ|もと もとい
+
+# n1-k02 | value, present, raise…
+価|value|カ ケ|あたい
+提|present, submit|テイ チョウ ダイ|さ.げる
+挙|raise|キョ|あ.げる あ.がる こぞ.る
+応|respond|オウ ヨウ|あた.る まさに こた.える
+企|plan|キ|くわだ.てる たくら.む
+検|examine|ケン|しら.べる
+藤|wisteria|トウ ドウ|ふじ
+沢|swamp|タク|さわ うるお.い うるお.す
+裁|judge|サイ|た.つ さば.く
+証|evidence, proof|ショウ|あかし
+
+# n1-k03 | aid, possible, somebody…
+援|aid, assist|エン|
+可|possible, passable|カ コク|
+身|somebody, someone, body|シン|み
+施|carry out|シ セ|ほどこ.す
+井|well|セイ ショウ|い
+護|defend|ゴ|まも.る
+展|expand|テン|
+態|appearance|タイ|わざ.と
+鮮|fresh|セン|あざ.やか
+視|look at|シ|み.る
+
+# n1-k04 | clause, tree trunk, alone…
+条|clause|ジョウ チョウ デキ|えだ すじ
+幹|tree trunk|カン|みき
+独|alone|ドク トク|ひと.り
+宮|shinto shrine, shrine, palace|キュウ グウ ク|みや
+衛|defense|エイ エ|
+張|stretch|チョウ|は.る
+監|oversee|カン|
+環|loop|カン|わ
+審|judge|シン|つまび.らか つぶさ.に
+義|righteousness|ギ|
+
+# n1-k05 | sue, stocks, figure…
+訴|sue|ソ|うった.える
+株|stocks, shares|シュ|かぶ
+姿|figure, shape, form|シ|すがた
+閣|the cabinet, cabinet|カク|
+韓|korea|カン|から いげた
+衆|populace|シュウ シュ|おお.い
+評|evaluate|ヒョウ|
+岡|hill|コウ|おか
+影|shadow|エイ|かげ
+松|pine, pine tree|ショウ|まつ
+
+# n1-k06 | attack, help, nucleus…
+撃|attack|ゲキ|う.つ
+佐|help|サ|
+核|nucleus|カク|
+整|arrange, organize|セイ|ととの.える ととの.う
+融|dissolve|ユウ|と.ける と.かす
+票|ballot|ヒョウ|
+渉|ford|ショウ|わた.る
+響|echo, reverberation, resound|キョウ|ひび.く
+阪|heights, slope|ハン|さか
+推|infer|スイ|お.す
+
+# n1-k07 | request, container, samurai…
+請|request|セイ シン ショウ|こ.う う.ける
+器|container, vessel|キ|うつわ
+士|samurai|シ|さむらい
+討|chastise|トウ|う.つ
+攻|aggression|コウ|せ.める
+崎|cape|キ|さき さい みさき
+督|coach|トク|
+授|instruct|ジュ|さず.ける さず.かる
+催|sponsor|サイ|もよう.す もよお.す
+及|reach|キュウ|およ.ぶ およ.び および
+
+# n1-k08 | constitution, detach, fierce…
+憲|constitution|ケン|
+離|detach|リ|はな.れる はな.す
+激|fierce, violent|ゲキ|はげ.しい
+摘|pluck|テキ|つ.む
+系|lineage|ケイ|
+批|criticism|ヒ|
+健|healthy|ケン|すこ.やか
+盟|alliance|メイ|
+従|obey, accompany, follow|ジュウ ショウ ジュ|したが.う したが.える より
+修|discipline|シュウ シュ|おさ.める おさ.まる
+
+# n1-k09 | squad, weave, extend…
+隊|squad|タイ|
+織|weave|ショク シキ|お.る お.り おり
+拡|extend|カク コウ|ひろ.がる ひろ.げる ひろ.める
+故|circumstance, reason|コ|ゆえ ふる.い もと
+振|shake, wave|シン|ふ.る ぶ.る ふ.り
+弁|dialect, speech|ベン ヘン|かんむり わきま.える わ.ける
+就|settle in|シュウ ジュ|つ.く つ.ける
+異|differ|イ|こと こと.なる け
+献|offer|ケン コン|たてまつ.る
+厳|strict|ゲン ゴン|おごそ.か きび.しい いか.めしい
+
+# n1-k10 | maintain, beach, leave behind…
+維|maintain|イ|
+浜|beach|ヒン|はま
+遺|leave behind|イ ユイ|のこ.す
+邦|home country|ホウ|くに
+素|element|ソ ス|もと
+遣|dispatch|ケン|つか.う つか.わす や.る
+抗|confront|コウ|あらが.う
+模|imitation|モ ボ|
+雄|male, brave|ユウ|おす おん
+益|benefit|エキ ヤク|ま.す
+
+# n1-k11 | tense, signpost, proclaim…
+緊|tense|キン|し.める し.まる
+標|signpost|ヒョウ|しるべ しるし
+宣|proclaim|セン|のたま.う
+昭|shining|ショウ|
+廃|obsolete|ハイ|すた.れる すた.る
+伊|italy|イ|かれ
+江|inlet, bay|コウ|え
+僚|colleague|リョウ|
+吉|good luck|キチ キツ|よし
+盛|pile, prosperous, heap|セイ ジョウ|も.る さか.る さか.ん
+
+# n1-k12 | emperor, look to, step…
+皇|emperor|コウ オウ|
+臨|look to|リン|のぞ.む
+踏|step|トウ|ふ.む ふ.まえる
+壊|break|カイ エ|こわ.す こわ.れる やぶ.る
+債|debt|サイ|
+興|interest|コウ キョウ|おこ.る おこ.す
+源|origin|ゲン|みなもと
+儀|ceremony|ギ|
+創|create|ソウ ショウ|つく.る はじ.める きず
+障|hinder|ショウ|さわ.る
+
+# n1-k13 | inherit, muscle, aim…
+継|inherit|ケイ|つ.ぐ
+筋|muscle, tendon|キン|すじ
+狙|aim|ソ ショ|ねら.う ねら.い
+闘|struggle|トウ|たたか.う あらそ.う
+葬|burial|ソウ|ほうむ.る
+避|dodge, avoid|ヒ|さ.ける よ.ける
+司|director|シ|つかさど.る
+康|ease, peace|コウ|
+善|morally good, good|ゼン|よ.い い.い よ.く
+逮|apprehend|タイ|
+
+# n1-k14 | urge, misguided, crumble…
+迫|urge, compel, coerce|ハク|せま.る
+惑|misguided|ワク|まど.う
+崩|crumble|ホウ|くず.れる くず.す
+紀|account, narrative|キ|
+聴|listen|チョウ テイ|き.く ゆる.す
+脱|undress|ダツ|ぬ.ぐ ぬ.げる
+級|level, grade, rank|キュウ|
+博|exhibition, gambling|ハク バク|
+締|tighten|テイ|し.まる し.まり し.める
+救|rescue|キュウ|すく.う
+
+# n1-k15 | tenacious, cluster, withdrawal…
+執|tenacious|シツ シュウ|と.る
+房|cluster|ボウ|ふさ
+撤|withdrawal|テツ|
+削|whittle down|サク|けず.る はつ.る そ.ぐ
+密|secrecy|ミツ|ひそ.か
+措|set aside|ソ|お.く
+志|intention|シ|シリング こころざ.す こころざし
+載|publish|サイ|の.せる の.る
+我|i, me|ガ|われ わ
+為|sake|イ|ため な.る な.す
+
+# n1-k16 | suppress, curtain, dye…
+抑|suppress|ヨク|おさ.える
+幕|curtain|マク バク|とばり
+染|dye|セン|そ.める そ.まる し.みる
+奈|nara|ナ ナイ ダイ|いかん からなし
+傷|wound|ショウ|きず いた.む いた.める
+択|select|タク|えら.ぶ
+秀|excel|シュウ|ひい.でる
+徴|indication, sign|チョウ チ|しるし
+弾|bullet|ダン タン|ひ.く はず.む たま
+償|reparation|ショウ|つぐな.う
+
+# n1-k17 | achievement, based on, secret…
+功|achievement, accomplishment|コウ ク|いさお
+拠|based on|キョ コ|よ.る
+秘|secret|ヒ|ひ.める ひそ.か かく.す
+拒|refuse, refusal|キョ ゴ|こば.む
+刑|punish|ケイ|
+塚|mound|チョウ|つか
+致|do|チ|いた.す
+繰|spin|ソウ|く.る
+尾|tail|ビ|お
+描|draw|ビョウ|えが.く か.く
+
+# n1-k18 | buzzer, tray, paragraph…
+鈴|buzzer, small bell|レイ リン|すず
+盤|tray, platter, board|バン|
+項|paragraph|コウ|うなじ
+喪|mourning|ソウ|も
+伴|accompany|ハン バン|ともな.う
+養|foster|ヨウ リョウ|やしな.う
+懸|suspend|ケン ケ|か.ける か.かる
+街|street|ガイ カイ|まち
+契|pledge|ケイ|ちぎ.る
+掲|display|ケイ|かか.げる
+
+# n1-k19 | leap, abandon, residence…
+躍|leap|ヤク|おど.る
+棄|abandon|キ|す.てる
+邸|residence|テイ|やしき
+縮|shrink|シュク|ちぢ.む ちぢ.まる ちぢ.める
+属|belong|ゾク ショク|さかん つく やから
+慮|consider|リョ|おもんぱく.る おもんぱか.る
+枠|frame||わく
+恵|favor|ケイ エ|めぐ.む めぐ.み
+露|expose, dew|ロ ロウ|つゆ
+沖|open sea|チュウ|おき おきつ ちゅう.する
+
+# n1-k20 | loose, season, demand…
+緩|loose|カン|ゆる.い ゆる.やか ゆる.む
+節|season|セツ セチ|ふし のっと
+需|demand|ジュ|
+射|shoot|シャ|い.る さ.す う.つ
+購|subscription|コウ|
+揮|brandish|キ|ふる.う
+充|allocate|ジュウ|あ.てる み.たす
+貢|tribute|コウ ク|みつ.ぐ
+鹿|deer|ロク|しか か
+却|contrary|キャク|かえ.って しりぞ.く しりぞ.ける
+
+# n1-k21 | edge, rent, seize…
+端|edge|タン|はし は はた
+賃|rent|チン|
+獲|seize|カク|え.る
+併|join|ヘイ|あわ.せる
+徹|penetrate, clear|テツ|
+貴|valuable|キ|たっと.い とうと.い たっと.ぶ
+埼|cape|キ|さき さい みさき
+衝|collide|ショウ|つ.く
+焦|char|ショウ|こ.げる こ.がす こ.がれる
+奪|rob|ダツ|うば.う
+
+# n1-k22 | disaster, analysis, defer…
+災|disaster|サイ|わざわ.い
+析|analysis|セキ|
+譲|defer|ジョウ|ゆず.る
+称|title|ショウ|たた.える とな.える あ.げる
+納|supply|ノウ ナッ ナ|おさ.める おさ.まる
+樹|wood|ジュ|き
+挑|challenge|チョウ|いど.む
+誘|invite|ユウ|さそ.う いざな.う
+紛|distract|フン|まぎ.れる まぎ.らす まぎ.らわす
+至|attain|シ|いた.る
+
+# n1-k23 | religion, urge, humility…
+宗|religion|シュウ ソウ|むね
+促|urge|ソク|うなが.す
+慎|humility|シン|つつし.む つつ.ましい つつし
+控|abstain|コウ|ひか.える ひか.え
+握|grip|アク|にぎ.る
+宙|midair|チュウ|
+銭|coin|セン ゼン|ぜに すき
+渋|bitter, astringent, reluctant|ジュウ シュウ|しぶ しぶ.い しぶ.る
+銃|gun|ジュウ|つつ
+操|manipulate, chastity|ソウ サン|みさお あやつ.る
+
+# n1-k24 | portable, diagnose, consign…
+携|portable|ケイ|たずさ.える たずさ.わる
+診|diagnose|シン|み.る
+託|consign|タク|かこつ.ける かこ.つ かこ.つける
+撮|photograph, photo|サツ|と.る つま.む
+誕|birth|タン|
+侵|invade|シン|おか.す
+括|fasten|カツ|くく.る
+謝|apologize, apologise|シャ|あやま.る
+駆|gallop|ク|か.ける か.る
+透|transparent|トウ|す.く す.かす す.ける
+
+# n1-k25 | haven, wall, rice plant…
+津|haven|シン|つ
+壁|wall|ヘキ|かべ
+稲|rice plant|トウ テ|いね
+仮|temporary|カ ケ|かり
+裂|split, tear|レツ|さ.く さ.ける
+敏|alert|ビン|さとい
+是|absolutely|ゼ シ|これ この ここ
+排|reject, refuse|ハイ|
+裕|abundant, plentiful|ユウ|
+堅|solid|ケン|かた.い
+
+# n1-k26 | translation, lawn, cable…
+訳|translation, reason|ヤク|わけ
+芝|lawn|シ|しば
+綱|cable|コウ|つな
+典|rule|テン デン|
+賀|congratulations|ガ|
+扱|handle|ソウ キュウ|あつか.い あつか.う あつか.る
+顧|review|コ|かえり.みる
+看|watch over|カン|み.る
+訟|lawsuit|ショウ|
+戒|commandment|カイ|いまし.める
+
+# n1-k27 | welfare, honor, delight…
+祉|welfare|シ|
+誉|honor|ヨ|ほま.れ ほ.める
+歓|delight|カン|よろこ.ぶ
+奏|play music|ソウ|かな.でる
+勧|recommend|カン ケン|すす.める
+騒|boisterous|ソウ|さわ.ぐ うれい さわ.がしい
+縄|rope|ジョウ|なわ ただ.す
+郷|hometown|キョウ ゴウ|さと
+揺|shake|ヨウ|ゆ.れる ゆ.る ゆ.らぐ
+免|excuse|メン|まぬか.れる まぬが.れる
+
+# n1-k28 | previously, recommend, neighbor…
+既|previously|キ|すで.に
+薦|recommend|セン|すす.める
+隣|neighbor, neighbour|リン|とな.る となり
+華|showy, flower, gorgeous|カ ケ|はな
+範|example|ハン|
+隠|hide|イン オン|かく.す かく.し かく.れる
+徳|virtue|トク|
+哲|philosophy|テツ|さとい あきらか
+杉|cedar|サン|すぎ
+釈|explanation|シャク セキ|とく す.てる ゆる.す
+
+# n1-k29 | oneself, gentle, majesty…
+己|oneself|コ キ|おのれ つちのと な
+妥|gentle|ダ|
+威|majesty|イ|おど.す おど.し おど.かす
+豪|luxurious|ゴウ|えら.い
+熊|bear|ユウ|くま
+滞|stagnate|タイ テイ|とどこお.る
+微|delicate|ビ|かす.か
+暫|temporarily|ザン|しばら.く
+忠|loyalty|チュウ|
+倉|warehouse|ソウ|くら
+
+# n1-k30 | liver, run alongside, strange…
+肝|liver|カン|きも
+沿|run alongside|エン|そ.う
+妙|strange|ミョウ ビョウ|たえ
+唱|chant|ショウ|とな.える
+索|search|サク|
+誠|sincerity|セイ|まこと
+襲|attack|シュウ|おそ.う かさ.ね
+懇|courteous|コン|ねんご.ろ
+俳|haiku|ハイ|
+柄|pattern|ヘイ|がら え つか
+
+# n1-k31 | surprised, hemp, dose…
+驚|surprised|キョウ|おどろ.く おどろ.かす
+麻|hemp|マ マア|あさ
+剤|dose|ザイ スイ セイ|かる けず.る
+瀬|rapids, shallows|ライ|せ
+趣|gist|シュ|おもむき おもむ.く
+陥|cave in|カン|おちい.る おとしい.れる
+斎|purification|サイ|とき つつし.む ものいみ
+貫|pierce, sushi counter|カン|つらぬ.く ぬ.く ぬき
+慰|consolation|イ|なぐさ.める なぐさ.む
+序|preface|ジョ|つい.で ついで
+
+# n1-k32 | in season, concurrently, holy…
+旬|in season, time of month, season|ジュン シュン|
+兼|concurrently|ケン|か.ねる
+聖|holy|セイ ショウ|ひじり
+旨|point, delicious|シ|むね うま.い
+即|instant|ソク|つ.く つ.ける すなわ.ち
+舎|cottage|シャ セキ|やど.る
+偽|fake|ギ カ|いつわ.る にせ いつわ.り
+較|contrast, compare|カク コウ|くら.べる
+畑|field||はた はたけ
+詳|detailed|ショウ|くわ.しい つまび.らか
+
+# n1-k33 | resist, threaten, luxuriant…
+抵|resist|テイ|
+脅|threaten|キョウ|おびや.かす おど.す おど.かす
+茂|luxuriant|モ|しげ.る
+犠|sacrifice|ギ キ|いけにえ
+旗|flag|キ|はた
+距|distance|キョ|へだ.たる けづめ
+飾|decorate|ショク|かざ.る かざ.り
+網|netting|モウ|あみ
+竜|dragon|リュウ リョウ ロウ|たつ いせ
+詩|poem|シ|うた
+
+# n1-k34 | overgrown, wing, briar…
+繁|overgrown|ハン|しげ.る しげ.く
+翼|wing|ヨク|つばさ
+茨|briar, thorn|シ ジ|いばら かや くさぶき
+潟|lagoon|セキ|かた
+敵|enemy|テキ|かたき あだ かな.う
+魅|alluring|ミ|
+嫌|dislike|ケン ゲン|きら.う きら.い いや
+斉|simultaneous|セイ サイ|そろ.う ひと.しい ひと.しく
+敷|spread|フ|し.く
+圏|range, sphere|ケン|かこ.い
+
+# n1-k35 | acid, penalty, destroy…
+酸|acid|サン|す.い
+罰|penalty, punishment|バツ バチ ハツ|ばっ.する
+滅|destroy|メツ|ほろ.びる ほろ.ぶ ほろ.ぼす
+礎|foundation|ソ|いしずえ
+腐|rot|フ|くさ.る くさ.れる くさ.れ
+脚|leg|キャク キャ カク|あし
+潮|tide|チョウ|しお うしお
+梅|ume, japanese plum|バイ|うめ
+尽|exhaust|ジン サン|つ.くす つ.きる つ.かす
+僕|i, me|ボク|しもべ
+
+# n1-k36 | sakura, slippery, orphan…
+桜|sakura, cherry tree, cherry blossom|オウ ヨウ|さくら
+滑|slippery|カツ コツ|すべ.る なめ.らか
+孤|orphan, alone|コ|
+炎|flame, big fire|エン|ほのお
+賠|compensation, compensate|バイ|
+句|paragraph|ク|
+寿|lifespan, longevity|ジュ ス シュウ|ことぶき ことぶ.く ことほ.ぐ
+頑|stubborn|ガン|かたく
+鎖|chain|サ|くさり とざ.す
+彩|coloring, colouring|サイ|いろど.る
+
+# n1-k37 | chafe, encourage, vertical…
+摩|chafe|マ|ま.する さす.る す.る
+励|encourage|レイ|はげ.む はげ.ます
+縦|vertical|ジュウ|たて
+輝|radiance|キ|かがや.く
+蓄|amass|チク|たくわ.える
+軸|axis|ジク|
+巡|patrol|ジュン|めぐ.る めぐ.り
+稼|earnings|カ|かせ.ぐ
+瞬|blink|シュン|またた.く まじろ.ぐ
+噴|erupt|フン|ふ.く
+
+# n1-k38 | pride, offering, order…
+誇|pride|コ|ほこ.る
+牲|offering|セイ|
+秩|order, regularity|チツ|
+帝|sovereign|テイ|みかど
+唆|instigate|サ|そそ.る そそのか.す
+阻|thwart|ソ|はば.む
+撲|slap|ボク|
+絞|strangle|コウ|しぼ.る し.める し.まる
+縁|edge|エン|ふち ふちど.る ゆかり
+唯|solely|ユイ イ|ただ
+
+# n1-k39 | swell, arrow, resistant…
+膨|swell|ボウ|ふく.らむ ふく.れる
+矢|arrow|シ|や
+耐|resistant|タイ|た.える
+塾|cram school|ジュク|
+漏|leak|ロウ|も.る も.れる も.らす
+猛|fierce|モウ|
+懲|chastise|チョウ|こ.りる こ.らす こ.らしめる
+剣|sword|ケン|つるぎ
+幌|canopy, awning, hood|コウ|ほろ とばり
+棋|chess piece|キ|ご
+
+# n1-k40 | street, hoist, dare…
+丁|street|チョウ テイ チン|ひのと
+揚|hoist|ヨウ|あ.げる あ.がる
+冒|dare|ボウ|おか.す
+倫|ethics|リン|
+陳|exhibit|チン|ひ.ねる
+憶|recollection|オク|
+潜|conceal|セン|ひそ.む もぐ.る かく.れる
+梨|pear|リ|なし
+概|approximation|ガイ|おおむ.ね
+拘|arrest|コウ|かか.わる
+
+# n1-k41 | grave, shut up, necessary…
+墓|grave|ボ|はか
+黙|shut up|モク ボク|だま.る もだ.す
+須|necessary|ス シュ|すべから.く すべし ひげ
+偏|biased|ヘン|かたよ.る
+雰|atmosphere|フン|
+狭|narrow|キョウ コウ|せま.い せば.める せば.まる
+卓|table|タク|
+亀|turtle|キ キュウ キン|かめ
+糧|provisions|リョウ ロウ|かて
+簿|record book|ボ|
+
+# n1-k42 | pasture, especially, multiply…
+牧|pasture|ボク|まき
+殊|especially|シュ|こと
+殖|multiply|ショク|ふ.える ふ.やす
+艦|warship|カン|
+輩|comrade|ハイ|やから やかい ともがら
+穴|hole, cave|ケツ|あな
+奇|odd, strange|キ|く.しき あや.しい くし
+慢|ridicule, laziness|マン|
+鶴|crane|カク|つる
+暖|warm|ダン ノン|あたた.か あたた.かい あたた.まる
+
+# n1-k43 | beat, bright, height…
+拍|beat|ハク ヒョウ|
+朗|bright|ロウ|ほが.らか あき.らか
+丈|height, ten feet|ジョウ|たけ だけ
+覆|capsize, cover|フク|おお.う くつがえ.す くつがえ.る
+胞|cell, placenta|ホウ|
+泣|cry|キュウ|な.く
+隔|isolate|カク|へだ.てる へだ.たる
+暇|spare time, free time|カ|ひま いとま
+肺|lung|ハイ|
+鑑|model|カン|かんが.みる かがみ
+
+# n1-k44 | domesticate, shade, all…
+飼|domesticate|シ|か.う
+陰|shade|イン|かげ かげ.る
+随|all|ズイ|まにま.に したが.う
+烈|violent, intense|レツ|はげ.しい
+尋|inquire|ジン|たず.ねる ひろ
+稿|draft|コウ|わら したがき
+丘|hill|キュウ|おか
+壌|soil, earth|ジョウ|つち
+漫|manga|マン|みだり.に そぞ.ろ
+玄|mysterious|ゲン|くろ くろ.い
+
+# n1-k45 | sticky, comprehension, shop…
+粘|sticky|ネン|ねば.る
+悟|comprehension|ゴ|さと.る
+舗|shop, store|ホ|
+妊|pregnant|ニン ジン|はら.む みごも.る
+熟|ripen|ジュク|う.れる
+恩|kindness|オン|
+騰|inflation|トウ|あが.る のぼ.る
+往|depart|オウ|い.く いにしえ さき.に
+豆|beans|トウ ズ|まめ
+遂|accomplish|スイ|と.げる つい.に
+
+# n1-k46 | lunatic, horse chestnut, branch off…
+狂|lunatic, crazy|キョウ|くる.う くる.おしい くるお.しい
+栃|horse chestnut||とち
+岐|branch off|キ ギ|
+陛|highness|ヘイ|
+緯|latitude|イ|よこいと ぬき
+培|cultivate|バイ|つちか.う
+衰|decline|スイ|おとろ.える
+屈|yield|クツ|かが.む かが.める
+径|diameter|ケイ|みち こみち さしわたし
+淡|faint|タン|あわ.い
+
+# n1-k47 | pluck, expose, courts…
+抽|pluck|チュウ|
+披|expose|ヒ|
+廷|courts|テイ|
+暑|hot, hot weather|ショ|あつ.い
+奨|encourage|ショウ ソウ|すす.める
+浸|immersed|シン|ひた.す ひた.る つ.かる
+剰|surplus|ジョウ|あまつさえ あま.り あま.る
+胆|guts|タン|きも
+繊|fiber, slender|セン|
+虚|void|キョ コ|むな.しい うつ.ろ
+
+# n1-k48 | ghost, notebook, regret…
+霊|ghost|レイ リョウ|たま
+帳|notebook|チョウ|とばり
+悔|regret|カイ|く.いる く.やむ くや.しい
+諭|admonish|ユ|さと.す
+惨|disaster|サン ザン|みじ.め いた.む むご.い
+虐|oppress|ギャク|しいた.げる
+翻|flip|ホン ハン|ひるがえ.る ひるがえ.す
+墜|crash|ツイ|お.ちる お.つ
+沼|bog|ショウ|ぬま
+据|install|キョ|す.える す.わる
+
+# n1-k49 | obese, gently, sugar…
+肥|obese|ヒ|こ.える こえ こ.やす
+徐|gently, gentle|ジョ|おもむ.ろに
+糖|sugar|トウ|
+搭|board, embark|トウ|
+盾|shield|ジュン|たて
+脈|vein|ミャク|すじ
+滝|waterfall|ロウ ソウ|たき
+軌|rut|キ|
+妨|obstruct, impede|ボウ|さまた.げる
+擦|grate|サツ|す.る す.れる こす.る
+
+# n1-k50 | whale, villa, agreement…
+鯨|whale|ゲイ|くじら
+荘|villa|ソウ ショウ チャン|ほうき おごそ.か
+諾|agreement|ダク|
+雷|thunder|ライ|かみなり いかずち いかづち
+漂|drift|ヒョウ|ただよ.う
+懐|nostalgia|カイ エ|ふところ なつ.かしい なつ.かしむ
+勘|intuition|カン|
+栽|planting|サイ|
+拐|kidnap|カイ|
+駄|burdensome|ダ タ|
+
+# n1-k51 | append, wander, look at…
+添|append|テン|そ.える そ.う
+浪|wander|ロウ|
+覧|look at|ラン|み.る
+詐|lie|サ|いつわ.る
+酬|repay|シュウ シュ トウ|むく.いる
+拓|cultivation|タク|ひら.く
+眼|eyeball|ガン ゲン|まなこ め
+巧|adept|コウ|たく.み たく.む うま.い
+欺|deceit|ギ|あざむ.く
+愚|foolish|グ|おろ.か
+
+# n1-k52 | all, bundle, practice…
+庶|all, bastard|ショ|
+把|bundle, grasp|ハ ワ|
+践|practice, trample|セン|ふ.む
+嘆|sigh|タン|なげ.く なげ.かわしい
+菌|bacteria|キン|
+頻|frequent|ヒン|しき.りに
+潔|pure|ケツ|いさぎよ.い
+酷|cruel, unjust|コク|ひど.い
+俗|vulgar|ゾク|
+晶|crystal|ショウ|
+
+# n1-k53 | boots, what, pregnant…
+履|boots|リ|は.く
+那|what|ナ ダ|なに なんぞ いかん
+娠|pregnant|シン|
+奉|dedicate|ホウ ブ|たてまつ.る まつ.る ほう.ずる
+朴|simple, crude|ボク|ほう ほお えのき
+酔|drunk|スイ|よ.う よ.い よ
+乏|scarce|ボウ|とぼ.しい とも.しい
+該|the above, that specifically|ガイ|
+痴|stupid|チ|し.れる おろか
+尿|urine, pee|ニョウ|ゆばり いばり しと
+
+# n1-k54 | captive, descendants, revise…
+虜|captive|リョ ロ|とりこ とりく
+昆|descendants|コン|
+訂|revise|テイ|ただ.す
+如|likeness|ジョ ニョ|ごと.し
+鉛|lead|エン|なまり
+苗|seedling, sapling|ビョウ ミョウ|なえ
+溝|gutter|コウ|みぞ
+窮|destitute|キュウ キョウ|きわ.める きわ.まる きわ.まり
+掌|manipulate|ショウ|てのひら たなごころ
+辱|humiliate|ジョク|はずかし.める
+
+# n1-k55 | flood, gentleman, forge…
+洪|flood|コウ|
+紳|gentleman|シン|
+鍛|forge|タン|きた.える
+弓|bow|キュウ|ゆみ
+幣|cash|ヘイ|ぬさ
+腸|intestines|チョウ|はらわた わた
+峰|summit|ホウ|みね ね
+閲|inspection|エツ|けみ.する
+敢|daring|カン|あ.えて あ.えない あ.えず
+扉|front door|ヒ|とびら
+
+# n1-k56 | swift, husk, transition…
+迅|swift|ジン|
+殻|husk, shell|カク コク バイ|から がら
+遷|transition|セン|うつ.る うつ.す みやこがえ
+侍|samurai|ジ シ|さむらい はべ.る
+幽|secluded|ユウ|ふか.い かす.か くら.い
+侮|despise|ブ|あなど.る あなず.る
+茎|stem|ケイ キョウ|くき
+頃|approximate|ケイ キョウ|ころ ごろ しばら.く
+痢|diarrhea, diarrhoea|リ|
+眉|eyebrow|ビ ミ|まゆ
+
+# n1-k57 | play, long for, rice gruel…
+玩|play, take pleasure in, trifle with|ガン|もちあそ.ぶ もてあそ.ぶ
+憧|long for, yearn|ショウ トウ ドウ|あこが.れる
+粥|rice gruel|イク シュク ジュク|かゆ かい ひさ.ぐ
+捧|lift up, give, offer|ホウ|ささ.げる
+叶|grant, answer|キョウ|かな.える かな.う
+嫉|jealous, envy|シツ|そね.む ねた.む にく.む
+杖|staff, cane|ジョウ|つえ
+諦|truth, clarity, abandon|テイ タイ|あきら.める つまびらか まこと
+崖|cliff|ガイ ゲ ギ|がけ きし はて
+瞭|clear|リョウ|あきらか
+
+# n1-k58 | jealous, follow (road), flourish…
+妬|jealous, envy|ト ツ|ねた.む そね.む つも.る
+辿|follow (road), pursue|テン|たど.る たどり
+賑|flourish, be bustling, prosperity|シン|にぎ.わい にぎ.やか にぎ.わす
+顎|jaw, chin, gill|ガク|あご あぎと
+彙|same kind, collect, classify|イ|はりねずみ
+旦|dawn|タン ダン|あき.らか あきら ただし

@@ -1,0 +1,30 @@
+{
+  "name": "manabi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "tauri": "tauri",
+    "dev:web": "cargo build -p manabi-devserver && (cargo run -q -p manabi-devserver & vite)",
+    "pack": "python3 tools/build.py",
+    "pack:all": "python3 tools/build.py all"
+  },
+  "dependencies": {
+    "@fontsource/alegreya-sans": "^5",
+    "@fontsource/klee-one": "^5",
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7",
+    "@tauri-apps/cli": "^2",
+    "svelte": "^5",
+    "svelte-check": "^4",
+    "typescript": "~5.9",
+    "vite": "^8",
+    "vitest": "^5"
+  }
+}

@@ -1,0 +1,779 @@
+# Korean TOPIK 2 listening. Format: docs/AUTHORING.md ("listening.txt").
+#   ## id | type | where        type: reply, point, task   where: a lesson id, or "exam"
+#   reply  M:/F: the line you hear, then three spoken replies (first is correct)
+#   point  i: the narrator's setup, q: the question in Korean (spoken and printed, as in the TOPIK), the dialogue, four printed choices
+#   task   same shape as point, for the longer conversations
+#   e: one line on why the answer is right
+# One voice reads every part; the transcript shows who is speaking (남자, 여자).
+# Numbers are written in Hangul, so the recording says what the script says.
+
+# lesson | listen-reply-2 | Replies that fit | You hear a line, then three replies. At this level the line is often a request, an offer or news, and more than one reply sounds friendly: pick the one that actually answers it.
+# lesson | listen-point-2 | Short conversations | Read the question first. The answer is usually said once, and the other choices are things that are mentioned but aren't the answer.
+# lesson | listen-task-2 | Longer conversations | Plans change, people say no, and the last line often decides. Listen for 그럼, 그런데 and 아니면.
+
+## k2r01 | reply | listen-reply-2
+F: 내일 같이 영화 볼래요?
+1: 좋아요. 몇 시에 만날까요?
+2: 네, 어제 영화를 봤어요.
+3: 아니요, 영화관이에요.
+e: 볼래요? is an invitation: accept and ask the time.
+
+## k2r02 | reply | listen-reply-2
+M: 이 가방 좀 들어 줄 수 있어요?
+1: 네, 이리 주세요.
+2: 네, 가방이 비싸요.
+3: 아니요, 가방을 샀어요.
+e: A request for help: 이리 주세요 (give it here).
+
+## k2r03 | reply | listen-reply-2
+F: 저 다음 달에 결혼해요.
+1: 와, 정말 축하해요!
+2: 괜찮아요. 걱정하지 마세요.
+3: 저는 지난달에 왔어요.
+e: News of a wedding calls for 축하해요.
+
+## k2r04 | reply | listen-reply-2
+M: 어디가 아프세요?
+1: 어제부터 목이 아파요.
+2: 병원은 저기에 있어요.
+3: 네, 많이 아팠어요.
+e: 어디 asks where it hurts: the throat.
+
+## k2p01 | point | listen-point-2
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+M: 이 바지를 좀 큰 사이즈로 바꾸고 싶어요.
+F: 영수증 있으세요? 잠깐만 기다리세요. 창고에서 가져올게요.
+1: 옷 가게
+2: 은행
+3: 우체국
+4: 약국
+e: Changing trousers for a bigger size: a clothes shop.
+
+## k2p02 | point | listen-point-2
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 민수 씨, 요즘 운동해요?
+M: 네, 퇴근하고 헬스장에 다녀요. 그런데 오늘은 야근 때문에 못 가요.
+1: 남자는 오늘 운동하러 못 갑니다.
+2: 남자는 아침에 운동합니다.
+3: 여자는 헬스장에 다닙니다.
+4: 남자는 오늘 일찍 퇴근합니다.
+e: 오늘은 야근 때문에 못 가요: no gym tonight.
+
+## k2p03 | point | listen-point-2
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+M: 수진 씨는 주말에 보통 뭐 해요?
+F: 저는 그림을 그리거나 피아노를 쳐요. 어렸을 때부터 좋아했어요.
+1: 취미
+2: 직업
+3: 가족
+4: 계획
+e: Drawing and the piano at weekends: hobbies.
+
+## k2p04 | point | listen-point-2
+i: 남자와 여자가 이야기합니다.
+q: 여자가 남자에게 부탁한 것은 무엇입니까?
+F: 저 내일부터 일주일 동안 출장을 가요. 그동안 우리 고양이 밥 좀 줄 수 있어요?
+M: 그럼요. 열쇠만 주고 가세요.
+1: 고양이에게 밥을 주는 것
+2: 출장을 같이 가는 것
+3: 열쇠를 고치는 것
+4: 고양이를 사는 것
+e: 고양이 밥 좀 줄 수 있어요? asks him to feed the cat.
+
+## k2t01 | task | listen-task-2
+i: 남자와 여자가 이야기합니다.
+q: 두 사람은 언제 만나기로 했습니까?
+M: 이번 토요일에 시간 있어요? 같이 전시회 보러 가요.
+F: 토요일은 친구 결혼식이 있어요. 일요일은 어때요?
+M: 일요일 오전은 제가 일이 있어서요. 오후 두 시는 괜찮아요?
+F: 네, 좋아요. 그럼 일요일 오후에 봐요.
+1: 일요일 오후
+2: 토요일 오전
+3: 토요일 오후
+4: 일요일 오전
+e: Saturday is the wedding and Sunday morning he's busy: Sunday at two.
+
+## k2t02 | task | listen-task-2
+i: 남자와 여자가 이야기합니다.
+q: 여자는 이제 무엇을 하겠습니까?
+F: 손님, 이 신발은 지금 이 사이즈밖에 없어요.
+M: 아, 저한테는 좀 작아요. 언제 다시 들어와요?
+F: 다음 주 수요일쯤 들어와요. 연락처를 남겨 주시면 들어올 때 전화 드릴게요.
+M: 네, 그럼 여기 번호 쓸게요.
+1: 신발이 들어오면 남자에게 전화합니다.
+2: 남자에게 신발을 팝니다.
+3: 다른 가게에 전화합니다.
+4: 큰 사이즈를 가지고 옵니다.
+e: She'll ring him when the stock arrives next Wednesday.
+
+## k2t03 | task | listen-task-2
+i: 남자와 여자가 이야기합니다.
+q: 남자가 늦은 이유는 무엇입니까?
+F: 왜 이렇게 늦었어요? 한 시간이나 기다렸어요.
+M: 정말 미안해요. 집에서 일찍 나왔는데 지하철이 고장 나서 버스로 갈아탔어요. 그런데 길이 너무 막혔어요.
+F: 그럼 전화는 왜 안 했어요?
+M: 배터리가 다 돼서 못 했어요.
+1: 지하철이 고장 나서
+2: 늦게 일어나서
+3: 휴대폰을 잃어버려서
+4: 버스를 놓쳐서
+e: The subway broke down, so he changed to a bus and hit traffic.
+
+## k2t04 | task | listen-task-2
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 다음 달에 이사해요? 집은 구했어요?
+F: 네, 학교 근처 원룸으로 정했어요. 지금 집보다 좀 좁지만 학교까지 걸어서 오 분이에요.
+M: 와, 좋겠어요. 이삿날 도와줄까요?
+F: 정말요? 그럼 짐 옮기는 것 좀 도와주세요.
+1: 남자는 이사를 도와줄 겁니다.
+2: 여자의 새 집은 지금 집보다 넓습니다.
+3: 여자는 아직 집을 못 구했습니다.
+4: 새 집에서 학교까지 버스를 타야 합니다.
+e: 도와줄까요? — 짐 옮기는 것 좀 도와주세요: he'll help her move.
+
+# The exam pool: two papers' worth (reply 12, point 36, task 12).
+
+## k2r05 | reply | exam
+F: 혹시 이 근처에 약국이 있어요?
+1: 네, 저 은행 옆에 있어요.
+2: 아니요, 약을 안 먹었어요.
+3: 네, 약국에서 일해요.
+e: She asks where a pharmacy is: next to the bank.
+
+## k2r06 | reply | exam
+M: 창문 좀 열어도 돼요?
+1: 네, 열어도 돼요.
+2: 네, 창문이 커요.
+3: 아니요, 문을 닫았어요.
+e: A request for permission: 열어도 돼요.
+
+## k2r07 | reply | exam
+F: 주말 잘 보냈어요?
+1: 네, 가족들하고 바다에 다녀왔어요.
+2: 네, 주말에 보낼게요.
+3: 아니요, 주말이 아니에요.
+e: Asked about the weekend, he says what he did.
+
+## k2r08 | reply | exam
+M: 오랜만이에요. 그동안 어떻게 지냈어요?
+1: 잘 지냈어요. 좀 바빴어요.
+2: 처음 뵙겠습니다.
+3: 네, 오래 기다렸어요.
+e: How have you been? — Fine, a bit busy.
+
+## k2r09 | reply | exam
+F: 이 음식 좀 맵지 않아요?
+1: 아니요, 저는 괜찮아요.
+2: 네, 제가 만들 거예요.
+3: 아니요, 음식이 없어요.
+e: Isn't it spicy? — No, I'm fine with it.
+
+## k2r10 | reply | exam
+M: 제가 이 서류를 언제까지 내야 돼요?
+1: 금요일까지 내 주세요.
+2: 서류는 저기에 있어요.
+3: 네, 서류를 냈어요.
+e: 언제까지 asks for a deadline: by Friday.
+
+## k2r11 | reply | exam
+F: 오늘 저녁은 제가 살게요.
+1: 고마워요. 다음에는 제가 살게요.
+2: 네, 저녁에 살고 있어요.
+3: 아니요, 저녁을 안 팔아요.
+e: She offers to pay for dinner; he thanks her and offers next time.
+
+## k2r12 | reply | exam
+M: 시험 잘 봤어요?
+1: 아니요, 생각보다 어려웠어요.
+2: 네, 시험을 볼 거예요.
+3: 네, 잘 보여요.
+e: How did the exam go? — Harder than I thought.
+
+## k2r13 | reply | exam
+F: 저 내일 회사에 못 갈 것 같아요. 감기가 심해요.
+1: 그래요? 푹 쉬세요.
+2: 그래요? 축하해요.
+3: 그래요? 저도 같이 갈게요.
+e: She's ill: 푹 쉬세요 (get some rest).
+
+## k2r14 | reply | exam
+M: 이 버스 시청에 가요?
+1: 아니요, 길 건너서 타세요.
+2: 네, 시청에서 일해요.
+3: 아니요, 버스가 아니에요.
+e: Does this bus go to City Hall? — No, catch it across the road.
+
+## k2r15 | reply | exam
+F: 짐이 많네요. 제가 좀 들어 드릴까요?
+1: 괜찮아요. 별로 안 무거워요.
+2: 네, 짐을 싸고 있어요.
+3: 아니요, 제가 들어 드릴게요.
+e: She offers to carry his bags; he politely declines.
+
+## k2r16 | reply | exam
+M: 이번 주말에 등산 같이 갈래요?
+1: 미안해요. 주말에는 약속이 있어요.
+2: 네, 등산을 좋아했어요.
+3: 아니요, 산이 높아요.
+e: An invitation answered with a polite no and a reason.
+
+## k2p05 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+M: 이 소포를 미국으로 보내고 싶어요. 얼마나 걸려요?
+F: 비행기로 보내면 일주일쯤 걸려요. 여기에 주소를 써 주세요.
+1: 우체국
+2: 공항
+3: 여행사
+4: 은행
+e: Sending a parcel abroad: the post office.
+
+## k2p06 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+F: 여권하고 항공권 보여 주세요. 창가 자리로 드릴까요?
+M: 네, 창가로 주세요. 그리고 이 가방은 가지고 탈게요.
+1: 공항
+2: 호텔
+3: 기차역
+4: 식당
+e: Passport, plane ticket and a window seat: check-in at the airport.
+
+## k2p07 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+M: 머리를 어떻게 해 드릴까요?
+F: 너무 길어서요. 짧게 잘라 주세요.
+1: 미용실
+2: 옷 가게
+3: 병원
+4: 사진관
+e: Cutting hair short: the hairdresser's.
+
+## k2p08 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+F: 통장을 새로 만들고 싶은데요.
+M: 신분증 있으세요? 이 종이에 이름하고 주소를 써 주세요.
+1: 은행
+2: 우체국
+3: 학교
+4: 도서관
+e: Opening a bank account: the bank.
+
+## k2p09 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+M: 이 책을 빌리고 싶은데요. 언제까지 돌려줘야 돼요?
+F: 이 주 후에 돌려주시면 돼요. 학생증 주세요.
+1: 도서관
+2: 서점
+3: 교실
+4: 은행
+e: Borrowing a book with a student card: the library.
+
+## k2p10 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여기는 어디입니까?
+F: 체크인하려고요. 김지수로 예약했어요.
+M: 네, 확인했습니다. 방은 칠 층이고, 아침 식사는 이 층에서 하시면 됩니다.
+1: 호텔
+2: 식당
+3: 공항
+4: 병원
+e: Check-in, a room on the seventh floor and breakfast: a hotel.
+
+## k2p11 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+M: 요즘 날씨가 많이 쌀쌀해졌어요.
+F: 네, 아침저녁으로 추워요. 낮에는 아직 따뜻한데요.
+1: 날씨
+2: 시간
+3: 장소
+4: 옷
+e: The weather getting chilly.
+
+## k2p12 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+F: 민수 씨는 어떤 사람을 좋아해요?
+M: 저는 밝고 솔직한 사람이 좋아요. 그리고 잘 웃는 사람이요.
+1: 성격
+2: 직업
+3: 가족
+4: 외모
+e: Bright, frank, smiles a lot: personality.
+
+## k2p13 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+M: 졸업하고 뭐 할 거예요?
+F: 무역 회사에 취직하고 싶어요. 그래서 요즘 영어 공부를 열심히 하고 있어요.
+1: 계획
+2: 취미
+3: 고향
+4: 여행
+e: What she'll do after graduating: her plans.
+
+## k2p14 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+F: 이 옷 어때요? 저한테 잘 어울려요?
+M: 네, 색깔이 밝아서 잘 어울려요. 그런데 좀 커 보여요.
+1: 옷
+2: 날씨
+3: 가격
+4: 직업
+e: Whether the clothes suit her.
+
+## k2p15 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+M: 고향이 어디예요?
+F: 부산이에요. 바다가 가까워서 여름에 수영을 많이 했어요.
+1: 고향
+2: 가족
+3: 운동
+4: 휴가
+e: 고향이 어디예요? — Busan.
+
+## k2p16 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 무엇에 대해 말하고 있습니까?
+F: 한국에 온 지 얼마나 됐어요?
+M: 이제 일 년 됐어요. 시간이 정말 빨라요.
+1: 기간
+2: 나이
+3: 날짜
+4: 계획
+e: How long he's been in Korea: a length of time.
+
+## k2p17 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 수진 씨, 내일 회의가 몇 시죠?
+F: 원래 열 시였는데 부장님이 오후 두 시로 바꾸셨어요.
+1: 회의는 오후에 합니다.
+2: 회의는 열 시에 합니다.
+3: 남자가 회의 시간을 바꿨습니다.
+4: 회의가 취소됐습니다.
+e: Moved from ten to two in the afternoon, by the department head.
+
+## k2p18 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 이 식당은 처음이에요?
+M: 아니요, 지난달에 친구하고 와 봤어요. 여기 김치찌개가 정말 맛있어요.
+1: 남자는 이 식당에 와 본 적이 있습니다.
+2: 여자는 이 식당에 자주 옵니다.
+3: 남자는 김치찌개를 싫어합니다.
+4: 남자는 오늘 친구와 왔습니다.
+e: 지난달에 친구하고 와 봤어요: he's been before.
+
+## k2p19 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 어제 산 우산을 잃어버렸어요.
+F: 또요? 지난주에도 지하철에 두고 내렸어요.
+1: 남자는 우산을 잃어버린 적이 또 있습니다.
+2: 남자는 우산을 지하철에서 샀습니다.
+3: 여자가 우산을 찾았습니다.
+4: 남자는 우산을 오래 썼습니다.
+e: 또요? 지난주에도…: it's happened before.
+
+## k2p20 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 요즘 저녁마다 한국어 학원에 다녀요.
+M: 일하면서 공부하기 힘들지 않아요?
+F: 좀 피곤하지만 재미있어요.
+1: 여자는 일하면서 한국어를 배웁니다.
+2: 여자는 아침에 학원에 갑니다.
+3: 남자는 한국어 학원에 다닙니다.
+4: 여자는 학원이 재미없습니다.
+e: She goes to classes every evening while working.
+
+## k2p21 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 이번 휴가 때 어디 가요?
+F: 원래 제주도에 가려고 했는데 비행기 표가 없어서 그냥 집에서 쉬려고요.
+1: 여자는 휴가 때 집에 있을 겁니다.
+2: 여자는 제주도에 갈 겁니다.
+3: 여자는 비행기 표를 샀습니다.
+4: 남자는 휴가 때 제주도에 갑니다.
+e: No plane tickets, so she'll stay home.
+
+## k2p22 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 민수 씨, 담배 끊었어요?
+M: 네, 벌써 석 달 됐어요. 그래서 요즘 몸이 많이 좋아졌어요.
+1: 남자는 담배를 끊은 지 석 달 됐습니다.
+2: 남자는 아직 담배를 피웁니다.
+3: 남자는 요즘 몸이 안 좋습니다.
+4: 여자는 담배를 끊었습니다.
+e: 석 달 됐어요: three months since he quit.
+
+## k2p23 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 이 영화 봤어요? 요즘 인기가 많아요.
+F: 네, 지난 주말에 봤는데 생각보다 재미없었어요.
+1: 여자는 그 영화가 재미없었습니다.
+2: 여자는 그 영화를 아직 못 봤습니다.
+3: 남자는 그 영화를 두 번 봤습니다.
+4: 그 영화는 인기가 없습니다.
+e: 생각보다 재미없었어요: she didn't enjoy it.
+
+## k2p24 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 손님, 이 냉장고는 배달이 무료예요. 설치도 해 드려요.
+M: 그래요? 그럼 언제 배달돼요?
+F: 이번 주 토요일에 받으실 수 있어요.
+1: 냉장고는 토요일에 배달됩니다.
+2: 배달비를 내야 합니다.
+3: 남자가 직접 설치해야 합니다.
+4: 냉장고는 오늘 배달됩니다.
+e: Free delivery and fitting, this Saturday.
+
+## k2p25 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 이 약은 언제 먹어요?
+F: 하루에 두 번, 아침하고 저녁 식사 후에 드세요. 그리고 이 약을 드시는 동안에는 술을 드시면 안 돼요.
+1: 약은 밥을 먹은 후에 먹습니다.
+2: 약은 하루에 세 번 먹습니다.
+3: 약을 먹을 때 술을 마셔도 됩니다.
+4: 약은 자기 전에 먹습니다.
+e: Twice a day after breakfast and dinner.
+
+## k2p26 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 이번 달 전기 요금이 많이 나왔어요.
+M: 날씨가 더워서 에어컨을 계속 켰어요. 다음 달부터는 좀 아껴 써요.
+1: 에어컨 때문에 전기 요금이 많이 나왔습니다.
+2: 이번 달은 날씨가 추웠습니다.
+3: 전기 요금이 적게 나왔습니다.
+4: 두 사람은 에어컨을 안 켰습니다.
+e: The air conditioning ran up the bill.
+
+## k2p27 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 다음 주에 부산 출장 가지요?
+F: 네, 화요일에 가서 목요일에 와요. 기차표는 벌써 예매했어요.
+1: 여자는 기차표를 미리 샀습니다.
+2: 여자는 부산에 비행기로 갑니다.
+3: 출장은 일주일 동안입니다.
+4: 남자도 같이 출장을 갑니다.
+e: 벌써 예매했어요: tickets already booked.
+
+## k2p28 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 이 방은 창문이 커서 밝네요.
+M: 네, 그리고 지하철역도 가까워요. 그런데 월세가 좀 비싸요.
+1: 이 방은 역에서 가깝습니다.
+2: 이 방은 어둡습니다.
+3: 이 방은 월세가 쌉니다.
+4: 이 방은 창문이 작습니다.
+e: Big windows, close to the station, but pricey.
+
+## k2p29 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자가 하고 싶은 것은 무엇입니까?
+M: 저 요즘 기타를 배우고 싶은데 어디서 배울 수 있어요?
+F: 우리 동네 문화 센터에 기타 수업이 있어요. 같이 가 볼래요?
+1: 기타를 배우는 것
+2: 피아노를 치는 것
+3: 노래를 부르는 것
+4: 문화 센터에서 일하는 것
+e: 기타를 배우고 싶은데: he wants to learn guitar.
+
+## k2p30 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 왜 기분이 좋습니까?
+M: 수진 씨, 오늘 기분 좋아 보여요.
+F: 네, 다음 학기에 장학금을 받게 됐어요.
+1: 장학금을 받게 돼서
+2: 시험이 끝나서
+3: 친구를 만나서
+4: 선물을 받아서
+e: She's getting a scholarship.
+
+## k2p31 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자는 무엇을 잃어버렸습니까?
+M: 어떡하지요? 지갑이 없어요.
+F: 가방 안에 잘 찾아봤어요? 아까 카페에서 계산할 때는 있었어요.
+M: 그럼 카페에 두고 온 것 같아요.
+1: 지갑
+2: 가방
+3: 휴대폰
+4: 열쇠
+e: 지갑이 없어요: his wallet.
+
+## k2p32 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 무엇을 주문했습니까?
+M: 뭐 드시겠어요?
+F: 따뜻한 녹차 한 잔하고 치즈 케이크 하나 주세요.
+M: 녹차는 지금 다 떨어졌는데요. 다른 차는 어떠세요?
+F: 그럼 유자차로 주세요.
+1: 유자차와 케이크
+2: 녹차와 케이크
+3: 커피와 케이크
+4: 유자차와 빵
+e: Green tea had run out, so citron tea and the cheesecake.
+
+## k2p33 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자는 어떻게 회사에 갑니까?
+F: 민수 씨는 회사에 뭐 타고 다녀요?
+M: 전에는 버스를 탔는데 요즘은 자전거를 타요. 운동도 되고 좋아요.
+1: 자전거를 탑니다.
+2: 버스를 탑니다.
+3: 지하철을 탑니다.
+4: 걸어갑니다.
+e: 요즘은 자전거를 타요.
+
+## k2p34 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 언제 이사합니까?
+M: 이사 날짜 정했어요?
+F: 이번 달 말에 하려고 했는데 다음 달 첫 주말로 미뤘어요.
+1: 다음 달 초
+2: 이번 달 말
+3: 이번 주말
+4: 다음 달 말
+e: Pushed back to the first weekend of next month.
+
+## k2p35 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자가 여자에게 부탁한 것은 무엇입니까?
+M: 수진 씨, 이 보고서 좀 열 장 복사해 줄 수 있어요? 제가 지금 회의에 가야 돼서요.
+F: 네, 복사해서 책상 위에 놓을게요.
+1: 보고서를 복사하는 것
+2: 회의에 같이 가는 것
+3: 보고서를 쓰는 것
+4: 책상을 정리하는 것
+e: 열 장 복사해 줄 수 있어요?
+
+## k2p36 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 두 사람은 무엇을 하려고 합니까?
+F: 다음 주가 어머니 생신이에요. 선물로 뭐가 좋을까요?
+M: 어머니가 등산을 좋아하세요. 등산화는 어때요?
+F: 좋은 생각이에요. 주말에 같이 사러 가요.
+1: 등산화를 사러 갈 겁니다.
+2: 등산을 갈 겁니다.
+3: 어머니 댁에 갈 겁니다.
+4: 생일 파티를 할 겁니다.
+e: 등산화… 주말에 같이 사러 가요.
+
+## k2p37 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 왜 늦었습니까?
+M: 무슨 일 있었어요? 많이 늦었네요.
+F: 미안해요. 오는 길에 지갑을 놓고 온 게 생각나서 다시 집에 갔다 왔어요.
+1: 지갑을 가지러 집에 다시 가서
+2: 길이 막혀서
+3: 늦게 일어나서
+4: 길을 잃어버려서
+e: She went back home for her wallet.
+
+## k2p38 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자의 고민은 무엇입니까?
+F: 요즘 얼굴이 안 좋아 보여요. 무슨 일 있어요?
+M: 일이 너무 많아서 매일 야근해요. 잠을 잘 못 자서 피곤해요.
+1: 일이 많아서 피곤합니다.
+2: 회사를 그만두고 싶습니다.
+3: 돈이 부족합니다.
+4: 친구와 싸웠습니다.
+e: Overwork and poor sleep.
+
+## k2p39 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 어디에 가려고 합니까?
+M: 어디 가요?
+F: 은행에 가서 돈을 좀 찾으려고요. 그다음에 시장에 가서 장을 볼 거예요.
+1: 은행
+2: 우체국
+3: 백화점
+4: 병원
+e: First the bank (then the market).
+
+## k2p40 | point | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자는 지금 무엇을 합니까?
+F: 민수 씨, 지금 통화 괜찮아요?
+M: 미안해요. 지금 운전하고 있어서요. 이따가 제가 다시 전화할게요.
+1: 운전을 합니다.
+2: 통화를 합니다.
+3: 일을 합니다.
+4: 밥을 먹습니다.
+e: 지금 운전하고 있어서요.
+
+## k2t05 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자는 이제 무엇을 하겠습니까?
+F: 손님, 이 셔츠는 세일 상품이라서 환불이 안 돼요.
+M: 그래요? 그럼 교환은 돼요?
+F: 네, 같은 가격의 다른 옷으로 바꾸실 수 있어요.
+M: 그럼 저쪽에 있는 파란색 셔츠로 바꿀게요.
+1: 파란색 셔츠로 바꿉니다.
+2: 돈을 돌려받습니다.
+3: 셔츠를 하나 더 삽니다.
+4: 다른 가게에 갑니다.
+e: No refund, so he exchanges it for the blue shirt.
+
+## k2t06 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 이제 무엇을 하겠습니까?
+M: 지수 씨, 회의 자료 준비 다 했어요?
+F: 거의 다 했어요. 그런데 프린터가 고장 나서 아직 못 뽑았어요.
+M: 그럼 삼 층 사무실 프린터를 쓰세요. 거기는 괜찮을 거예요.
+F: 네, 지금 바로 갈게요.
+1: 삼 층에 가서 자료를 뽑습니다.
+2: 프린터를 고칩니다.
+3: 회의에 들어갑니다.
+4: 자료를 다시 만듭니다.
+e: She's going to the third-floor printer now.
+
+## k2t07 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 두 사람은 어디에서 만나기로 했습니까?
+M: 내일 몇 시에 어디에서 만날까요?
+F: 여섯 시에 영화관 앞에서 만나요.
+M: 영화관 앞은 사람이 너무 많아요. 영화관 옆 카페에서 만나는 게 어때요?
+F: 좋아요. 그럼 카페에서 봐요.
+1: 영화관 옆 카페
+2: 영화관 앞
+3: 지하철역
+4: 식당
+e: Too crowded outside the cinema, so the café next door.
+
+## k2t08 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 민수 씨, 이번 주 금요일 회식에 와요?
+M: 가고 싶은데 그날 부모님이 서울에 오세요. 그래서 공항에 마중 나가야 돼요.
+F: 아쉽네요. 그럼 다음에 같이 가요.
+M: 네, 다음에는 꼭 갈게요.
+1: 남자는 금요일에 공항에 갑니다.
+2: 남자는 회식에 갈 겁니다.
+3: 남자의 부모님은 서울에 사십니다.
+4: 여자도 공항에 갑니다.
+e: He's meeting his parents at the airport, so no work dinner.
+
+## k2t09 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 왜 전화했습니까?
+M: 여보세요, 행복 치과입니다.
+F: 안녕하세요. 내일 오후 세 시에 예약한 김지수인데요. 내일 갑자기 일이 생겨서요. 모레로 바꿀 수 있어요?
+M: 모레는 오전 열한 시만 가능해요.
+F: 네, 그 시간으로 해 주세요.
+1: 예약 시간을 바꾸려고
+2: 예약을 취소하려고
+3: 이가 아파서 상담하려고
+4: 처음 예약을 하려고
+e: She moves her dental appointment to eleven the day after tomorrow.
+
+## k2t10 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자는 이제 무엇을 하겠습니까?
+F: 비가 많이 오네요. 우산 가지고 왔어요?
+M: 아니요, 아침에 날씨가 좋아서 안 가지고 왔어요.
+F: 회사 일 층 편의점에서 팔아요. 아니면 제 우산 같이 써요.
+M: 괜찮아요. 편의점에서 하나 살게요.
+1: 편의점에서 우산을 삽니다.
+2: 여자와 우산을 같이 씁니다.
+3: 비가 그칠 때까지 기다립니다.
+4: 집에 우산을 가지러 갑니다.
+e: He'll buy one at the convenience store.
+
+## k2t11 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+M: 수진 씨, 요즘 요리를 배워요?
+F: 네, 일주일에 두 번 요리 학원에 다녀요. 지난주에는 불고기를 만들었어요.
+M: 와, 저도 한번 먹어 보고 싶어요.
+F: 그럼 이번 주말에 우리 집에 놀러 오세요. 만들어 줄게요.
+1: 여자는 일주일에 두 번 요리를 배웁니다.
+2: 남자는 요리 학원에 다닙니다.
+3: 여자는 이번 주에 불고기를 처음 만들 겁니다.
+4: 두 사람은 식당에서 만날 겁니다.
+e: 일주일에 두 번 요리 학원에 다녀요.
+
+## k2t12 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 이제 무엇을 하겠습니까?
+M: 이 김치찌개 너무 싱거워요.
+F: 그래요? 소금을 좀 넣을까요?
+M: 소금보다 간장을 조금 넣으면 더 맛있을 거예요.
+F: 알겠어요. 간장 좀 가져올게요.
+1: 간장을 가지고 옵니다.
+2: 소금을 넣습니다.
+3: 찌개를 다시 끓입니다.
+4: 물을 더 넣습니다.
+e: He suggests soy sauce rather than salt; she'll fetch it.
+
+## k2t13 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자가 집을 고른 이유는 무엇입니까?
+F: 새 집은 어때요? 지난번 집보다 작지요?
+M: 네, 좀 작아요. 그래도 회사까지 걸어서 십 분이라서 이 집으로 정했어요. 아침에 늦게 일어나도 괜찮아요.
+F: 좋겠네요. 저는 회사까지 한 시간이나 걸려요.
+1: 회사에서 가까워서
+2: 방이 넓어서
+3: 월세가 싸서
+4: 새로 지은 집이라서
+e: Ten minutes' walk to work.
+
+## k2t14 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 들은 내용과 같은 것을 고르십시오.
+F: 이번 학기에 무슨 수업 들어요?
+M: 한국 역사하고 경제 수업을 들어요. 그런데 경제 수업이 너무 어려워서 걱정이에요.
+F: 제가 작년에 그 수업을 들었어요. 그때 정리한 공책을 빌려줄게요.
+M: 정말요? 고마워요.
+1: 여자는 작년에 경제 수업을 들었습니다.
+2: 남자는 역사 수업이 어렵습니다.
+3: 남자가 여자에게 공책을 빌려줄 겁니다.
+4: 여자는 이번 학기에 경제 수업을 듣습니다.
+e: She took the economics class last year and will lend him her notes.
+
+## k2t15 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 여자는 무엇을 사기로 했습니까?
+M: 집들이 선물로 뭘 살까요?
+F: 휴지나 세제를 많이 사 가지요. 그런데 민수 씨는 커피를 좋아하니까 커피잔은 어때요?
+M: 좋네요. 그럼 커피잔은 수진 씨가 사고, 저는 휴지를 살게요.
+F: 네, 그렇게 해요.
+1: 커피잔
+2: 휴지
+3: 세제
+4: 커피
+e: She buys the coffee cups; he buys the tissues.
+
+## k2t16 | task | exam
+i: 남자와 여자가 이야기합니다.
+q: 남자는 이번 주말에 무엇을 하겠습니까?
+F: 이번 주말에 뭐 해요?
+M: 원래 친구들하고 캠핑을 가려고 했는데 태풍이 와요. 그래서 다음 주로 미뤘어요.
+F: 그럼 주말에 집에 있어요?
+M: 네, 밀린 빨래도 하고 집 청소를 할 거예요.
+1: 집에서 청소를 합니다.
+2: 캠핑을 갑니다.
+3: 친구들을 만납니다.
+4: 여행을 갑니다.
+e: Camping is put off for the typhoon; he'll do housework.

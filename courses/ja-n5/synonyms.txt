@@ -1,0 +1,88 @@
+# Words that mean nearly the same thing, one group per line, by id.
+# A word is never offered as a wrong answer for another word in its group.
+
+doushite naze
+ookii ookina
+chiisai chiisana
+ie uchi
+toire otearai
+hai-yes ee
+kuruma jidousha
+keikan omawarisan
+gakusei seito
+to doa
+chichi otousan
+haha okaasan
+ani oniisan
+ane oneesan
+minna minasan
+bangohan yuuhan
+kirai iya
+sukoshi chotto
+jaa dewa soredewa
+
+# Polite and plain pairs
+hito kata
+dare donata
+doko dochira
+kochira kocchi
+sochira socchi
+achira acchi
+dochira docchi
+dou ikaga
+# Greetings and set phrases
+arigatougozaimasu doumo
+sumimasen gomennasai
+onegaishimasu kudasai
+onegaishimasu douzo
+hajimemashite yoroshikuonegaishimasu
+# Amounts and parts
+takusan oozei ooi
+sukoshi sukunai
+zenbu minna
+han hanbun
+bangou ban-number
+toshi nen
+# Places and position
+soba chikaku hen
+soba yoko tonari
+tokoro hen
+mae-front saki
+uchi katei
+kazoku katei
+iriguchi genkan
+mise ya
+# Time
+toki jikan-time
+ban-evening yuugata
+# School, language and work
+kotoba go-language
+shitsumon mondai
+kurasu jugyou
+hataraku tsutomeru
+# Things
+pen boorupen
+shatsu waishatsu
+fuku-clothes youfuku
+uwagi kooto
+tabemono ryouri
+e shashin
+tenki hare
+tenki kumori
+# Colours: the noun and the adjective
+aka akai
+ao aoi
+shiro shiroi
+kuro kuroi
+kiiro kiiroi
+# Verbs
+suru yaru
+aru motsu
+kiku tanomu
+deru dekakeru
+# Feelings and qualities
+suki daisuki
+genki joubu
+# Connecting words
+shikashi demo
+soshite sorekara

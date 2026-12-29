@@ -1,0 +1,522 @@
+# Korean TOPIK 6 grammar. Format: docs/AUTHORING.md ("grammar.txt").
+# ? question with ＿＿ | answer | wrong;wrong;wrong | English
+
+## eul-ppundeoreo | (으)ㄹ뿐더러 | Not only… but also
+p: 싸고 맛있을뿐더러 · 학생일뿐더러 · 비가 올뿐더러
+> (으)ㄹ뿐더러 = "not only…, but also": 이 식당은 음식이 맛있을뿐더러 값도 싸다. It adds a second point in the same direction.
+> It's a tighter, more written version of (으)ㄹ 뿐만 아니라 (chapter 4). With a noun: 학생일뿐더러.
+= 그 집은 역에서 가까울뿐더러 조용하기까지 하다. | That house is not only close to the station but quiet as well.
+= 그는 일을 잘할뿐더러 성격도 좋다. | He's not only good at his job, he's good-natured too.
+= 운동은 건강에 좋을뿐더러 스트레스도 줄여 준다. | Exercise is good for your health and reduces stress as well.
+? 이 노트북은 가벼울＿＿ 배터리도 오래간다. | 뿐더러 | 느라고;자마자;던가 | This laptop is light, and its battery lasts long too.
+? 그는 외국어를 잘할뿐더러 ＿＿ 넓다. | 인맥도 | 인맥은커녕;인맥마저도 없이;인맥 대신 | He speaks foreign languages well and has a wide network too.
+? 그 영화는 내용이 지루＿＿ 너무 길었다. | 할뿐더러 | 하느니;하자마자;하던가 | The film was not only boring but far too long.
+? 그 동네는 교통이 편리할뿐더러 공원도 ＿＿. | 많다 | 많자;많으라;많읍시다 | That area has good transport, and plenty of parks too.
+? 그녀는 학생회장＿＿ 성적도 일등이다. | 일뿐더러 | 이느라;이자마자;이던가 | She's student president, and top of her class too.
+
+## neun-hani | 는 한이 있더라도 | Even if it means…
+p: 밤을 새우는 한이 있더라도 · 손해를 보는 한이 있더라도 · 굶는 한이 있더라도
+> 는 한이 있더라도 = "even if it means (something bad)": 밤을 새우는 한이 있더라도 오늘 끝내겠다 = I'll finish today even if I have to stay up all night. It shows strong determination.
+> The second part is a resolution or strong will: 겠다, (으)ㄹ 것이다, (으)ㄹ 수 없다.
+= 손해를 보는 한이 있더라도 약속은 지키겠습니다. | I'll keep my promise even if it means taking a loss.
+= 회사를 그만두는 한이 있더라도 부당한 일은 하지 않겠다. | I won't do anything unfair, even if it means quitting.
+= 굶는 한이 있더라도 남에게 손을 벌리지는 않을 것이다. | I'll never beg from others, even if I have to go hungry.
+? 밤을 새우＿＿ 한이 있더라도 이 일은 오늘 끝내겠다. | 는 | 던가;자마자;도록 | I'll finish this today even if I have to stay up all night.
+? 혼자 남는 ＿＿ 있더라도 내 생각을 바꾸지 않겠다. | 한이 | 김이;척이;통이 | I won't change my mind, even if I'm left on my own.
+? 비싼 값을 치르는 한이 ＿＿ 최고의 재료만 쓰겠다. | 있더라도 | 있느라고;있길래;있자마자 | I'll use only the best ingredients even if it costs a lot.
+? 시험에 떨어지는 한이 있더라도 부정행위는 ＿＿. | 하지 않겠다 | 하자마자;하느라고;하다가도 | I won't cheat, even if it means failing.
+? 손해를 보＿＿ 한이 있더라도 거짓말은 할 수 없다. | 는 | 던가;자마자;도록 | I can't lie, even if it means a loss.
+
+## eulmangjeong | (으)ㄹ망정 | Even though; would rather… than
+p: 가난할망정 · 굶을망정 · 늦을망정
+> (으)ㄹ망정 = "even if (I have to accept this bad thing), I won't…": 굶을망정 남의 것은 훔치지 않는다 = I'd rather starve than steal. The first part is accepted; the second is refused.
+> It's strong and a little literary. Often followed by a negative.
+= 가난할망정 비굴하게 살고 싶지는 않다. | I may be poor, but I won't live without dignity.
+= 늦을망정 대충 하지는 않겠다. | I'd rather be late than do it carelessly.
+= 몸은 피곤할망정 마음은 행복하다. | My body may be tired, but my heart is happy.
+? 굶을＿＿ 남의 물건에 손을 대지는 않겠다. | 망정 | 김에;척;통에 | I'd rather starve than touch other people's things.
+? 시간이 좀 걸릴망정 확실하게 ＿＿. | 하자 | 하자마자;하느라고;하다가도 | It may take time, but let's do it properly.
+? 작은 집에 살＿＿ 빚은 지고 싶지 않다. | 망정 | 망정이지;는 김에;는 터라 | I'd rather live in a small house than get into debt.
+? 지금은 힘들망정 ＿＿ 포기하지 않겠다. | 절대로 | 이미;벌써;마침 | It may be hard now, but I'll never give up.
+? 비록 지금 실패＿＿ 끝까지 도전하겠다. | 할망정 | 할 김에;할 통에;할 척에 | Even if I fail now, I'll keep trying to the end.
+
+## gie-manjeong | 기에 망정이지 | It's lucky that… (otherwise)
+p: 일찍 나왔기에 망정이지 · 우산이 있었기에 망정이지
+> 기에 망정이지 = "it's a good thing that…, otherwise…": 우산을 가져왔기에 망정이지 다 젖을 뻔했다 = good thing I brought an umbrella, or I'd have got soaked. 니까 망정이지 is the same.
+> The second part says what would have happened: (으)ㄹ 뻔했다, 았/었으면 큰일 날 뻔했다.
+= 일찍 출발했기에 망정이지 비행기를 놓칠 뻔했다. | Good thing we left early, or we'd have missed the plane.
+= 안전벨트를 했기에 망정이지 크게 다칠 뻔했다. | It's lucky I was wearing a seatbelt, or I'd have been badly hurt.
+= 친구가 알려 줬기에 망정이지 하마터면 모를 뻔했다. | Good thing my friend told me, or I'd never have known.
+? 우산을 가져왔기에 ＿＿ 비에 다 젖을 뻔했다. | 망정이지 | 뿐더러;터라;김에 | Good thing I brought an umbrella, or I'd have got soaked.
+? 백업을 해 두었＿＿ 망정이지 자료를 다 잃을 뻔했다. | 기에 | 던가;자마자;도록 | Lucky I'd backed up, or I'd have lost everything.
+? 의사가 빨리 발견했기에 망정이지 큰일 ＿＿. | 날 뻔했다 | 날 터이다;나기 마련이다;나는 법이다 | Lucky the doctor spotted it fast, or it would have been serious.
+? 길을 아는 사람이 있었기에 망정이지 하마터면 ＿＿ 뻔했다. | 길을 잃을 | 길을 잃은;길을 잃던;길을 잃자 | Good thing someone knew the way, or we'd have got lost.
+? 표를 미리 사 두었으니까 ＿＿ 못 들어갈 뻔했다. | 망정이지 | 뿐더러;터라;김에 | Good thing I bought tickets in advance, or we'd not have got in.
+
+## neun-cheok | 는 척하다 · (으)ㄴ 척하다 | To pretend to
+p: 자는 척하다 · 모르는 척하다 · 아픈 척하다 · 들은 척하다
+> 는 척하다 = "pretend to": 자는 척했다 = pretended to be asleep. Past: (으)ㄴ 척하다 (본 척하다 = pretend to have seen). Adjectives: (으)ㄴ 척 (바쁜 척하다).
+> 체하다 means the same and is more written. 척도 안 하다 = not even pretend to notice.
+= 동생은 엄마가 들어오자 자는 척했다. | My brother pretended to be asleep when Mum came in.
+= 그는 내 말을 못 들은 척했다. | He pretended not to have heard me.
+= 바쁜 척하지 말고 좀 도와줘. | Stop pretending to be busy and help me.
+? 그는 다 알면서 모르＿＿ 척했다. | 는 | 던가;자마자;도록 | He knew everything but pretended not to.
+? 아이는 숙제를 하기 싫어서 아픈 ＿＿했다. | 척 | 김;통;터 | The child pretended to be ill because he didn't want to do homework.
+? 그 사람은 나를 보고도 못 ＿＿ 척 지나갔다. | 본 | 보자;보던가;보길래 | He saw me but walked past as if he hadn't.
+? 잘 모르면서 아는 척 ＿＿ 마세요. | 하지 | 하던가;하자;하느라 | Don't pretend to know when you don't.
+? 그는 부자＿＿ 척하지만 사실은 빚이 많다. | 인 | 이자;이던가;이길래 | He acts like he's rich, but he's actually deep in debt.
+
+## gi-ilssu | 기 일쑤이다 | To often (do something bad)
+p: 늦기 일쑤이다 · 잊어버리기 일쑤이다 · 실수하기 일쑤이다
+> 기 일쑤이다 = "be always / often (doing something unwanted)": 그는 약속에 늦기 일쑤이다 = he's forever late for appointments. Used for bad habits or things that keep going wrong.
+> Not for good habits: not 운동하기 일쑤이다 (use 자주 하다).
+= 바쁘다 보니 점심을 거르기 일쑤이다. | Being busy, I often skip lunch.
+= 그는 물건을 잃어버리기 일쑤이다. | He's always losing things.
+= 처음 운전할 때는 길을 잘못 들기 일쑤였다. | When I first drove I was forever taking wrong turns.
+? 그 친구는 약속 시간에 늦＿＿ 일쑤이다. | 기 | 던가;자마자;도록 | That friend is forever late for appointments.
+? 시험 기간에는 밤을 새우기 ＿＿. | 일쑤이다 | 마련으로;셈치고;나름으로 | During exams I'm always staying up all night.
+? 어렸을 때는 동생과 싸우기 ＿＿. | 일쑤였다 | 일쑤이자마자;일쑤이느라고;일쑤이다가도 | As children my brother and I were always fighting.
+? 그는 비밀번호를 잊어버리＿＿ 일쑤라서 수첩에 적어 둔다. | 기 | 던가;자마자;도록 | He's always forgetting passwords, so he writes them in a notebook.
+? 급하게 하다 보면 ＿＿ 일쑤이다. | 실수하기 | 실수하자;실수하던;실수한 | When you rush, you're forever making mistakes.
+
+## eul-beop | (으)ㄹ 법하다 | Likely; plausible; understandable
+p: 화가 날 법하다 · 그럴 법한 이야기 · 있을 법한 일
+> (으)ㄹ 법하다 = "it's natural / plausible that…": 그렇게 기다렸으면 화가 날 법하다 = it's understandable to be angry after waiting that long. 있을 법한 일 = something that could well happen.
+> It judges something as reasonable or likely, not certain.
+= 그 정도로 무시당했으면 화를 낼 법도 하다. | After being ignored like that, it's understandable he got angry.
+= 소설 내용이 실제로 있을 법한 이야기라 더 무섭다. | The story is scarier because it could really happen.
+= 그만큼 연습했으니 이길 법도 했는데 아쉽다. | With all that practice they could well have won; such a shame.
+? 그렇게 오래 기다렸으면 화가 ＿＿ 법하다. | 날 | 난;나던;나자 | After waiting that long, it's natural to be angry.
+? 그 사람 말은 그럴 ＿＿ 이야기라서 다들 믿었다. | 법한 | 법이던;법이자;법하던가 | What he said sounded plausible, so everyone believed it.
+? 이제 연락이 올 ＿＿ 한데 아직 소식이 없다. | 법도 | 법을;법이;법에 | You'd expect to hear by now, but there's no news yet.
+? 그 정도면 누구라도 실망＿＿ 법하다. | 할 | 한;하던;하자 | Anyone would be disappointed by that.
+? 실제로 있을 법한 일이라서 ＿＿ 무서웠다. | 더 | 덜;안;못 | It was all the scarier because it could really happen.
+
+## neun-sem-chida | 는 셈 치다 · (으)ㄴ 셈 치다 | To treat it as if; to consider it
+p: 공부한 셈 치다 · 버린 셈 치다 · 속는 셈 치고
+> (으)ㄴ 셈 치다 = "count it as; tell yourself it's as if": 잃어버린 돈은 기부한 셈 치자 = let's count the lost money as a donation. 속는 셈 치고 = (trusting) as if I'm prepared to be fooled.
+> 셈이다 (chapter 4) states that something amounts to; 셈 치다 is a decision to look at it that way.
+= 비싸게 산 건 공부한 셈 치자. | Let's count paying too much as a lesson.
+= 속는 셈 치고 한 번만 더 믿어 볼게. | I'll trust you once more, even if I'm being fooled.
+= 늦었지만 여행 온 셈 치고 천천히 구경하자. | We're late, but let's treat it as a trip and look around slowly.
+? 잃어버린 돈은 좋은 데 쓴 ＿＿ 치자. | 셈 | 척;김;통 | Let's count the lost money as well spent.
+? 속는 셈 ＿＿ 그 사람 말을 한 번 더 믿어 보기로 했다. | 치고 | 치느라;치자마자;치던가 | I decided to believe him once more, prepared to be fooled.
+? 실패했지만 좋은 경험을 한 셈 ＿＿. | 치자 | 치자마자;치느라고;치다가도 | We failed, but let's count it as a good experience.
+? 빌려준 돈은 그냥 ＿＿ 셈 치고 잊어버려. | 준 | 주자;주던가;주길래 | Treat the money you lent as a gift and forget it.
+? 오늘 하루는 쉬＿＿ 셈 치고 푹 자자. | 는 | 자;던가;길래 | Let's treat today as a day off and sleep well.
+
+## eul-gyeom | (으)ㄹ 겸 | Also to; doubling as
+p: 운동도 할 겸 · 친구도 만날 겸 · 구경도 할 겸 · 겸사겸사
+> (으)ㄹ 겸 gives two purposes for one action: 운동도 할 겸 걸어서 왔다 = I walked here, partly to get some exercise. It often has 도 on each purpose.
+> With nouns: 거실 겸 서재 = a living room that doubles as a study.
+= 바람도 쐴 겸 공원에 나갔다. | I went out to the park, partly to get some air.
+= 한국어도 배울 겸 한국 드라마를 본다. | I watch Korean dramas, partly to learn Korean too.
+= 출장도 갈 겸 친구도 만날 겸 부산에 갔다. | I went to Busan, both for a business trip and to see a friend.
+? 운동도 ＿＿ 겸 걸어서 출근한다. | 할 | 한;하던;하자 | I walk to work, partly for exercise.
+? 구경도 할 ＿＿ 시장에 가 보자. | 겸 | 척;통;김 | Let's go to the market, partly to look around.
+? 이 방은 침실 ＿＿ 작업실로 쓴다. | 겸 | 척;통;김 | This room serves as a bedroom and a workroom.
+? 기분 전환도 할 겸 머리를 ＿＿. | 잘랐다 | 자르자마자;자르느라고;자르다가도 | I cut my hair, partly for a change of mood.
+? 책도 읽＿＿ 겸 조용한 카페에 갔다. | 을 | 은;던;자 | I went to a quiet café, partly to read.
+
+## bwatja | 아/어 봤자 | Even if (you do it), it's no use
+p: 말해 봤자 · 서둘러 봤자 · 비싸 봤자 · 가 봤자
+> 아/어 봤자 = "even if you…, it won't help": 지금 가 봤자 문이 닫혀 있을 거예요 = even if you go now, it'll be closed. The second part says the result is pointless or small.
+> With adjectives it means "at most": 비싸 봤자 만 원이다 = it can't cost more than ten thousand won.
+= 지금 후회해 봤자 소용없다. | There's no use regretting it now.
+= 그 사람한테 말해 봤자 듣지 않을 거예요. | Even if you tell him, he won't listen.
+= 비싸 봤자 얼마나 비싸겠어요? | How expensive can it possibly be?
+? 지금 택시를 ＿＿ 봤자 늦을 거예요. | 타 | 타고;타서는;탄 | Even if you take a taxi now, you'll be late.
+? 화를 내 ＿＿ 해결되는 건 없다. | 봤자 | 보면서;보느라;보던가 | Getting angry won't solve anything.
+? 아무리 서둘러 봤자 기차는 이미 ＿＿. | 떠났을 거예요 | 떠나자마자;떠나느라고;떠나다가도 | However much we hurry, the train will have left.
+? 그 가게가 비싸 봤자 얼마나 ＿＿? | 비싸겠어요 | 비싸자마자;비싸느라고;비싸다가도 | How expensive can that shop really be?
+? 다시 전화해 ＿＿ 안 받을 게 뻔하다. | 봤자 | 보느라;보던가;보길래 | Even if I call again, he obviously won't answer.
+
+## na-mana | (으)나 마나 | No point (doing it); it's the same whether or not
+p: 보나 마나 · 물어보나 마나 · 하나 마나 · 먹으나 마나
+> (으)나 마나 = "whether you do it or not, it's the same": 보나 마나 또 늦을 거야 = no need to look, he'll be late again. 하나 마나 한 이야기 = a pointless remark.
+> 보나 마나 is a set phrase meaning "obviously; it goes without saying".
+= 보나 마나 그 사람이 또 이겼을 거야. | It's obvious he won again.
+= 이 약은 먹으나 마나 효과가 없다. | This medicine does nothing whether you take it or not.
+= 그건 하나 마나 한 말이에요. | That's a pointless thing to say.
+? 보＿＿ 마나 오늘도 지각할 거예요. | 나 | 니;자;던 | It's obvious he'll be late again today.
+? 물어보나 ＿＿ 대답은 똑같을 것이다. | 마나 | 말나;않나;못나 | No point asking: the answer will be the same.
+? 이렇게 작은 우산은 쓰＿＿ 마나 다 젖는다. | 나 | 니;자;던 | With such a tiny umbrella you get soaked anyway.
+? 그 회의는 하나 마나 ＿＿ 회의였다. | 한 | 하는;할;하던 | That meeting was a waste of time.
+? 사과를 받으나 마나 기분은 ＿＿ 않았다. | 나아지지 | 나아지자;나아지던;나아지길 | Apology or not, I felt no better.
+
+## dasipi | 다시피 · 다시피 하다 | As (you know); practically
+p: 아시다시피 · 보시다시피 · 알다시피 · 굶다시피 하다 · 살다시피 하다
+> 다시피 has two uses. With 알다, 보다, 듣다 it means "as": 보시다시피 = as you can see. With other verbs + 하다 it means "practically, almost": 도서관에서 살다시피 했다 = I practically lived in the library.
+> 아시다시피 is the polite everyday form.
+= 아시다시피 올해는 예산이 많이 줄었습니다. | As you know, the budget has been cut a lot this year.
+= 보시다시피 방이 좀 좁아요. | As you can see, the room is a bit small.
+= 시험 기간에는 도서관에서 살다시피 했다. | During exams I practically lived in the library.
+? 아시＿＿ 다음 주에 회의가 있습니다. | 다시피 | 느라고;자마자;길래 | As you know, there's a meeting next week.
+? 보시다시피 우리 가게는 ＿＿. | 작아요 | 작자마자;작느라고;작다가도 | As you can see, our shop is small.
+? 그는 일이 바빠서 회사에서 ＿＿ 했다. | 살다시피 | 살자마자;살길래;살던가 | He was so busy he practically lived at the office.
+? 너도 알＿＿ 나는 매운 걸 못 먹어. | 다시피 | 느라고;자마자;길래 | As you know, I can't eat spicy food.
+? 돈이 없어서 한 달 동안 굶다시피 ＿＿. | 했다 | 하자마자;하느라고;하다가도 | I had no money and practically starved for a month.
+
+## eul-ge-ppeonhada | (으)ㄹ 게 뻔하다 | It's obvious that (will)
+p: 늦을 게 뻔하다 · 비쌀 게 뻔하다 · 반대할 게 뻔하다
+> (으)ㄹ 게 뻔하다 = "it's obvious that… will": 지금 출발하면 늦을 게 뻔하다 = if we leave now we'll obviously be late. 게 is spoken for 것이. Usually a negative or unwelcome prediction.
+> 안 봐도 뻔하다 = you don't even need to look.
+= 말해도 안 들을 게 뻔하다. | It's obvious he won't listen even if I tell him.
+= 이렇게 비가 오면 경기가 취소될 게 뻔해요. | With rain like this the game will obviously be called off.
+= 공부를 안 했으니 시험을 망칠 게 뻔하다. | He didn't study, so he's obviously going to fail.
+? 지금 출발하면 늦＿＿ 게 뻔하다. | 을 | 은;던;자 | If we leave now, we'll obviously be late.
+? 엄마한테 말하면 반대하실 ＿＿ 뻔하다. | 게 | 김;척;망정 | If I tell Mum, she'll obviously object.
+? 이렇게 놀기만 하면 시험에 ＿＿ 게 뻔하다. | 떨어질 | 떨어진;떨어지던;떨어지자 | If you only play like this, you'll obviously fail.
+? 그 식당은 유명하니까 사람이 ＿＿ 게 뻔해요. | 많을 | 많은;많던;많자 | That restaurant is famous, so it'll obviously be crowded.
+? 안 봐도 ＿＿. 또 게임하고 있겠지. | 뻔하다 | 뻔했으라;뻔하자;뻔하길래 | I don't need to look. He'll be gaming again.
+
+## nawi | (으)ㄹ 나위(가) 없다 | Couldn't be (better); no need to
+p: 더할 나위 없다 · 말할 나위 없다 · 두말할 나위 없다
+> (으)ㄹ 나위(가) 없다 = "there's no room / need to": 더할 나위 없이 좋다 = it couldn't be better. 말할 나위도 없다 = it goes without saying.
+> It's mainly used in these set phrases.
+= 날씨가 더할 나위 없이 좋았다. | The weather couldn't have been better.
+= 그 선수의 실력은 두말할 나위 없다. | That player's skill goes without saying.
+= 이번 결과는 더할 나위 없이 만족스럽다. | I'm as satisfied as I could possibly be with the result.
+? 오늘 공연은 더할 ＿＿ 없이 훌륭했다. | 나위 | 법;척;김 | Tonight's show was as good as it gets.
+? 건강이 중요하다는 것은 말할 나위도 ＿＿. | 없다 | 있다;되다;하다 | It goes without saying that health is important.
+? 그 호텔의 서비스는 더할 나위 ＿＿ 좋았다. | 없이 | 없고서;없길래;없자 | The hotel's service couldn't have been better.
+? 그의 성실함은 두말＿＿ 나위가 없다. | 할 | 한;하던;하자 | His diligence goes without saying.
+? 이 정도면 더할 나위가 ＿＿. | 없지요 | 있지요;되지요;하지요 | You can't ask for more than this.
+
+## gi-museopge | 기(가) 무섭게 | As soon as (immediately)
+p: 끝나기가 무섭게 · 나오기가 무섭게 · 말이 끝나기 무섭게
+> 기(가) 무섭게 = "the instant that": 수업이 끝나기가 무섭게 학생들이 뛰어나갔다 = the moment class ended, the students rushed out. It's stronger than 자마자 (chapter 3).
+> Often used for things that sell out or happen very fast.
+= 신제품이 나오기가 무섭게 다 팔렸다. | The new product sold out the moment it came out.
+= 그는 집에 들어오기가 무섭게 잠이 들었다. | He fell asleep the second he got home.
+= 월급을 받기가 무섭게 카드값으로 나간다. | My salary goes on card bills the instant it arrives.
+? 수업이 끝나＿＿ 무섭게 아이들이 운동장으로 뛰어나갔다. | 기가 | 던가;자마자;도록 | The moment class ended, the children ran out to the playground.
+? 표가 나오기가 ＿＿ 매진되었다. | 무섭게 | 무섭던가;무섭자;무섭길래 | Tickets sold out the instant they went on sale.
+? 그는 내 말이 끝나기 무섭게 ＿＿. | 반대했다 | 반대하자마자;반대하느라고;반대하다가도 | He objected the second I finished speaking.
+? 빵이 구워져 나오기가 무섭게 사람들이 ＿＿. | 사 갔다 | 사 가자마자;사 가느라고;사 가다가도 | People bought the bread the moment it came out of the oven.
+? 비가 그치＿＿ 무섭게 다시 쏟아졌다. | 기가 | 던가;자마자;도록 | No sooner had the rain stopped than it poured again.
+
+## bulguhago | 에도 불구하고 · (으)ㄴ/는데도 불구하고 | Despite; in spite of
+p: 비에도 불구하고 · 노력에도 불구하고 · 반대에도 불구하고 · 바쁜데도 불구하고
+> 에도 불구하고 = "despite (noun)": 비에도 불구하고 많은 사람이 왔다. With verbs: (으)ㄴ/는데도 불구하고 or 았/었음에도 불구하고.
+> It's formal and common in news; 는데도 (chapter 3) is the everyday form.
+= 많은 반대에도 불구하고 공사가 시작되었다. | Construction began despite much opposition.
+= 바쁘신데도 불구하고 와 주셔서 감사합니다. | Thank you for coming despite being so busy.
+= 열심히 노력했음에도 불구하고 결과는 좋지 않았다. | Despite working hard, the result wasn't good.
+? 궂은 날씨에도 ＿＿ 많은 관중이 모였다. | 불구하고 | 불과하고;비롯하고;막론하고 | Despite the bad weather, a large crowd gathered.
+? 그는 몸이 아픈데도 ＿＿ 회사에 나왔다. | 불구하고 | 불과하고;비롯하고;의해서 | Despite feeling ill, he came to work.
+? 여러 번 경고했＿＿ 불구하고 그는 듣지 않았다. | 음에도 | 기에도;던가도;자마자도 | Despite several warnings, he didn't listen.
+? 높은 가격에도 불구하고 신제품은 ＿＿. | 잘 팔렸다 | 잘 팔리자마자;잘 팔리느라고;잘 팔리다가도 | Despite the high price, the new product sold well.
+? 그는 어린 나이＿＿ 불구하고 뛰어난 실력을 보였다. | 에도 | 로도;를도;와도 | Despite his young age, he showed outstanding skill.
+
+## e-uihae | 에 의해(서) · 에 의한 | By (agent); due to
+p: 경찰에 의해 · 전문가에 의해 · 사고에 의한 · 법에 의해
+> 에 의해(서) names who or what does something, often with a passive verb: 범인이 경찰에 의해 체포되었다 = the criminal was arrested by the police. Before a noun: 에 의한 (인간에 의한 환경 파괴).
+> It's formal, used in news and writing. It can also mean "according to": 법에 의해 처벌된다.
+= 그 건물은 유명한 건축가에 의해 지어졌다. | The building was designed by a famous architect.
+= 화재는 전기 문제에 의해 발생한 것으로 보인다. | The fire appears to have been caused by an electrical fault.
+= 인간에 의한 환경 파괴가 심각하다. | Environmental destruction by humans is serious.
+? 범인은 경찰에 ＿＿ 체포되었다. | 의해 | 비해;대해;관해 | The criminal was arrested by the police.
+? 이 그림은 무명 화가에 의해 ＿＿. | 그려졌다 | 그리자마자;그리느라고;그리다가도 | This picture was painted by an unknown artist.
+? 사고는 운전자의 부주의에 의한 ＿＿ 밝혀졌다. | 것으로 | 것에서;것만큼;것이라서 | The accident turned out to be caused by the driver's carelessness.
+? 그 법은 국회에 의해 ＿＿. | 통과되었다 | 통과하자마자;통과하느라고;통과하다가도 | The law was passed by the National Assembly.
+? 기계에 ＿＿ 일자리가 줄어들고 있다. | 의해 | 의하자;의하던;의할 | Jobs are being lost to machines.
+
+## batang | 을/를 바탕으로 | Based on
+p: 경험을 바탕으로 · 조사 결과를 바탕으로 · 실화를 바탕으로 한
+> 을/를 바탕으로 = "on the basis of": 실화를 바탕으로 한 영화 = a film based on a true story. 을/를 토대로 means the same.
+> Before a noun: 을/를 바탕으로 한.
+= 이 소설은 작가의 경험을 바탕으로 쓰였다. | This novel was written from the author's own experience.
+= 설문 조사 결과를 바탕으로 새 제품을 만들었다. | We made the new product based on the survey results.
+= 실화를 바탕으로 한 영화가 인기를 끌고 있다. | A film based on a true story is proving popular.
+? 이 드라마는 실제 사건을 ＿＿ 만들어졌다. | 바탕으로 | 바탕에;바탕이;바탕만 | This drama was based on real events.
+? 그동안의 경험을 바탕＿＿ 책을 썼다. | 으로 | 에서;이;을 | I wrote a book based on my experience.
+? 실화를 바탕으로 ＿＿ 영화를 봤다. | 한 | 할;하던;하자 | I saw a film based on a true story.
+? 조사 결과를 바탕으로 해결 방안을 ＿＿. | 마련했다 | 마련하자마자;마련하느라고;마련하다가도 | We drew up solutions based on the findings.
+? 고객의 의견을 ＿＿ 바탕으로 서비스를 개선했다. | 을 | 이;에;의 | We improved the service based on customer feedback.
+
+## gyegi | 을/를 계기로 | Taking (an event) as a turning point
+p: 이번 일을 계기로 · 사고를 계기로 · 올림픽을 계기로
+> 을/를 계기로 = "with (an event) as the occasion / trigger": 이번 사고를 계기로 안전 규정이 강화되었다 = safety rules were tightened in the wake of this accident.
+> 이/가 계기가 되다 = to become the trigger.
+= 여행을 계기로 외국어 공부를 시작했다. | The trip got me started on learning languages.
+= 이번 일을 계기로 서로를 더 이해하게 되었다. | This incident helped us understand each other better.
+= 친구의 권유가 계기가 되어 봉사를 시작했다. | A friend's suggestion got me started volunteering.
+? 그 사고를 ＿＿ 안전 교육이 강화되었다. | 계기로 | 계기에;계기를;계기만 | Safety training was stepped up in the wake of that accident.
+? 올림픽을 계기＿＿ 그 도시가 세계에 알려졌다. | 로 | 에;를;가 | The Olympics put that city on the world map.
+? 한 권의 책이 계기가 ＿＿ 작가가 되었다. | 되어 | 되자마자도;되던가;되길래도 | One book led him to become a writer.
+? 이번 실패를 계기로 더 ＿＿. | 노력하겠습니다 | 노력하자마자;노력하느라고;노력하다가도 | I'll use this failure as a spur to work harder.
+? 무슨 계기로 한국어를 ＿＿? | 배우게 됐어요 | 배우자마자;배우느라고;배우다가도 | What got you learning Korean?
+
+## e-apseo | 에 앞서 · 기에 앞서 | Before; prior to
+p: 회의에 앞서 · 공연에 앞서 · 시작하기에 앞서
+> 에 앞서 = "before; ahead of": 경기에 앞서 국가가 연주되었다 = the anthem was played before the match. With verbs: 기에 앞서.
+> It's formal; 기 전에 (chapter 2) is the everyday form.
+= 회의에 앞서 자료를 나눠 드리겠습니다. | Before the meeting I'll hand out the materials.
+= 본격적인 수업을 시작하기에 앞서 자기소개를 하겠습니다. | Before we properly begin, let me introduce myself.
+= 공연에 앞서 휴대 전화를 꺼 주시기 바랍니다. | Please switch off your phones before the performance.
+? 경기에 ＿＿ 국가가 연주되었다. | 앞서 | 앞에서도;앞두자;앞서던가 | The national anthem was played before the match.
+? 발표를 시작하기＿＿ 앞서 감사의 말씀을 드립니다. | 에 | 를;가;로 | Before I begin, I'd like to say thank you.
+? 수술에 앞서 환자에게 주의 사항을 ＿＿. | 설명했다 | 설명하자마자;설명하느라고;설명하다가도 | Before the operation they explained the precautions to the patient.
+? 계약서에 서명하＿＿ 앞서 내용을 꼼꼼히 읽어 보세요. | 기에 | 던가;자마자;도록 | Read the contract carefully before signing it.
+? 본 행사에 앞서 간단한 ＿＿ 있겠습니다. | 공연이 | 공연을;공연에;공연과 | There will be a short performance before the main event.
+
+## e-geuchida | 에 그치다 · 에 그치지 않고 | To stop at; to be limited to
+p: 계획에 그치다 · 말에 그치다 · 일 퍼센트에 그치다 · 에 그치지 않고
+> 에 그치다 = "to stop at; amount to no more than": 투표율이 삼십 퍼센트에 그쳤다 = turnout was a mere thirty per cent. 말에 그치다 = to be all talk.
+> 에 그치지 않고 = "not stopping at": 국내에 그치지 않고 해외에서도 인기를 얻었다.
+= 그 계획은 결국 계획에 그치고 말았다. | That plan never got beyond the planning stage.
+= 경제 성장률이 일 퍼센트에 그쳤다. | Economic growth was a mere one per cent.
+= 그는 말에 그치지 않고 직접 행동으로 보여 주었다. | He didn't stop at words but showed it through action.
+? 이번 시험의 합격률은 십 퍼센트에 ＿＿. | 그쳤다 | 그치자마자;그치느라고;그치다가도 | The pass rate in this exam was a mere ten per cent.
+? 그의 약속은 말＿＿ 그치지 않았다. | 에 | 을;이;과 | His promise was more than just words.
+? 한국 음식은 아시아에 그치지 ＿＿ 전 세계에서 사랑받고 있다. | 않고 | 말고;않자마자;않느라고 | Korean food is loved not only in Asia but around the world.
+? 이번 조치는 일시적인 대책에 ＿＿ 수 있다. | 그칠 | 그친;그치던;그치자 | This measure may prove to be only a stopgap.
+? 반성은 말에 그쳐서는 ＿＿. | 안 된다 | 된다고;되느라;되던가 | Remorse must not end at words.
+
+## urye | (으)ㄹ 우려가 있다 | There's a risk that; it is feared that
+p: 늘어날 우려가 있다 · 피해가 커질 우려 · 우려가 크다
+> (으)ㄹ 우려가 있다 = "there is a risk / concern that": 폭우로 산사태가 날 우려가 있다 = there's a risk of landslides from the heavy rain. It's formal and common in news and warnings.
+> (으)ㄹ 우려가 크다 = it's very much feared. 우려하다 = to fear, be concerned.
+= 이대로 가면 물가가 더 오를 우려가 있다. | If this continues, prices may rise further.
+= 개인 정보가 유출될 우려가 있으니 주의하세요. | Be careful, as personal data could be leaked.
+= 전문가들은 피해가 커질 우려가 크다고 경고했다. | Experts warned that the damage is very likely to grow.
+? 폭우로 강물이 넘칠 ＿＿ 있다. | 우려가 | 우려를;우려에;우려로 | There's a risk the river will overflow in the heavy rain.
+? 이 약은 부작용이 생길 우려가 ＿＿ 주의해야 한다. | 있어서 | 있자;있던가;있길래도 | This drug may cause side effects, so care is needed.
+? 이 상태라면 공사가 ＿＿ 우려가 크다. | 늦어질 | 늦어진;늦어지던;늦어지자 | At this rate the work is very likely to be delayed.
+? 전문가들은 실업률이 더 높아질 것을 ＿＿. | 우려했다 | 우려하자마자;우려하느라고;우려하다가도 | Experts feared unemployment would rise further.
+? 이대로 두면 문제가 커질 우려가 ＿＿. | 있습니다 | 있자마자;있느라고;있다가도 | Left like this, the problem may grow.
+
+## chuse | 는 추세이다 | The trend is that; is on the rise / fall
+p: 늘어나는 추세이다 · 줄어드는 추세 · 증가 추세
+> 는 추세이다 = "it's the trend that": 혼자 사는 사람이 늘어나는 추세이다 = the number of people living alone is on the rise. With nouns: 증가 추세, 감소 추세.
+> Used in news and reports to describe a direction over time.
+= 최근 결혼하지 않는 사람이 늘어나는 추세이다. | The number of people not marrying is on the rise lately.
+= 종이 신문을 읽는 사람이 줄어드는 추세이다. | Fewer and fewer people read paper newspapers.
+= 전기차 판매가 증가 추세를 보이고 있다. | Electric car sales are on an upward trend.
+? 혼자 여행하는 사람이 늘어나＿＿ 추세이다. | 는 | 던;자;길래 | Travelling alone is on the rise.
+? 흡연율이 점점 낮아지는 ＿＿. | 추세이다 | 추세이자마자;추세이느라고;추세이다가도 | The smoking rate is gradually falling.
+? 온라인 쇼핑이 늘어나는 추세＿＿ 따라 택배 물량도 증가했다. | 에 | 를;가;로 | As online shopping grows, parcel volumes have increased too.
+? 수출이 감소 ＿＿ 보이고 있다. | 추세를 | 추세에;추세가;추세로 | Exports are on a downward trend.
+? 요즘은 아이를 늦게 ＿＿ 추세이다. | 낳는 | 낳은;낳던;낳자 | People are having children later these days.
+
+## neun-de-isseo | 는 데(에) 있어(서) | In (doing); when it comes to
+p: 외국어를 배우는 데 있어서 · 결정하는 데 있어 · 성공하는 데 있어서
+> 는 데(에) 있어(서) = "in doing; when it comes to": 외국어를 배우는 데 있어서 가장 중요한 것은 꾸준함이다 = in learning a language, the most important thing is consistency.
+> It's formal; in speech 는 데 is enough (외국어를 배우는 데 중요한 것).
+= 성공하는 데 있어서 운도 중요하다. | Luck matters too when it comes to success.
+= 아이를 키우는 데 있어 가장 필요한 것은 인내심이다. | What you need most in raising children is patience.
+= 결정을 내리는 데 있어서 신중해야 한다. | You must be careful in making decisions.
+? 외국어를 배우는 데 ＿＿ 가장 중요한 것은 꾸준함이다. | 있어서 | 있던가;있자;있길래 | In learning a language, consistency matters most.
+? 건강을 지키＿＿ 데 있어서 잠은 매우 중요하다. | 는 | 던;자;길래 | Sleep is very important in staying healthy.
+? 회사를 운영하는 데 있어 ＿＿ 중요한 것은 사람이다. | 가장 | 가장을;가장이;가장에 | The most important thing in running a company is people.
+? 문제를 해결하는 데 있어서 대화가 ＿＿. | 필요하다 | 필요하자마자;필요하느라고;필요하다가도 | Dialogue is needed in solving the problem.
+? 직업을 선택하는 ＿＿ 있어서 적성을 고려해야 한다. | 데 | 바;척;통 | In choosing a job, you should consider your aptitude.
+
+## geoseuro-natanada | 는 것으로 나타나다 · 것으로 보이다 | (Figures) show that; appears that
+p: 늘어난 것으로 나타났다 · 증가한 것으로 조사됐다 · 오를 것으로 보인다
+> 것으로 나타나다 reports findings in news: 조사 결과 청소년의 수면 시간이 줄어든 것으로 나타났다 = the survey found teenagers' sleep has decreased. 것으로 조사되다 / 밝혀지다 / 알려지다 work the same way.
+> 것으로 보이다 = it appears / is expected that: 내일은 비가 올 것으로 보입니다.
+= 조사 결과 직장인의 절반이 부업을 하는 것으로 나타났다. | The survey found half of office workers have a side job.
+= 사고 원인은 운전자의 부주의인 것으로 밝혀졌다. | The cause turned out to be driver carelessness.
+= 내일은 전국에 비가 올 것으로 보입니다. | Rain is expected nationwide tomorrow.
+? 조사 결과 청소년의 독서량이 줄어든 것으로 ＿＿. | 나타났다 | 나타나자마자;나타나느라고;나타나다가도 | The survey found teenagers are reading less.
+? 이번 화재로 큰 피해가 ＿＿ 것으로 알려졌다. | 난 | 나자;나던가;나길래 | The fire is reported to have caused major damage.
+? 내일 오후부터 비가 ＿＿ 것으로 보입니다. | 그칠 | 그치자;그치던가;그치길래 | The rain is expected to stop from tomorrow afternoon.
+? 그 회사의 매출이 작년보다 증가한 ＿＿ 조사되었다. | 것으로 | 것에서;것이라서;것만큼 | The company's sales were found to be up on last year.
+? 사고 원인은 아직 밝혀지지 않은 ＿＿ 전해졌다. | 것으로 | 것에서;것이라서;것만큼 | The cause is reported to be still unknown.
+
+## go-haeseo | 고 해서 | Partly because; (among other reasons)
+p: 날씨도 좋고 해서 · 피곤하기도 하고 해서 · 시간도 있고 해서
+> 고 해서 gives one reason among several: 날씨도 좋고 해서 산책했어요 = the weather was nice and all, so I went for a walk. It sounds softer than 아/어서.
+> Often with 도: 배도 고프고 해서.
+= 비도 오고 해서 집에서 쉬었어요. | It was raining and all, so I rested at home.
+= 오랜만이고 해서 친구에게 전화했다. | It had been a while, so I phoned my friend.
+= 피곤하기도 하고 해서 일찍 잤어요. | I was tired, among other things, so I went to bed early.
+? 날씨도 좋＿＿ 해서 공원에 갔어요. | 고 | 아;자;던 | The weather was nice and all, so I went to the park.
+? 배도 고프고 ＿＿ 라면을 끓여 먹었다. | 해서 | 하자;하던;하길래도 | I was hungry and all, so I made ramyeon.
+? 오랜만에 시간도 있고 해서 영화를 ＿＿. | 봤어요 | 보자마자;보느라고;보다가도 | I had some time for once, so I watched a film.
+? 기분도 우울하고 해서 친구를 ＿＿. | 만났다 | 만나자마자;만나느라고;만나다가도 | I was feeling down, so I met a friend.
+? 머리도 아프＿＿ 해서 회사에 하루 쉬었다. | 고 | 아;자;던 | I had a headache, among other things, so I took a day off.
+
+## eul-ge-anira | (으)ㄹ 게 아니라 | Rather than (doing)… instead
+p: 기다릴 게 아니라 · 걱정만 할 게 아니라 · 화낼 게 아니라
+> (으)ㄹ 게 아니라 = "you shouldn't just…, instead…": 걱정만 할 게 아니라 방법을 찾아보자 = rather than just worrying, let's find a way. The second part is usually a suggestion or command.
+> 게 is the spoken form of 것이.
+= 여기서 기다릴 게 아니라 직접 가 보자. | Rather than waiting here, let's go and see.
+= 화만 낼 게 아니라 이유를 들어 보세요. | Don't just get angry; listen to the reason.
+= 남 탓만 할 게 아니라 나부터 바뀌어야 한다. | Rather than blaming others, I need to change first.
+? 걱정만 ＿＿ 게 아니라 해결 방법을 찾아보자. | 할 | 한;하던;하자 | Rather than just worrying, let's look for a solution.
+? 전화로 물어볼 게 ＿＿ 직접 가서 확인하세요. | 아니라 | 아니고서야;아니길래;아니던가 | Rather than asking by phone, go and check in person.
+? 그렇게 서 있＿＿ 게 아니라 좀 앉으세요. | 을 | 은;던;자 | Don't just stand there; sit down.
+? 불평만 할 게 아니라 의견을 ＿＿. | 내 봅시다 | 내자마자;내느라고;내다가도 | Rather than just complaining, let's put forward ideas.
+? 혼자 고민할 게 아니라 선생님께 ＿＿. | 여쭤 보세요 | 여쭈자마자;여쭈느라고;여쭈다가도 | Rather than worrying alone, ask your teacher.
+
+## giboda | 기보다(는) | Rather than; more… than
+p: 싫어하기보다는 · 공부하기보다 · 슬프다기보다는
+> 기보다(는) = "rather than": 그는 화가 났다기보다는 실망했다 = he wasn't so much angry as disappointed. 다기보다는 corrects a description.
+> With actions: 혼자 공부하기보다 같이 하는 게 낫다.
+= 그 사람은 차갑다기보다는 수줍음이 많은 편이다. | He's not so much cold as shy.
+= 혼자 고민하기보다 친구와 이야기해 보세요. | Rather than worrying alone, talk to a friend.
+= 그건 실수라기보다는 경험 부족 때문이다. | That's not so much a mistake as a lack of experience.
+? 그는 화가 났다기＿＿ 실망한 것 같았다. | 보다는 | 마저는;조차는;치고는 | He seemed less angry than disappointed.
+? 외우＿＿ 이해하는 것이 더 중요하다. | 기보다 | 던가;자마자;도록 | Understanding matters more than memorising.
+? 그 영화는 무섭다기보다는 ＿＿. | 슬펐다 | 슬프자마자;슬프느라고;슬프다가도 | That film was more sad than scary.
+? 혼자 하기보다는 같이 하는 ＿＿ 낫다. | 게 | 김;척;망정 | It's better to do it together than alone.
+? 그건 운이 좋았다기보다는 열심히 노력한 ＿＿이다. | 결과 | 결과로;결과를;결과에 | That's less luck than the result of hard work.
+
+## a-daeda | 아/어 대다 | To keep doing (annoyingly, excessively)
+p: 울어 대다 · 먹어 대다 · 떠들어 대다 · 웃어 대다
+> 아/어 대다 = "keep on (doing) a lot": 아기가 밤새 울어 댔다 = the baby cried all night long. It usually shows the speaker finds it excessive or annoying.
+> Common with 울다, 떠들다, 먹다, 웃다, 놀리다.
+= 옆집 개가 밤새 짖어 대서 잠을 못 잤다. | The dog next door barked all night, so I couldn't sleep.
+= 그는 스트레스를 받으면 단 것을 먹어 댄다. | When he's stressed he eats sweets nonstop.
+= 아이들이 교실에서 떠들어 대고 있었다. | The children were making a racket in the classroom.
+? 아기가 밤새 울어 ＿＿ 한숨도 못 잤다. | 대서 | 대느니;대던가;대자마자도 | The baby cried all night, so I didn't sleep a wink.
+? 친구들이 내 옷을 보고 ＿＿ 댔다. | 놀려 | 놀린;놀리던;놀리자 | My friends kept teasing me about my clothes.
+? 뒷자리 사람이 계속 떠들어 ＿＿ 영화에 집중할 수 없었다. | 대는 바람에 | 대려고;대고자;대도록 | The person behind kept talking, so I couldn't focus on the film.
+? 그렇게 먹어 ＿＿ 배탈이 나지. | 대니까 | 대려고;대고자;대도록 | No wonder you've got an upset stomach, stuffing yourself like that.
+? 옆 사람이 전화로 크게 웃어 ＿＿ 신경이 쓰였다. | 대서 | 대려고;대고자;대도록 | The person next to me kept laughing loudly on the phone; it got on my nerves.
+
+## a-naeda | 아/어 내다 | To manage to; to get through (with effort)
+p: 이겨 내다 · 참아 내다 · 찾아내다 · 만들어 내다 · 해내다
+> 아/어 내다 = "to (do) through to the end, despite difficulty": 어려움을 이겨 냈다 = overcame the difficulties. 해내다 = to pull it off.
+> Some have become single verbs: 찾아내다 (to find out), 알아내다 (to work out).
+= 그는 힘든 수술을 잘 견뎌 냈다. | He came through a hard operation well.
+= 결국 우리 힘으로 문제를 해결해 냈다. | In the end we solved the problem ourselves.
+= 그녀는 포기하지 않고 끝까지 해냈다. | She didn't give up and pulled it off.
+? 그는 아픔을 이겨 ＿＿ 다시 경기에 나섰다. | 내고 | 대고;놓고;두고 | He overcame the pain and returned to play.
+? 경찰은 마침내 범인을 ＿＿. | 찾아냈다 | 찾아내자마자;찾아내느라고;찾아내다가도 | The police finally tracked down the culprit.
+? 어려운 상황에서도 그는 끝까지 ＿＿. | 해냈다 | 해내자마자;해내느라고;해내다가도 | Despite the hard situation, he saw it through to the end.
+? 그 회사는 새로운 기술을 만들어 ＿＿. | 냈다 | 내자마자;내느라고;내다가도 | The company came up with a new technology.
+? 힘든 훈련을 참아 ＿＿ 결국 우승했다. | 내고 | 대고;두고;놓고 | They endured the hard training and finally won.
+
+## eullak-mallak | (으)ㄹ락 말락 | Barely; on the verge of
+p: 들릴락 말락 · 닿을락 말락 · 보일락 말락 · 잠이 들락 말락
+> (으)ㄹ락 말락 = "almost but not quite; just barely": 손이 천장에 닿을락 말락 했다 = my hand barely reached the ceiling. 들릴락 말락 한 목소리 = a voice you could barely hear.
+> Often + 하다.
+= 그녀는 들릴락 말락 한 목소리로 대답했다. | She answered in a barely audible voice.
+= 까치발을 해도 선반에 손이 닿을락 말락 했다. | Even on tiptoe my hand barely reached the shelf.
+= 잠이 들락 말락 할 때 전화가 왔다. | The phone rang just as I was dropping off.
+? 목소리가 너무 작아서 들릴락 ＿＿ 했다. | 말락 | 마나;말고;말자 | Her voice was so quiet it was barely audible.
+? 키가 작아서 손이 선반에 ＿＿ 말락 했다. | 닿을락 | 닿은락;닿던락;닿자락 | I'm short, so my hand barely reached the shelf.
+? 멀리서 배가 ＿＿ 말락 했다. | 보일락 | 보인락;보이던락;보이자락 | A ship was barely visible in the distance.
+? 잠이 들락 말락 ＿＿ 때 누가 문을 두드렸다. | 할 | 한;하던;하자 | Just as I was dropping off, someone knocked.
+? 치마가 무릎에 닿을락 말락 ＿＿ 길이였다. | 한 | 할;하던;하자 | The skirt was just about knee-length.
+
+## dapda | 답다 | Worthy of; true to; like a proper
+p: 학생답다 · 선생님답다 · 너답다 · 봄다운 날씨 · 남자답게
+> Noun + 답다 = "befitting; just as a (noun) should be": 그 선수는 챔피언다웠다 = he played like a true champion. 너답지 않다 = that's not like you.
+> After a vowel: 답다 (너답다); after a consonant also 답다 (학생답다). It conjugates like an ㅂ adjective: 다운, 답게.
+= 오늘은 정말 봄다운 날씨다. | Today is real spring weather.
+= 그렇게 쉽게 포기하다니 너답지 않아. | Giving up so easily isn't like you.
+= 그는 리더답게 위기에서 침착했다. | He kept calm in the crisis like a true leader.
+? 학생은 학생＿＿ 행동해야 한다. | 답게 | 다운;답던;답자 | Students should behave as students should.
+? 오늘은 가을＿＿ 날씨가 이어지겠습니다. | 다운 | 답게;답던가;답자 | Real autumn weather will continue today.
+? 그렇게 화를 내다니 평소의 너＿＿ 않다. | 답지 | 다운;답게;답던 | Getting so angry isn't like you.
+? 그는 챔피언답게 마지막까지 ＿＿. | 최선을 다했다 | 최선을 다하자마자;최선을 다하느라고;최선을 다하다가도 | He gave it everything to the end, like a true champion.
+? 우리 회사＿＿ 결정이라고 생각한다. | 다운 | 답게;답던가;답자 | I think it's a decision worthy of our company.
+
+## da-mothae | 다 못해 | Unable to bear any more; so… that (it became)
+p: 참다 못해 · 기다리다 못해 · 보다 못해 · 하얗다 못해 파랗다
+> 다 못해 with verbs = "unable to keep (doing) any longer": 참다 못해 한마디 했다 = I couldn't take it any more and said something. 보다 못해 = unable to stand by and watch.
+> With adjectives it means "so… it goes beyond": 바다가 파랗다 못해 검게 보였다 = the sea was so blue it looked black.
+= 소음을 참다 못해 위층에 올라갔다. | Unable to stand the noise any longer, I went upstairs.
+= 친구가 고생하는 것을 보다 못해 도와주었다. | I couldn't bear to watch my friend struggle, so I helped.
+= 그의 행동은 이상하다 못해 무서웠다. | His behaviour was beyond strange; it was frightening.
+? 아이가 계속 떠들자 엄마가 참다 ＿＿ 소리를 질렀다. | 못해 | 않아;없어;말아 | When the child kept being noisy, the mother finally lost patience and shouted.
+? 기다리＿＿ 못해 먼저 출발했다. | 다 | 자;던;고 | Unable to wait any longer, I set off first.
+? 보다 못한 이웃이 경찰에 ＿＿. | 신고했다 | 신고하자마자;신고하느라고;신고하다가도 | A neighbour who couldn't stand by any longer called the police.
+? 그 노래는 슬프＿＿ 못해 가슴이 아팠다. | 다 | 자;던;고 | The song was so sad it hurt.
+? 동료의 실수를 ＿＿ 못해 내가 대신 처리했다. | 보다 | 보자;보던;보고 | I couldn't bear watching my colleague's mistakes, so I dealt with it myself.
+
+## neuni | 느니 (차라리) | Rather than… (I'd sooner)
+p: 기다리느니 · 사느니 차라리 · 그렇게 하느니
+> 느니 = "rather than doing (A), (I'd rather do B)": 줄을 서서 기다리느니 다른 데 가자 = rather than queuing, let's go elsewhere. 차라리 often comes in the second part.
+> It's spoken and shows A is the worse choice.
+= 이렇게 비싸게 사느니 차라리 안 사겠다. | I'd sooner not buy it than pay this much.
+= 억지로 하느니 안 하는 게 낫다. | Better not to do it than do it unwillingly.
+= 택시를 기다리느니 걸어가는 게 빠르겠다. | It'd be quicker to walk than wait for a taxi.
+? 여기서 한 시간 기다리＿＿ 다른 식당에 가자. | 느니 | 길래;던가;자마자 | Rather than wait an hour here, let's go to another restaurant.
+? 그런 사람과 결혼하느니 ＿＿ 혼자 살겠다. | 차라리 | 벌써;이미;마침 | I'd rather live alone than marry someone like that.
+? 고쳐서 쓰느니 새로 사는 ＿＿ 낫겠다. | 게 | 김;척;망정 | It'd be better to buy a new one than repair it.
+? 거짓말을 ＿＿ 차라리 아무 말도 안 하겠다. | 하느니 | 한느니;하던느니;할느니 | I'd sooner say nothing than lie.
+? 이렇게 막히는 길로 가느니 지하철을 ＿＿. | 타는 게 낫겠다 | 타자마자;타느라고;타다가도 | Better to take the subway than go by this jammed road.
+
+## neun-deung | 는 등 · 등 | Etc.; such as… and so on
+p: 사과, 배 등 · 노래를 하는 등 · 춤을 추는 등 · 등의 문제
+> 등 = "etc.; and so on": 사과, 배, 포도 등 = apples, pears, grapes and so on. After verbs: 는 등 (노래를 하고 춤을 추는 등 = singing, dancing and so on). 등등 = etc. etc.
+> 는 등 마는 등 (chapter 5) is a different pattern.
+= 시장에서 과일, 채소, 생선 등을 샀다. | I bought fruit, vegetables, fish and so on at the market.
+= 정부는 세금을 줄이는 등 여러 대책을 내놓았다. | The government announced various measures, such as cutting taxes.
+= 교통, 주거 등의 문제가 심각하다. | Problems such as transport and housing are serious.
+? 우리는 노래를 부르고 게임을 하＿＿ 등 즐거운 시간을 보냈다. | 는 | 던가;자;길래 | We had a good time, singing, playing games and so on.
+? 서울, 부산, 대구 ＿＿ 대도시에 비가 내렸다. | 등 | 등을;등이;등과도 | It rained in big cities such as Seoul, Busan and Daegu.
+? 회사는 근무 시간을 줄이는 등 다양한 복지 제도를 ＿＿. | 도입했다 | 도입하자마자;도입하느라고;도입하다가도 | The company introduced various benefits, such as shorter hours.
+? 주차, 소음 등＿＿ 문제로 주민들의 불만이 많다. | 의 | 을;이;과 | Residents complain about issues such as parking and noise.
+? 그는 사과를 하＿＿ 등 최선을 다했지만 소용없었다. | 는 | 던가;자;길래 | He did everything, including apologising, but it was no use.
+
+## e-bihae | 에 비해(서) | Compared with
+p: 작년에 비해 · 가격에 비해 · 나이에 비해 · 노력에 비해
+> 에 비해(서) = "compared with; for (its)": 가격에 비해 품질이 좋다 = good quality for the price. 나이에 비해 어려 보인다 = looks young for one's age.
+> 보다 (chapter 2) compares directly; 에 비해 is more formal and also means "relative to".
+= 올해는 작년에 비해 비가 적게 왔다. | Less rain fell this year compared with last year.
+= 이 식당은 가격에 비해 양이 많다. | This restaurant gives big portions for the price.
+= 그는 나이에 비해 생각이 깊다. | He's thoughtful for his age.
+? 이 가방은 가격＿＿ 비해 품질이 좋다. | 에 | 을;이;로 | This bag is good quality for its price.
+? 서울은 다른 도시에 ＿＿ 집값이 비싸다. | 비해 | 의해;대해;관해 | Housing in Seoul is expensive compared with other cities.
+? 그는 나이에 비해 ＿＿ 보인다. | 젊어 | 젊은;젊던;젊자 | He looks young for his age.
+? 노력＿＿ 비해 결과가 좋지 않았다. | 에 | 을;이;로 | The result was poor relative to the effort.
+? 올해 매출은 작년에 비해 크게 ＿＿. | 늘었다 | 늘자마자;늘느라고;늘다가도 | This year's sales rose sharply compared with last year.
+
+## neun-tera | 는 터라 · (으)ㄴ 터라 | Since (given the situation)
+p: 바쁜 터라 · 처음 가는 터라 · 피곤한 터라 · 밤을 새운 터라
+> (으)ㄴ/는 터라 = "since; given that (the situation was)": 처음 가는 곳인 터라 길을 헤맸다 = since it was my first time there, I got lost. It gives background circumstances as a reason.
+> It's somewhat formal; in speech 아/어서 or (으)니까 is more common.
+= 밤을 새운 터라 회의 시간에 졸았다. | Having stayed up all night, I dozed off in the meeting.
+= 처음 해 보는 일인 터라 실수가 많았다. | Since it was a new job for me, I made lots of mistakes.
+= 다들 바쁜 터라 모임이 자꾸 미뤄졌다. | Everyone was busy, so the get-together kept being put off.
+? 아침을 못 먹은 ＿＿ 배가 너무 고팠다. | 터라 | 김에;척하고;망정 | I hadn't had breakfast, so I was starving.
+? 처음 가 보는 곳인 터라 ＿＿. | 길을 헤맸다 | 길을 헤매자마자;길을 헤매느라고;길을 헤매다가도 | Since it was my first time there, I got lost.
+? 모두 지쳐 있＿＿ 터라 일찍 끝내기로 했다. | 던 | 자;을;길래 | Everyone was worn out, so we decided to finish early.
+? 그는 감기에 걸린 터라 목소리가 ＿＿. | 좋지 않았다 | 좋지 않자마자;좋지 않느라고;좋지 않다가도 | He had a cold, so his voice wasn't good.
+? 다들 바쁜 ＿＿ 모임을 다음 달로 미뤘다. | 터라 | 김에;척하고;망정 | Everyone was busy, so we put the get-together off to next month.
+
+## a-gajigo | 아/어 가지고 | (Spoken) and then; so
+p: 만들어 가지고 · 너무 피곤해 가지고 · 사 가지고 와
+> 아/어 가지고 is a very common spoken form of 아/어서. It can mean "and then (with the result)": 김밥을 만들어 가지고 갔다 = I made gimbap and took it. Or "because": 너무 더워 가지고 잠을 못 잤어 = it was so hot I couldn't sleep.
+> It's casual; avoid it in writing.
+= 비가 너무 와 가지고 못 나갔어요. | It rained so much I couldn't go out.
+= 집에서 도시락을 싸 가지고 왔어요. | I packed a lunch at home and brought it.
+= 시험을 망쳐 가지고 기분이 안 좋아. | I messed up the exam, so I'm in a bad mood.
+? 너무 피곤해 ＿＿ 일찍 잤어요. | 가지고 | 대고;내고;두고 | I was so tired I went to bed early.
+? 커피를 사 가지고 ＿＿ 줄래요? | 와 | 왔;오던;오자 | Could you buy some coffee and bring it?
+? 길이 막혀 ＿＿ 회의에 늦었어요. | 가지고 | 대고;내고;두고 | The roads were jammed, so I was late for the meeting.
+? 돈을 모아 가지고 ＿＿ 노트북을 살 거예요. | 새 | 새로운을;새는;새가 | I'll save up and buy a new laptop.
+? 감기에 걸려 가지고 목소리가 ＿＿. | 안 나와요 | 안 나오자마자;안 나오느라고;안 나오다가도 | I've got a cold, so I've lost my voice.
+
+## eul-subakke | (으)ㄹ 수밖에 없다 | To have no choice but to; must be
+p: 기다릴 수밖에 없다 · 포기할 수밖에 없었다 · 늦을 수밖에 없다
+> (으)ㄹ 수밖에 없다 = "there's nothing for it but to": 버스가 끊겨서 걸어갈 수밖에 없었다 = the buses had stopped, so I had no choice but to walk. It also means "it's bound to be": 그렇게 연습했으니 잘할 수밖에 없다.
+> One of the most useful patterns for explaining decisions.
+= 표가 다 팔려서 다음 기차를 탈 수밖에 없었다. | The tickets were sold out, so I had to take the next train.
+= 그렇게 열심히 했으니 합격할 수밖에 없다. | After working that hard, he's bound to pass.
+= 다른 방법이 없으니 기다릴 수밖에 없어요. | There's no other way, so we'll just have to wait.
+? 막차가 끊겨서 택시를 ＿＿ 수밖에 없었다. | 탈 | 탄;타던;타자 | The last train had gone, so I had no choice but to take a taxi.
+? 돈이 부족해서 여행을 포기할 ＿＿ 없었다. | 수밖에 | 수조차;수마저;수만큼 | I was short of money, so I had to give up the trip.
+? 매일 연습하니 실력이 ＿＿ 수밖에 없다. | 늘 | 는;늘던;늘자 | Practising every day, you're bound to improve.
+? 다른 방법이 없으니 이렇게 ＿＿ 수밖에요. | 할 | 한;하던;하자 | There's no other way, so we'll have to do it like this.
+? 그렇게 매운 걸 먹었으니 배가 아플 수밖에 ＿＿. | 없지 | 있지;되지;하지 | Eating something that spicy, of course your stomach hurts.
+
+## ji-geuraeyo | 지 그래(요) | Why don't you…? (suggestion)
+p: 좀 쉬지 그래요 · 먼저 가지 그래 · 전화해 보지 그래요 · 미리 말하지 그랬어요
+> 지 그래(요) = "why don't you…?": 피곤하면 좀 쉬지 그래요? = if you're tired, why not rest a bit? It's a gentle suggestion.
+> Past 지 그랬어(요) = "you should have…" (a mild reproach): 미리 말하지 그랬어요 = you should have told me sooner.
+= 그렇게 궁금하면 직접 물어보지 그래요? | If you're that curious, why not ask him yourself?
+= 날씨도 추운데 코트를 입지 그래. | It's cold; why don't you wear a coat?
+= 힘들면 도와 달라고 하지 그랬어요. | If it was hard, you should have asked for help.
+? 피곤해 보이는데 오늘은 일찍 ＿＿ 그래요? | 들어가지 | 들어갈;들어간;들어가던 | You look tired; why don't you head home early today?
+? 그렇게 걱정되면 전화해 ＿＿ 그래? | 보지 | 볼;본;보던 | If you're that worried, why not call?
+? 늦을 것 같으면 미리 ＿＿ 그랬어요. | 연락하지 | 연락할;연락한;연락하던 | If you were going to be late, you should have let me know.
+? 그 옷이 마음에 들면 한번 입어 ＿＿ 그래요? | 보지 | 볼;본;보던 | If you like the dress, why don't you try it on?
+? 우산을 ＿＿ 그랬어. 다 젖었잖아. | 가져가지 | 가져갈;가져간;가져가던 | You should have taken an umbrella. You're soaked.

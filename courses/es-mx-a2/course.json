@@ -1,0 +1,162 @@
+{
+  "id": "es-mx-a2",
+  "language": "es",
+  "language_name": "Spanish",
+  "level": "A2",
+  "title": "Spanish (Mexico) A2",
+  "description": "Chapter 2 of 5: the vocabulary, grammar, reading and listening of the CEFR's A2 level, in Mexican Spanish, and a mock exam in the shape of the DELE A2. Still being proofread.",
+  "version": "0.2.0",
+  "requires": [
+    "es-mx-a1"
+  ],
+  "kana": false,
+  "tracks": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "The words the A2 level adds, as they are said in Mexico."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "The past tenses, the future, commands, object pronouns and more."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Notes, messages, notices and short texts."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Conversations, messages and announcements."
+    }
+  ],
+  "credits": [
+    "Speech: Kokoro-82M by hexgrad, Apache-2.0 (voices ef_dora, em_alex), with espeak-ng's Latin American Spanish."
+  ],
+  "exam": {
+    "title": "Spanish A2 mock exam (DELE A2 style)",
+    "real": "DELE A2",
+    "intro": "The real DELE A2 also has writing (45 minutes) and speaking (12 minutes, plus 12 to prepare); the app can't mark those, so they are left out. Language use is extra practice and does not count toward the result.",
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Reading (Comprensión de lectura)",
+        "minutes": 60,
+        "parts": [
+          {
+            "id": "reading-email",
+            "source": "file",
+            "take": 5,
+            "title": "An email",
+            "instructions": "Read the email and answer the questions."
+          },
+          {
+            "id": "reading-short",
+            "source": "file",
+            "take": 8,
+            "title": "Short messages",
+            "instructions": "Read each message and answer the question."
+          },
+          {
+            "id": "reading-notice",
+            "source": "file",
+            "take": 6,
+            "notice": true,
+            "title": "Notices",
+            "instructions": "Look at the notice and answer the questions."
+          },
+          {
+            "id": "reading-long",
+            "source": "file",
+            "take": 6,
+            "title": "Longer texts",
+            "instructions": "Read the text and answer the questions."
+          }
+        ]
+      },
+      {
+        "id": "language",
+        "title": "Language use (practice)",
+        "minutes": 25,
+        "parts": [
+          {
+            "id": "grammar",
+            "source": "generated:grammar",
+            "pool": 40,
+            "take": 15,
+            "title": "Grammar",
+            "instructions": "Choose what fits the blank."
+          },
+          {
+            "id": "context",
+            "source": "file",
+            "take": 10,
+            "title": "Words in context",
+            "instructions": "Choose the word that fits the blank."
+          }
+        ]
+      },
+      {
+        "id": "listening",
+        "title": "Listening (Comprensión auditiva)",
+        "minutes": 40,
+        "parts": [
+          {
+            "id": "point",
+            "source": "listening:point",
+            "take": 6,
+            "title": "Short conversations",
+            "instructions": "Listen to the question, then the conversation. Choose the answer. The audio plays once."
+          },
+          {
+            "id": "task",
+            "source": "listening:task",
+            "take": 6,
+            "title": "Messages and announcements",
+            "instructions": "Listen and choose what someone has to do or will do. The audio plays once."
+          },
+          {
+            "id": "say",
+            "source": "listening:say",
+            "take": 6,
+            "title": "What do you say?",
+            "instructions": "Listen to the situation and the three options. Choose what you would say."
+          },
+          {
+            "id": "reply",
+            "source": "listening:reply",
+            "take": 7,
+            "title": "Quick replies",
+            "instructions": "Listen to the line and the three replies. Choose the reply that fits."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 30,
+      "sections": [
+        {
+          "id": "reading",
+          "title": "Reading",
+          "from": [
+            "reading"
+          ],
+          "max": 25,
+          "pass": 15
+        },
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 25,
+          "pass": 15
+        }
+      ]
+    },
+    "note": "Times and question counts follow the DELE A2 (2020 version): reading 60 min, 25 questions in 4 tasks; listening 40 min, 25 questions in 4 tasks. The DELE passes you with 30 of 50 in each group; 15 of 25 here is the same proportion."
+  }
+}

@@ -1,0 +1,1519 @@
+# Spanish (Mexico) A2 vocabulary. Format: docs/AUTHORING.md ("Alphabetic languages").
+# Words already taught in A1 are not repeated. Example sentences may use A1 and A2 grammar,
+# including the past tenses.
+
+# viajes | Travel
+
+## viajes-1 | Planning a trip
+viajero | el viajero / la viajera | traveller | n
+= Los [[viajeros]] esperan el camión. | The travellers are waiting for the bus.
+turista | el/la turista | tourist | n
+= Hay muchos [[turistas]] en Guanajuato. | There are lots of tourists in Guanajuato.
+reservar | reservar | to book; to reserve | v
+= Ya [[reservé]] el hotel para el puente. | I've already booked the hotel for the long weekend.
+reservacion | la reservación | booking; reservation | n | Mexican. Spain says la reserva.
+= Tengo una [[reservación]] a nombre de Pérez. | I have a reservation under the name Pérez.
+pasaporte | el pasaporte | passport | n
+= No olvides tu [[pasaporte]]. | Don't forget your passport.
+visa | la visa | visa | n | Spain says el visado.
+= Necesito una [[visa]] para viajar a Estados Unidos. | I need a visa to travel to the United States.
+puente | el puente | bridge; long weekend | n | Mexican: el puente is a long weekend made by a holiday on a Monday or Friday.
+= Este [[puente]] vamos a Tequila. | This long weekend we're going to Tequila.
+destino | el destino | destination; fate | n
+= Cancún es un [[destino]] muy popular. | Cancún is a very popular destination.
+ida-y-vuelta | ida y vuelta | round trip; return | exp | Solo ida: one way.
+= Un boleto de [[ida y vuelta]] a Morelia, por favor. | A return ticket to Morelia, please.
+equipaje | el equipaje | luggage; baggage | n
+= Solo llevo [[equipaje]] de mano. | I only have hand luggage.
+mochilero | el mochilero / la mochilera | backpacker | n
+= Viajé de [[mochilera]] por Chiapas. | I travelled around Chiapas as a backpacker.
+guia | el/la guía | guide (person); guidebook | n | La guía is also a guidebook.
+= El [[guía]] habla inglés y español. | The guide speaks English and Spanish.
+mapa | el mapa | map | n | Masculine, though it ends in -a.
+= ¿Tienes un [[mapa]] de la ciudad? | Do you have a map of the city?
+extranjero-n | el extranjero | abroad | n | Viajar al extranjero: to travel abroad.
+= Nunca he viajado al [[extranjero]]. | I've never travelled abroad.
+frontera | la frontera | border | n
+= Tijuana está en la [[frontera]] con Estados Unidos. | Tijuana is on the border with the United States.
+costa | la costa | coast | n
+= Pasamos una semana en la [[costa]] de Oaxaca. | We spent a week on the Oaxaca coast.
+
+## viajes-2 | At the airport and the station
+aeropuerto | el aeropuerto | airport | n
+= Llegamos al [[aeropuerto]] dos horas antes. | We got to the airport two hours early.
+vuelo | el vuelo | flight | n
+= El [[vuelo]] a Tijuana salió tarde. | The flight to Tijuana left late.
+aerolinea | la aerolínea | airline | n
+= Esa [[aerolínea]] es barata pero incómoda. | That airline is cheap but uncomfortable.
+pasajero | el pasajero / la pasajera | passenger | n
+= Los [[pasajeros]] deben pasar a la sala tres. | Passengers must go to lounge three.
+documentar | documentar | to check in (luggage) | v | Mexican. Spain says facturar.
+= Tengo que [[documentar]] dos maletas. | I have to check two bags.
+despegar | despegar | to take off | v
+= El avión [[despegó]] a las seis. | The plane took off at six.
+aterrizar | aterrizar | to land | v | z → c before e: aterricé.
+= Vamos a [[aterrizar]] en veinte minutos. | We'll land in twenty minutes.
+retraso | el retraso | delay | n | Also la demora.
+= El vuelo tiene una hora de [[retraso]]. | The flight is an hour late.
+puerta-de-embarque | la puerta de embarque | departure gate | n
+= La [[puerta de embarque]] es la doce. | The gate is number twelve.
+asiento | el asiento | seat | n
+= ¿Prefiere [[asiento]] de ventana o de pasillo? | Would you like a window or an aisle seat?
+pasillo | el pasillo | aisle; hallway | n
+= El baño está al final del [[pasillo]]. | The bathroom is at the end of the hallway.
+estacion | la estación | station; season | n
+= La [[estación]] del metro está cerrada. | The metro station is closed.
+terminal | la terminal | terminal; bus station | n | La central de autobuses is the main bus station in a Mexican city.
+= El camión sale de la [[terminal]] norte. | The bus leaves from the north terminal.
+taquilla | la taquilla | ticket office; box office | n
+= Compramos los boletos en la [[taquilla]]. | We bought the tickets at the ticket office.
+horario | el horario | timetable; schedule; opening hours | n
+= ¿Cuál es el [[horario]] del museo? | What are the museum's opening hours?
+perder | perder | to lose; to miss (a bus, a flight) | virr | e → ie: pierdo.
+= [[Perdí]] el camión de las ocho. | I missed the eight o'clock bus.
+
+## viajes-3 | Where to stay
+hospedarse | hospedarse | to stay (at a hotel) | vrefl
+= Nos [[hospedamos]] en un hotel del centro. | We stayed at a hotel in the centre.
+habitacion | la habitación | room (in a hotel) | n
+= Quiero una [[habitación]] doble. | I'd like a double room.
+sencillo | sencillo | single (room); simple | adj
+= Una habitación [[sencilla]], por favor. | A single room, please.
+doble | doble | double | adj
+= La habitación [[doble]] cuesta mil pesos. | The double room costs a thousand pesos.
+recepcion | la recepción | reception | n
+= Deje la llave en la [[recepción]]. | Leave the key at reception.
+alberca | la alberca | swimming pool | n | Mexican. Spain says la piscina.
+= El hotel tiene una [[alberca]] enorme. | The hotel has a huge pool.
+incluido | incluido | included | adj
+= El desayuno está [[incluido]]. | Breakfast is included.
+quedarse | quedarse | to stay (somewhere); to remain | vrefl
+= Nos [[quedamos]] tres noches en Mérida. | We stayed three nights in Mérida.
+cancelar | cancelar | to cancel | v
+= Tuve que [[cancelar]] la reservación. | I had to cancel the booking.
+confirmar | confirmar | to confirm | v
+= ¿Puede [[confirmar]] mi reservación? | Can you confirm my reservation?
+disponible | disponible | available | adj
+= No hay habitaciones [[disponibles]]. | There are no rooms available.
+vista | la vista | view | n
+= La habitación tiene [[vista]] al mar. | The room has a sea view.
+ruido | el ruido | noise | n
+= Había mucho [[ruido]] en la calle. | There was a lot of noise in the street.
+queja | la queja | complaint | n
+= Quiero poner una [[queja]]. | I want to make a complaint.
+
+## viajes-4 | Sightseeing
+visitar | visitar | to visit | v
+= El verano pasado [[visitamos]] Teotihuacán. | Last summer we visited Teotihuacán.
+recorrido | el recorrido | tour; route | n
+= Hicimos un [[recorrido]] por el centro histórico. | We did a tour of the historic centre.
+excursion | la excursión | trip; outing | n
+= Mañana hay una [[excursión]] a las pirámides. | Tomorrow there's a trip to the pyramids.
+piramide | la pirámide | pyramid | n
+= Subimos a la [[pirámide]] del Sol. | We climbed the Pyramid of the Sun.
+ruinas | las ruinas | ruins | n
+= Las [[ruinas]] de Palenque están en la selva. | The ruins of Palenque are in the jungle.
+catedral | la catedral | cathedral | n
+= La [[catedral]] está en el zócalo. | The cathedral is on the main square.
+zocalo | el zócalo | main square (of a Mexican town) | n | Mexican.
+= Nos vemos en el [[zócalo]] a las cinco. | See you in the main square at five.
+monumento | el monumento | monument | n
+= El Ángel es un [[monumento]] famoso. | The Angel is a famous monument.
+artesania | la artesanía | handicraft | n
+= En Oaxaca compré [[artesanías]] de barro negro. | In Oaxaca I bought black-clay handicrafts.
+recuerdo | el recuerdo | souvenir; memory | n
+= Te traje un [[recuerdo]] de Taxco. | I brought you a souvenir from Taxco.
+foto-tomar | tomar fotos | to take photos | exp
+= ¿Se pueden [[tomar fotos]] aquí? | Can you take photos here?
+famoso | famoso | famous | adj
+= Es un restaurante muy [[famoso]]. | It's a very famous restaurant.
+antiguo | antiguo | ancient; old (things) | adj
+= Es una iglesia muy [[antigua]]. | It's a very old church.
+moderno | moderno | modern | adj
+= El museo tiene un edificio [[moderno]]. | The museum has a modern building.
+precioso | precioso | beautiful; lovely | adj
+= ¡Qué playa tan [[preciosa]]! | What a lovely beach!
+
+# salud | Health
+
+## salud-1 | At the doctor's
+consultorio | el consultorio | doctor's office; surgery | n
+= El [[consultorio]] está en el segundo piso. | The doctor's office is on the second floor.
+paciente | el/la paciente | patient | n
+= Hay tres [[pacientes]] antes de mí. | There are three patients ahead of me.
+sintoma | el síntoma | symptom | n | Masculine.
+= ¿Qué [[síntomas]] tiene? | What symptoms do you have?
+tos | la tos | cough | n
+= Tengo [[tos]] desde el lunes. | I've had a cough since Monday.
+toser | toser | to cough | v
+= El niño [[tosió]] toda la noche. | The boy coughed all night.
+estornudar | estornudar | to sneeze | v
+= No paro de [[estornudar]]. | I can't stop sneezing.
+mareado | mareado | dizzy; seasick | adj
+= Me siento un poco [[mareada]]. | I feel a bit dizzy.
+receta | la receta | prescription; recipe | n
+= El doctor me dio una [[receta]]. | The doctor gave me a prescription.
+pastilla | la pastilla | pill; tablet | n
+= Tómese una [[pastilla]] cada ocho horas. | Take one pill every eight hours.
+jarabe | el jarabe | syrup (medicine) | n
+= El [[jarabe]] para la tos sabe horrible. | The cough syrup tastes horrible.
+inyeccion | la inyección | injection; shot | n
+= Le pusieron una [[inyección]]. | They gave him an injection.
+vacuna | la vacuna | vaccine | n
+= Los niños necesitan sus [[vacunas]]. | Children need their vaccinations.
+seguro | el seguro | insurance | n | Seguro médico: health insurance. Also an adjective: safe, sure.
+= ¿Tiene [[seguro]] médico? | Do you have health insurance?
+urgencias | urgencias | emergency room; A&E | nf | Always plural: ir a urgencias.
+= Lo llevamos a [[urgencias]]. | We took him to the emergency room.
+ambulancia | la ambulancia | ambulance | n
+= Llamen a una [[ambulancia]]. | Call an ambulance.
+dentista | el/la dentista | dentist | n
+= Tengo cita con el [[dentista]] el jueves. | I have a dentist's appointment on Thursday.
+
+## salud-2 | Feeling better or worse
+enfermarse | enfermarse | to get sick | vrefl
+= Me [[enfermé]] en el viaje. | I got sick on the trip.
+mejorarse | mejorarse | to get better | vrefl | ¡Que te mejores!: get well soon!
+= ¡Que te [[mejores]]! | Get well soon!
+curar | curar | to cure; to heal | v
+= Esta medicina no [[cura]] la gripa. | This medicine doesn't cure the flu.
+herida | la herida | wound; injury | n
+= La [[herida]] no es grave. | The wound isn't serious.
+lastimarse | lastimarse | to hurt yourself | vrefl | Mexican. Spain says hacerse daño.
+= Me [[lastimé]] la rodilla jugando fútbol. | I hurt my knee playing football.
+romperse | romperse | to break (a bone) | vrefl
+= Mi hermano se [[rompió]] el brazo. | My brother broke his arm.
+grave | grave | serious | adj
+= No es nada [[grave]]. | It's nothing serious.
+alergia | la alergia | allergy | n
+= Tengo [[alergia]] a los mariscos. | I'm allergic to seafood.
+embarazada | embarazada | pregnant | adj | A false friend: it doesn't mean embarrassed (that's apenado in Mexico).
+= Mi hermana está [[embarazada]]. | My sister is pregnant.
+apenado | apenado | embarrassed | adj | Mexican. Spain says avergonzado.
+= Estoy muy [[apenado]] por llegar tarde. | I'm very embarrassed about being late.
+sano | sano | healthy | adj
+= Comer fruta es muy [[sano]]. | Eating fruit is very healthy.
+dieta | la dieta | diet | n
+= Estoy a [[dieta]]. | I'm on a diet.
+ejercicio | el ejercicio | exercise | n | Hacer ejercicio: to exercise.
+= Hago [[ejercicio]] tres veces por semana. | I exercise three times a week.
+peso-weight | el peso | weight (of a person or thing) | n | Subir de peso: to put on weight; bajar de peso: to lose weight.
+= Tengo que bajar de [[peso]]. | I have to lose weight.
+fumar | fumar | to smoke | v
+= Mi abuelo dejó de [[fumar]]. | My grandfather stopped smoking.
+
+## salud-3 | More of the body
+cuello | el cuello | neck | n
+= Me duele el [[cuello]]. | My neck hurts.
+garganta | la garganta | throat | n
+= Tengo dolor de [[garganta]]. | I have a sore throat.
+hombro | el hombro | shoulder | n
+= Me lastimé el [[hombro]]. | I hurt my shoulder.
+dedo | el dedo | finger; toe | n
+= Me corté el [[dedo]]. | I cut my finger.
+rodilla | la rodilla | knee | n
+= Me duele la [[rodilla]] cuando corro. | My knee hurts when I run.
+corazon | el corazón | heart | n
+= El [[corazón]] le late muy rápido. | His heart is beating very fast.
+piel | la piel | skin | n
+= Usa crema para la [[piel]]. | Use cream for your skin.
+sangre | la sangre | blood | n
+= Me sacaron [[sangre]] para unos análisis. | They took blood for some tests.
+hueso | el hueso | bone | n
+= El perro tiene un [[hueso]]. | The dog has a bone.
+labio | el labio | lip | n
+= Tengo los [[labios]] secos. | My lips are dry.
+oido | el oído | (inner) ear; hearing | n
+= Me duele el [[oído]]. | I have an earache.
+
+# trabajo | Work
+
+## trabajo-1 | Looking for a job
+empleo | el empleo | job; employment | n
+= Busco [[empleo]] de medio tiempo. | I'm looking for a part-time job.
+empleado | el empleado / la empleada | employee | n
+= La empresa tiene cien [[empleados]]. | The company has a hundred employees.
+jefe | el jefe / la jefa | boss | n
+= Mi [[jefa]] es muy exigente. | My boss is very demanding.
+entrevista | la entrevista | interview | n
+= Mañana tengo una [[entrevista]] de trabajo. | Tomorrow I have a job interview.
+curriculum | el currículum | CV; résumé | n | Also el CV.
+= Mandé mi [[currículum]] a diez empresas. | I sent my CV to ten companies.
+experiencia | la experiencia | experience | n
+= Tengo cinco años de [[experiencia]]. | I have five years' experience.
+sueldo | el sueldo | salary; wages | n | Also el salario.
+= El [[sueldo]] no es muy alto. | The salary isn't very high.
+contratar | contratar | to hire | v
+= Me [[contrataron]] el mes pasado. | They hired me last month.
+renunciar | renunciar | to resign; to quit | v
+= Mi hermano [[renunció]] a su trabajo. | My brother quit his job.
+despedir | despedir | to fire; to say goodbye to | virr | e → i: despidió.
+= [[Despidieron]] a tres empleados. | They fired three employees.
+desempleado | desempleado | unemployed | adj
+= Estoy [[desempleado]] desde marzo. | I've been unemployed since March.
+tiempo-completo | de tiempo completo | full-time | exp | De medio tiempo: part-time.
+= Trabajo [[de tiempo completo]]. | I work full-time.
+anuncio | el anuncio | advert; announcement | n
+= Vi el [[anuncio]] en internet. | I saw the advert online.
+solicitud | la solicitud | application; application form | n
+= Llené la [[solicitud]] en línea. | I filled in the application online.
+
+## trabajo-2 | At work
+reunion | la reunión | meeting | n
+= La [[reunión]] duró tres horas. | The meeting lasted three hours.
+proyecto | el proyecto | project | n
+= Estamos en un [[proyecto]] nuevo. | We're on a new project.
+cliente | el/la cliente | client; customer | n
+= El [[cliente]] siempre tiene la razón. | The customer is always right.
+correo | el correo | email; mail; post office | n | Correo electrónico: email.
+= Te mandé un [[correo]] ayer. | I sent you an email yesterday.
+junta | la junta | meeting | n | Mexican, very common at work.
+= Tengo [[junta]] a las diez. | I have a meeting at ten.
+escritorio | el escritorio | desk | n
+= Tu carta está en mi [[escritorio]]. | Your letter is on my desk.
+compania | la compañía | company | n
+= Trabaja en una [[compañía]] de seguros. | She works for an insurance company.
+fabrica | la fábrica | factory | n
+= Mi tío trabaja en una [[fábrica]] de carros. | My uncle works in a car factory.
+negocio | el negocio | business; shop | n
+= Mis papás tienen un [[negocio]] de comida. | My parents have a food business.
+ganar | ganar | to earn; to win | v
+= [[Gana]] muy bien en su nuevo trabajo. | She earns very well in her new job.
+ahorrar | ahorrar | to save (money) | v
+= Estoy [[ahorrando]] para un carro. | I'm saving for a car.
+gastar | gastar | to spend (money) | v
+= [[Gastamos]] mucho en el viaje. | We spent a lot on the trip.
+turno | el turno | shift; turn | n
+= Esta semana tengo el [[turno]] de noche. | This week I'm on the night shift.
+permiso | el permiso | permission; time off | n
+= Pedí [[permiso]] para ir al doctor. | I asked for time off to go to the doctor.
+puntual | puntual | punctual; on time | adj
+= Mi jefe es muy [[puntual]]. | My boss is very punctual.
+responsable | responsable | responsible | adj
+= Es una persona muy [[responsable]]. | He's a very responsible person.
+
+## trabajo-3 | More jobs
+policia | el/la policía | police officer; police | n | La policía is also the police force.
+= Un [[policía]] nos ayudó. | A police officer helped us.
+bombero | el bombero / la bombera | firefighter | n
+= Los [[bomberos]] llegaron muy rápido. | The firefighters arrived very quickly.
+contador | el contador / la contadora | accountant | n | Mexican. Spain says contable.
+= Mi papá es [[contador]]. | My dad is an accountant.
+secretario | el secretario / la secretaria | secretary | n
+= La [[secretaria]] contesta el teléfono. | The secretary answers the phone.
+arquitecto | el arquitecto / la arquitecta | architect | n
+= Mi prima es [[arquitecta]]. | My cousin is an architect.
+periodista | el/la periodista | journalist | n
+= El [[periodista]] escribió un artículo. | The journalist wrote an article.
+mecanico | el mecánico / la mecánica | mechanic | n
+= El [[mecánico]] arregló el carro. | The mechanic fixed the car.
+campesino | el campesino / la campesina | farmer; farm worker | n
+= Los [[campesinos]] trabajan desde muy temprano. | Farm workers work from very early.
+programador | el programador / la programadora | programmer | n
+= Trabajo como [[programadora]] en una empresa de software. | I work as a programmer at a software company.
+gerente | el/la gerente | manager | n
+= Quiero hablar con el [[gerente]]. | I want to speak to the manager.
+artista | el/la artista | artist | n
+= Frida Kahlo es una [[artista]] mexicana famosa. | Frida Kahlo is a famous Mexican artist.
+musico | el músico / la música | musician | n
+= Los [[músicos]] tocan en la plaza. | The musicians play in the square.
+peluquero | el peluquero / la peluquera | hairdresser | n | Also el estilista; la estética is the hair salon.
+= Mi [[peluquera]] me corta el pelo cada mes. | My hairdresser cuts my hair every month.
+dueno | el dueño / la dueña | owner | n
+= El [[dueño]] del restaurante es de Sinaloa. | The restaurant's owner is from Sinaloa.
+
+# hogar | Home life
+
+## hogar-1 | Chores
+quehaceres | los quehaceres | housework; chores | n
+= Los sábados hacemos los [[quehaceres]]. | On Saturdays we do the housework.
+barrer | barrer | to sweep | v
+= Mi hijo [[barre]] el patio. | My son sweeps the patio.
+trapear | trapear | to mop | v | Mexican. Spain says fregar el suelo.
+= Ya [[trapeé]] la cocina. | I've already mopped the kitchen.
+lavar-los-trastes | lavar los trastes | to do the dishes | exp | Mexican: los trastes are the dirty dishes.
+= Hoy te toca [[lavar los trastes]]. | It's your turn to do the dishes today.
+tender-la-cama | tender la cama | to make the bed | exp | Mexican. Also hacer la cama.
+= [[Tiende la cama]] antes de salir. | Make your bed before you go out.
+basura | la basura | rubbish; trash | n | Sacar la basura: to take out the trash.
+= ¿Ya sacaste la [[basura]]? | Have you taken out the trash yet?
+planchar | planchar | to iron | v
+= Tengo que [[planchar]] mi camisa. | I have to iron my shirt.
+ordenar | ordenar | to tidy; to put in order; to order (food) | v
+= [[Ordena]] tu cuarto, por favor. | Tidy your room, please.
+lavadora | la lavadora | washing machine | n
+= La [[lavadora]] no funciona. | The washing machine isn't working.
+secadora | la secadora | dryer | n
+= Pon la ropa en la [[secadora]]. | Put the clothes in the dryer.
+aspiradora | la aspiradora | vacuum cleaner | n
+= Pasé la [[aspiradora]] por toda la casa. | I vacuumed the whole house.
+polvo | el polvo | dust | n
+= Hay mucho [[polvo]] en los libros. | There's a lot of dust on the books.
+tocar | tocar | to touch; to play (an instrument); to be someone's turn | v | Me toca a mí: it's my turn.
+= Hoy me [[toca]] cocinar. | It's my turn to cook today.
+ayuda | la ayuda | help | n
+= Gracias por tu [[ayuda]]. | Thanks for your help.
+
+## hogar-2 | Things in the house
+mueble | el mueble | piece of furniture | n | Los muebles: furniture.
+= Compramos [[muebles]] nuevos para la sala. | We bought new furniture for the living room.
+cortina | la cortina | curtain | n
+= Cierra las [[cortinas]], hay mucho sol. | Close the curtains, it's very sunny.
+almohada | la almohada | pillow | n
+= Esta [[almohada]] es muy dura. | This pillow is very hard.
+cobija | la cobija | blanket | n | Mexican. Spain says la manta.
+= Necesito otra [[cobija]]; tengo frío. | I need another blanket; I'm cold.
+sabana | la sábana | sheet (on a bed) | n
+= Cambié las [[sábanas]] de la cama. | I changed the bed sheets.
+toalla | la toalla | towel | n
+= Las [[toallas]] limpias están en el clóset. | The clean towels are in the closet.
+jabon | el jabón | soap | n
+= No hay [[jabón]] en el baño. | There's no soap in the bathroom.
+foco | el foco | light bulb | n | Mexican. Spain says la bombilla.
+= Se fundió el [[foco]] de la cocina. | The kitchen light bulb has blown.
+luz | la luz | light; electricity | n | Plural: luces. Se fue la luz: the power went out.
+= Anoche se fue la [[luz]]. | Last night the power went out.
+enchufe | el enchufe | socket; plug | n | Also el contacto in Mexico.
+= ¿Hay un [[enchufe]] cerca? | Is there a socket nearby?
+cargador | el cargador | charger | n
+= Olvidé el [[cargador]] del celular. | I forgot my phone charger.
+horno | el horno | oven | n | El microondas: the microwave.
+= El pastel está en el [[horno]]. | The cake is in the oven.
+cajon | el cajón | drawer | n
+= Las cucharas están en el primer [[cajón]]. | The spoons are in the first drawer.
+estante | el estante | shelf | n | Also el librero (bookcase).
+= Los libros están en el [[estante]]. | The books are on the shelf.
+patio | el patio | yard; patio | n
+= Los niños juegan en el [[patio]]. | The children play in the yard.
+azotea | la azotea | flat roof; rooftop | n | Mexican houses often hang the washing on la azotea.
+= La ropa se seca en la [[azotea]]. | The washing dries on the roof.
+
+## hogar-3 | Repairs and services
+descompuesto | descompuesto | broken; not working | adj | Mexican, for machines. Spain says estropeado.
+= El elevador está [[descompuesto]]. | The lift is out of order.
+arreglar | arreglar | to fix; to repair; to tidy | v
+= ¿Puedes [[arreglar]] la llave del baño? | Can you fix the bathroom tap?
+funcionar | funcionar | to work (a machine) | v
+= El internet no [[funciona]]. | The internet isn't working.
+romper | romper | to break | v | Participle: roto.
+= El niño [[rompió]] un vaso. | The boy broke a glass.
+roto | roto | broken | adj
+= La ventana está [[rota]]. | The window is broken.
+plomero | el plomero / la plomera | plumber | n | Mexican. Spain says fontanero.
+= Llamé al [[plomero]] por la fuga. | I called the plumber about the leak.
+fuga | la fuga | leak | n
+= Hay una [[fuga]] de agua en la cocina. | There's a water leak in the kitchen.
+recibo | el recibo | bill; receipt | n | El recibo de luz: the electricity bill.
+= Ya pagué el [[recibo]] de luz. | I've already paid the electricity bill.
+renta | la renta | rent | n | Mexican. Spain says el alquiler.
+= La [[renta]] sube cada año. | The rent goes up every year.
+vecino | el vecino / la vecina | neighbour | n
+= Mi [[vecina]] tiene tres perros. | My neighbour has three dogs.
+mudarse | mudarse | to move (house) | vrefl
+= Nos [[mudamos]] a Querétaro el año pasado. | We moved to Querétaro last year.
+edificio | el edificio | building | n
+= Vivo en un [[edificio]] de diez pisos. | I live in a ten-storey building.
+elevador | el elevador | lift; elevator | n | Mexican. Spain says el ascensor.
+= El [[elevador]] no funciona. | The lift isn't working.
+
+# compras | Shopping and money
+
+## compras-1 | In the shops
+centro-comercial | el centro comercial | shopping centre; mall | n | Also la plaza in Mexico.
+= Vamos al [[centro comercial]] el sábado. | Let's go to the mall on Saturday.
+tianguis | el tianguis | street market (once a week) | n | Mexican.
+= Los domingos hay [[tianguis]] en mi colonia. | On Sundays there's a street market in my neighbourhood.
+puesto | el puesto | stall; stand; post (job) | n
+= Compro jugo en un [[puesto]] del mercado. | I buy juice at a stall in the market.
+oferta | la oferta | special offer; sale | n | En oferta: on offer.
+= Los zapatos están en [[oferta]]. | The shoes are on special offer.
+descuento | el descuento | discount | n
+= Tiene un veinte por ciento de [[descuento]]. | It has a twenty percent discount.
+probador | el probador | fitting room | n
+= Los [[probadores]] están al fondo. | The fitting rooms are at the back.
+quedar | quedar | to fit; to suit; to be left; to arrange to meet | v | Works like gustar for clothes: me queda grande.
+= Esta camisa me [[queda]] chica. | This shirt is too small for me.
+devolver | devolver | to return; to give back | virr | o → ue: devuelvo.
+= Quiero [[devolver]] esta chamarra. | I'd like to return this jacket.
+ticket | el ticket | receipt (from a till) | n | Also el recibo or la nota.
+= Guarde su [[ticket]] para cambios. | Keep your receipt for exchanges.
+caja | la caja | box; till; checkout | n | Pase a caja: please go to the checkout.
+= Pague en la [[caja]], por favor. | Pay at the checkout, please.
+cola | la cola | queue; line | n | Hacer cola: to queue. Mexico also says la fila.
+= Hay mucha [[cola]] en el banco. | There's a long line at the bank.
+gratis | gratis | free (of charge) | adv
+= La entrada es [[gratis]]. | Entry is free.
+marca | la marca | brand; mark | n
+= ¿De qué [[marca]] es tu celular? | What brand is your phone?
+calidad | la calidad | quality | n
+= Es caro, pero de buena [[calidad]]. | It's expensive, but good quality.
+mostrar | mostrar | to show | virr | o → ue: muestro.
+= ¿Me puede [[mostrar]] otro modelo? | Can you show me another model?
+
+## compras-2 | Clothes and accessories
+abrigo | el abrigo | coat | n
+= En diciembre necesitas un [[abrigo]]. | In December you need a coat.
+bufanda | la bufanda | scarf | n
+= Hace frío; ponte la [[bufanda]]. | It's cold; put your scarf on.
+guantes | los guantes | gloves | n
+= Perdí mis [[guantes]] en el metro. | I lost my gloves on the metro.
+botas | las botas | boots | n
+= Me compré unas [[botas]] vaqueras. | I bought myself some cowboy boots.
+sandalias | las sandalias | sandals | n | Also los huaraches, traditional Mexican leather sandals.
+= En la playa uso [[sandalias]]. | At the beach I wear sandals.
+traje | el traje | suit | n | Traje de baño: swimsuit.
+= Mi papá lleva [[traje]] al trabajo. | My dad wears a suit to work.
+corbata | la corbata | tie | n
+= No me gusta usar [[corbata]]. | I don't like wearing a tie.
+cinturon | el cinturón | belt | n
+= Este [[cinturón]] es de piel. | This belt is leather.
+aretes | los aretes | earrings | n | Mexican. Spain says los pendientes.
+= Mi abuela me regaló unos [[aretes]] de plata. | My grandmother gave me some silver earrings.
+anillo | el anillo | ring | n
+= Le compró un [[anillo]] de compromiso. | He bought her an engagement ring.
+collar | el collar | necklace; collar | n
+= Ese [[collar]] es de jade. | That necklace is jade.
+paraguas | el paraguas | umbrella | n | Same in the plural: los paraguas.
+= Lleva el [[paraguas]]; va a llover. | Take the umbrella; it's going to rain.
+ropa-interior | la ropa interior | underwear | n
+= Empaqué [[ropa interior]] para cinco días. | I packed underwear for five days.
+algodon | el algodón | cotton | n
+= Es una playera de [[algodón]]. | It's a cotton T-shirt.
+lana | la lana | wool; money (Mexican slang) | n | In Mexico lana also means money: no tengo lana.
+= No tengo [[lana]] para salir este fin. | I don't have money to go out this weekend.
+de-moda | de moda | in fashion | exp | Pasado de moda: out of fashion.
+= Ese color está muy [[de moda]]. | That colour is very fashionable.
+
+## dinero | Money and the bank
+cajero | el cajero / la cajera | cashier; ATM | n | El cajero (automático) is the cash machine.
+= Saqué dinero del [[cajero]]. | I took money out of the ATM.
+cuenta-banco | la cuenta de banco | bank account | n | Also la cuenta bancaria.
+= Quiero abrir una [[cuenta]] de ahorros. | I want to open a savings account.
+sacar | sacar | to take out; to get (a grade); to withdraw | v | c → qu before e: saqué.
+= Tengo que [[sacar]] dinero. | I have to take out some money.
+depositar | depositar | to deposit; to pay in | v
+= [[Deposité]] la renta en su cuenta. | I paid the rent into his account.
+transferencia | la transferencia | bank transfer | n
+= Te hago una [[transferencia]] ahorita. | I'll send you a transfer right now.
+prestar | prestar | to lend | v | Pedir prestado: to borrow.
+= ¿Me [[prestas]] cien pesos? | Can you lend me a hundred pesos?
+deber | deber | to owe; must | v
+= Te [[debo]] doscientos pesos. | I owe you two hundred pesos.
+billete | el billete | banknote; bill | n | In Mexico not used for tickets (that's el boleto).
+= Solo tengo un [[billete]] de quinientos. | I only have a five-hundred note.
+moneda | la moneda | coin; currency | n
+= ¿Tienes [[monedas]] para el estacionamiento? | Do you have coins for the parking?
+dolar | el dólar | dollar | n
+= ¿A cuánto está el [[dólar]] hoy? | What's the dollar rate today?
+tarjeta-credito | la tarjeta de crédito | credit card | n | De débito: debit.
+= Pagué con [[tarjeta de crédito]]. | I paid by credit card.
+ahorros | los ahorros | savings | n
+= Gasté todos mis [[ahorros]] en el viaje. | I spent all my savings on the trip.
+cobrar | cobrar | to charge; to get paid | v
+= ¿Cuánto [[cobra]] por la consulta? | How much do you charge for the appointment?
+
+# cocina | Food and cooking
+
+## cocina-1 | In the kitchen
+ingrediente | el ingrediente | ingredient | n
+= ¿Qué [[ingredientes]] necesitas? | What ingredients do you need?
+preparar | preparar | to prepare; to make | v
+= Mi abuela [[preparó]] tamales para todos. | My grandmother made tamales for everyone.
+cortar | cortar | to cut | v
+= [[Corta]] la cebolla en cuadritos. | Cut the onion into small cubes.
+picar | picar | to chop; to be spicy; to sting | v | Mexican: ¿pica? asks if it's spicy.
+= Hay que [[picar]] el cilantro. | You have to chop the coriander.
+freir | freír | to fry | virr | Participle: frito.
+= [[Fríe]] las tortillas en aceite. | Fry the tortillas in oil.
+hervir | hervir | to boil | virr | e → ie: hierve.
+= El agua está [[hirviendo]]. | The water is boiling.
+mezclar | mezclar | to mix | v
+= [[Mezcla]] la harina con los huevos. | Mix the flour with the eggs.
+agregar | agregar | to add | v | g → gu before e: agregué. Also añadir.
+= [[Agrega]] un poco de sal. | Add a little salt.
+calentar | calentar | to heat; to warm up | virr | e → ie: caliento.
+= [[Calienta]] las tortillas en el comal. | Warm the tortillas on the griddle.
+probar | probar | to taste; to try | virr | o → ue: pruebo.
+= [[Prueba]] la salsa. ¿Está bien de sal? | Taste the salsa. Does it have enough salt?
+olla | la olla | pot; saucepan | n
+= Los frijoles están en la [[olla]]. | The beans are in the pot.
+sarten | el sartén | frying pan | n | Masculine in Mexico; feminine (la sartén) in Spain.
+= Calienta el aceite en el [[sartén]]. | Heat the oil in the frying pan.
+aceite | el aceite | oil | n
+= Usa poco [[aceite]]. | Use a little oil.
+harina | la harina | flour | n
+= Las tortillas de [[harina]] son típicas del norte. | Flour tortillas are typical of the north.
+crudo | crudo | raw | adj
+= El pescado del ceviche está [[crudo]]. | The fish in ceviche is raw.
+
+## cocina-2 | More food
+mariscos | los mariscos | seafood; shellfish | n
+= En Veracruz comimos [[mariscos]]. | In Veracruz we ate seafood.
+camaron | el camarón | prawn; shrimp | n | Mexican. Spain says la gamba.
+= Me encantan los tacos de [[camarón]]. | I love shrimp tacos.
+puerco | el puerco | pork; pig | n | Mexican for the meat. Also el cerdo.
+= Las carnitas son de [[puerco]]. | Carnitas are made of pork.
+res | la res | beef | n | Carne de res: beef.
+= Prefiero la carne de [[res]]. | I prefer beef.
+jamon | el jamón | ham | n
+= Una torta de [[jamón]], por favor. | A ham torta, please.
+tamal | el tamal | tamale | n | Plural: tamales.
+= Desayunamos [[tamales]] y atole. | We had tamales and atole for breakfast.
+tortilleria | la tortillería | tortilla shop | n
+= Compra un kilo en la [[tortillería]]. | Buy a kilo at the tortilla shop.
+pastel | el pastel | cake | n | Mexican. Spain says la tarta.
+= Hice un [[pastel]] de chocolate. | I made a chocolate cake.
+dulce | el dulce | sweet; candy | n | Also an adjective: sweet.
+= Los niños comen muchos [[dulces]]. | The children eat lots of sweets.
+helado | el helado | ice cream | n | Also la nieve in Mexico (a sorbet-like ice cream).
+= Un [[helado]] de vainilla, por favor. | A vanilla ice cream, please.
+galleta | la galleta | biscuit; cookie | n
+= Compré [[galletas]] para el café. | I bought cookies for the coffee.
+cereal | el cereal | cereal | n
+= Los niños desayunan [[cereal]]. | The children have cereal for breakfast.
+mantequilla | la mantequilla | butter | n
+= Pan con [[mantequilla]] y mermelada. | Bread with butter and jam.
+cacahuate | el cacahuate | peanut | n | Mexican. Spain says el cacahuete.
+= Soy alérgico a los [[cacahuates]]. | I'm allergic to peanuts.
+botana | la botana | snack; appetizer | n | Mexican. Spain says la tapa.
+= Trajeron [[botana]] con las cervezas. | They brought snacks with the beers.
+
+## cocina-3 | Tastes and eating out
+sabor | el sabor | taste; flavour | n
+= ¿De qué [[sabor]] quieres el agua? | What flavour do you want the agua fresca?
+saber-a | saber a | to taste of | exp
+= Esta sopa [[sabe a]] limón. | This soup tastes of lime.
+dulce-adj | dulce | sweet | adj
+= El pan [[dulce]] es mi favorito. | Sweet bread is my favourite.
+salado | salado | salty | adj
+= La sopa está muy [[salada]]. | The soup is very salty.
+amargo | amargo | bitter | adj
+= El café sin azúcar es [[amargo]]. | Coffee without sugar is bitter.
+acido | ácido | sour | adj
+= El limón es muy [[ácido]]. | Lime is very sour.
+delicioso | delicioso | delicious | adj
+= El pozole estuvo [[delicioso]]. | The pozole was delicious.
+lleno | lleno | full | adj | Also of places: el metro va lleno.
+= Ya no quiero más, estoy [[lleno]]. | I don't want any more, I'm full.
+vacio | vacío | empty | adj
+= El refri está [[vacío]]. | The fridge is empty.
+pedir | pedir | to ask for; to order (food) | virr | e → i: pido, pidió.
+= ¿Qué vas a [[pedir]]? | What are you going to order?
+para-llevar | para llevar | to take away; to go | exp | Para comer aquí: to eat in.
+= Dos tacos [[para llevar]], por favor. | Two tacos to go, please.
+fonda | la fonda | small family restaurant | n | Mexican.
+= Comemos en una [[fonda]] cerca de la oficina. | We eat at a small restaurant near the office.
+taqueria | la taquería | taco restaurant; taco stand | n
+= Esa [[taquería]] abre hasta las tres de la mañana. | That taco place is open until three in the morning.
+postre | el postre | dessert | n
+= De [[postre]] hay flan. | For dessert there's flan.
+plato-fuerte | el plato fuerte | main course | n
+= De [[plato fuerte]] pedí enchiladas. | For my main course I ordered enchiladas.
+vegetariano | vegetariano | vegetarian | adj
+= ¿Tienen platos [[vegetarianos]]? | Do you have vegetarian dishes?
+
+# ciudad | Town and traffic
+
+## ciudad-1 | Driving and traffic
+trafico | el tráfico | traffic | n | Also el tránsito.
+= Hay mucho [[tráfico]] en Periférico. | There's a lot of traffic on the Periférico.
+semaforo | el semáforo | traffic light | n
+= Da vuelta en el segundo [[semáforo]]. | Turn at the second traffic light.
+estacionamiento | el estacionamiento | car park; parking | n | Mexican. Spain says el aparcamiento.
+= El [[estacionamiento]] cuesta veinte pesos la hora. | Parking costs twenty pesos an hour.
+estacionarse | estacionarse | to park | vrefl | Mexican. Spain says aparcar.
+= No te puedes [[estacionar]] aquí. | You can't park here.
+gasolina | la gasolina | petrol; gas | n | La gasolinera: the petrol station.
+= Hay que poner [[gasolina]]. | We need to get petrol.
+licencia | la licencia | (driving) licence | n | Mexican: licencia de manejo. Spain says el carné de conducir.
+= ¿Tienes [[licencia]] de manejo? | Do you have a driving licence?
+multa | la multa | fine; ticket | n
+= Me pusieron una [[multa]] por estacionarme mal. | I got a ticket for parking badly.
+accidente | el accidente | accident | n
+= Hubo un [[accidente]] en la carretera. | There was an accident on the highway.
+carretera | la carretera | road; highway | n
+= La [[carretera]] a Acapulco es muy bonita. | The road to Acapulco is very pretty.
+tope | el tope | speed bump | n | Mexican, and everywhere on Mexican roads.
+= Cuidado con el [[tope]]. | Watch out for the speed bump.
+cruzar | cruzar | to cross | v | z → c before e: crucé.
+= [[Cruza]] la calle con cuidado. | Cross the street carefully.
+seguir | seguir | to follow; to carry on | virr | e → i: sigo, sigue.
+= [[Sigue]] derecho hasta el parque. | Carry on straight to the park.
+dar-vuelta | dar vuelta | to turn | exp | Mexican. Spain says girar.
+= [[Da vuelta]] a la derecha en la esquina. | Turn right at the corner.
+peaton | el peatón | pedestrian | n
+= Hay que respetar a los [[peatones]]. | You have to respect pedestrians.
+banqueta | la banqueta | pavement; sidewalk | n | Mexican. Spain says la acera.
+= Camina por la [[banqueta]]. | Walk on the pavement.
+puente-peatonal | el puente peatonal | footbridge | n
+= Usa el [[puente peatonal]] para cruzar. | Use the footbridge to cross.
+
+## ciudad-2 | Places and services
+oficina-de-correos | la oficina de correos | post office | n | Often just el correo.
+= Voy a la [[oficina de correos]] a mandar un paquete. | I'm going to the post office to send a parcel.
+paquete | el paquete | parcel; package | n
+= Me llegó un [[paquete]] de Amazon. | A parcel from Amazon arrived for me.
+carta | la carta | letter; menu (restaurant) | n
+= Le escribí una [[carta]] a mi abuela. | I wrote a letter to my grandmother.
+sobre | el sobre | envelope | n | Also a preposition: on, about.
+= Pon la carta en el [[sobre]]. | Put the letter in the envelope.
+panaderia | la panadería | bakery | n
+= La [[panadería]] abre a las seis. | The bakery opens at six.
+papeleria | la papelería | stationery shop | n
+= Compré el cuaderno en la [[papelería]]. | I bought the notebook at the stationery shop.
+lavanderia | la lavandería | laundrette; laundry | n
+= Llevo la ropa a la [[lavandería]]. | I take my clothes to the laundry.
+estetica | la estética | hair salon | n | Mexican.
+= Voy a la [[estética]] a cortarme el pelo. | I'm going to the salon to get my hair cut.
+taller | el taller | workshop; garage (for repairs) | n
+= Mi carro está en el [[taller]]. | My car is at the garage.
+gasolinera | la gasolinera | petrol station | n
+= Hay una [[gasolinera]] en la salida del pueblo. | There's a petrol station on the way out of town.
+tiendita | la tiendita | corner shop | n | Mexican. Chains like Oxxo are everywhere.
+= Voy a la [[tiendita]] por unos refrescos. | I'm going to the corner shop for some sodas.
+estadio | el estadio | stadium | n
+= El [[estadio]] estaba lleno. | The stadium was full.
+teatro | el teatro | theatre | n
+= Fuimos al [[teatro]] el sábado. | We went to the theatre on Saturday.
+municipio | el municipio | town hall; municipality | n | Also la presidencia municipal in Mexico.
+= Hay que pagar el permiso en el [[municipio]]. | You have to pay for the permit at the town hall.
+embajada | la embajada | embassy | n
+= Fui a la [[embajada]] por mi visa. | I went to the embassy for my visa.
+barrio | el barrio | neighbourhood; district | n | In Mexico also la colonia.
+= Es un [[barrio]] muy tranquilo. | It's a very quiet neighbourhood.
+
+# naturaleza | Nature and weather
+
+## naturaleza-1 | Weather
+nevar | nevar | to snow | virr | e → ie: nieva.
+= En el norte a veces [[nieva]]. | In the north it sometimes snows.
+nieve | la nieve | snow | n | In Mexico also a kind of sorbet.
+= Nunca he visto la [[nieve]]. | I've never seen snow.
+tormenta | la tormenta | storm | n
+= Anoche hubo una [[tormenta]] muy fuerte. | Last night there was a very strong storm.
+huracan | el huracán | hurricane | n
+= El [[huracán]] llegó a la costa de Guerrero. | The hurricane reached the Guerrero coast.
+temblor | el temblor | earthquake; tremor | n | Mexican for a small or medium one; a big one is un terremoto or un sismo.
+= ¿Sentiste el [[temblor]] anoche? | Did you feel the earthquake last night?
+calor | el calor | heat | n
+= No aguanto este [[calor]]. | I can't stand this heat.
+frio-n | el frío | cold | n
+= Hace un [[frío]] terrible. | It's terribly cold.
+humedo | húmedo | humid; damp | adj
+= Veracruz es muy [[húmedo]]. | Veracruz is very humid.
+seco | seco | dry | adj
+= El clima de Monterrey es [[seco]]. | Monterrey's climate is dry.
+fresco | fresco | cool; fresh | adj | Hace fresco: it's cool.
+= En la mañana hace [[fresco]]. | It's cool in the morning.
+pronostico | el pronóstico | forecast | n
+= El [[pronóstico]] dice que va a llover. | The forecast says it's going to rain.
+temporada-de-lluvias | la temporada de lluvias | rainy season | n | From about June to October in most of Mexico.
+= En la [[temporada de lluvias]] llueve cada tarde. | In the rainy season it rains every afternoon.
+## naturaleza-2 | Landscapes and animals
+bosque | el bosque | forest; woods | n
+= Caminamos por el [[bosque]]. | We walked through the forest.
+selva | la selva | jungle; rainforest | n
+= Las ruinas están en medio de la [[selva]]. | The ruins are in the middle of the jungle.
+desierto | el desierto | desert | n
+= El [[desierto]] de Sonora es enorme. | The Sonoran desert is huge.
+volcan | el volcán | volcano | n
+= El Popocatépetl es un [[volcán]] activo. | Popocatépetl is an active volcano.
+isla | la isla | island | n
+= Fuimos en barco a la [[isla]]. | We went to the island by boat.
+cerro | el cerro | hill | n
+= Subimos al [[cerro]] para ver la ciudad. | We climbed the hill to see the city.
+cascada | la cascada | waterfall | n
+= La [[cascada]] tiene agua azul. | The waterfall has blue water.
+arena | la arena | sand | n
+= La [[arena]] estaba muy caliente. | The sand was very hot.
+ola | la ola | wave | n
+= Hoy hay [[olas]] muy grandes. | There are very big waves today.
+planta | la planta | plant; floor (of a building) | n
+= Mi mamá tiene muchas [[plantas]]. | My mom has lots of plants.
+vaca | la vaca | cow | n
+= Hay [[vacas]] en el campo. | There are cows in the field.
+caballo | el caballo | horse | n
+= ¿Sabes montar a [[caballo]]? | Can you ride a horse?
+pez | el pez | fish (alive) | n | Plural: peces. As food: el pescado.
+= Hay [[peces]] de colores en el río. | There are colourful fish in the river.
+tortuga | la tortuga | turtle; tortoise | n
+= Las [[tortugas]] llegan a la playa en la noche. | The turtles come up the beach at night.
+mosco | el mosco | mosquito; fly | n | Mexican. Also el mosquito.
+= Hay muchos [[moscos]] en la selva. | There are lots of mosquitoes in the jungle.
+naturaleza | la naturaleza | nature | n
+= Me encanta estar en la [[naturaleza]]. | I love being in nature.
+medio-ambiente | el medio ambiente | environment | n
+= Hay que cuidar el [[medio ambiente]]. | We have to look after the environment.
+reciclar | reciclar | to recycle | v
+= En mi casa [[reciclamos]] el plástico. | At home we recycle plastic.
+
+# tecnologia | Technology and media
+
+## tecnologia-1 | Phones and the internet
+internet | el internet | internet | n | In Mexico usually masculine with the article: el internet.
+= No hay [[internet]] en la casa. | There's no internet at home.
+red | la red | network; net | n | Las redes sociales: social media.
+= Lo vi en las [[redes]] sociales. | I saw it on social media.
+aplicacion | la aplicación | app | n | Also la app.
+= Descarga la [[aplicación]] del banco. | Download the bank's app.
+descargar | descargar | to download | v
+= [[Descargué]] la película. | I downloaded the film.
+contrasena | la contraseña | password | n
+= Olvidé mi [[contraseña]]. | I forgot my password.
+pantalla | la pantalla | screen | n
+= Se rompió la [[pantalla]] del celular. | My phone screen broke.
+bateria | la batería | battery | n
+= Tengo poca [[batería]]. | My battery is low.
+cargar | cargar | to charge; to carry; to load | v
+= Necesito [[cargar]] el celular. | I need to charge my phone.
+llamada | la llamada | call | n
+= Tienes tres [[llamadas]] perdidas. | You have three missed calls.
+colgar | colgar | to hang up; to hang | virr | o → ue: cuelgo.
+= No me [[cuelgues]]. | Don't hang up on me.
+pagina | la página | page; website | n | Página web: website.
+= Busca en la [[página]] del museo. | Look on the museum's website.
+correo-electronico | el correo electrónico | email | n | Also el mail or el email.
+= Mándame un [[correo electrónico]]. | Send me an email.
+compartir | compartir | to share | v
+= [[Comparto]] departamento con dos amigos. | I share an apartment with two friends.
+subir | subir | to go up; to upload; to get on (a bus) | v
+= [[Subí]] las fotos del viaje. | I uploaded the photos from the trip.
+bajar | bajar | to go down; to get off; to download | v
+= [[Bajamos]] del camión en el centro. | We got off the bus downtown.
+apagar | apagar | to turn off; to put out | v
+= [[Apaga]] la luz, por favor. | Turn off the light, please.
+prender | prender | to turn on; to light | v | Mexican. Spain says encender.
+= [[Prende]] la tele, ya va a empezar el partido. | Turn on the TV, the match is about to start.
+
+## tecnologia-2 | News and media
+noticia | la noticia | piece of news | n | Las noticias: the news.
+= Vi las [[noticias]] en la tele. | I watched the news on TV.
+periodico | el periódico | newspaper | n
+= Mi abuelo lee el [[periódico]] todas las mañanas. | My grandfather reads the newspaper every morning.
+revista | la revista | magazine | n
+= Compré una [[revista]] en el aeropuerto. | I bought a magazine at the airport.
+radio | la radio | radio | n | Mexico often says el radio for the device.
+= Escucho la [[radio]] en el carro. | I listen to the radio in the car.
+programa | el programa | programme; program | n | Masculine.
+= Es mi [[programa]] favorito. | It's my favourite programme.
+serie | la serie | series | n
+= Estoy viendo una [[serie]] coreana. | I'm watching a Korean series.
+canal | el canal | channel; canal | n
+= ¿En qué [[canal]] pasan el partido? | Which channel is the match on?
+articulo | el artículo | article | n
+= Leí un [[artículo]] sobre la contaminación. | I read an article about pollution.
+
+# estudios | School and studies
+
+## estudios-1 | School
+primaria | la primaria | primary school | n | Then la secundaria (12–15) and la prepa (15–18) in Mexico.
+= Mi hija está en tercero de [[primaria]]. | My daughter is in third grade of primary school.
+secundaria | la secundaria | secondary school (ages 12–15) | n
+= Entré a la [[secundaria]] a los doce años. | I started secondary school at twelve.
+prepa | la prepa | high school (ages 15–18) | n | Short for la preparatoria. Mexican.
+= Mi hermano termina la [[prepa]] este año. | My brother finishes high school this year.
+carrera | la carrera | university degree; career; race | n
+= Estudio la [[carrera]] de medicina. | I'm studying medicine at university.
+materia | la materia | (school) subject | n | Mexican. Spain says la asignatura.
+= Mi [[materia]] favorita es historia. | My favourite subject is history.
+calificacion | la calificación | mark; grade | n
+= Saqué buena [[calificación]] en el examen. | I got a good grade in the exam.
+aprobar | aprobar | to pass (an exam) | virr | o → ue: apruebo. Mexico also says pasar.
+= [[Aprobé]] el examen de manejo. | I passed my driving test.
+reprobar | reprobar | to fail (an exam) | virr | Mexican. Spain says suspender.
+= [[Reprobé]] matemáticas. | I failed maths.
+salon | el salón | classroom; hall | n | Mexican: el salón de clases.
+= El [[salón]] está en el segundo piso. | The classroom is on the second floor.
+pizarron | el pizarrón | board (in a classroom) | n | Mexican. Spain says la pizarra.
+= La maestra escribe en el [[pizarrón]]. | The teacher writes on the board.
+diccionario | el diccionario | dictionary | n
+= Busca la palabra en el [[diccionario]]. | Look the word up in the dictionary.
+explicar | explicar | to explain | v | c → qu before e: expliqué.
+= ¿Me puedes [[explicar]] esto? | Can you explain this to me?
+practicar | practicar | to practise | v
+= [[Practico]] español con mis vecinos. | I practise Spanish with my neighbours.
+error | el error | mistake; error | n
+= Cometí muchos [[errores]] en el examen. | I made lots of mistakes in the exam.
+curso | el curso | course; school year | n
+= Hice un [[curso]] de cocina. | I did a cooking course.
+beca | la beca | scholarship; grant | n
+= Ganó una [[beca]] para estudiar en España. | She won a scholarship to study in Spain.
+
+## estudios-2 | Subjects
+matematicas | las matemáticas | mathematics | n | Also las mate.
+= Las [[matemáticas]] son difíciles para mí. | Maths is hard for me.
+historia | la historia | history; story | n
+= Me gusta la [[historia]] de México. | I like Mexican history.
+ciencia | la ciencia | science | n
+= Mi hijo quiere estudiar [[ciencias]]. | My son wants to study science.
+arte | el arte | art | n | Masculine in the singular (el arte moderno), usually feminine in the plural (las artes).
+= Me interesa mucho el [[arte]] moderno. | I'm very interested in modern art.
+geografia | la geografía | geography | n
+= En [[geografía]] estudiamos los ríos de México. | In geography we're studying Mexico's rivers.
+lengua | la lengua | language; tongue | n
+= El náhuatl es una [[lengua]] indígena. | Nahuatl is an indigenous language.
+literatura | la literatura | literature | n
+= Leemos [[literatura]] mexicana en clase. | We read Mexican literature in class.
+educacion-fisica | la educación física | PE; physical education | n
+= Tenemos [[educación física]] los lunes. | We have PE on Mondays.
+quimica | la química | chemistry | n
+= El examen de [[química]] es mañana. | The chemistry exam is tomorrow.
+
+# ocio | Free time
+
+## ocio-1 | Sports
+partido | el partido | match; game | n
+= Vimos el [[partido]] en un bar. | We watched the match in a bar.
+equipo | el equipo | team; equipment | n
+= ¿Le vas a algún [[equipo]]? | Do you support any team?
+irle-a | irle a | to support (a team) | exp | Mexican: ¿A quién le vas? Le voy a las Chivas.
+= Yo [[le voy a]] los Tigres. | I support Tigres.
+jugador | el jugador / la jugadora | player | n
+= Es el mejor [[jugador]] del equipo. | He's the best player on the team.
+empatar | empatar | to draw; to tie | v
+= [[Empataron]] dos a dos. | They drew two all.
+gol | el gol | goal | n
+= ¡Qué [[gol]] tan bonito! | What a beautiful goal!
+beisbol | el béisbol | baseball | n | Very popular in the north and on the coasts.
+= En Sonora se juega mucho [[béisbol]]. | Baseball is played a lot in Sonora.
+basquetbol | el básquetbol | basketball | n | Also el básquet.
+= Juego [[básquetbol]] los martes. | I play basketball on Tuesdays.
+lucha-libre | la lucha libre | Mexican wrestling | n
+= Fuimos a ver [[lucha libre]] a la Arena México. | We went to see wrestling at Arena México.
+entrenar | entrenar | to train | v
+= [[Entreno]] cuatro veces a la semana. | I train four times a week.
+bicicleta-andar | andar en bicicleta | to ride a bike | exp | Mexican. Spain says montar en bici.
+= Me gusta [[andar en bicicleta]] los domingos. | I like riding my bike on Sundays.
+pelota | la pelota | ball | n | Also el balón for football.
+= Los niños juegan con una [[pelota]]. | The children are playing with a ball.
+cancha | la cancha | court; pitch | n | Latin American. Spain says la pista or el campo.
+= Hay una [[cancha]] de fútbol en el parque. | There's a football pitch in the park.
+
+## ocio-2 | Hobbies and going out
+pasatiempo | el pasatiempo | hobby; pastime | n
+= Mi [[pasatiempo]] favorito es la fotografía. | My favourite hobby is photography.
+pintar | pintar | to paint | v
+= Mi abuela [[pinta]] paisajes. | My grandmother paints landscapes.
+dibujar | dibujar | to draw | v
+= Mi hijo [[dibuja]] muy bien. | My son draws very well.
+tocar-instrumento | tocar la guitarra | to play the guitar | exp
+= Mi papá sabe [[tocar la guitarra]]. | My dad can play the guitar.
+cancion | la canción | song | n
+= Esta [[canción]] es de Juan Gabriel. | This song is by Juan Gabriel.
+concierto | el concierto | concert | n
+= Fuimos a un [[concierto]] en el Foro Sol. | We went to a concert at Foro Sol.
+exposicion | la exposición | exhibition | n
+= Hay una [[exposición]] de Frida en el museo. | There's a Frida exhibition at the museum.
+pasear | pasear | to go for a walk; to stroll | v
+= Los domingos [[paseamos]] por el centro. | On Sundays we stroll around the centre.
+divertirse | divertirse | to have fun | vrefl | e → ie: me divierto; preterite se divirtió.
+= Nos [[divertimos]] mucho en la fiesta. | We had a lot of fun at the party.
+aburrirse | aburrirse | to get bored | vrefl
+= Me [[aburro]] los domingos. | I get bored on Sundays.
+invitar | invitar | to invite; to treat (pay for) | v | Te invito: it's on me.
+= Te [[invito]] a cenar. | Let me take you to dinner.
+juego | el juego | game | n
+= Jugamos un [[juego]] de mesa. | We played a board game.
+videojuego | el videojuego | video game | n
+= Mi hijo juega [[videojuegos]] todo el día. | My son plays video games all day.
+salir-con | salir con | to go out with | exp
+= Esta noche [[salgo con]] mis amigos. | Tonight I'm going out with my friends.
+antro | el antro | nightclub; bar | n | Mexican, informal.
+= Fuimos a un [[antro]] en Polanco. | We went to a club in Polanco.
+boliche | el boliche | bowling | n | Mexican.
+= Jugamos [[boliche]] el viernes. | We went bowling on Friday.
+
+# celebraciones | Celebrations and relationships
+
+## celebraciones-1 | Parties and holidays
+celebrar | celebrar | to celebrate | v
+= [[Celebramos]] el cumpleaños de mi abuela. | We celebrated my grandmother's birthday.
+festejar | festejar | to celebrate | v | Very common in Mexico.
+= Vamos a [[festejar]] tu graduación. | We're going to celebrate your graduation.
+boda | la boda | wedding | n
+= La [[boda]] fue en una hacienda. | The wedding was at a hacienda.
+bautizo | el bautizo | christening | n
+= Mañana es el [[bautizo]] de mi sobrino. | Tomorrow is my nephew's christening.
+quinceanera | los quince años | girl's fifteenth-birthday party | n | Also la quinceañera, the girl herself.
+= Fui a los [[quince años]] de mi prima. | I went to my cousin's fifteenth-birthday party.
+posada | la posada | Christmas party (Dec. 16–24) | n | Mexican: las posadas, with piñatas and ponche.
+= En la [[posada]] rompimos una piñata. | At the posada we broke a piñata.
+navidad | la Navidad | Christmas | n
+= En [[Navidad]] cenamos bacalao. | At Christmas we have salt cod for dinner.
+ano-nuevo | el Año Nuevo | New Year | n
+= Comemos doce uvas en [[Año Nuevo]]. | We eat twelve grapes at New Year.
+dia-festivo | el día festivo | public holiday | n
+= El lunes es [[día festivo]]. | Monday is a public holiday.
+felicitar | felicitar | to congratulate | v
+= Te [[felicito]] por tu nuevo trabajo. | Congratulations on your new job.
+felicidades | ¡felicidades! | congratulations!; happy birthday! | int
+= ¡[[Felicidades]]! ¿Cuántos cumples? | Happy birthday! How old are you?
+cumplir | cumplir | to turn (an age); to keep (a promise) | v
+= Mi hijo [[cumplió]] diez años. | My son turned ten.
+invitado | el invitado / la invitada | guest | n
+= Había cien [[invitados]] en la boda. | There were a hundred guests at the wedding.
+invitacion | la invitación | invitation | n
+= Recibí la [[invitación]] a la boda. | I received the wedding invitation.
+brindar | brindar | to toast; to offer | v
+= Vamos a [[brindar]] por los novios. | Let's toast the bride and groom.
+regalar | regalar | to give (as a present) | v
+= Me [[regalaron]] un reloj. | They gave me a watch.
+
+## celebraciones-2 | Relationships
+pareja | la pareja | partner; couple | n | Always feminine, for a man or a woman.
+= Mi [[pareja]] es de Chihuahua. | My partner is from Chihuahua.
+casarse | casarse | to get married | vrefl | Casarse con: to marry.
+= Se [[casaron]] en diciembre. | They got married in December.
+divorciarse | divorciarse | to get divorced | vrefl
+= Mis papás se [[divorciaron]] hace años. | My parents got divorced years ago.
+divorciado | divorciado | divorced | adj
+= Mi tío está [[divorciado]]. | My uncle is divorced.
+enamorarse | enamorarse | to fall in love | vrefl | Enamorarse de: to fall in love with.
+= Se [[enamoró]] de una chica de Puebla. | He fell in love with a girl from Puebla.
+besar | besar | to kiss | v | Un beso: a kiss.
+= La [[besó]] en la mejilla. | He kissed her on the cheek.
+abrazar | abrazar | to hug | v | Un abrazo: a hug.
+= Mi abuela me [[abrazó]] muy fuerte. | My grandmother hugged me tight.
+conocerse | conocerse | to meet (each other) | vrefl
+= Nos [[conocimos]] en la universidad. | We met at university.
+llevarse-bien | llevarse bien | to get on well | exp | Llevarse mal: to get on badly.
+= Me [[llevo bien]] con mis suegros. | I get on well with my in-laws.
+pelearse | pelearse | to fight; to argue | vrefl
+= Mis hermanos se [[pelean]] todo el tiempo. | My brothers argue all the time.
+suegro | el suegro / la suegra | father-in-law; mother-in-law | n
+= Mi [[suegra]] cocina delicioso. | My mother-in-law cooks wonderfully.
+cunado | el cuñado / la cuñada | brother-in-law; sister-in-law | n
+= Mi [[cuñado]] trabaja en Monterrey. | My brother-in-law works in Monterrey.
+gemelo | el gemelo / la gemela | twin | n | Also el cuate in Mexico.
+= Mis primas son [[gemelas]]. | My cousins are twins.
+amistad | la amistad | friendship | n
+= Nuestra [[amistad]] es muy importante para mí. | Our friendship is very important to me.
+juntos | juntos | together | adj | Feminine: juntas.
+= Vivimos [[juntos]] desde hace dos años. | We've lived together for two years.
+
+# sentimientos | Feelings and character
+
+## sentimientos-1 | How you feel
+preocupado | preocupado | worried | adj
+= Estoy [[preocupada]] por mi mamá. | I'm worried about my mom.
+preocuparse | preocuparse | to worry | vrefl | No te preocupes: don't worry.
+= No te [[preocupes]], todo va a salir bien. | Don't worry, everything will be fine.
+asustado | asustado | scared; frightened | adj
+= El perro está [[asustado]] por los cohetes. | The dog is frightened by the fireworks.
+miedo | el miedo | fear | n | Tener miedo: to be afraid. Me da miedo: it scares me.
+= Me dan [[miedo]] las arañas. | Spiders scare me.
+sorprendido | sorprendido | surprised | adj
+= Me quedé muy [[sorprendido]] con la noticia. | I was very surprised by the news.
+sorpresa | la sorpresa | surprise | n
+= ¡Qué [[sorpresa]]! No te esperaba. | What a surprise! I wasn't expecting you.
+orgulloso | orgulloso | proud | adj
+= Estoy muy [[orgulloso]] de ti. | I'm very proud of you.
+celoso | celoso | jealous | adj
+= Su novio es muy [[celoso]]. | Her boyfriend is very jealous.
+emocionado | emocionado | excited | adj | Not "emotional" in the English sense.
+= Los niños están [[emocionados]] por el viaje. | The children are excited about the trip.
+tranquilo | tranquilo | calm; quiet; relaxed | adj | ¡Tranquilo!: calm down!
+= Es un pueblo muy [[tranquilo]]. | It's a very quiet village.
+harto | harto | fed up | adj | Estar harto de: to be fed up with.
+= Estoy [[harta]] del tráfico. | I'm fed up with the traffic.
+extranar | extrañar | to miss (someone or something) | v | Mexican. Spain says echar de menos.
+= [[Extraño]] mucho a mi familia. | I miss my family a lot.
+llorar | llorar | to cry | v
+= El bebé [[lloró]] toda la noche. | The baby cried all night.
+reir | reír | to laugh | virr | río, ríes, ríe; reírse de: to laugh at.
+= Nos [[reímos]] mucho con sus chistes. | We laughed a lot at his jokes.
+sonreir | sonreír | to smile | virr
+= Siempre [[sonríe]] cuando te ve. | She always smiles when she sees you.
+odiar | odiar | to hate | v
+= [[Odio]] levantarme temprano. | I hate getting up early.
+molestar | molestar | to bother; to annoy | v | Works like gustar: me molesta el ruido.
+= Me [[molesta]] el ruido de la calle. | The street noise bothers me.
+interesar | interesar | to interest | v | Works like gustar.
+= Me [[interesa]] la historia de México. | I'm interested in Mexican history.
+
+## sentimientos-2 | What people are like
+educado | educado | polite; well-mannered | adj | A false friend: not "educated" (that's culto or preparado).
+= Tus hijos son muy [[educados]]. | Your children are very polite.
+grosero | grosero | rude | adj | Una grosería: a swear word or a rude act.
+= No seas [[grosero]] con tu hermana. | Don't be rude to your sister.
+honesto | honesto | honest | adj
+= Es una persona muy [[honesta]]. | She's a very honest person.
+generoso | generoso | generous | adj
+= Mi abuelo es muy [[generoso]]. | My grandfather is very generous.
+egoista | egoísta | selfish | adj | Same for men and women.
+= No seas [[egoísta]], comparte con tu hermano. | Don't be selfish, share with your brother.
+flojo | flojo | lazy | adj | Mexican. Elsewhere perezoso.
+= Mi hermano es muy [[flojo]]; no hace nada. | My brother is really lazy; he does nothing.
+paciente-adj | paciente | patient | adj
+= La maestra es muy [[paciente]]. | The teacher is very patient.
+creativo | creativo | creative | adj
+= Mi hija es muy [[creativa]]. | My daughter is very creative.
+sociable | sociable | sociable; outgoing | adj
+= Es muy [[sociable]]; tiene muchos amigos. | He's very outgoing; he has lots of friends.
+callado | callado | quiet (person) | adj
+= Mi papá es muy [[callado]]. | My dad is very quiet.
+chistoso | chistoso | funny | adj | Mexican. Also gracioso.
+= Tu tío es muy [[chistoso]]. | Your uncle is really funny.
+valiente | valiente | brave | adj
+= Fue muy [[valiente]]. | He was very brave.
+raro | raro | strange; rare | adj
+= ¡Qué [[raro]]! No contesta el teléfono. | How strange! She's not answering the phone.
+caracter | el carácter | character; temper | n | Plural: caracteres. Tener mal carácter: to be bad-tempered.
+= Tiene muy buen [[carácter]]. | She's very good-natured.
+
+# tiempo | Time words
+
+## tiempo-1 | Talking about the past
+anoche | anoche | last night | adv
+= [[Anoche]] cenamos en casa de mis papás. | Last night we had dinner at my parents'.
+anteayer | anteayer | the day before yesterday | adv | Mexico also says antier.
+= [[Anteayer]] fui al doctor. | The day before yesterday I went to the doctor.
+pasado | pasado | last; past | adj | El año pasado: last year.
+= La semana [[pasada]] llovió mucho. | Last week it rained a lot.
+hace-ago | hace | ago | exp | Before the time: hace dos años, two years ago.
+= Llegué a México [[hace]] tres años. | I came to Mexico three years ago.
+una-vez | una vez | once; one time | exp | Una vez, de niño…: once, as a child…
+= [[Una vez]] vi una ballena en Baja California. | Once I saw a whale in Baja California.
+de-nino | de niño | as a child | exp | De niña for a girl.
+= [[De niño]] vivía en Puebla. | As a child I lived in Puebla.
+soler | soler | to usually (do) | virr | o → ue: suelo, sueles. Only with an infinitive: suelo comer en casa.
+= [[Suelo]] desayunar en casa. | I usually have breakfast at home.
+entonces | entonces | then; so | adv
+= [[Entonces]] decidimos regresar a casa. | So we decided to go back home.
+al-final | al final | in the end | exp
+= [[Al final]] no fuimos a la playa. | In the end we didn't go to the beach.
+de-repente | de repente | suddenly | exp
+= [[De repente]] empezó a llover. | Suddenly it started raining.
+mientras | mientras | while | conj
+= Leo [[mientras]] espero el camión. | I read while I wait for the bus.
+durante | durante | during; for | prep
+= Viví en Oaxaca [[durante]] dos años. | I lived in Oaxaca for two years.
+desde | desde | since; from | prep
+= Vivo aquí [[desde]] el año pasado. | I've lived here since last year.
+hasta | hasta | until; up to; even | prep
+= Trabajo [[hasta]] las seis. | I work until six.
+alguna-vez | alguna vez | ever | exp
+= ¿[[Alguna vez]] has comido chapulines? | Have you ever eaten grasshoppers?
+todavia-no | todavía no | not yet | exp
+= —¿Ya comiste? —[[Todavía no]]. | "Have you eaten yet?" "Not yet."
+ya-no | ya no | not any more | exp
+= [[Ya no]] vivo en Guadalajara. | I don't live in Guadalajara any more.
+
+## tiempo-2 | Talking about the future
+proximo | próximo | next | adj | El próximo lunes: next Monday.
+= Nos vemos la [[próxima]] semana. | See you next week.
+que-viene | que viene | next | exp | El año que viene: next year.
+= El año [[que viene]] voy a estudiar en Monterrey. | Next year I'm going to study in Monterrey.
+pasado-manana | pasado mañana | the day after tomorrow | adv
+= [[Pasado mañana]] es mi cumpleaños. | The day after tomorrow is my birthday.
+dentro-de | dentro de | in (a time from now); inside | prep
+= El tren sale [[dentro de]] diez minutos. | The train leaves in ten minutes.
+algun-dia | algún día | some day | exp
+= [[Algún día]] voy a vivir en la playa. | Some day I'm going to live by the beach.
+futuro | el futuro | future | n
+= ¿Qué planes tienes para el [[futuro]]? | What plans do you have for the future?
+plan | el plan | plan | n
+= ¿Tienes [[planes]] para el fin de semana? | Do you have plans for the weekend?
+quizas | quizás | maybe; perhaps | adv | Also tal vez.
+= [[Quizás]] voy a la fiesta. | Maybe I'll go to the party.
+tal-vez | tal vez | maybe; perhaps | adv
+= [[Tal vez]] llueve en la tarde. | Maybe it'll rain in the afternoon.
+seguramente | seguramente | probably; surely | adv
+= [[Seguramente]] llega tarde, como siempre. | She'll probably be late, as always.
+a-tiempo | a tiempo | on time | exp
+= El vuelo llegó [[a tiempo]]. | The flight arrived on time.
+mas-tarde | más tarde | later | exp
+= Te llamo [[más tarde]]. | I'll call you later.
+cada | cada | each; every | det | Doesn't change: cada día, cada semana.
+= Voy al gimnasio [[cada]] tercer día. | I go to the gym every other day.
+vez | la vez | time (occasion) | n | Plural: veces. A la vez: at the same time.
+= Es la primera [[vez]] que vengo. | It's the first time I've come.
+
+# verbos | More verbs
+
+## verbos-1 | Everyday actions
+acompanar | acompañar | to go with; to accompany | v
+= ¿Me [[acompañas]] al doctor? | Will you come with me to the doctor?
+avisar | avisar | to let know; to warn | v
+= [[Avísame]] si vas a llegar tarde. | Let me know if you're going to be late.
+cuidar | cuidar | to look after; to take care of | v | ¡Cuídate!: take care!
+= Mi mamá [[cuida]] a mis hijos los martes. | My mom looks after my children on Tuesdays.
+dejar | dejar | to leave (something); to let | v | Dejar de + infinitive: to stop doing.
+= [[Dejé]] las llaves en la oficina. | I left the keys at the office.
+encontrar | encontrar | to find | virr | o → ue: encuentro.
+= No [[encuentro]] mis lentes. | I can't find my glasses.
+entrar | entrar | to go in; to come in | v | Entrar a (Mexico) or entrar en.
+= [[Entramos]] al museo a las diez. | We went into the museum at ten.
+guardar | guardar | to keep; to put away; to save | v
+= [[Guarda]] la leche en el refri. | Put the milk away in the fridge.
+llenar | llenar | to fill; to fill in | v
+= [[Llena]] este formulario, por favor. | Fill in this form, please.
+meter | meter | to put in | v
+= [[Metí]] la ropa en la maleta. | I put the clothes in the suitcase.
+quitar | quitar | to take away; to remove | v | Quitarse: to take off (clothes).
+= [[Quita]] tus cosas de la mesa. | Take your things off the table.
+recoger | recoger | to pick up; to collect | v | g → j before a and o: recojo.
+= Voy a [[recoger]] a los niños a la escuela. | I'm going to pick up the children from school.
+tirar | tirar | to throw; to throw away | v
+= No [[tires]] basura en la calle. | Don't throw rubbish in the street.
+levantar | levantar | to lift; to raise | v
+= [[Levanta]] la mano si tienes una pregunta. | Raise your hand if you have a question.
+mover | mover | to move | virr | o → ue: muevo.
+= Ayúdame a [[mover]] el sillón. | Help me move the sofa.
+parar | parar | to stop | v
+= El camión [[para]] en la esquina. | The bus stops at the corner.
+enviar | enviar | to send | v | Mexico usually says mandar.
+= Te [[envié]] las fotos por correo. | I sent you the photos by email.
+recibir | recibir | to receive; to get | v
+= [[Recibí]] tu mensaje. | I got your message.
+oir | oír | to hear | virr | oigo, oyes, oye; oyó. ¡Oye!: hey!
+= No te [[oigo]] bien. | I can't hear you well.
+
+## verbos-2 | Life and change
+nacer | nacer | to be born | virr | yo nazco.
+= [[Nací]] en Guadalajara. | I was born in Guadalajara.
+morir | morir | to die | virr | o → ue; preterite murió. Participle: muerto.
+= Mi abuelo [[murió]] hace dos años. | My grandfather died two years ago.
+crecer | crecer | to grow; to grow up | virr | yo crezco.
+= [[Crecí]] en un pueblo pequeño. | I grew up in a small village.
+cambiarse | cambiarse | to change (clothes); to move (house) | vrefl
+= Voy a [[cambiarme]] de ropa. | I'm going to change my clothes.
+mejorar | mejorar | to improve | v
+= Tu español [[mejoró]] mucho. | Your Spanish has improved a lot.
+decidir | decidir | to decide | v
+= [[Decidimos]] vivir en el campo. | We decided to live in the countryside.
+elegir | elegir | to choose | virr | e → i: elijo, eligió. Also escoger.
+= Tienes que [[elegir]] un color. | You have to choose a colour.
+conseguir | conseguir | to get; to manage to | virr | e → i: consigo.
+= [[Conseguí]] boletos para el concierto. | I got tickets for the concert.
+intentar | intentar | to try | v
+= [[Intenté]] llamarte, pero no contestaste. | I tried to call you, but you didn't answer.
+tratar-de | tratar de | to try to | exp
+= [[Trato de]] hablar español todos los días. | I try to speak Spanish every day.
+acabar | acabar | to finish; to end | v | Acabar de + infinitive: to have just done.
+= ¿Ya [[acabaste]] la tarea? | Have you finished your homework?
+ocurrir | ocurrir | to happen; to occur | v | Also pasar.
+= ¿Qué [[ocurrió]]? | What happened?
+caerse | caerse | to fall (over) | vrefl | me caigo; se cayó.
+= Me [[caí]] de la bicicleta. | I fell off my bike.
+olvidarse | olvidarse | to forget | vrefl | Olvidarse de: to forget about. Se me olvidó: I forgot.
+= Se me [[olvidó]] tu cumpleaños. | I forgot your birthday.
+acordarse | acordarse | to remember | vrefl | o → ue: me acuerdo. Acordarse de.
+= ¿Te [[acuerdas]] de mí? | Do you remember me?
+acostumbrarse | acostumbrarse | to get used to | vrefl | Acostumbrarse a.
+= Ya me [[acostumbré]] a la comida picante. | I've got used to spicy food now.
+equivocarse | equivocarse | to make a mistake; to be wrong | vrefl
+= Perdón, me [[equivoqué]] de número. | Sorry, I dialled the wrong number.
+darse-cuenta | darse cuenta | to realise; to notice | exp | Darse cuenta de.
+= No me [[di cuenta]] de la hora. | I didn't notice the time.
+
+## verbos-3 | People and communication
+saludar | saludar | to greet; to say hello | v | Saludos a tu mamá: say hello to your mom.
+= [[Saluda]] a tus papás de mi parte. | Say hello to your parents for me.
+despedirse | despedirse | to say goodbye | vrefl | e → i: me despido.
+= Se fue sin [[despedirse]]. | He left without saying goodbye.
+contar | contar | to tell; to count | virr | o → ue: cuento.
+= Te [[cuento]] lo que pasó. | I'll tell you what happened.
+ensenar | enseñar | to teach; to show | v
+= Mi abuela me [[enseñó]] a cocinar. | My grandmother taught me to cook.
+prometer | prometer | to promise | v
+= Te [[prometo]] que voy a llegar temprano. | I promise I'll arrive early.
+aceptar | aceptar | to accept | v
+= ¿[[Aceptan]] tarjeta? | Do you take cards?
+recomendar | recomendar | to recommend | virr | e → ie: recomiendo.
+= ¿Qué me [[recomienda]]? | What do you recommend?
+ofrecer | ofrecer | to offer | virr | yo ofrezco.
+= Me [[ofrecieron]] un trabajo en Monterrey. | They offered me a job in Monterrey.
+permitir | permitir | to allow | v
+= No se [[permite]] fumar. | Smoking is not allowed.
+gritar | gritar | to shout | v
+= No [[grites]], el bebé está dormido. | Don't shout, the baby's asleep.
+quejarse | quejarse | to complain | vrefl
+= Siempre se [[queja]] del clima. | He's always complaining about the weather.
+reunirse | reunirse | to get together; to meet | vrefl | yo me reúno.
+= Nos [[reunimos]] cada domingo en casa de mi abuela. | We get together every Sunday at my grandmother's.
+traducir | traducir | to translate | virr | yo traduzco; tradujo.
+= ¿Me puedes [[traducir]] esta carta? | Can you translate this letter for me?
+parecer | parecer | to seem; to look like | virr | yo parezco. ¿Qué te parece?: what do you think?
+= ¿Qué te [[parece]] el nuevo jefe? | What do you think of the new boss?
+faltar | faltar | to be missing; to be lacking | v | Works like gustar: me falta dinero.
+= Me [[faltan]] dos pesos. | I'm two pesos short.
+sentarse | sentarse | to sit down | vrefl | e → ie: me siento.
+= [[Siéntese]], por favor. | Please sit down.
+irse | irse | to leave; to go away | vrefl | Ya me voy: I'm off now.
+= Ya me [[voy]]; es tarde. | I'm off now; it's late.
+ponerse | ponerse | to put on (clothes); to become | vrefl | Ponerse nervioso: to get nervous.
+= [[Ponte]] la chamarra. | Put your jacket on.
+
+# describir | Describing things
+
+## describir-1 | What things are like
+comodo | cómodo | comfortable | adj
+= Este sillón es muy [[cómodo]]. | This armchair is very comfortable.
+incomodo | incómodo | uncomfortable | adj
+= El asiento del camión es [[incómodo]]. | The bus seat is uncomfortable.
+peligroso | peligroso | dangerous | adj
+= Es [[peligroso]] nadar aquí. | It's dangerous to swim here.
+seguro-adj | seguro | safe; sure | adj | Estar seguro: to be sure.
+= ¿Estás [[seguro]]? | Are you sure?
+pesado | pesado | heavy; annoying (person) | adj | Mexican: ¡qué pesado!, how annoying.
+= Tu maleta está muy [[pesada]]. | Your suitcase is very heavy.
+ligero | ligero | light (in weight) | adj
+= Quiero una cena [[ligera]]. | I'd like a light dinner.
+ancho | ancho | wide; loose | adj
+= Esta calle es muy [[ancha]]. | This street is very wide.
+angosto | angosto | narrow | adj | Mexican. Spain says estrecho.
+= Las calles de Guanajuato son [[angostas]]. | The streets of Guanajuato are narrow.
+suave | suave | soft; smooth; gentle | adj
+= La cobija es muy [[suave]]. | The blanket is very soft.
+duro | duro | hard | adj
+= El pan está [[duro]]. | The bread is hard.
+mojado | mojado | wet | adj
+= Tengo los zapatos [[mojados]]. | My shoes are wet.
+redondo | redondo | round | adj
+= Queremos una mesa [[redonda]]. | We want a round table.
+util | útil | useful | adj
+= Este diccionario es muy [[útil]]. | This dictionary is very useful.
+necesario | necesario | necessary | adj
+= No es [[necesario]] reservar. | There's no need to book.
+posible | posible | possible | adj | Imposible: impossible.
+= ¿Es [[posible]] cambiar la fecha? | Is it possible to change the date?
+libre | libre | free (not busy or taken) | adj | For no cost, say gratis.
+= ¿Está [[libre]] este asiento? | Is this seat free?
+interesante | interesante | interesting | adj
+= Fue una película muy [[interesante]]. | It was a very interesting film.
+increible | increíble | incredible; amazing | adj
+= La vista es [[increíble]]. | The view is amazing.
+terrible | terrible | terrible; awful | adj
+= El tráfico estuvo [[terrible]]. | The traffic was awful.
+tipico | típico | typical; traditional | adj
+= El mole es un platillo [[típico]] de Puebla. | Mole is a traditional dish from Puebla.
+pobre | pobre | poor | adj | Before the noun it means "unfortunate": el pobre perro.
+= Es un barrio [[pobre]]. | It's a poor neighbourhood.
+fuerte | fuerte | strong; loud | adj
+= El café está muy [[fuerte]]. | The coffee is very strong.
+debil | débil | weak | adj
+= Me siento [[débil]]. | I feel weak.
+ruidoso | ruidoso | noisy | adj
+= Mis vecinos son muy [[ruidosos]]. | My neighbours are very noisy.
+
+## describir-2 | What things are made of
+madera | la madera | wood | n | De madera: wooden.
+= Es una mesa de [[madera]]. | It's a wooden table.
+metal | el metal | metal | n
+= La puerta es de [[metal]]. | The door is metal.
+plastico | el plástico | plastic | n
+= No uses bolsas de [[plástico]]. | Don't use plastic bags.
+vidrio | el vidrio | glass (the material) | n | A drinking glass is un vaso.
+= La botella es de [[vidrio]]. | The bottle is glass.
+plata | la plata | silver | n | In much of Latin America also money; in Mexico that's lana.
+= Taxco es famoso por la [[plata]]. | Taxco is famous for its silver.
+oro | el oro | gold | n
+= Le regaló un anillo de [[oro]]. | He gave her a gold ring.
+barro | el barro | clay; mud | n
+= Compré unas tazas de [[barro]]. | I bought some clay mugs.
+tela | la tela | fabric; cloth | n
+= Esta [[tela]] es de Chiapas. | This fabric is from Chiapas.
+cuero | el cuero | leather | n | Also la piel.
+= Mi cinturón es de [[cuero]]. | My belt is leather.
+
+# palabras | Useful little words
+
+## palabras-1 | Linking ideas
+ademas | además | also; besides; what's more | adv
+= Es barato y, [[además]], muy rico. | It's cheap and, what's more, very tasty.
+por-eso | por eso | that's why; so | exp
+= Estaba cansado; [[por eso]] me dormí temprano. | I was tired; that's why I went to sleep early.
+aunque | aunque | although; even though | conj
+= Salimos [[aunque]] llovía. | We went out although it was raining.
+si-conj | si | if | conj | No accent. Sí with an accent means yes.
+= [[Si]] tienes tiempo, llámame. | If you have time, call me.
+como-conj | como | since; as; like | conj
+= [[Como]] no tenía dinero, no fui. | Since I didn't have any money, I didn't go.
+asi | así | like this; like that; so | adv | ¿Así está bien?: is it OK like this?
+= Se hace [[así]]: primero la tortilla y luego el queso. | You do it like this: first the tortilla and then the cheese.
+por-ejemplo | por ejemplo | for example | exp
+= Me gustan las frutas tropicales, [[por ejemplo]], el mango. | I like tropical fruit, for example mango.
+sobre-todo | sobre todo | above all; especially | exp
+= Me gusta la comida mexicana, [[sobre todo]] el pozole. | I like Mexican food, especially pozole.
+por-fin | por fin | at last; finally | exp
+= ¡[[Por fin]] llegaste! | You're here at last!
+al-principio | al principio | at first | exp
+= [[Al principio]] no entendía nada. | At first I didn't understand anything.
+o-sea | o sea | I mean; in other words | exp | Very common in Mexican speech.
+= Llego a las nueve, [[o sea]], en una hora. | I'll be there at nine, I mean, in an hour.
+en-cambio | en cambio | on the other hand; whereas | exp
+= Mi hermano es alto; yo, [[en cambio]], soy bajito. | My brother is tall; I, on the other hand, am short.
+
+## palabras-2 | How much and how many
+casi | casi | almost; nearly | adv
+= [[Casi]] siempre como en casa. | I almost always eat at home.
+solo | solo | only; just | adv | An old spelling with an accent (sólo) is still seen.
+= [[Solo]] tengo cinco pesos. | I only have five pesos.
+bastante | bastante | quite; enough; quite a lot | adv
+= El examen fue [[bastante]] fácil. | The exam was quite easy.
+demasiado | demasiado | too; too much; too many | adv
+= Hace [[demasiado]] calor. | It's too hot.
+suficiente | suficiente | enough | adj
+= No tengo [[suficiente]] dinero. | I don't have enough money.
+tan | tan | so; as | adv | ¡Qué casa tan bonita!: what a pretty house!
+= ¡Estoy [[tan]] cansado! | I'm so tired!
+tanto | tanto | so much; so many; as much | adv | Agrees with a noun: tanta gente, tantos carros.
+= ¡Hay [[tanta]] gente! | There are so many people!
+varios | varios | several | det | Feminine: varias.
+= Estuve en Mérida [[varios]] días. | I was in Mérida for several days.
+ninguno | ninguno | none; not any | pron | Before a masculine noun: ningún (ningún problema).
+= No tengo [[ningún]] problema. | I don't have any problem.
+alguno | alguno | some; any | det | Before a masculine noun: algún (algún día).
+= ¿Tienes [[alguna]] pregunta? | Do you have any questions?
+cualquier | cualquier | any (at all) | det | Cualquier día: any day.
+= Llámame a [[cualquier]] hora. | Call me any time.
+mitad | la mitad | half | n
+= Me comí la [[mitad]] del pastel. | I ate half the cake.
+docena | la docena | dozen | n
+= Una [[docena]] de huevos, por favor. | A dozen eggs, please.
+pedazo | el pedazo | piece; bit | n | Also el trozo.
+= ¿Quieres un [[pedazo]] de pastel? | Would you like a piece of cake?
+cantidad | la cantidad | amount; quantity | n
+= Comí una [[cantidad]] enorme de tacos. | I ate an enormous number of tacos.
+
+## palabras-3 | How it's done
+normalmente | normalmente | normally; usually | adv
+= [[Normalmente]] me levanto a las siete. | I normally get up at seven.
+realmente | realmente | really | adv
+= [[Realmente]] no sé qué hacer. | I really don't know what to do.
+rapidamente | rápidamente | quickly | adv | Spanish makes adverbs by adding -mente to the feminine adjective.
+= Terminé la tarea [[rápidamente]]. | I finished my homework quickly.
+facilmente | fácilmente | easily | adv
+= Se puede llegar [[fácilmente]] en metro. | You can easily get there by metro.
+de-nuevo | de nuevo | again | exp | Also otra vez.
+= Llámame [[de nuevo]] en una hora. | Call me again in an hour.
+otra-vez | otra vez | again | exp
+= ¿Puedes repetirlo [[otra vez]]? | Can you repeat it again?
+solo-adj | solo | alone; on your own | adj
+= Vivo [[solo]] desde hace un año. | I've lived alone for a year.
+mejor | mejor | better; best | adj
+= Este restaurante es [[mejor]] que el otro. | This restaurant is better than the other one.
+peor | peor | worse; worst | adj
+= El tráfico es [[peor]] los viernes. | The traffic is worse on Fridays.
+a-proposito | a propósito | on purpose; by the way | exp
+= No lo hice [[a propósito]]. | I didn't do it on purpose.
+de-hecho | de hecho | in fact | exp
+= [[De hecho]], ya lo sabía. | In fact, I already knew.
+
+# tramites | Forms, documents and problems
+
+## tramites-1 | Personal details
+formulario | el formulario | form | n
+= Llene el [[formulario]] con letra clara. | Fill in the form clearly.
+datos | los datos | details; data | n | Datos personales: personal details.
+= Escriba sus [[datos]] personales aquí. | Write your personal details here.
+firma | la firma | signature | n
+= Falta su [[firma]] abajo. | Your signature is missing at the bottom.
+firmar | firmar | to sign | v
+= [[Firme]] aquí, por favor. | Sign here, please.
+edad | la edad | age | n
+= ¿Qué [[edad]] tiene su hijo? | How old is your son?
+estado-civil | el estado civil | marital status | n
+= [[Estado civil]]: casado. | Marital status: married.
+domicilio | el domicilio | home address | n | Servicio a domicilio: home delivery.
+= ¿Cuál es su [[domicilio]]? | What's your home address?
+codigo-postal | el código postal | postcode; zip code | n
+= No recuerdo mi [[código postal]]. | I don't remember my postcode.
+nacionalidad | la nacionalidad | nationality | n
+= Tengo doble [[nacionalidad]]. | I have dual nationality.
+identificacion | la identificación | ID | n | In Mexico the usual ID is la credencial del INE.
+= Necesita una [[identificación]] oficial. | You need an official ID.
+credencial | la credencial | ID card; membership card | n
+= Muestre su [[credencial]] en la entrada. | Show your ID card at the entrance.
+tramite | el trámite | paperwork; procedure (with an office) | n
+= El [[trámite]] tarda dos semanas. | The paperwork takes two weeks.
+copia | la copia | copy | n
+= Traiga dos [[copias]] de su pasaporte. | Bring two copies of your passport.
+apellido-materno | el apellido materno | mother's surname | n | Mexicans use both: paterno, then materno.
+= Mi [[apellido materno]] es Ramírez. | My mother's surname is Ramírez.
+lugar-nacimiento | el lugar de nacimiento | place of birth | n
+= [[Lugar de nacimiento]]: Morelia, Michoacán. | Place of birth: Morelia, Michoacán.
+
+## tramites-2 | When things go wrong
+problema | el problema | problem | n | Masculine.
+= No hay [[problema]]. | No problem.
+robar | robar | to steal; to rob | v
+= Me [[robaron]] la cartera en el metro. | My wallet was stolen on the metro.
+ladron | el ladrón / la ladrona | thief | n
+= La policía atrapó al [[ladrón]]. | The police caught the thief.
+denuncia | la denuncia | police report | n | Poner una denuncia: to report a crime.
+= Fui a poner una [[denuncia]]. | I went to report it to the police.
+perdido | perdido | lost | adj
+= Estoy [[perdido]]. ¿Dónde está la estación? | I'm lost. Where is the station?
+emergencia | la emergencia | emergency | n | In Mexico the emergency number is 911.
+= En caso de [[emergencia]], llame al nueve uno uno. | In an emergency, call nine one one.
+incendio | el incendio | fire (accidental) | n | A small fire you light is el fuego.
+= Hubo un [[incendio]] en el mercado. | There was a fire at the market.
+fuego | el fuego | fire | n
+= Cocinamos con [[fuego]] de leña. | We cook over a wood fire.
+peligro | el peligro | danger | n
+= ¡[[Peligro]]! No pasar. | Danger! Keep out.
+cuidado | el cuidado | care | n | ¡Cuidado!: careful! Con cuidado: carefully.
+= ¡[[Cuidado]] con el perro! | Beware of the dog!
+auxilio | ¡auxilio! | help! | int | Also ¡ayuda!
+= ¡[[Auxilio]]! ¡Un ladrón! | Help! A thief!
+choque | el choque | crash; collision | n
+= Hubo un [[choque]] en la avenida. | There was a crash on the avenue.
+# cuidado-personal | Personal care
+
+## cuidado-personal-1 | In the bathroom
+cepillo | el cepillo | brush | n | Cepillo de dientes: toothbrush.
+= Olvidé mi [[cepillo]] de dientes. | I forgot my toothbrush.
+pasta-de-dientes | la pasta de dientes | toothpaste | n
+= Se acabó la [[pasta de dientes]]. | We've run out of toothpaste.
+shampoo | el shampoo | shampoo | n | Mexican spelling; also champú.
+= Este [[shampoo]] huele a coco. | This shampoo smells of coconut.
+peine | el peine | comb | n
+= ¿Tienes un [[peine]]? | Do you have a comb?
+crema | la crema | cream | n | Also sour cream on food.
+= Ponte [[crema]] en las manos. | Put cream on your hands.
+bloqueador | el bloqueador | sunscreen | n | Mexican. Spain says el protector solar.
+= No olvides el [[bloqueador]] en la playa. | Don't forget sunscreen at the beach.
+rastrillo | el rastrillo | razor | n | Mexican. Spain says la cuchilla.
+= Compré [[rastrillos]] en la farmacia. | I bought razors at the pharmacy.
+rasurarse | rasurarse | to shave | vrefl | Mexican. Spain says afeitarse.
+= Mi papá se [[rasura]] cada mañana. | My dad shaves every morning.
+maquillaje | el maquillaje | make-up | n | Maquillarse: to put on make-up.
+= No uso mucho [[maquillaje]]. | I don't wear much make-up.
+papel-de-bano | el papel de baño | toilet paper | n | Mexican. Spain says el papel higiénico.
+= No hay [[papel de baño]]. | There's no toilet paper.
+oler | oler | to smell | virr | huelo, hueles, huele.
+= ¡Qué rico [[huele]]! | It smells delicious!
+olor | el olor | smell | n
+= Me encanta el [[olor]] del café. | I love the smell of coffee.
+cortarse-pelo | cortarse el pelo | to have your hair cut | exp
+= Me voy a [[cortar el pelo]] mañana. | I'm getting my hair cut tomorrow.
+
+# animales | More animals
+
+## animales-1 | On the farm and in the wild
+gallina | la gallina | hen; chicken | n
+= Mi abuela tiene [[gallinas]] en el rancho. | My grandmother has hens on the ranch.
+burro | el burro | donkey | n
+= En el pueblo todavía usan [[burros]]. | In the village they still use donkeys.
+cerdo | el cerdo | pig | n | Also el puerco, el cochino.
+= El [[cerdo]] está en el corral. | The pig is in the pen.
+borrego | el borrego | sheep; lamb | n | Mexican. Also la oveja.
+= La barbacoa es de [[borrego]]. | Barbacoa is made of lamb.
+rancho | el rancho | ranch; small farm | n
+= Pasamos el fin de semana en el [[rancho]]. | We spent the weekend at the ranch.
+mono | el mono | monkey | n | Also an adjective in Spain: cute.
+= Vimos [[monos]] en la selva. | We saw monkeys in the jungle.
+serpiente | la serpiente | snake | n | Also la víbora in Mexico.
+= Hay [[serpientes]] en el desierto. | There are snakes in the desert.
+arana | la araña | spider | n
+= Hay una [[araña]] en el baño. | There's a spider in the bathroom.
+mariposa | la mariposa | butterfly | n | The monarch butterflies winter in Michoacán.
+= Las [[mariposas]] monarca llegan en noviembre. | The monarch butterflies arrive in November.
+ballena | la ballena | whale | n
+= Vimos [[ballenas]] en Baja California. | We saw whales in Baja California.
+leon | el león | lion | n
+= El [[león]] duerme casi todo el día. | The lion sleeps almost all day.
+zoologico | el zoológico | zoo | n | Also el zoo.
+= Llevamos a los niños al [[zoológico]]. | We took the children to the zoo.

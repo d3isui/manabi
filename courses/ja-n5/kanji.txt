@@ -1,0 +1,132 @@
+# JLPT N5 kanji, grouped into lessons.
+# Line format:  kanji|meanings (first is primary)|on readings|kun readings ("." marks okurigana)
+# Lesson header:  # lesson-id | Title
+
+# numbers-1 | Numbers 1 to 10
+一|one|イチ イツ|ひと.つ
+二|two|ニ|ふた.つ
+三|three|サン|みっ.つ
+四|four|シ|よん よっ.つ
+五|five|ゴ|いつ.つ
+六|six|ロク|むっ.つ
+七|seven|シチ|なな.つ なの
+八|eight|ハチ|やっ.つ よう
+九|nine|キュウ ク|ここの.つ
+十|ten|ジュウ|とお
+
+# numbers-2 | Big numbers and money
+百|hundred|ヒャク|
+千|thousand|セン|ち
+万|ten thousand|マン バン|
+円|yen, circle|エン|まる.い
+半|half|ハン|なか.ば
+分|minute, part, understand|フン ブン|わ.かる わ.ける
+何|what|カ|なに なん
+多|many|タ|おお.い
+少|few, little|ショウ|すく.ない すこ.し
+
+# week | Days of the week
+日|day, sun|ニチ ジツ|ひ か
+月|month, moon|ゲツ ガツ|つき
+火|fire|カ|ひ
+水|water|スイ|みず
+木|tree, wood|モク ボク|き
+金|gold, money|キン|かね
+土|earth, soil|ド ト|つち
+
+# time | Time
+年|year|ネン|とし
+時|time, hour|ジ|とき
+間|interval, between|カン|あいだ ま
+午|noon|ゴ|
+今|now|コン|いま
+先|ahead, previous|セン|さき
+毎|every|マイ|
+週|week|シュウ|
+前|before, front|ゼン|まえ
+後|after, behind|ゴ コウ|あと うし.ろ
+
+# position | Position and direction
+上|up, above|ジョウ|うえ あ.げる のぼ.る
+下|down, below|カ ゲ|した さ.げる くだ.さる
+中|middle, inside|チュウ ジュウ|なか
+外|outside|ガイ|そと ほか
+左|left|サ|ひだり
+右|right|ウ ユウ|みぎ
+東|east|トウ|ひがし
+西|west|セイ サイ|にし
+南|south|ナン|みなみ
+北|north|ホク|きた
+
+# people | People
+人|person|ジン ニン|ひと
+男|man, male|ダン|おとこ
+女|woman, female|ジョ|おんな
+子|child|シ|こ
+父|father|フ|ちち
+母|mother|ボ|はは
+友|friend|ユウ|とも
+名|name|メイ|な
+
+# body | The body
+目|eye|モク|め
+耳|ear|ジ|みみ
+口|mouth|コウ|くち
+手|hand|シュ|て
+足|foot, leg, be enough|ソク|あし た.りる
+
+# nature | Nature
+山|mountain|サン|やま
+川|river|セン|かわ
+天|heaven, sky|テン|あま
+気|spirit, air|キ|
+雨|rain|ウ|あめ
+空|sky, empty|クウ|そら あ.く
+花|flower|カ|はな
+魚|fish|ギョ|さかな
+電|electricity|デン|
+
+# adjectives | Describing things
+大|big|ダイ タイ|おお.きい
+小|small|ショウ|ちい.さい
+高|tall, expensive|コウ|たか.い
+安|cheap, safe|アン|やす.い
+長|long, leader|チョウ|なが.い
+新|new|シン|あたら.しい
+古|old|コ|ふる.い
+白|white|ハク|しろ.い
+
+# school | School and language
+学|study, learning|ガク|まな.ぶ
+校|school|コウ|
+生|life, birth, student|セイ ショウ|い.きる う.まれる
+本|book, origin|ホン|もと
+語|language, word|ゴ|かた.る
+書|write|ショ|か.く
+国|country|コク|くに
+
+# verbs-1 | Everyday actions
+食|eat, food|ショク|た.べる
+飲|drink|イン|の.む
+見|see|ケン|み.る
+聞|hear, ask|ブン|き.く
+読|read|ドク|よ.む
+話|talk, speak|ワ|はな.す はなし
+言|say, word|ゲン ゴン|い.う こと
+買|buy|バイ|か.う
+
+# verbs-2 | Coming and going
+行|go|コウ ギョウ|い.く おこな.う
+来|come|ライ|く.る
+出|go out, exit|シュツ|で.る だ.す
+入|enter|ニュウ|はい.る い.れる
+休|rest|キュウ|やす.む
+立|stand|リツ|た.つ
+会|meet, meeting|カイ|あ.う
+
+# town | Around town
+車|car|シャ|くるま
+駅|station|エキ|
+道|road, way|ドウ|みち
+社|company, shrine|シャ|やしろ
+店|shop|テン|みせ

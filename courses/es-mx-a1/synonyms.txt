@@ -1,0 +1,30 @@
+# Words that mean nearly the same. They are never offered as wrong answers for
+# each other, and on a type-the-word card any of them counts (the taught word is shown).
+carro coche
+camion autobus
+recamara cuarto
+papa-dad padre
+mama madre
+maestro profesor
+contento feliz alegre
+pequeno chico
+regresar volver
+beber tomar
+mirar ver
+adios hasta-luego nos-vemos
+como-estas como-esta que-tal
+perdon disculpe con-permiso
+perdon lo-siento
+de-acuerdo esta-bien
+gracias muchas-gracias
+mucho-gusto encantado
+como-te-llamas como-se-llama
+cuanto cuanto-cuesta
+ahora ahorita
+despues luego
+clima tiempo
+creer pensar
+llevar usar
+platicar hablar
+amable simpatico
+lavarse banarse

@@ -1,0 +1,232 @@
+{
+  "id": "ja-n3",
+  "language": "ja",
+  "language_name": "Japanese",
+  "level": "N3",
+  "title": "Japanese JLPT N3",
+  "description": "JLPT N3: about 1,600 words, the 366 N3 kanji, 79 grammar lessons, reading and listening in the N3 formats, and a mock exam.",
+  "version": "0.1.0",
+  "requires": [
+    "ja-n4"
+  ],
+  "kana": false,
+  "tracks": [
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "The words the N3 adds to N4."
+    },
+    {
+      "id": "kanji",
+      "title": "Kanji",
+      "description": "The characters the N3 adds to N4."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "N3 sentence patterns and expressions."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Notices, emails, essays and articles, graded for N3."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Exam-style listening in the N3 question formats."
+    }
+  ],
+  "credits": [
+    "Stroke order data: KanjiVG, © Ulrich Apel, CC BY-SA 3.0 (kanjivg.tagaini.net)."
+  ],
+  "exam": {
+    "title": "JLPT N3 mock exam",
+    "real": "JLPT N3",
+    "sections": [
+      {
+        "id": "vocab",
+        "title": "Language Knowledge (Vocabulary)",
+        "minutes": 30,
+        "parts": [
+          {
+            "id": "kanji-reading",
+            "source": "generated:kanji-reading",
+            "pool": 24,
+            "take": 8,
+            "title": "Kanji reading",
+            "instructions": "How is the underlined word read?"
+          },
+          {
+            "id": "orthography",
+            "source": "generated:writing",
+            "pool": 18,
+            "take": 6,
+            "title": "Writing",
+            "instructions": "How is the underlined word written?"
+          },
+          {
+            "id": "context",
+            "source": "file",
+            "take": 11,
+            "title": "Words in context",
+            "instructions": "Choose the word that fits the blank."
+          },
+          {
+            "id": "paraphrase",
+            "source": "file",
+            "take": 5,
+            "title": "Same meaning",
+            "instructions": "Choose the sentence that means about the same."
+          },
+          {
+            "id": "usage",
+            "source": "file",
+            "take": 5,
+            "title": "Using the word",
+            "instructions": "Choose the sentence that uses the word correctly."
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "Language Knowledge (Grammar) and Reading",
+        "minutes": 70,
+        "parts": [
+          {
+            "id": "grammar",
+            "source": "generated:grammar",
+            "pool": 40,
+            "take": 13,
+            "title": "Grammar",
+            "instructions": "Choose what fits the blank."
+          },
+          {
+            "id": "composition",
+            "source": "file",
+            "take": 5,
+            "title": "Sentence building",
+            "instructions": "The four pieces go in the four slots. Which piece goes in the ★ slot?"
+          },
+          {
+            "id": "text-grammar",
+            "source": "file",
+            "take": 5,
+            "title": "Grammar in a text",
+            "instructions": "Read the text and choose what fits each numbered blank."
+          },
+          {
+            "id": "reading-short",
+            "source": "file",
+            "take": 4,
+            "title": "Short texts",
+            "instructions": "Read the text and answer the question."
+          },
+          {
+            "id": "reading-mid",
+            "source": "file",
+            "take": 6,
+            "title": "Mid-length texts",
+            "instructions": "Read the text and answer the questions."
+          },
+          {
+            "id": "reading-long",
+            "source": "file",
+            "take": 4,
+            "title": "A long text",
+            "instructions": "Read the text and answer the questions."
+          },
+          {
+            "id": "reading-info",
+            "source": "file",
+            "take": 2,
+            "notice": true,
+            "title": "Finding information",
+            "instructions": "Look at the information and answer the questions."
+          }
+        ]
+      },
+      {
+        "id": "listening",
+        "title": "Listening",
+        "minutes": 40,
+        "parts": [
+          {
+            "id": "task",
+            "source": "listening:task",
+            "take": 6,
+            "title": "What to do",
+            "instructions": "Listen to the question and the conversation. Choose what the person will do. The audio plays once."
+          },
+          {
+            "id": "point",
+            "source": "listening:point",
+            "take": 6,
+            "title": "One point",
+            "instructions": "Read the question, then listen. Choose the answer. The audio plays once."
+          },
+          {
+            "id": "overview",
+            "source": "listening:overview",
+            "take": 3,
+            "title": "Overall understanding",
+            "instructions": "Nothing is printed. Listen to the talk, then the question and the four choices. The audio plays once."
+          },
+          {
+            "id": "say",
+            "source": "listening:say",
+            "take": 4,
+            "title": "What do you say?",
+            "instructions": "Read the situation, listen to the three options and choose what to say. The audio plays once."
+          },
+          {
+            "id": "reply",
+            "source": "listening:reply",
+            "take": 9,
+            "title": "Quick reply",
+            "instructions": "Listen to the line and the three replies. Choose the reply that fits. The audio plays once."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 95,
+      "sections": [
+        {
+          "id": "language",
+          "title": "Language Knowledge (Vocabulary/Grammar)",
+          "from": [
+            "vocab",
+            "grammar",
+            "composition",
+            "text-grammar"
+          ],
+          "max": 60,
+          "pass": 19
+        },
+        {
+          "id": "reading",
+          "title": "Reading",
+          "from": [
+            "reading-short",
+            "reading-mid",
+            "reading-long",
+            "reading-info"
+          ],
+          "max": 60,
+          "pass": 19
+        },
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 60,
+          "pass": 19
+        }
+      ]
+    },
+    "note": "Paper format: Vocabulary 30 min (35 questions); Grammar and Reading 70 min (39); Listening 40 min (28). Each scoring section is out of 60 with a minimum of 19; 95 of 180 passes. Scores here are scaled linearly, an estimate: the real test weights questions."
+  }
+}

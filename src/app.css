@@ -1,0 +1,277 @@
+/* Manabi's look: a Japanese school workbook.
+   Paper with pale green manuscript rules, blue-black ink, an indigo pen for
+   things you can press and a red pen for marks the teacher would make. */
+
+:root {
+  --paper: #f3f6f1;
+  --sheet: #fbfcf9;
+  --ink: #1b2533;
+  --ink-soft: #566170;
+  --rule: #b9cfc2;
+  --rule-soft: #dbe6de;
+  --wash: #e8eee9;
+  --indigo: #24407a;
+  --indigo-deep: #1a2f5c;
+  --on-indigo: #f6f8fb;
+  --shu: #cf3a2b;
+  --shu-wash: #f8e4e0;
+
+  /* Klee One sits second so Japanese inside English text still gets the textbook face. */
+  --font-ui: 'Alegreya Sans', 'Klee One', 'Noto Sans CJK JP', system-ui, sans-serif;
+  --font-ja: 'Klee One', 'Noto Sans CJK JP', 'Noto Sans JP', 'Source Han Sans JP', sans-serif;
+  --font-ko: 'Noto Sans CJK KR', 'Noto Sans KR', 'Source Han Sans KR', 'Noto Sans CJK JP', sans-serif;
+
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+  --step-4: 2.75rem;
+
+  --rail: 13.5rem;
+  --measure: 44rem;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --paper: #131a24;
+  --sheet: #18212d;
+  --ink: #e6ebe4;
+  --ink-soft: #9aa8b3;
+  --rule: #3b5148;
+  --rule-soft: #26352f;
+  --wash: #1f2a36;
+  --indigo: #9db4ee;
+  --indigo-deep: #b9c9f4;
+  --on-indigo: #121a2c;
+  --shu: #f0675a;
+  --shu-wash: #3a2224;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 17px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: var(--step-0);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--step-3);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: var(--step-1);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h3 {
+  font-size: var(--step-0);
+  font-weight: 700;
+}
+
+:lang(ko) {
+  font-family: var(--font-ko);
+  word-break: keep-all; /* Korean wraps between words, not inside them */
+}
+
+.ja,
+:lang(ja) {
+  font-family: var(--font-ja);
+  font-weight: 600;
+}
+
+ruby rt {
+  font-size: 0.5em;
+  color: var(--ink-soft);
+  font-weight: 600;
+  user-select: none;
+}
+
+a {
+  color: var(--indigo);
+}
+
+.soft {
+  color: var(--ink-soft);
+}
+
+.small {
+  font-size: var(--step--1);
+}
+
+/* Buttons: the indigo pen. */
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  border: 1.5px solid var(--indigo);
+  border-radius: 3px;
+  background: var(--indigo);
+  color: var(--on-indigo);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.btn:hover {
+  background: var(--indigo-deep);
+  border-color: var(--indigo-deep);
+}
+
+.btn.quiet {
+  background: transparent;
+  color: var(--indigo);
+}
+
+.btn.quiet:hover {
+  background: var(--wash);
+}
+
+.btn.plain {
+  border-color: transparent;
+  background: transparent;
+  color: var(--indigo);
+  padding-inline: 0.5rem;
+}
+
+.btn.plain:hover {
+  background: var(--wash);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+kbd {
+  font: inherit;
+  font-size: 0.75em;
+  font-weight: 700;
+  padding: 0.05rem 0.35rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  opacity: 0.7;
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--indigo);
+  outline-offset: 2px;
+}
+
+input[type='text'],
+input[type='search'],
+select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--sheet);
+  border: 1.5px solid var(--rule);
+  border-radius: 3px;
+  padding: 0.5rem 0.7rem;
+}
+
+input[type='text']:focus-visible,
+input[type='search']:focus-visible,
+select:focus-visible {
+  outline-offset: 0;
+  border-color: var(--indigo);
+}
+
+/* A ruled heading: the line runs on to the edge like a workbook section. */
+.ruled {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  margin: 2.5rem 0 1rem;
+}
+
+.ruled::after {
+  content: '';
+  flex: 1;
+  border-top: 1.5px solid var(--rule);
+  transform: translateY(-0.3em);
+}
+
+.page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2.5rem 2rem 5rem;
+}
+
+.page.wide {
+  max-width: 62rem;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1.5px solid var(--rule);
+  margin-bottom: 1.5rem;
+}
+
+.tabs button {
+  border: 0;
+  background: none;
+  padding: 0.5rem 0.9rem;
+  margin-bottom: -1.5px;
+  border-bottom: 3px solid transparent;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.tabs button:hover {
+  color: var(--ink);
+}
+
+.tabs button[aria-selected='true'] {
+  color: var(--ink);
+  font-weight: 700;
+  border-bottom-color: var(--indigo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.001ms !important;
+  }
+}

@@ -1,0 +1,535 @@
+# Spanish (Mexico) A1 grammar. Format: docs/AUTHORING.md ("grammar.txt").
+# ? question with ＿＿ | answer | wrong;wrong;wrong | English
+
+## pronouns | yo, tú, usted… | Who is doing it
+p: yo · tú · usted · él · ella · nosotros · ustedes · ellos · ellas
+> Spanish has two ways to say "you" to one person. Tú is for friends, family, children and people your age in casual settings. Usted is for strangers, older people, customers and anyone you want to show respect to. When in doubt in Mexico, start with usted; people will tell you if tú is fine.
+> For more than one person, Mexico always says ustedes, formal or not. (Spain also has vosotros for friends; you will meet it in chapter 2.) Usted and ustedes take the same verb forms as él and ellos.
+> The verb ending already shows who is talking, so pronouns are usually left out: hablo español is "I speak Spanish". Use them for contrast or emphasis: yo soy de Texas, ¿y tú?
+= Yo soy maestra, ¿y usted? | I'm a teacher, and you?
+= ¿Ustedes son de aquí? | Are you (all) from here?
+= Ella habla inglés, pero él no. | She speaks English, but he doesn't.
+? ¿Y ＿＿, señora? ¿Cómo está? | usted | tú;yo;ella | And you, madam? How are you?
+? María y yo somos amigas. ＿＿ vivimos en Puebla. | Nosotras | Ellas;Ustedes;Yo | María and I are friends. We live in Puebla.
+? Niños, ¿＿＿ tienen hambre? | ustedes | tú;nosotros;él | Kids, are you hungry?
+? Mi hermano y mi papá son altos. ＿＿ juegan básquetbol. | Ellos | Ellas;Nosotros;Ella | My brother and my dad are tall. They play basketball.
+? Hola, Diego. ¿Cómo estás ＿＿? | tú | usted;ustedes;yo | Hi, Diego. How are you?
+
+## ser | ser | Saying who and what someone is
+p: yo soy · tú eres · usted/él/ella es · nosotros somos · ustedes/ellos son
+> Ser is one of the two verbs for "to be". It says what someone or something is: name, nationality, origin (ser de), job, and lasting traits. Soy Carlos. Es mexicana. Somos de Monterrey. Es ingeniero.
+> With jobs, leave out un/una: soy doctor, not soy un doctor (unless you describe the job: es un doctor muy bueno).
+= Soy de Chicago, pero vivo en Guadalajara. | I'm from Chicago, but I live in Guadalajara.
+= Mi esposa es abogada. | My wife is a lawyer.
+= ¿Ustedes son hermanos? | Are you brothers?
+? Yo ＿＿ estudiante. | soy | es;eres;somos | I'm a student.
+? ¿De dónde ＿＿ tú? | eres | es;soy;son | Where are you from?
+? Ellos ＿＿ de Oaxaca. | son | es;somos;eres | They're from Oaxaca.
+? Nosotros ＿＿ mexicanos. | somos | son;soy;es | We're Mexican.
+? Mi papá ＿＿ doctor. | es | está;eres;son | My dad is a doctor.
+
+## gender | el libro, la casa | Every noun is masculine or feminine
+p: -o → usually masculine (el libro) · -a → usually feminine (la casa)
+> Every Spanish noun is masculine or feminine, even things. Most nouns ending in -o are masculine and most ending in -a are feminine. Nouns ending in -ción, -dad and -tad are feminine: la canción, la ciudad.
+> There are common exceptions, so learn each noun with its article: el día, el mapa, el idioma, el clima, el problema are masculine; la mano, la foto, la radio are feminine. Nouns in -e or a consonant can be either: el café, la noche, el lápiz, la flor.
+> People and many animals have a pair: el niño, la niña; el doctor, la doctora. Some words are the same for both and only the article changes: el estudiante, la estudiante.
+= El día es largo. | The day is long.
+= La mano de mi hijo es pequeña. | My son's hand is small.
+= La ciudad es muy grande. | The city is very big.
+? ＿＿ idioma | el | la;los;las | language
+? ＿＿ mano | la | el;los;las | hand
+? ＿＿ universidad | la | el;los;lo | university
+? ＿＿ problema | el | la;los;las | problem
+? ＿＿ noche | la | el;lo;los | night
+
+## articles | el, la, un, una | "The" and "a"
+p: the: el · la · los · las   a / some: un · una · unos · unas
+> "The" has four forms, matching the noun: el carro, la casa, los carros, las casas. "A" is un or una: un carro, una casa. Unos and unas mean "some": unos amigos.
+> Feminine nouns that start with a stressed a- take el and un in the singular, only to sound better: el agua, el ama de casa. They stay feminine: el agua fría, las aguas.
+> Spanish uses "the" more than English: for things in general (me gusta el café), with days (el lunes) and with titles when you talk about someone (el señor García). It leaves out "a" with jobs after ser: es doctora.
+= Quiero un café y una quesadilla. | I'd like a coffee and a quesadilla.
+= Me gustan los tacos. | I like tacos.
+= El agua está fría. | The water is cold.
+? Tengo ＿＿ perro y dos gatos. | un | una;el;unos | I have a dog and two cats.
+? ＿＿ casas aquí son muy bonitas. | Las | Los;La;El | The houses here are very pretty.
+? Me gusta ＿＿ música mexicana. | la | una;el;las | I like Mexican music.
+? Quiero ＿＿ agua, por favor. | un | una;la;unas | I'd like a water, please.
+? Tengo clase ＿＿ martes. | el | la;de;a | I have class on Tuesday.
+
+## plurals | casas, papeles | More than one
+p: vowel + s (casa → casas) · consonant + es (papel → papeles) · z → ces (lápiz → lápices)
+> Nouns ending in a vowel add -s: libro, libros. Nouns ending in a consonant add -es: papel, papeles; ciudad, ciudades. A final z becomes c: lápiz, lápices.
+> Some written accents come and go so the stress stays in place: camión, camiones; examen, exámenes. Words already ending in -s with the stress before it don't change: el lunes, los lunes; el cumpleaños, los cumpleaños.
+> A group of men and women is masculine plural: los niños can be boys and girls; mis papás is "my parents".
+= Tengo dos hermanos y una hermana. | I have two brothers and a sister.
+= Las ciudades de México son grandes. | Mexico's cities are big.
+= Necesito tres lápices. | I need three pencils.
+? un papel → dos ＿＿ | papeles | papels;papeleses;papel | one paper → two papers
+? un camión → dos ＿＿ | camiones | camións;camionés;camiónes | one bus → two buses
+? una luz → dos ＿＿ | luces | luzes;luzs;luz | one light → two lights
+? el lunes → los ＿＿ | lunes | luneses;lunés;lunesas | Monday → Mondays
+? una flor → muchas ＿＿ | flores | flors;flor;floras | a flower → lots of flowers
+
+## adjectives | casa blanca | Describing words agree
+p: noun + adjective · -o adjectives: alto / alta / altos / altas · others: grande / grandes
+> Adjectives match the noun they describe in gender and number. Those ending in -o have four forms: un carro rojo, una casa roja, unos carros rojos, unas casas rojas. Those ending in -e or a consonant have two: un perro grande, una casa grande, unas casas grandes; azul, azules.
+> Adjectives usually come after the noun: una ciudad bonita. A few common ones often go before: bueno, malo, primero (which drop the -o before a masculine noun: un buen día, el primer día) and mucho, poco, otro.
+> Nationality adjectives ending in a consonant add -a for the feminine: español, española; inglés, inglesa.
+= Tengo una chamarra negra. | I have a black jacket.
+= Los tacos de aquí son muy ricos. | The tacos here are delicious.
+= Es un buen restaurante. | It's a good restaurant.
+? Mi casa es muy ＿＿. | bonita | bonito;bonitas;bonitos | My house is very pretty.
+? Los zapatos son ＿＿. | nuevos | nuevo;nuevas;nueva | The shoes are new.
+? Mis hermanas son ＿＿. | altas | alto;altos;alta | My sisters are tall.
+? Las flores son ＿＿. | azules | azul;azulas;azuls | The flowers are blue.
+? Hoy es un ＿＿ día. | buen | bueno;buena;buenos | Today is a good day.
+
+## ar-verbs | hablar → hablo | The present: -ar verbs
+p: hablar: hablo · hablas · habla · hablamos · hablan
+> Spanish verbs end in -ar, -er or -ir. To use one, take off the ending and add a new ending for the person. For -ar verbs: -o (yo), -as (tú), -a (usted, él, ella), -amos (nosotros), -an (ustedes, ellos).
+> The present covers "I speak", "I'm speaking" and often "I will speak" for plans: mañana trabajo means "I'm working tomorrow".
+= Trabajo en una oficina. | I work in an office.
+= ¿Hablas inglés? | Do you speak English?
+= Mis papás cenan a las nueve. | My parents have dinner at nine.
+? Yo ＿＿ español todos los días. | estudio | estudia;estudias;estudiar | I study Spanish every day.
+? ¿Tú ＿＿ en el centro? | trabajas | trabaja;trabajo;trabajan | Do you work downtown?
+? Nosotros ＿＿ en casa. | cenamos | cenan;ceno;cenas | We have dinner at home.
+? Ellos ＿＿ mucho. | hablan | habla;hablamos;hablas | They talk a lot.
+? Mi hermana ＿＿ muy bien. | canta | cantas;canto;cantan | My sister sings very well.
+
+## er-ir-verbs | comer → como, vivir → vivo | The present: -er and -ir verbs
+p: comer: como · comes · come · comemos · comen   vivir: vivo · vives · vive · vivimos · viven
+> -er and -ir verbs share their endings except with nosotros: -o, -es, -e, then -emos (-er) or -imos (-ir), then -en.
+> Common ones: comer, beber, leer, aprender, vender, correr, creer; vivir, escribir, abrir, recibir, subir.
+= Como en casa de mi abuela los domingos. | I eat at my grandmother's on Sundays.
+= ¿Dónde vives? | Where do you live?
+= Escribimos muchos mensajes. | We write lots of messages.
+? Yo ＿＿ en Monterrey. | vivo | vive;vives;vivimos | I live in Monterrey.
+? ¿Qué ＿＿ tú? | lees | lee;leo;leen | What are you reading?
+? Nosotros ＿＿ en la cocina. | comemos | comes;comen;como | We eat in the kitchen.
+? Nosotros ＿＿ en un departamento. | vivimos | vivemos;viven;vivo | We live in an apartment.
+? Ellos ＿＿ fruta en el mercado. | venden | vendan;vende;vendemos | They sell fruit at the market.
+
+## negation | no hablo | Saying no
+p: no + verb · no + verb + nada / nunca / nadie
+> To make a sentence negative, put no straight before the verb: no hablo francés. Object pronouns stay between: no me gusta.
+> Spanish uses double negatives. With nada (nothing), nunca (never) and nadie (nobody) after the verb, no still goes before it: no quiero nada, no hay nadie. If nunca or nadie comes first, drop the no: nunca tomo café.
+> To answer a question: no, no tengo carro. The first no answers; the second makes the verb negative.
+= No entiendo. | I don't understand.
+= No quiero nada, gracias. | I don't want anything, thanks.
+= Nunca como carne. | I never eat meat.
+? ＿＿ tengo hambre. | No | Nada;Nunca no;Ni | I'm not hungry.
+? No hay ＿＿ en la casa. | nadie | alguien;nunca;algo | There's nobody in the house.
+? No quiero ＿＿, gracias. | nada | algo;nunca;nadie | I don't want anything, thanks.
+? ＿＿ como carne. | Nunca | No nunca;Nada;Nadie | I never eat meat.
+? —¿Tienes carro? —No, ＿＿ tengo. | no | nada;nunca;sí | "Do you have a car?" "No, I don't."
+
+## questions | ¿Hablas español? | Asking questions
+p: ¿ + question + ? · ¿qué? ¿quién? ¿dónde? ¿cuándo? ¿cómo? ¿cuánto? ¿cuál? ¿por qué?
+> Written questions open with ¿ and close with ?. A yes/no question can be just a statement with rising intonation: ¿Hablas español? You can also put the subject after the verb: ¿Habla usted inglés?
+> Question words carry a written accent and come first: ¿Dónde vives? ¿Cuándo es la fiesta? A preposition goes in front of them: ¿De dónde eres? ¿Con quién vives?
+> Use ¿cuál? with es/son to ask for one of several or for information: ¿Cuál es tu nombre? ¿Cuál es tu número? Use ¿qué? to ask for a definition: ¿Qué es un elote?
+= ¿Dónde está el baño? | Where's the bathroom?
+= ¿Con quién vives? | Who do you live with?
+= ¿Cuál es tu dirección? | What's your address?
+? ¿＿＿ vives? En Puebla. | Dónde | Cuándo;Quién;Cuánto | Where do you live? In Puebla.
+? ¿＿＿ es tu cumpleaños? En mayo. | Cuándo | Dónde;Cómo;Qué | When is your birthday? In May.
+? ¿＿＿ es tu número de teléfono? | Cuál | Qué;Cómo;Quién | What's your phone number?
+? ¿De ＿＿ eres? De Texas. | dónde | qué;cuál;quién | Where are you from? From Texas.
+? ¿＿＿ estudias español? Porque vivo en México. | Por qué | Porque;Qué;Cuándo | Why are you studying Spanish? Because I live in Mexico.
+
+## estar | estar | Where things are and how people feel
+p: yo estoy · tú estás · usted/él/ella está · nosotros estamos · ustedes/ellos están
+> Estar is the second verb for "to be". It says where something or someone is (el baño está aquí) and how someone or something is right now: states, feelings and conditions (estoy cansado, la sopa está fría).
+> It is also in greetings: ¿Cómo estás? Estoy bien.
+= Estoy en el trabajo. | I'm at work.
+= ¿Cómo está tu mamá? | How's your mom?
+= Las tiendas están cerradas. | The shops are closed.
+? Yo ＿＿ muy cansada. | estoy | soy;está;estás | I'm very tired.
+? ¿Dónde ＿＿ mis llaves? | están | está;son;estamos | Where are my keys?
+? Nosotros ＿＿ en la playa. | estamos | somos;están;estoy | We're at the beach.
+? ¿Cómo ＿＿ tú? | estás | eres;está;estoy | How are you?
+? El banco ＿＿ cerca. | está | es;están;estás | The bank is nearby.
+
+## ser-estar | ser or estar | Which "to be"
+p: ser: what it is (identity, origin, job, traits, time) · estar: where it is and how it is now
+> Use ser for what someone or something is: name, nationality, origin, job, what something is made of, lasting qualities, the time and dates. Soy Ana. Es de Monterrey. Es alto. Son las tres.
+> Use estar for where something is (el banco está en el centro) and for states that can change: estoy cansado, está enfermo, la sopa está caliente. One catch: an event takes place with ser, so la fiesta es en mi casa.
+> Some adjectives change meaning: es aburrido (he is boring) / está aburrido (he is bored); es listo (clever) / está listo (ready).
+= Mi hermana es doctora y está en el hospital. | My sister is a doctor and she's at the hospital.
+= La fiesta es en mi casa. | The party is at my house.
+= El café está frío. | The coffee is cold.
+? Mi papá ＿＿ de Veracruz. | es | está;son;estamos | My dad is from Veracruz.
+? Hoy ＿＿ muy cansado. | estoy | soy;es;eres | I'm very tired today.
+? Guadalajara ＿＿ en Jalisco. | está | es;son;están | Guadalajara is in Jalisco.
+? ＿＿ las dos de la tarde. | Son | Están;Es;Estamos | It's two in the afternoon.
+? ¿Ya ＿＿ lista? Nos vamos. | estás | eres;es;son | Are you ready? We're leaving.
+
+## hay | hay | There is, there are
+p: hay + un / una / unos / number / no article + noun · el/la + noun + está
+> Hay means "there is" and "there are". It never changes: hay un banco, hay dos bancos. Use it to say something exists or to introduce something new: hay una farmacia en la esquina.
+> To say where a particular, known thing is, use estar: la farmacia está en la esquina. So: hay + un/una/numbers, but el/la + está.
+> ¿Hay…? asks if something exists: ¿Hay un baño por aquí?
+= Hay un mercado cerca de mi casa. | There's a market near my house.
+= ¿Hay tortillas? | Are there any tortillas?
+= El mercado está a dos cuadras. | The market is two blocks away.
+? ＿＿ una farmacia en la esquina. | Hay | Está;Es;Están | There's a pharmacy on the corner.
+? ¿Dónde ＿＿ el baño? | está | hay;es;están | Where is the bathroom?
+? En mi clase ＿＿ diez estudiantes. | hay | están;son;es | There are ten students in my class.
+? Los niños ＿＿ en el parque. | están | hay;son;es | The children are in the park.
+? No ＿＿ leche en el refri. | hay | está;es;son | There's no milk in the fridge.
+
+## tener | tener | Having, age and feelings
+p: tengo · tienes · tiene · tenemos · tienen · tener + años / hambre / sed / frío / calor / sueño / miedo
+> Tener is irregular: tengo, tienes, tiene, tenemos, tienen. It means "to have": tengo dos hijos.
+> Spanish says how old you are with tener: tengo treinta años (literally "I have thirty years"). Ask ¿Cuántos años tienes?
+> Many physical feelings use tener + noun: tengo hambre (I'm hungry), tengo sed, tengo frío, tengo calor, tengo sueño (I'm sleepy), tengo miedo (I'm scared). Say mucha hambre, mucho frío for "very".
+= Tengo cuarenta años. | I'm forty.
+= ¿Tienes frío? | Are you cold?
+= Mis papás tienen una tienda. | My parents have a shop.
+? Mi hija ＿＿ cinco años. | tiene | es;está;tienes | My daughter is five.
+? Yo ＿＿ mucha hambre. | tengo | estoy;soy;tiene | I'm very hungry.
+? ¿Ustedes ＿＿ calor? | tienen | están;son;tenemos | Are you hot?
+? ¿Cuántos años ＿＿ tú? | tienes | eres;tienen;estás | How old are you?
+? Tengo ＿＿ frío. | mucho | muy;mucha;muchos | I'm very cold.
+
+## possessives | mi, tu, su | My, your, his, her
+p: mi(s) · tu(s) · su(s) · nuestro/a(s) · su(s)
+> Possessives go before the noun and match it in number: mi libro, mis libros. Nuestro also matches gender: nuestra casa, nuestros hijos.
+> Su means his, her, its, your (usted or ustedes) and their. When it's unclear, say el carro de él, la casa de usted.
+> Tu (your) has no accent; tú (you) does.
+= Mi casa es tu casa. | My house is your house.
+= Sus hijos son muy simpáticos. | Their children are very nice.
+= Nuestra maestra es de Chiapas. | Our teacher is from Chiapas.
+? ＿＿ hermanos viven en Texas. | Mis | Mi;Mí;Mio | My brothers live in Texas.
+? ¿Cómo se llama ＿＿ perro? | tu | tú;tus;te | What's your dog called?
+? Señora, ¿es ＿＿ bolsa? | su | tu;sus;usted | Madam, is this your bag?
+? ＿＿ casa es grande. | Nuestra | Nuestro;Nuestros;Nosotros | Our house is big.
+? Mis abuelos y ＿＿ nietos viven juntos. | sus | su;suyos;de sus | My grandparents and their grandchildren live together.
+
+## demonstratives | este, ese, aquel | This and that
+p: this: este · esta · estos · estas   that: ese · esa · esos · esas   that over there: aquel · aquella
+> Este (this) is for things near you, ese (that) for things near the person you're talking to or a bit away, aquel (that over there) for things far from both. All match the noun: esta casa, esos zapatos, aquellas montañas.
+> Esto and eso, with no noun, point at something you don't name: ¿Qué es esto? Eso es todo.
+= Este café está muy rico. | This coffee is delicious.
+= ¿Cuánto cuesta esa playera? | How much is that T-shirt?
+= ¿Qué es esto? | What's this?
+? ＿＿ chamarra es muy bonita. | Esta | Este;Esto;Estos | This jacket is very pretty.
+? ¿Cuánto cuestan ＿＿ zapatos? | esos | esas;eso;ese | How much are those shoes?
+? ¿Qué es ＿＿? | esto | este;esta;estos | What's this?
+? ＿＿ montañas son muy altas. | Aquellas | Aquellos;Aquel;Aquella | Those mountains over there are very high.
+? Quiero ＿＿ libro. | este | esta;esto;estos | I want this book.
+
+## gustar | me gusta | Saying what you like
+p: me / te / le / nos / les + gusta + one thing or a verb · gustan + more than one thing
+> Gustar works backwards from English: the thing you like is the subject. Me gusta el café is "coffee pleases me". So the verb agrees with the thing: me gusta el taco, me gustan los tacos. With a verb, use gusta: me gusta bailar.
+> The person goes in front as me, te, le (him, her, you formal), nos, les (them, you all). To be clear or to stress the person, add a + person: a María le gusta el té; a mí me gusta.
+> Encantar (to love things) works the same way: me encanta el mole.
+= Me gusta mucho la música mexicana. | I really like Mexican music.
+= ¿Te gustan los chiles? | Do you like chillies?
+= A mi papá le encanta el fútbol. | My dad loves football.
+? Me ＿＿ los tacos al pastor. | gustan | gusta;gusto;gustas | I like tacos al pastor.
+? A mi hermana ＿＿ gusta bailar. | le | la;se;me | My sister likes dancing.
+? ¿＿＿ gusta el café? | Te | Tú;Tu;Ti | Do you like coffee?
+? A nosotros ＿＿ gusta la playa. | nos | nosotros;les;me | We like the beach.
+? Me ＿＿ cocinar. | gusta | gustan;gusto;gustar | I like cooking.
+
+## agreeing | también, tampoco | Me too, me neither
+p: a mí también (me too, after a yes) · a mí tampoco (me neither, after a no)
+> To agree with something positive, say también: —Me gusta el fútbol. —A mí también. To agree with something negative, say tampoco: —No me gusta el café. —A mí tampoco.
+> To disagree, flip it: —Me gusta el café. —A mí no. —No me gusta el café. —A mí sí.
+> With ordinary verbs, use the pronoun: —Soy de Texas. —Yo también. —No hablo francés. —Yo tampoco.
+= —Me encanta el mole. —A mí también. | "I love mole." "Me too."
+= —No tengo hambre. —Yo tampoco. | "I'm not hungry." "Me neither."
+= —No me gustan los gatos. —A mí sí. | "I don't like cats." "I do."
+? —Me gusta bailar. —A mí ＿＿. | también | tampoco;sí también;nunca | "I like dancing." "Me too."
+? —No me gusta el frío. —A mí ＿＿. | tampoco | también;no tampoco;nada | "I don't like the cold." "Me neither."
+? —Me gustan los gatos. —A mí ＿＿. | no | tampoco;nunca;nada | "I like cats." "I don't."
+? —Vivo en Puebla. —＿＿ también. | Yo | A mí;Me;Mí | "I live in Puebla." "So do I."
+? —No hablo francés. —Yo ＿＿. | tampoco | también;nada;nunca | "I don't speak French." "Me neither."
+
+## ir | ir a + place | Going somewhere
+p: voy · vas · va · vamos · van + a + place (a + el = al)
+> Ir (to go) is irregular: voy, vas, va, vamos, van. The place comes after a: voy a la escuela. A + el joins to al: voy al mercado.
+> Ask where with ¿adónde?: ¿Adónde vas? Say how you go with en: voy en camión, en metro, en carro; but a pie (on foot).
+> Vamos also means "let's go": ¡Vamos!
+= Voy al trabajo en metro. | I go to work by metro.
+= ¿Adónde van ustedes? | Where are you going?
+= Los domingos vamos al parque. | On Sundays we go to the park.
+? Yo ＿＿ a la playa en julio. | voy | va;vamos;ir | I'm going to the beach in July.
+? Mis hijos van ＿＿ escuela. | a la | al;en la;a el | My children go to school.
+? ¿Tú ＿＿ al cine hoy? | vas | va;vamos;van | Are you going to the movies today?
+? Vamos ＿＿ mercado. | al | a el;en el;del | Let's go to the market.
+? Voy al centro ＿＿ camión. | en | a;con;por | I go downtown by bus.
+
+## ir-a | ir a + infinitive | What you're going to do
+p: voy / vas / va / vamos / van + a + infinitive
+> Ir a + infinitive is the everyday way to talk about plans and the future: voy a comer, vamos a ver una película. It works like English "going to".
+> Common time words: hoy, mañana, el sábado, la próxima semana, el próximo año, más tarde.
+> Vamos a + infinitive also means "let's": vamos a comer, "let's eat".
+= Mañana voy a trabajar en casa. | Tomorrow I'm going to work at home.
+= ¿Qué vas a hacer el sábado? | What are you going to do on Saturday?
+= Vamos a comer tacos. | Let's have tacos.
+? Mañana yo ＿＿ a estudiar. | voy | vamos;va;ir | Tomorrow I'm going to study.
+? ¿Qué ＿＿ a hacer ustedes? | van | vas;va;vamos | What are you going to do?
+? Mi hermana va ＿＿ visitar a mis papás. | a | de;en;por | My sister is going to visit my parents.
+? Vamos a ＿＿ una película. | ver | vemos;veo;vamos | Let's watch a movie.
+? El próximo año voy a ＿＿ a Cancún. | viajar | viajo;viajando;viaja | Next year I'm going to travel to Cancún.
+
+## e-ie | quiero, empiezo | Stem change e → ie
+p: querer: quiero · quieres · quiere · queremos · quieren
+> In some verbs the e in the stem becomes ie when it carries the stress: querer → quiero. The nosotros form keeps the plain e (queremos), because the stress falls on the ending.
+> Common e → ie verbs: querer, pensar, empezar, cerrar, entender, preferir, sentir, despertarse, tener and venir (which are also irregular in the yo form: tengo, vengo).
+= ¿Quieres un café? | Do you want a coffee?
+= La película empieza a las ocho. | The movie starts at eight.
+= No entendemos la pregunta. | We don't understand the question.
+? ¿A qué hora ＿＿ la clase? | empieza | empeza;empiezan;empezo | What time does the class start?
+? Yo ＿＿ el té. | prefiero | prefero;prefiere;preferimos | I prefer tea.
+? Nosotros ＿＿ ir a la playa. | queremos | quieremos;quieren;quiero | We want to go to the beach.
+? La tienda ＿＿ a las nueve. | cierra | cerra;cierran;cierro | The shop closes at nine.
+? ¿Tú ＿＿ inglés? | entiendes | entendes;entiende;entiendo | Do you understand English?
+
+## o-ue | puedo, duermo | Stem change o → ue (and u → ue)
+p: poder: puedo · puedes · puede · podemos · pueden
+> In other verbs the o becomes ue when stressed: poder → puedo, dormir → duermo, volver → vuelvo, costar → cuesta, recordar → recuerdo, acostarse → me acuesto. Again nosotros keeps the plain vowel: podemos, dormimos.
+> Jugar is the only u → ue verb: juego, juegas, juega, jugamos, juegan.
+= ¿Puedo pagar con tarjeta? | Can I pay by card?
+= Duermo muy poco. | I sleep very little.
+= Los niños juegan fútbol. | The children play football.
+? ¿Cuánto ＿＿ los tacos? | cuestan | costan;cuesta;cuestamos | How much are the tacos?
+? Yo no ＿＿ ir mañana. | puedo | podo;puede;podemos | I can't go tomorrow.
+? Mi hijo ＿＿ diez horas. | duerme | dorme;duermen;dormo | My son sleeps ten hours.
+? Nosotros ＿＿ fútbol los sábados. | jugamos | juegamos;juegan;jugo | We play football on Saturdays.
+? ¿A qué hora ＿＿ tú a casa? | vuelves | volves;vuelve;volvemos | What time do you come back home?
+
+## e-i | pido, repito | Stem change e → i
+p: pedir: pido · pides · pide · pedimos · piden
+> A few -ir verbs change e to i when stressed: pedir (to ask for, to order) → pido; repetir → repito; vestirse → me visto; servir → sirvo; decir → digo (irregular yo too).
+> Pedir is to ask for something; preguntar is to ask a question: pido la cuenta; pregunto la hora.
+= Siempre pido tacos de pescado. | I always order fish tacos.
+= ¿Puede repetir, por favor? | Can you repeat that, please?
+= Mi hija se viste sola. | My daughter gets dressed by herself.
+? Yo siempre ＿＿ agua de horchata. | pido | pedo;pide;pedimos | I always order horchata.
+? El maestro ＿＿ las palabras nuevas. | repite | repete;repiten;repito | The teacher repeats the new words.
+? Nosotros ＿＿ la cuenta. | pedimos | pidimos;piden;pido | We ask for the bill.
+? ¿Qué ＿＿ tú? | dices | deces;dice;digo | What are you saying?
+? Yo me ＿＿ muy rápido. | visto | vesto;viste;vestimos | I get dressed very fast.
+
+## yo-irregular | hago, salgo, conozco | Verbs irregular only with yo
+p: hacer → hago · poner → pongo · salir → salgo · traer → traigo · ver → veo · dar → doy · saber → sé · conocer → conozco
+> Several common verbs are regular except in the yo form. Learn the yo form with the verb: hacer, hago; poner, pongo; salir, salgo; traer, traigo; ver, veo; dar, doy; saber, sé; conocer, conozco.
+> The other forms follow the usual pattern: haces, hace, hacemos, hacen; sales, sale, salimos, salen.
+= Hago ejercicio en la mañana. | I exercise in the morning.
+= Salgo de casa a las siete. | I leave home at seven.
+= No sé la respuesta. | I don't know the answer.
+? Yo ＿＿ la tarea en la noche. | hago | haco;hace;hacemos | I do my homework at night.
+? Yo ＿＿ de la oficina a las seis. | salgo | salo;sale;salimos | I leave the office at six.
+? Yo no ＿＿ a tu hermano. | conozco | conoco;conoce;conozo | I don't know your brother.
+? Yo ＿＿ las llaves en la mesa. | pongo | pono;pone;ponemos | I put the keys on the table.
+? Yo no ＿＿ dónde está. | sé | sabo;sabe;se | I don't know where it is.
+
+## reflexive | me levanto | Things you do to yourself
+p: me · te · se · nos · se + verb (levantarse → me levanto)
+> Reflexive verbs come with -se in the dictionary: levantarse, bañarse, llamarse. The se changes with the person and goes before the verb: me levanto, te levantas, se levanta, nos levantamos, se levantan.
+> Most daily-routine verbs are reflexive: despertarse, levantarse, bañarse, lavarse, vestirse, peinarse, acostarse. With body parts, Spanish uses el/la, not "my": me lavo las manos.
+> With an infinitive, the pronoun can join the end: voy a bañarme = me voy a bañar.
+= Me levanto a las seis. | I get up at six.
+= ¿A qué hora te acuestas? | What time do you go to bed?
+= Los niños se bañan en la noche. | The children have their bath at night.
+? Yo ＿＿ levanto temprano. | me | se;te;nos | I get up early.
+? ¿Cómo ＿＿ llamas? | te | se;me;tú | What's your name?
+? Mi papá ＿＿ baña en la mañana. | se | él;su;se lo | My dad showers in the morning.
+? Nosotros ＿＿ acostamos tarde. | nos | se;nosotros;me | We go to bed late.
+? Me lavo ＿＿ dientes. | los | mis;mi;mis los | I brush my teeth.
+
+## tener-que | tener que, hay que | Having to
+p: tener que + infinitive (one person must) · hay que + infinitive (one must, in general)
+> Tener que + infinitive says someone has to do something: tengo que trabajar, tienes que descansar.
+> Hay que + infinitive is impersonal: "you have to", "one must", for rules and general advice: hay que pagar en efectivo.
+> Necesitar + infinitive is a softer "need to": necesito comprar leche.
+= Tengo que ir al doctor. | I have to go to the doctor.
+= Hay que llegar temprano. | You have to get there early.
+= Necesitamos comprar tortillas. | We need to buy tortillas.
+? Mañana yo ＿＿ que trabajar. | tengo | hay;estoy;soy | Tomorrow I have to work.
+? Para entrar ＿＿ que comprar boleto. | hay | es;está;son | To get in you have to buy a ticket.
+? Tienes ＿＿ descansar. | que | de;a;por | You have to rest.
+? Mis hijos ＿＿ que hacer la tarea. | tienen | tiene;hay;tenemos | My children have to do their homework.
+? ＿＿ que tomar mucha agua. | Hay | Es;Está;Son | You have to drink lots of water.
+
+## querer-poder | quiero ir, puedo ir | Wanting and being able to
+p: querer / poder / saber / necesitar / preferir + infinitive
+> Some verbs take another verb straight after them, in the infinitive: quiero comer, puedo ir, sé nadar, prefiero caminar.
+> ¿Puedes…? and ¿Puede…? are polite requests: ¿Puede hablar más despacio? ¿Me puedes ayudar?
+> Saber + infinitive is "know how to": sé manejar. Poder is about being able or allowed: no puedo manejar hoy.
+= Quiero aprender a cocinar. | I want to learn to cook.
+= ¿Puede hablar más despacio, por favor? | Could you speak more slowly, please?
+= Mi hija sabe nadar. | My daughter can swim.
+? Quiero ＿＿ un café. | tomar | tomo;tomando;toma | I want to drink a coffee.
+? ¿＿＿ repetir, por favor? | Puede | Sabe;Conoce;Está | Could you repeat that, please?
+? Mi hijo ＿＿ nadar muy bien. | sabe | conoce;conoces;está | My son can swim very well.
+? Prefiero ＿＿ en casa. | comer | como;comiendo;come | I prefer to eat at home.
+? No ＿＿ ir mañana; tengo que trabajar. | puedo | sé;conozco;sabe | I can't go tomorrow; I have to work.
+
+## al-del | al, del | a + el, de + el
+p: a + el = al · de + el = del · (a la, de la, a los, de las don't change)
+> When a or de comes before el, they join: voy al cine (not a el cine), vengo del trabajo (not de el trabajo).
+> Only el joins. La, los and las stay separate: voy a la playa, vengo de los Estados Unidos. And él (he) never joins: el libro de él.
+= Vamos al mercado. | Let's go to the market.
+= Salgo del trabajo a las seis. | I leave work at six.
+= Es el carro del maestro. | It's the teacher's car.
+? Voy ＿＿ banco. | al | a el;a la;del | I'm going to the bank.
+? Regreso ＿＿ hospital a las cinco. | del | de el;de la;al | I get back from the hospital at five.
+? Vamos ＿＿ playa. | a la | al;a el;del | Let's go to the beach.
+? Es la casa ＿＿ doctor. | del | de el;al;de la | It's the doctor's house.
+? Es el libro de ＿＿. | él | el;del;al | It's his book.
+
+## place | cerca de, al lado de | Saying where things are
+p: estar + en · cerca de · lejos de · al lado de · enfrente de · detrás de · entre … y … · a la derecha de · a la izquierda de
+> To say where something is, use estar with a place phrase. Most place phrases end in de, which joins with el: al lado del banco, enfrente del parque.
+> En is "in", "on" and "at": en la mesa, en la casa, en la esquina. Arriba (upstairs, above) and abajo (downstairs, below) stand alone.
+= La farmacia está al lado del banco. | The pharmacy is next to the bank.
+= Mi casa está cerca de la escuela. | My house is near the school.
+= El parque está entre la iglesia y el mercado. | The park is between the church and the market.
+? El baño está ＿＿ la cocina. | al lado de | al lado;lado de;al lado a | The bathroom is next to the kitchen.
+? Las llaves están ＿＿ la mesa. | en | a;de;por | The keys are on the table.
+? El hotel está ＿＿ del parque. | enfrente | enfrente de;frente;al frente a | The hotel is opposite the park.
+? Mi trabajo está muy ＿＿ de mi casa. | lejos | cerca a;lejo;lejano | My work is very far from my house.
+? La tienda está ＿＿ el banco y la farmacia. | entre | en;al lado;de | The shop is between the bank and the pharmacy.
+
+## time | ¿Qué hora es? | Telling the time
+p: Es la una · Son las dos / tres… · y cuarto · y media · cuarto para… · a la una · a las dos
+> Ask ¿Qué hora es? One o'clock is singular: es la una. Every other hour is plural: son las dos, son las diez.
+> Add minutes with y: las tres y diez, y cuarto (quarter past), y media (half past). Before the hour, Mexico says cuarto para las cuatro or diez para las cuatro (3:50); you will also hear las cuatro menos cuarto.
+> "At" a time is a la / a las: a la una, a las ocho. Add de la mañana, de la tarde, de la noche for a.m. and p.m.
+= Son las ocho y media. | It's half past eight.
+= La clase es a las seis de la tarde. | The class is at six in the evening.
+= Es cuarto para las doce. | It's a quarter to twelve.
+? ＿＿ la una y diez. | Es | Son;Está;Están | It's ten past one.
+? Son ＿＿ cuatro. | las | la;los;a las | It's four o'clock.
+? La fiesta empieza ＿＿ nueve. | a las | las;en las;a la | The party starts at nine.
+? Son las cinco y ＿＿. (5:30) | media | medio;mitad;cuarto | It's half past five.
+? Es cuarto ＿＿ las tres. (2:45) | para | menos;de;y | It's a quarter to three.
+
+## dates | el cinco de mayo | Days and dates
+p: Hoy es + día · Es el + número + de + mes · el primero de… · en + mes · el + día (on Monday)
+> Dates are el + number + de + month: el cinco de mayo, el dieciséis de septiembre. The first of the month is usually el primero: el primero de enero.
+> Days and months take a small letter. "On Monday" is el lunes; "on Mondays" is los lunes. "In July" is en julio.
+> Ask ¿Qué día es hoy? (the weekday) or ¿Qué fecha es hoy? / ¿A qué fecha estamos? (the date).
+= Hoy es jueves. | Today is Thursday.
+= Mi cumpleaños es el doce de abril. | My birthday is April twelfth.
+= Los sábados voy al mercado. | On Saturdays I go to the market.
+? Mi cumpleaños es ＿＿ tres de junio. | el | en;la;de | My birthday is June third.
+? Vamos a Oaxaca ＿＿ diciembre. | en | el;a;de | We're going to Oaxaca in December.
+? ＿＿ domingos comemos con mis abuelos. | Los | El;En;Las | On Sundays we have lunch with my grandparents.
+? Hoy es el diez ＿＿ mayo. | de | del;en;a | Today is May tenth.
+? Año Nuevo es el ＿＿ de enero. | primero | primer;una;primera | New Year's Day is the first of January.
+
+## frequency | siempre, a veces | How often
+p: siempre · casi siempre · normalmente · a veces · casi nunca · nunca · todos los días · una vez a la semana
+> Frequency words usually go before the verb or at the end: siempre desayuno, desayuno todos los días.
+> Remember the double negative: nunca bebo café or no bebo café nunca.
+> Count times with vez (veces in the plural): una vez a la semana, dos veces al día.
+= Siempre tomo café en la mañana. | I always have coffee in the morning.
+= Voy al gimnasio tres veces a la semana. | I go to the gym three times a week.
+= No veo la tele nunca. | I never watch TV.
+? ＿＿ llego tarde; soy muy puntual. | Nunca | Siempre;A veces no;Nada | I'm never late; I'm very punctual.
+? Voy al cine dos ＿＿ al mes. | veces | vez;vezes;tiempos | I go to the movies twice a month.
+? No como carne ＿＿. | nunca | nada;algo;nadie | I never eat meat.
+? Hago ejercicio ＿＿ los días. | todos | cada;todo;siempre | I exercise every day.
+? Llamo a mi mamá una ＿＿ a la semana. | vez | veces;tiempo;hora | I call my mom once a week.
+
+## muy-mucho | muy, mucho | Very and a lot
+p: muy + adjective or adverb · verb + mucho · mucho/a/os/as + noun
+> Muy goes with adjectives and adverbs and never changes: muy grande, muy bien.
+> Mucho after a verb means "a lot" and doesn't change: trabajo mucho. Before a noun it means "much" or "many" and agrees: mucha agua, muchos amigos.
+> Never say muy mucho. And for "very" with tener + feeling, use mucho: tengo mucha hambre.
+= La comida está muy rica. | The food is very tasty.
+= Mi hermano trabaja mucho. | My brother works a lot.
+= Hay muchas personas en la plaza. | There are lots of people in the square.
+? El examen es ＿＿ difícil. | muy | mucho;mucha;muchos | The exam is very hard.
+? Me gusta ＿＿ el mango. | mucho | muy;mucha;muchos | I like mango a lot.
+? Tengo ＿＿ amigos en Guadalajara. | muchos | muy;mucho;muchas | I have lots of friends in Guadalajara.
+? Hablas español ＿＿ bien. | muy | mucho;muchos;mucha | You speak Spanish very well.
+? Necesito ＿＿ agua. | mucha | mucho;muy;muchos | I need a lot of water.
+
+## progressive | estoy comiendo | Happening right now
+p: estar + -ando (-ar verbs) / -iendo (-er, -ir verbs)
+> To stress that something is happening right now, use estar + the gerund: estoy trabajando, ¿qué estás haciendo? -ar verbs take -ando (hablando); -er and -ir verbs take -iendo (comiendo, escribiendo).
+> Some gerunds change: leer → leyendo, dormir → durmiendo, pedir → pidiendo, decir → diciendo.
+> Spanish uses this less than English: for plans and habits, the plain present is normal (mañana trabajo, not mañana estoy trabajando).
+= Estoy hablando por teléfono. | I'm talking on the phone.
+= ¿Qué estás haciendo? | What are you doing?
+= Los niños están durmiendo. | The children are sleeping.
+? Estoy ＿＿ la tele. | viendo | veando;viendolo;veindo | I'm watching TV.
+? Mi mamá está ＿＿. | cocinando | cocinendo;cocinar;cocina | My mom is cooking.
+? ¿Qué ＿＿ leyendo? | estás | eres;tienes;haces | What are you reading?
+? Los niños están ＿＿. | durmiendo | dormiendo;dormando;duermen | The children are sleeping.
+? Mi papá está ＿＿ el periódico. | leyendo | leendo;leiendo;lee | My dad is reading the newspaper.
+
+## saber-conocer | saber or conocer | Two ways to know
+p: saber: facts, information, how to (sé, sabes, sabe…) · conocer: people, places, things you're familiar with (conozco, conoces…)
+> Saber is knowing a fact or a piece of information (sé su número, no sé dónde está) and knowing how to do something (sé nadar).
+> Conocer is being acquainted with a person, a place or a thing: conozco a tu hermano, ¿conoces Oaxaca? It also means "to meet" for the first time: quiero conocer a tu novia.
+= No sé su dirección. | I don't know his address.
+= ¿Conoces a mi esposa? | Do you know my wife?
+= Mi papá sabe cocinar muy bien. | My dad can cook very well.
+? ¿＿＿ dónde está el metro? | Sabes | Conoces;Sabe de;Conoce a | Do you know where the metro is?
+? No ＿＿ Mérida. | conozco | sé;sabo;conoco | I've never been to Mérida.
+? ¿＿＿ a mi hermana? | Conoces | Sabes;Conoce de;Sabe | Do you know my sister?
+? Mi hijo ya ＿＿ leer. | sabe | conoce;sabes;sé | My son can already read.
+? Quiero ＿＿ a tus papás. | conocer | saber;conozco;sé | I want to meet your parents.
+
+## personal-a | veo a mi mamá | The a before people
+p: verb + a + person (veo a Ana) · verb + thing (veo la tele)
+> When the direct object of a verb is a specific person (or a pet you think of as one), Spanish puts a before it: veo a mi mamá, conozco a Diego, llamo a mi hermano. It isn't translated.
+> Things don't take it: veo la tele, conozco la ciudad. After tener and hay, people don't take it either: tengo dos hermanos.
+= Visito a mis abuelos los domingos. | I visit my grandparents on Sundays.
+= Busco a la maestra. | I'm looking for the teacher.
+= Tengo tres hijos. | I have three children.
+? Llamo ＿＿ mi mamá todos los días. | a | de;en;con | I call my mom every day.
+? Conozco ＿＿ muy bien. | Monterrey | a Monterrey;al Monterrey;de Monterrey | I know Monterrey very well.
+? Espero ＿＿ mi hermano en la parada. | a | de;por a;en | I wait for my brother at the stop.
+? Tengo ＿＿ en Texas. | dos primos | a dos primos;al dos primos;de dos primos | I have two cousins in Texas.
+? Veo ＿＿ maestro en el mercado. | al | a el;el;del | I see the teacher at the market.
+
+## comparisons | más… que | Comparing
+p: más + adjective + que · menos + adjective + que · tan + adjective + como · mejor / peor / mayor / menor
+> Más… que is "more … than", menos… que is "less … than": Monterrey es más grande que Puebla. Tan… como is "as … as": soy tan alto como mi papá.
+> Four have their own forms: mejor (better), peor (worse), mayor (older), menor (younger). Never más bueno for "better": este café es mejor.
+> After a verb: trabajo más que tú; como menos que antes.
+= La Ciudad de México es más grande que Guadalajara. | Mexico City is bigger than Guadalajara.
+= Mi hermana es menor que yo. | My sister is younger than me.
+= Estos tacos son mejores que los de ayer. | These tacos are better than yesterday's.
+? El metro es ＿＿ rápido que el camión. | más | mas que;mucho;tan | The metro is faster than the bus.
+? Mi hermano tiene cuarenta años y yo, treinta. Él es ＿＿ que yo. | mayor | más viejo que;mejor;menor | My brother is forty and I'm thirty. He's older than me.
+? Este restaurante es ＿＿ que el otro. | mejor | más bueno;bien;más mejor | This restaurant is better than the other one.
+? Soy tan alto ＿＿ mi papá. | como | que;de;tan | I'm as tall as my dad.
+? Hoy hace ＿＿ calor que ayer. | menos | menor;menos de;poco | It's less hot today than yesterday.
+
+## object-pronouns | lo, la, los, las | It and them
+p: lo (him, it, m.) · la (her, it, f.) · los · las + verb
+> Instead of repeating a thing or person that is the object of the verb, use lo, la, los or las, matching its gender and number. They go before the verb: ¿Tienes el libro? Sí, lo tengo.
+> In Mexico, lo is "him" as well as "it": lo conozco, "I know him".
+> With an infinitive, they can join the end: lo voy a comprar = voy a comprarlo.
+= ¿La comida? La hago yo. | The lunch? I'm making it.
+= —¿Conoces a Diego? —Sí, lo conozco. | "Do you know Diego?" "Yes, I know him."
+= Las llaves… ¡no las encuentro! | The keys… I can't find them!
+? —¿Tienes mi celular? —Sí, ＿＿ tengo. | lo | la;le;los | "Do you have my phone?" "Yes, I have it."
+? —¿Compras las tortillas? —Sí, ＿＿ compro. | las | los;la;les | "Are you buying the tortillas?" "Yes, I'm buying them."
+? —¿Ves a la maestra? —No, no ＿＿ veo. | la | lo;le;las | "Do you see the teacher?" "No, I don't see her."
+? —¿Lees el periódico? —Sí, ＿＿ leo todos los días. | lo | la;le;los | "Do you read the newspaper?" "Yes, I read it every day."
+? Los zapatos son caros, pero voy a ＿＿. | comprarlos | comprarles;comprarlas;los comprar | The shoes are expensive, but I'm going to buy them.
+
+## connectors | y, o, pero, porque | Joining ideas
+p: y (and) · o (or) · pero (but) · porque (because) · también (also) · entonces (so)
+> Y joins, o offers a choice, pero contrasts: es caro pero bueno. Porque gives a reason and is one word with no accent; ¿por qué? asks why.
+> Y becomes e before a word starting with an i sound (Diego e Isabel), and o becomes u before an o sound (siete u ocho).
+> Entonces is "so" or "then": no tengo carro, entonces voy en camión.
+= Me gusta el café, pero prefiero el té. | I like coffee, but I prefer tea.
+= Voy en metro porque es rápido. | I go by metro because it's fast.
+= Ana e Inés son hermanas. | Ana and Inés are sisters.
+? ¿Quieres café ＿＿ té? | o | u;pero;e | Would you like coffee or tea?
+? Estudio español ＿＿ vivo en México. | porque | por qué;u;e | I study Spanish because I live in Mexico.
+? Es caro, ＿＿ es muy bonito. | pero | ni;e;u | It's expensive, but it's very pretty.
+? Padre ＿＿ hijo trabajan juntos. | e | y;o;u | Father and son work together.
+? ¿Siete ＿＿ ocho? | u | o;y;e | Seven or eight?

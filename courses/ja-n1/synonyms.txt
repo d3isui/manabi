@@ -1,0 +1,11 @@
+# Words that mean nearly the same thing, one group per line, by id.
+# A word is never offered as a wrong answer for another word in its group.
+# Only N1 words can be listed; where an N1 word overlaps an earlier word,
+# its meaning in vocab.txt says how it differs.
+kyohi kyozetsu
+konki shinbou
+fuushuu shikitari kanshuu
+udemae tegiwa
+jizen arakajime
+keihi shuppi
+kyoukan doujou

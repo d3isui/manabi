@@ -1,0 +1,1232 @@
+# Korean TOPIK 1 vocabulary. Format: docs/AUTHORING.md ("Alphabetic languages") and docs/KOREAN.md.
+# id | word | meaning; meaning | pos | note (optional)
+# = example sentence with the [[word]] marked | English
+# Verbs and adjectives are listed in the dictionary form (-다); examples use the polite 해요 style.
+
+# insa | Greetings
+
+## insa-1 | Hello and thank you
+annyeonghaseyo | 안녕하세요 | hello | exp | The everyday polite greeting, at any time of day.
+= [[안녕하세요]]? 저는 제임스예요. | Hello! I'm James.
+annyeonghi-gaseyo | 안녕히 가세요 | goodbye (to someone leaving) | exp | Said by the person staying.
+= 선생님, [[안녕히 가세요]]. | Goodbye, teacher.
+annyeonghi-gyeseyo | 안녕히 계세요 | goodbye (to someone staying) | exp | Said by the person leaving.
+= 사장님, [[안녕히 계세요]]. | Goodbye, sir (said as you leave).
+gamsahamnida | 감사합니다 | thank you | exp
+= 도와주셔서 [[감사합니다]]. | Thank you for helping me.
+gomawoyo | 고마워요 | thanks | exp | A little warmer and less formal than 감사합니다.
+= 선물 [[고마워요]]. | Thanks for the present.
+joesonghamnida | 죄송합니다 | I'm sorry | exp | The formal apology.
+= 늦어서 [[죄송합니다]]. | I'm sorry I'm late.
+mianhaeyo | 미안해요 | sorry | exp | Less formal than 죄송합니다.
+= 정말 [[미안해요]]. | I'm really sorry.
+gwaenchanayo | 괜찮아요 | it's OK; I'm fine; no thanks | exp
+= 저는 [[괜찮아요]]. | I'm fine.
+ne | 네 | yes | int | Also 예, a little more formal.
+= [[네]], 맞아요. | Yes, that's right.
+aniyo | 아니요 | no | int
+= [[아니요]], 학생이 아니에요. | No, I'm not a student.
+mannaseo-bangapseumnida | 만나서 반갑습니다 | nice to meet you | exp
+= 처음 뵙겠습니다. [[만나서 반갑습니다]]. | How do you do? Nice to meet you.
+cheoeum-boepgetseumnida | 처음 뵙겠습니다 | how do you do | exp | Very polite; said on meeting someone for the first time.
+= [[처음 뵙겠습니다]]. 김민수입니다. | How do you do? I'm Kim Minsu.
+annyeong | 안녕 | hi; bye (to a friend) | int | Casual: only to friends and children.
+= [[안녕]], 지수야! | Hi, Jisu!
+jal-meokgetseumnida | 잘 먹겠습니다 | thank you for the meal (before eating) | exp
+= 와, 맛있겠다! [[잘 먹겠습니다]]. | Wow, that looks good! Thank you for the meal.
+jal-meogeotseumnida | 잘 먹었습니다 | thank you for the meal (after eating) | exp
+= 사장님, [[잘 먹었습니다]]. | That was lovely, thank you (to the owner).
+sillyehamnida | 실례합니다 | excuse me | exp | To get someone's attention or squeeze past.
+= [[실례합니다]]. 화장실이 어디예요? | Excuse me, where's the toilet?
+jamkkanman-yo | 잠깐만요 | just a moment | exp
+= [[잠깐만요]]. 금방 올게요. | Just a moment. I'll be right back.
+eoseo-oseyo | 어서 오세요 | welcome (to a shop or home) | exp
+= [[어서 오세요]]. 몇 분이세요? | Welcome. How many of you are there?
+chukahaeyo | 축하해요 | congratulations | exp
+= 생일 [[축하해요]]! | Happy birthday!
+
+## insa-2 | Who are you?
+jeo | 저 | I; me (polite) | pron | The humble word for I. 저는 = I (as the topic), 제 = my.
+= [[저]]는 미국 사람이에요. | I'm American.
+na | 나 | I; me (casual) | pron | Used with friends. 나는 = I, 내 = my.
+= [[나]]도 갈래. | I'll come too.
+ireum | 이름 | name | n
+= [[이름]]이 뭐예요? | What's your name?
+seongham | 성함 | name (honorific) | n | The polite word for someone else's name.
+= [[성함]]이 어떻게 되세요? | May I have your name?
+nara | 나라 | country | n
+= 어느 [[나라]] 사람이에요? | Which country are you from?
+saram | 사람 | person; people | n | Country + 사람 = a person from there: 한국 사람.
+= 저 [[사람]]은 누구예요? | Who's that person?
+hanguk | 한국 | Korea | prop
+= [[한국]]에 처음 왔어요. | It's my first time in Korea.
+hangugeo | 한국어 | Korean (the language) | n | Also 한국말 in speech.
+= [[한국어]]를 공부해요. | I'm studying Korean.
+yeongeo | 영어 | English (the language) | n
+= [[영어]]를 할 수 있어요? | Can you speak English?
+miguk | 미국 | the United States | prop
+= 제 친구는 [[미국]]에서 왔어요. | My friend is from the US.
+ilbon | 일본 | Japan | prop
+= [[일본]] 음식을 좋아해요. | I like Japanese food.
+jungguk | 중국 | China | prop
+= [[중국]]은 아주 커요. | China is very big.
+haksaeng | 학생 | student | n
+= 저는 대학교 [[학생]]이에요. | I'm a university student.
+seonsaengnim | 선생님 | teacher | n | -님 makes it polite; also used to address doctors and others.
+= 우리 [[선생님]]은 친절해요. | Our teacher is kind.
+hoesawon | 회사원 | office worker | n
+= 아버지는 [[회사원]]이에요. | My father is an office worker.
+jigeop | 직업 | job; occupation | n
+= [[직업]]이 뭐예요? | What do you do for a living?
+nai | 나이 | age | n
+= [[나이]]가 어떻게 되세요? | How old are you? (polite)
+uri | 우리 | we; our | pron | Koreans say 우리 where English says my: 우리 엄마 = my mum.
+= [[우리]] 같이 가요. | Let's go together.
+
+# gajok | Family
+
+## gajok-1 | My family
+gajok | 가족 | family | n
+= 우리 [[가족]]은 네 명이에요. | There are four of us in my family.
+abeoji | 아버지 | father | n
+= [[아버지]]는 은행에서 일해요. | My father works at a bank.
+eomeoni | 어머니 | mother | n
+= [[어머니]]는 요리를 잘하세요. | My mother is a good cook.
+appa | 아빠 | dad | n
+= [[아빠]], 사랑해요! | Dad, I love you!
+eomma | 엄마 | mum; mom | n
+= [[엄마]], 배고파요. | Mum, I'm hungry.
+bumo | 부모 | parents | n | Politely 부모님.
+= [[부모]]님은 서울에 사세요. | My parents live in Seoul.
+hyeong | 형 | older brother (a man's) | n | A man calls his older brother 형; a woman says 오빠.
+= 우리 [[형]]은 키가 커요. | My older brother is tall.
+oppa | 오빠 | older brother (a woman's) | n
+= [[오빠]]는 대학생이에요. | My older brother is at university.
+nuna | 누나 | older sister (a man's) | n | A woman calls her older sister 언니.
+= [[누나]]가 선물을 줬어요. | My older sister gave me a present.
+eonni | 언니 | older sister (a woman's) | n
+= [[언니]]하고 쇼핑했어요. | I went shopping with my older sister.
+dongsaeng | 동생 | younger brother or sister | n | 남동생 = younger brother, 여동생 = younger sister.
+= [[동생]]은 고등학생이에요. | My younger sibling is in high school.
+namdongsaeng | 남동생 | younger brother | n
+= [[남동생]]이 한 명 있어요. | I have one younger brother.
+yeodongsaeng | 여동생 | younger sister | n
+= [[여동생]]은 노래를 잘해요. | My younger sister sings well.
+halmeoni | 할머니 | grandmother | n
+= [[할머니]]는 시골에 사세요. | My grandmother lives in the country.
+harabeoji | 할아버지 | grandfather | n
+= [[할아버지]]는 여든 살이세요. | My grandfather is eighty.
+
+## gajok-2 | People around you
+namja | 남자 | man; male | n
+= 저 [[남자]]는 제 친구예요. | That man is my friend.
+yeoja | 여자 | woman; female | n
+= [[여자]] 화장실은 이 층에 있어요. | The women's toilet is on this floor.
+ai | 아이 | child | n | Shortened to 애 in speech.
+= [[아이]]가 공원에서 놀아요. | The child is playing in the park.
+eorini | 어린이 | child (formal) | n | On signs and in names: 어린이날 = Children's Day.
+= 이 책은 [[어린이]] 책이에요. | This is a children's book.
+eoreun | 어른 | adult; grown-up | n
+= [[어른]] 두 명하고 아이 한 명이요. | Two adults and one child, please.
+chingu | 친구 | friend | n
+= 주말에 [[친구]]를 만나요. | I'm meeting a friend at the weekend.
+namjachingu | 남자 친구 | boyfriend | n
+= [[남자 친구]]가 있어요? | Do you have a boyfriend?
+yeojachingu | 여자 친구 | girlfriend | n
+= 제 [[여자 친구]]는 한국 사람이에요. | My girlfriend is Korean.
+nampyeon | 남편 | husband | n
+= 제 [[남편]]은 의사예요. | My husband is a doctor.
+anae | 아내 | wife | n
+= [[아내]]하고 같이 여행했어요. | I travelled with my wife.
+adeul | 아들 | son | n
+= [[아들]]이 둘 있어요. | I have two sons.
+ttal | 딸 | daughter | n
+= 우리 [[딸]]은 일곱 살이에요. | Our daughter is seven.
+agi | 아기 | baby | n
+= [[아기]]가 자요. 조용히 하세요. | The baby's asleep. Please be quiet.
+ajeossi | 아저씨 | man; sir (middle-aged) | n | For a middle-aged man you don't know.
+= [[아저씨]], 이거 얼마예요? | Excuse me, sir, how much is this?
+ajumma | 아주머니 | woman; ma'am (middle-aged) | n | 아줌마 is more casual.
+= 옆집 [[아주머니]]가 김치를 주셨어요. | The lady next door gave us some kimchi.
+nugu | 누구 | who | q | With 가 it becomes 누가: 누가 왔어요?
+= 이 사람은 [[누구]]예요? | Who is this person?
+
+# su | Numbers
+
+## su-1 | Native numbers: one to ten
+hana | 하나 | one (native Korean) | num | Before a counter it shortens to 한: 한 개, 한 명.
+= 사과 [[하나]] 주세요. | One apple, please.
+dul | 둘 | two (native Korean) | num | Before a counter: 두.
+= 우리는 [[둘]]이에요. | There are two of us.
+set | 셋 | three (native Korean) | num | Before a counter: 세.
+= 하나, 둘, [[셋]]! | One, two, three!
+net | 넷 | four (native Korean) | num | Before a counter: 네.
+= 의자가 [[넷]] 있어요. | There are four chairs.
+daseot | 다섯 | five (native Korean) | num
+= 아이가 [[다섯]] 살이에요. | The child is five.
+yeoseot | 여섯 | six (native Korean) | num
+= 아침 [[여섯]] 시에 일어나요. | I get up at six in the morning.
+ilgop | 일곱 | seven (native Korean) | num
+= [[일곱]] 시에 저녁을 먹어요. | I have dinner at seven.
+yeodeol | 여덟 | eight (native Korean) | num | Said 여덜.
+= 수업은 [[여덟]] 시에 시작해요. | Class starts at eight.
+ahop | 아홉 | nine (native Korean) | num
+= 회사에 [[아홉]] 시까지 가요. | I go to the office by nine.
+yeol | 열 | ten (native Korean) | num
+= 사람이 [[열]] 명 왔어요. | Ten people came.
+seumul | 스물 | twenty (native Korean) | num | Before a counter: 스무.
+= 제 동생은 [[스무]] 살이에요. | My younger sibling is twenty.
+seoreun | 서른 | thirty (native Korean) | num
+= 형은 [[서른]] 살이에요. | My brother is thirty.
+
+## su-2 | Sino-Korean numbers
+il-one | 일 | one (Sino-Korean) | num | Sino-Korean numbers count money, minutes, dates, floors and phone numbers.
+= 오늘은 [[일]]월 십일이에요. | Today is the tenth of January.
+i-two | 이 | two (Sino-Korean) | num
+= 우리 반은 [[이]]층에 있어요. | Our classroom is on the second floor.
+sam | 삼 | three (Sino-Korean) | num
+= [[삼]]월에 학교가 시작해요. | School starts in March.
+sa | 사 | four (Sino-Korean) | num
+= 엘리베이터를 타고 [[사]]층에 가세요. | Take the lift to the fourth floor.
+o-five | 오 | five (Sino-Korean) | num
+= [[오]]분만 기다리세요. | Please wait just five minutes.
+yuk | 육 | six (Sino-Korean) | num | 육월 is written 유월.
+= [[육]] 번 출구로 나오세요. | Come out of exit six.
+chil | 칠 | seven (Sino-Korean) | num
+= [[칠]]월은 아주 더워요. | July is very hot.
+pal | 팔 | eight (Sino-Korean) | num
+= 이 책은 [[팔]]천 원이에요. | This book is eight thousand won.
+gu | 구 | nine (Sino-Korean) | num
+= [[구]]번 버스를 타세요. | Take the number nine bus.
+sip | 십 | ten (Sino-Korean) | num | 시월 (October) drops the ㅂ.
+= [[십]]분 후에 출발해요. | We leave in ten minutes.
+baek | 백 | hundred | num
+= 이건 [[백]] 원이에요. | This is a hundred won.
+cheon | 천 | thousand | num
+= 커피가 사[[천]] 원이에요. | The coffee is four thousand won.
+man | 만 | ten thousand | num | Korean counts in ten-thousands: 만 원 = 10,000 won.
+= 택시비가 [[만]] 원 나왔어요. | The taxi came to ten thousand won.
+gong | 공 | zero (in numbers you read out) | num | Also 영.
+= 제 번호는 [[공]]일공이에요. | My number starts zero-one-zero.
+myeot | 몇 | how many; what (number) | q
+= [[몇]] 살이에요? | How old are you?
+eolma | 얼마 | how much | q
+= 이거 [[얼마]]예요? | How much is this?
+
+## su-3 | Counting things
+gae | 개 | (counter for things) | counter | With native numbers: 한 개, 두 개.
+= 사과 세 [[개]] 주세요. | Three apples, please.
+myeong | 명 | (counter for people) | counter | Politely, 분: 몇 분이세요?
+= 학생이 열 [[명]] 있어요. | There are ten students.
+bun-person | 분 | (polite counter for people) | counter
+= 몇 [[분]]이세요? | How many of you are there? (in a restaurant)
+sal | 살 | years old | counter | With native numbers: 스무 살.
+= 저는 스물다섯 [[살]]이에요. | I'm twenty-five.
+gwon | 권 | (counter for books) | counter
+= 책을 두 [[권]] 샀어요. | I bought two books.
+jan | 잔 | cup; glass (counter) | counter
+= 커피 한 [[잔]] 주세요. | A cup of coffee, please.
+byeong | 병 | bottle (counter) | counter
+= 물 두 [[병]] 주세요. | Two bottles of water, please.
+jang | 장 | (counter for flat things: tickets, sheets) | counter
+= 표 두 [[장]] 주세요. | Two tickets, please.
+mari | 마리 | (counter for animals) | counter
+= 고양이 한 [[마리]]가 있어요. | I have a cat.
+beon | 번 | time(s); number | counter | 한 번 = once; 일 번 = number one.
+= 한국에 두 [[번]] 갔어요. | I've been to Korea twice.
+cheung | 층 | floor; storey | counter | With Sino-Korean numbers: 삼 층.
+= 식당은 오 [[층]]에 있어요. | The restaurant is on the fifth floor.
+won | 원 | won (Korean money) | counter
+= 이 가방은 삼만 [[원]]이에요. | This bag is thirty thousand won.
+beonho | 번호 | number | n
+= 전화 [[번호]]가 뭐예요? | What's your phone number?
+modu | 모두 | all; altogether | adv
+= [[모두]] 얼마예요? | How much is it altogether?
+
+# sigan | Time and dates
+
+## sigan-1 | Telling the time
+si-hour | 시 | o'clock | counter | With native numbers: 한 시, 두 시.
+= 지금 세 [[시]]예요. | It's three o'clock now.
+bun-minute | 분 | minute | counter | With Sino-Korean numbers: 십 분.
+= 이십 [[분]] 기다렸어요. | I waited twenty minutes.
+ban | 반 | half; half past | n | 두 시 반 = half past two. Also class: 우리 반 = our class.
+= 한 시 [[반]]에 만나요. | Let's meet at half past one.
+sigan | 시간 | time; hour | n
+= [[시간]]이 없어요. | I don't have time.
+jigeum | 지금 | now | n
+= [[지금]] 몇 시예요? | What time is it now?
+eonje | 언제 | when | q
+= 생일이 [[언제]]예요? | When is your birthday?
+achim | 아침 | morning; breakfast | n
+= [[아침]]에 커피를 마셔요. | I drink coffee in the morning.
+jeomsim | 점심 | lunchtime; lunch | n
+= [[점심]]에 뭐 먹었어요? | What did you have for lunch?
+jeonyeok | 저녁 | evening; dinner | n
+= [[저녁]]에 텔레비전을 봐요. | I watch TV in the evening.
+bam | 밤 | night | n
+= [[밤]]에 잠을 잘 못 자요. | I don't sleep well at night.
+ojeon | 오전 | morning; a.m. | n
+= [[오전]] 열 시에 회의가 있어요. | There's a meeting at ten a.m.
+ohu | 오후 | afternoon; p.m. | n
+= [[오후]]에 시간 있어요? | Are you free in the afternoon?
+saebyeok | 새벽 | early morning; small hours | n
+= [[새벽]] 세 시에 잤어요. | I went to bed at three in the morning.
+najung-e | 나중에 | later | adv
+= [[나중에]] 전화할게요. | I'll call you later.
+meonjeo | 먼저 | first; ahead | adv
+= [[먼저]] 가세요. | Please go ahead.
+
+## sigan-2 | Today, tomorrow, this week
+oneul | 오늘 | today | n
+= [[오늘]]은 날씨가 좋아요. | The weather's nice today.
+naeil | 내일 | tomorrow | n
+= [[내일]] 만나요. | See you tomorrow.
+eoje | 어제 | yesterday | n
+= [[어제]] 영화를 봤어요. | I saw a film yesterday.
+more | 모레 | the day after tomorrow | n
+= [[모레]]는 일요일이에요. | The day after tomorrow is Sunday.
+jumal | 주말 | weekend | n
+= [[주말]]에 뭐 해요? | What are you doing at the weekend?
+pyeongil | 평일 | weekday | n
+= [[평일]]에는 회사에 가요. | On weekdays I go to the office.
+ibeon-ju | 이번 주 | this week | n
+= [[이번 주]]는 바빠요. | I'm busy this week.
+daeum-ju | 다음 주 | next week | n | 다음 = next: 다음 달, 다음 해.
+= [[다음 주]]에 여행을 가요. | I'm going travelling next week.
+jinan-ju | 지난주 | last week | n | 지난 = last: 지난달, 지난해.
+= [[지난주]]에 부산에 갔어요. | I went to Busan last week.
+maeil | 매일 | every day | adv
+= [[매일]] 한국어를 공부해요. | I study Korean every day.
+nal | 날 | day | n
+= 오늘은 좋은 [[날]]이에요. | Today is a good day.
+haru | 하루 | a day; one day | n
+= [[하루]]에 물을 많이 마셔요. | I drink a lot of water every day.
+yoil | 요일 | day of the week | n
+= 오늘이 무슨 [[요일]]이에요? | What day is it today?
+mueun | 무슨 | what; what kind of | q
+= [[무슨]] 음식을 좋아해요? | What kind of food do you like?
+
+## sigan-3 | Days of the week
+woryoil | 월요일 | Monday | n
+= [[월요일]]마다 회의가 있어요. | There's a meeting every Monday.
+hwayoil | 화요일 | Tuesday | n
+= [[화요일]]에 수영을 배워요. | I learn swimming on Tuesdays.
+suyoil | 수요일 | Wednesday | n
+= [[수요일]] 저녁에 시간 있어요? | Are you free on Wednesday evening?
+mogyoil | 목요일 | Thursday | n
+= 시험은 [[목요일]]이에요. | The test is on Thursday.
+geumyoil | 금요일 | Friday | n
+= [[금요일]] 밤에 친구를 만나요. | I'm meeting a friend on Friday night.
+toyoil | 토요일 | Saturday | n
+= [[토요일]]에 늦게 일어나요. | I get up late on Saturdays.
+iryoil | 일요일 | Sunday | n
+= [[일요일]]에는 쉬어요. | I rest on Sundays.
+
+## sigan-4 | Months and years
+wol | 월 | month (in dates) | counter | With Sino-Korean numbers: 삼월 = March. 유월 and 시월 drop a letter.
+= 제 생일은 오[[월]]이에요. | My birthday is in May.
+il-day | 일 | day (in dates) | counter
+= 오늘은 칠월 십오[[일]]이에요. | Today is July the fifteenth.
+dal | 달 | month; moon | n | Counted with native numbers: 한 달 = one month.
+= 한국에 한 [[달]] 있었어요. | I was in Korea for a month.
+gaewol | 개월 | months (length of time) | counter | With Sino-Korean numbers: 삼 개월 = three months.
+= 한국어를 육 [[개월]] 배웠어요. | I've studied Korean for six months.
+hae | 해 | year; the sun | n
+= 새[[해]] 복 많이 받으세요. | Happy New Year.
+nyeon | 년 | year (in dates and lengths) | counter
+= 이천이십육[[년]]에 한국에 왔어요. | I came to Korea in twenty twenty-six.
+olhae | 올해 | this year | n
+= [[올해]] 대학교를 졸업해요. | I graduate from university this year.
+jangnyeon | 작년 | last year | n
+= [[작년]]에 결혼했어요. | I got married last year.
+naenyeon | 내년 | next year | n
+= [[내년]]에 일본에 갈 거예요. | I'm going to Japan next year.
+saengil | 생일 | birthday | n
+= [[생일]] 축하해요! | Happy birthday!
+bom | 봄 | spring | n
+= [[봄]]에 꽃이 많이 펴요. | Lots of flowers bloom in spring.
+yeoreum | 여름 | summer | n
+= 한국의 [[여름]]은 더워요. | Summers in Korea are hot.
+gaeul | 가을 | autumn; fall | n
+= [[가을]]에는 날씨가 시원해요. | The weather is cool in autumn.
+gyeoul | 겨울 | winter | n
+= [[겨울]]에 눈이 와요. | It snows in winter.
+gyejeol | 계절 | season | n
+= 어느 [[계절]]을 좋아해요? | Which season do you like?
+
+# jangso | Places
+
+## jangso-1 | Around town
+jip | 집 | house; home | n
+= 오늘은 [[집]]에서 쉬어요. | I'm resting at home today.
+hakgyo | 학교 | school | n
+= [[학교]]에 걸어서 가요. | I walk to school.
+daehakgyo | 대학교 | university | n
+= 서울에 있는 [[대학교]]에 다녀요. | I go to a university in Seoul.
+hoesa | 회사 | company; office | n
+= [[회사]]가 집에서 멀어요. | My office is far from home.
+eunhaeng | 은행 | bank | n
+= [[은행]]에서 돈을 찾았어요. | I took some money out at the bank.
+byeongwon | 병원 | hospital; doctor's | n
+= 머리가 아파서 [[병원]]에 갔어요. | I had a headache, so I went to the doctor's.
+yakguk | 약국 | pharmacy | n
+= [[약국]]에서 약을 샀어요. | I bought some medicine at the pharmacy.
+sikdang | 식당 | restaurant | n
+= 이 [[식당]]은 비빔밥이 맛있어요. | This restaurant does good bibimbap.
+kape | 카페 | café | n | Also 커피숍.
+= [[카페]]에서 친구를 기다려요. | I'm waiting for a friend at the café.
+sijang | 시장 | market | n
+= [[시장]]에서 과일을 사요. | I buy fruit at the market.
+maetjang | 매장 | store; shop floor | n
+= 이 [[매장]]은 열 시에 문을 열어요. | This store opens at ten.
+gage | 가게 | shop | n
+= 집 앞에 작은 [[가게]]가 있어요. | There's a small shop in front of my house.
+pyeonuijeom | 편의점 | convenience store | n
+= [[편의점]]은 밤에도 열어요. | Convenience stores are open at night too.
+baekhwajeom | 백화점 | department store | n
+= [[백화점]]에서 옷을 샀어요. | I bought clothes at the department store.
+ucheguk | 우체국 | post office | n
+= [[우체국]]에서 소포를 보냈어요. | I sent a parcel from the post office.
+doseogwan | 도서관 | library | n
+= [[도서관]]에서 책을 빌렸어요. | I borrowed a book from the library.
+gongwon | 공원 | park | n
+= [[공원]]에서 산책해요. | I take walks in the park.
+hwajangsil | 화장실 | toilet; bathroom | n
+= [[화장실]]이 어디에 있어요? | Where is the toilet?
+
+## jangso-2 | Getting around town
+yeok | 역 | station | n | 서울역 = Seoul Station.
+= 서울[[역]]에서 내리세요. | Get off at Seoul Station.
+jihacheol | 지하철 | subway; metro | n
+= [[지하철]]로 회사에 가요. | I take the subway to work.
+beoseu | 버스 | bus | n
+= [[버스]]가 안 와요. | The bus isn't coming.
+taeksi | 택시 | taxi | n
+= 늦어서 [[택시]]를 탔어요. | I was late, so I took a taxi.
+gicha | 기차 | train | n
+= [[기차]]를 타고 부산에 가요. | I'm taking the train to Busan.
+bihaenggi | 비행기 | airplane | n
+= [[비행기]]가 한 시간 늦었어요. | The plane was an hour late.
+gonghang | 공항 | airport | n
+= [[공항]]까지 어떻게 가요? | How do I get to the airport?
+jeongnyujang | 정류장 | (bus) stop | n | Also 버스 정류장.
+= 버스 [[정류장]]이 저기 있어요. | The bus stop is over there.
+cha | 차 | car; tea | n
+= [[차]]가 많이 막혀요. | The traffic is really bad.
+jajeongeo | 자전거 | bicycle | n
+= 주말에 [[자전거]]를 타요. | I ride my bike at the weekend.
+gil | 길 | road; way | n
+= [[길]]을 잃어버렸어요. | I've got lost.
+pyo | 표 | ticket | n
+= 기차 [[표]]를 샀어요. | I bought a train ticket.
+georeo-seo | 걸어서 | on foot | adv
+= 집까지 [[걸어서]] 십 분 걸려요. | It's ten minutes home on foot.
+eodi | 어디 | where | q
+= 지금 [[어디]]에 있어요? | Where are you now?
+eotteoke | 어떻게 | how | q
+= 이 단어를 [[어떻게]] 읽어요? | How do you read this word?
+
+## jangso-3 | Where is it?
+yeogi | 여기 | here | pron
+= [[여기]]가 우리 학교예요. | This is our school.
+geogi | 거기 | there (near you) | pron
+= [[거기]]에서 기다리세요. | Wait there.
+jeogi | 저기 | over there | pron
+= [[저기]]가 지하철역이에요. | Over there is the subway station.
+ap | 앞 | front | n
+= 은행 [[앞]]에서 만나요. | Let's meet in front of the bank.
+dwi | 뒤 | back; behind | n
+= 학교 [[뒤]]에 공원이 있어요. | There's a park behind the school.
+yeop | 옆 | side; next to | n
+= 우체국 [[옆]]에 카페가 있어요. | There's a café next to the post office.
+wi | 위 | top; on; above | n
+= 책상 [[위]]에 책이 있어요. | There's a book on the desk.
+arae | 아래 | bottom; under; below | n | Also 밑.
+= 의자 [[아래]]에 고양이가 있어요. | There's a cat under the chair.
+an | 안 | inside | n | Also a word for not: 안 가요.
+= 가방 [[안]]에 지갑이 있어요. | My wallet is in my bag.
+bakk | 밖 | outside | n
+= [[밖]]에 비가 와요. | It's raining outside.
+oreunjjok | 오른쪽 | right (side) | n
+= [[오른쪽]]으로 가세요. | Go to the right.
+oenjjok | 왼쪽 | left (side) | n
+= 화장실은 [[왼쪽]]에 있어요. | The toilet is on the left.
+geonneopyeon | 건너편 | across; the other side | n
+= 길 [[건너편]]에 약국이 있어요. | There's a pharmacy across the road.
+sai | 사이 | between | n
+= 은행하고 병원 [[사이]]에 있어요. | It's between the bank and the hospital.
+jjok | 쪽 | way; direction; side | n
+= 이[[쪽]]으로 오세요. | Come this way, please.
+
+# eumsik | Food and drink
+
+## eumsik-1 | Meals
+eumsik | 음식 | food | n
+= 한국 [[음식]]을 좋아해요. | I like Korean food.
+bap | 밥 | rice; a meal | n | 밥 먹었어요? (Have you eaten?) is an everyday greeting.
+= [[밥]] 먹었어요? | Have you eaten?
+gimchi | 김치 | kimchi | n
+= [[김치]]가 조금 매워요. | The kimchi is a little spicy.
+bibimbap | 비빔밥 | bibimbap | n
+= [[비빔밥]] 하나 주세요. | One bibimbap, please.
+bulgogi | 불고기 | bulgogi (marinated beef) | n
+= [[불고기]]는 맵지 않아요. | Bulgogi isn't spicy.
+ramyeon | 라면 | instant noodles; ramyeon | n
+= 배가 고파서 [[라면]]을 끓였어요. | I was hungry, so I made some ramyeon.
+guk | 국 | soup | n
+= 한국 사람들은 [[국]]을 자주 먹어요. | Koreans often have soup.
+ppang | 빵 | bread | n
+= 아침에 [[빵]]을 먹어요. | I eat bread in the morning.
+gogi | 고기 | meat | n | 소고기 = beef, 돼지고기 = pork, 닭고기 = chicken.
+= 저는 [[고기]]를 안 먹어요. | I don't eat meat.
+saengseon | 생선 | fish (as food) | n | A live fish is 물고기.
+= 오늘 저녁은 [[생선]]이에요. | We're having fish for dinner tonight.
+gyeran | 계란 | egg | n | Also 달걀.
+= [[계란]] 두 개 주세요. | Two eggs, please.
+yachae | 야채 | vegetable(s) | n | Also 채소.
+= [[야채]]를 많이 드세요. | Eat lots of vegetables.
+gwail | 과일 | fruit | n
+= 어떤 [[과일]]을 좋아해요? | What fruit do you like?
+sagwa | 사과 | apple | n
+= 이 [[사과]]는 정말 달아요. | This apple is really sweet.
+ttalgi | 딸기 | strawberry | n
+= [[딸기]] 한 상자에 얼마예요? | How much is a box of strawberries?
+banana | 바나나 | banana | n
+= [[바나나]]가 싸요. | Bananas are cheap.
+gwaja | 과자 | snack; biscuits; crisps | n
+= 아이들이 [[과자]]를 좋아해요. | Children love snacks.
+
+## eumsik-2 | Drinks
+mul | 물 | water | n
+= [[물]] 좀 주세요. | Some water, please.
+keopi | 커피 | coffee | n
+= [[커피]]를 매일 마셔요. | I drink coffee every day.
+cha-tea | 차 | tea | n | Also car: 차를 타요.
+= 녹[[차]] 한 잔 주세요. | A cup of green tea, please.
+uyu | 우유 | milk | n
+= [[우유]]를 넣어 주세요. | Please put some milk in.
+juseu | 주스 | juice | n
+= 오렌지 [[주스]] 있어요? | Do you have orange juice?
+maekju | 맥주 | beer | n
+= 친구하고 [[맥주]]를 마셨어요. | I had a beer with a friend.
+sul | 술 | alcohol; a drink | n
+= 저는 [[술]]을 못 마셔요. | I can't drink alcohol.
+soju | 소주 | soju | n
+= [[소주]] 한 병 주세요. | A bottle of soju, please.
+eumnyosu | 음료수 | soft drink; beverage | n
+= [[음료수]]는 냉장고에 있어요. | The drinks are in the fridge.
+keop | 컵 | cup | n
+= [[컵]]이 깨졌어요. | The cup broke.
+
+## eumsik-3 | At the restaurant
+menyu | 메뉴 | menu | n | Also 메뉴판 for the printed menu.
+= [[메뉴]] 좀 보여 주세요. | Could I see the menu, please?
+jumun | 주문 | order | n | 주문하다 = to order.
+= [[주문]]하시겠어요? | Are you ready to order?
+sutgarak | 숟가락 | spoon | n
+= [[숟가락]] 하나 더 주세요. | One more spoon, please.
+jeotgarak | 젓가락 | chopsticks | n
+= [[젓가락]]을 잘 써요. | I'm good with chopsticks.
+jeopsi | 접시 | plate; dish | n
+= 앞[[접시]] 좀 주세요. | Could we have some side plates, please?
+gyesan | 계산 | paying the bill | n | 계산하다 = to pay.
+= [[계산]]은 저기에서 하세요. | Please pay over there.
+masitda | 맛있다 | to be tasty | adj
+= 이 김치찌개 정말 [[맛있어요]]. | This kimchi stew is really good.
+mateopda | 맛없다 | to taste bad | adj
+= 이 빵은 [[맛없어요]]. | This bread doesn't taste good.
+maepda | 맵다 | to be spicy | adj
+= 너무 [[매워요]]. 물 주세요! | It's too spicy. Water, please!
+dalda | 달다 | to be sweet | adj
+= 이 케이크는 너무 [[달아요]]. | This cake is too sweet.
+jjada | 짜다 | to be salty | adj
+= 국이 좀 [[짜요]]. | The soup is a bit salty.
+baegopeuda | 배고프다 | to be hungry | adj
+= [[배고파요]]. 밥 먹으러 가요. | I'm hungry. Let's go and eat.
+baebureuda | 배부르다 | to be full | adj
+= 많이 먹어서 [[배불러요]]. | I ate a lot, so I'm full.
+mokmareuda | 목마르다 | to be thirsty | adj
+= [[목말라요]]. 물 있어요? | I'm thirsty. Is there any water?
+
+# dongsa | Everyday verbs
+
+## dongsa-1 | Being and having
+ida | 이다 | to be (this is that) | v | Joins two nouns: 학생이에요, 의사예요. Negative: 아니다.
+= 저는 학생[[이에요]]. | I'm a student.
+anida | 아니다 | to not be | v | Takes 이/가: 학생이 아니에요.
+= 저는 의사가 [[아니에요]]. | I'm not a doctor.
+itda | 있다 | to be (somewhere); to have | v
+= 동생이 [[있어요]]. | I have a younger sibling.
+eopda | 없다 | to not be there; to not have | v
+= 오늘은 시간이 [[없어요]]. | I don't have time today.
+hada | 하다 | to do | v | Many verbs are a noun + 하다: 공부하다, 운동하다.
+= 주말에 뭐 [[해요]]? | What do you do at weekends?
+doeda | 되다 | to become | v
+= 저는 의사가 [[되고]] 싶어요. | I want to become a doctor.
+
+## dongsa-2 | Daily routine
+ireonada | 일어나다 | to get up; to wake up | v
+= 매일 일곱 시에 [[일어나요]]. | I get up at seven every day.
+ssitda | 씻다 | to wash | v
+= 밥 먹기 전에 손을 [[씻어요]]. | I wash my hands before eating.
+meokda | 먹다 | to eat | v | Honorific: 드시다.
+= 아침을 [[먹었어요]]? | Did you have breakfast?
+masida | 마시다 | to drink | v
+= 물을 많이 [[마셔요]]. | I drink a lot of water.
+gada | 가다 | to go | v
+= 학교에 [[가요]]. | I'm going to school.
+oda | 오다 | to come | v | Rain and snow also 오다: 비가 와요.
+= 친구가 집에 [[왔어요]]. | A friend came to my house.
+ilhada | 일하다 | to work | v
+= 언니는 병원에서 [[일해요]]. | My older sister works at a hospital.
+gongbuhada | 공부하다 | to study | v
+= 도서관에서 [[공부해요]]. | I study at the library.
+swida | 쉬다 | to rest | v
+= 피곤해서 집에서 [[쉬었어요]]. | I was tired, so I rested at home.
+jada | 자다 | to sleep | v | Honorific: 주무시다.
+= 어제 열한 시에 [[잤어요]]. | I went to bed at eleven last night.
+ipda | 입다 | to wear; to put on (clothes) | v
+= 오늘은 치마를 [[입었어요]]. | I'm wearing a skirt today.
+yorihada | 요리하다 | to cook | v
+= 주말에 집에서 [[요리해요]]. | I cook at home at weekends.
+cheongsohada | 청소하다 | to clean | v
+= 토요일에 방을 [[청소해요]]. | I clean my room on Saturdays.
+ppallaehada | 빨래하다 | to do the laundry | v
+= 일요일에 [[빨래해요]]. | I do the laundry on Sundays.
+salda | 살다 | to live | v
+= 저는 서울에 [[살아요]]. | I live in Seoul.
+
+## dongsa-3 | Going places
+tada | 타다 | to ride; to get on (a vehicle) | v | Takes 을/를: 버스를 타요.
+= 지하철을 [[타요]]. | I take the subway.
+naerida | 내리다 | to get off; to fall (rain, snow) | v
+= 다음 역에서 [[내려요]]. | I get off at the next station.
+geotda | 걷다 | to walk | v | ㄷ turns to ㄹ before a vowel: 걸어요.
+= 공원에서 [[걸었어요]]. | I walked in the park.
+dallida | 달리다 | to run | v | Also 뛰다.
+= 아침마다 [[달려요]]. | I go running every morning.
+dorawoda | 돌아오다 | to come back | v
+= 몇 시에 [[돌아와요]]? | What time are you coming back?
+doragada | 돌아가다 | to go back | v
+= 내년에 고향에 [[돌아가요]]. | I'm going back home next year.
+chulbalhada | 출발하다 | to set off; to leave | v
+= 기차가 아홉 시에 [[출발해요]]. | The train leaves at nine.
+dochakhada | 도착하다 | to arrive | v
+= 공항에 [[도착했어요]]. | I've arrived at the airport.
+geollida | 걸리다 | to take (time) | v
+= 집에서 회사까지 한 시간 [[걸려요]]. | It takes an hour from home to the office.
+yeohaenghada | 여행하다 | to travel | v
+= 제주도를 [[여행했어요]]. | I travelled around Jeju Island.
+mannada | 만나다 | to meet | v | Takes 을/를: 친구를 만나요.
+= 카페에서 친구를 [[만나요]]. | I'm meeting a friend at a café.
+gidarida | 기다리다 | to wait | v
+= 조금만 [[기다리세요]]. | Please wait a moment.
+deureogada | 들어가다 | to go in | v
+= 방에 [[들어가세요]]. | Go into the room, please.
+nagada | 나가다 | to go out | v
+= 저녁에 [[나갔어요]]. | I went out in the evening.
+
+## dongsa-4 | Talking and listening
+malhada | 말하다 | to speak; to say | v
+= 천천히 [[말해]] 주세요. | Please speak slowly.
+iyagihada | 이야기하다 | to talk; to tell | v | Shortened to 얘기하다 in speech.
+= 친구하고 오래 [[이야기했어요]]. | I talked with a friend for a long time.
+deutda | 듣다 | to listen; to hear | v | ㄷ turns to ㄹ before a vowel: 들어요.
+= 음악을 [[들어요]]. | I'm listening to music.
+boda | 보다 | to see; to look; to watch | v
+= 주말에 영화를 [[봤어요]]. | I saw a film at the weekend.
+ikda | 읽다 | to read | v
+= 매일 신문을 [[읽어요]]. | I read the newspaper every day.
+sseuda | 쓰다 | to write; to use | v | Also to be bitter, and to wear a hat or glasses.
+= 친구에게 편지를 [[썼어요]]. | I wrote a letter to a friend.
+mutda | 묻다 | to ask | v | ㄷ turns to ㄹ: 물어요. Also 질문하다.
+= 길을 [[물어봤어요]]. | I asked for directions.
+daedaphada | 대답하다 | to answer | v
+= 질문에 [[대답하세요]]. | Please answer the question.
+jeonhwahada | 전화하다 | to phone | v | Takes 에게/한테: 엄마한테 전화해요.
+= 이따가 [[전화할게요]]. | I'll call you in a bit.
+gareuchida | 가르치다 | to teach | v
+= 언니는 영어를 [[가르쳐요]]. | My older sister teaches English.
+baeuda | 배우다 | to learn | v
+= 요즘 태권도를 [[배워요]]. | I'm learning taekwondo these days.
+alda | 알다 | to know | v | 알아요 = I know; 알겠어요 = I see, understood.
+= 그 사람을 [[알아요]]? | Do you know that person?
+moreuda | 모르다 | to not know | v
+= 잘 [[몰라요]]. | I don't really know.
+
+## dongsa-5 | Giving, buying and more
+juda | 주다 | to give | v | Honorific: 드리다 (to give to someone you respect). After a verb, 주세요 = please do it for me.
+= 동생에게 선물을 [[줬어요]]. | I gave my younger sibling a present.
+batda | 받다 | to receive; to get | v
+= 생일에 꽃을 [[받았어요]]. | I got flowers for my birthday.
+sada | 사다 | to buy | v
+= 시장에서 과일을 [[샀어요]]. | I bought fruit at the market.
+palda | 팔다 | to sell | v
+= 이 가게에서 우유를 [[팔아요]]? | Do they sell milk in this shop?
+mandeulda | 만들다 | to make | v
+= 엄마가 김밥을 [[만들었어요]]. | Mum made some gimbap.
+yeolda | 열다 | to open | v
+= 창문을 [[열어]] 주세요. | Please open the window.
+datda | 닫다 | to close | v
+= 문을 [[닫아]] 주세요. | Please close the door.
+chatda | 찾다 | to look for; to find; to take out (money) | v
+= 지갑을 [[찾아요]]. | I'm looking for my wallet.
+ilheobeorida | 잃어버리다 | to lose | v
+= 우산을 [[잃어버렸어요]]. | I've lost my umbrella.
+jeonhada | 전하다 | to pass on (a message) | v
+= 안부 [[전해]] 주세요. | Please give them my regards.
+bonaeda | 보내다 | to send; to spend (time) | v
+= 문자를 [[보냈어요]]. | I sent a text.
+sayonghada | 사용하다 | to use | v | Also 쓰다.
+= 이 컴퓨터를 [[사용해도]] 돼요? | May I use this computer?
+dowajuda | 도와주다 | to help | v
+= 좀 [[도와주세요]]. | Please help me.
+jeonhwa | 전화 | telephone; phone call | n
+= [[전화]] 왔어요. | There's a call for you.
+seonmul | 선물 | present; gift | n
+= 이건 친구 [[선물]]이에요. | This is a present for a friend.
+
+## dongsa-6 | Liking and wanting
+joahada | 좋아하다 | to like | v | Takes 을/를: 커피를 좋아해요.
+= 저는 한국 음악을 [[좋아해요]]. | I like Korean music.
+sireohada | 싫어하다 | to dislike | v
+= 동생은 야채를 [[싫어해요]]. | My younger sibling hates vegetables.
+saranghada | 사랑하다 | to love | v
+= 가족을 [[사랑해요]]. | I love my family.
+wonhada | 원하다 | to want | v | More often: ~고 싶다.
+= 무엇을 [[원해요]]? | What do you want?
+joda | 좋다 | to be good; to be nice | adj | 이/가 좋다 also means to like: 커피가 좋아요.
+= 날씨가 [[좋아요]]. | The weather's nice.
+silta | 싫다 | to be disliked; to not want | adj
+= 비 오는 날이 [[싫어요]]. | I don't like rainy days.
+gyeolhonhada | 결혼하다 | to marry | v
+= 언니가 내년에 [[결혼해요]]. | My older sister is getting married next year.
+utda | 웃다 | to laugh; to smile | v
+= 아기가 [[웃어요]]. | The baby's smiling.
+ulda | 울다 | to cry | v
+= 영화를 보고 [[울었어요]]. | I cried at the film.
+nolda | 놀다 | to play; to hang out | v
+= 아이들이 밖에서 [[놀아요]]. | The children are playing outside.
+
+# hyeongyongsa | Describing things
+
+## hyeongyongsa-1 | Big and small
+keuda | 크다 | to be big; to be tall | adj
+= 이 신발은 좀 [[커요]]. | These shoes are a bit big.
+jakda | 작다 | to be small; to be short (person) | adj
+= 제 방은 [[작아요]]. | My room is small.
+manta | 많다 | to be many; to be a lot | adj | Said 만타.
+= 사람이 정말 [[많아요]]. | There are so many people.
+jeokda | 적다 | to be few; to be little | adj
+= 오늘은 손님이 [[적어요]]. | There aren't many customers today.
+gilda | 길다 | to be long | adj
+= 머리가 [[길어요]]. | Her hair is long.
+jjalda | 짧다 | to be short (length) | adj | Said 짤따.
+= 방학이 너무 [[짧아요]]. | The holidays are too short.
+nopda | 높다 | to be high; to be tall (building) | adj
+= 저 산은 아주 [[높아요]]. | That mountain is very high.
+natda | 낮다 | to be low | adj
+= 이 의자는 [[낮아요]]. | This chair is low.
+meolda | 멀다 | to be far | adj
+= 학교가 집에서 [[멀어요]]. | My school is far from home.
+gakkapda | 가깝다 | to be close; to be near | adj
+= 은행이 여기에서 [[가까워요]]. | The bank is near here.
+neolda | 넓다 | to be spacious; to be wide | adj | Said 널따.
+= 거실이 [[넓어요]]. | The living room is spacious.
+jopda | 좁다 | to be narrow; to be cramped | adj
+= 길이 [[좁아요]]. | The road is narrow.
+mugeopda | 무겁다 | to be heavy | adj
+= 가방이 너무 [[무거워요]]. | The bag is too heavy.
+gabyeopda | 가볍다 | to be light (weight) | adj
+= 이 노트북은 [[가벼워요]]. | This laptop is light.
+
+## hyeongyongsa-2 | Good, bad, easy, hard
+bissada | 비싸다 | to be expensive | adj
+= 서울은 집값이 [[비싸요]]. | Housing in Seoul is expensive.
+ssada | 싸다 | to be cheap | adj
+= 시장은 과일이 [[싸요]]. | Fruit is cheap at the market.
+swipda | 쉽다 | to be easy | adj
+= 한글은 [[쉬워요]]. | Hangul is easy.
+eoryeopda | 어렵다 | to be difficult | adj
+= 한국어 문법이 좀 [[어려워요]]. | Korean grammar is a bit difficult.
+nappeuda | 나쁘다 | to be bad | adj
+= 오늘은 날씨가 [[나빠요]]. | The weather's bad today.
+yeppeuda | 예쁘다 | to be pretty | adj
+= 꽃이 정말 [[예뻐요]]. | The flowers are really pretty.
+meositda | 멋있다 | to be cool; to be stylish | adj
+= 그 배우는 [[멋있어요]]. | That actor is cool.
+jaemiitda | 재미있다 | to be fun; to be interesting | adj
+= 이 드라마는 [[재미있어요]]. | This drama is fun.
+jaemieopda | 재미없다 | to be boring | adj
+= 그 영화는 [[재미없었어요]]. | That film was boring.
+bappeuda | 바쁘다 | to be busy | adj
+= 요즘 일이 많아서 [[바빠요]]. | I'm busy these days with lots of work.
+pigonhada | 피곤하다 | to be tired | adj
+= 오늘은 너무 [[피곤해요]]. | I'm so tired today.
+chinjeolhada | 친절하다 | to be kind | adj
+= 가게 사장님이 [[친절해요]]. | The shop owner is kind.
+kkaekkeutada | 깨끗하다 | to be clean | adj
+= 호텔 방이 [[깨끗해요]]. | The hotel room is clean.
+joyonghada | 조용하다 | to be quiet | adj
+= 도서관은 [[조용해요]]. | The library is quiet.
+sikkeureopda | 시끄럽다 | to be noisy | adj
+= 옆집이 너무 [[시끄러워요]]. | The neighbours are too noisy.
+gwaenchanta | 괜찮다 | to be all right; to be fine | adj
+= 이 옷 [[괜찮아요]]? | Does this outfit look all right?
+
+## hyeongyongsa-3 | Hot, cold, new, old
+deopda | 덥다 | to be hot (weather) | adj
+= 오늘 정말 [[더워요]]. | It's really hot today.
+chupda | 춥다 | to be cold (weather) | adj
+= 겨울에는 아주 [[추워요]]. | It's very cold in winter.
+tteugeopda | 뜨겁다 | to be hot (to the touch) | adj
+= 국이 [[뜨거워요]]. 조심하세요. | The soup is hot. Be careful.
+chagapda | 차갑다 | to be cold (to the touch) | adj
+= 물이 [[차가워요]]. | The water is cold.
+ttatteuthada | 따뜻하다 | to be warm | adj
+= 봄에는 날씨가 [[따뜻해요]]. | The weather is warm in spring.
+siwonhada | 시원하다 | to be cool; to be refreshing | adj
+= 바람이 [[시원해요]]. | The breeze is cool.
+saeropda | 새롭다 | to be new; to be fresh | adj | Before a noun, usually 새: 새 차 = a new car.
+= 모든 것이 [[새로워요]]. | Everything feels new.
+sae | 새 | new | det | Comes before a noun: 새 신발.
+= [[새]] 휴대폰을 샀어요. | I bought a new phone.
+oraedoeda | 오래되다 | to be old (things) | adj
+= 이 건물은 [[오래됐어요]]. | This building is old.
+jeolmda | 젊다 | to be young | adj | Said 점따.
+= 선생님은 아주 [[젊어요]]. | The teacher is very young.
+manhi | 많이 | a lot; much | adv
+= [[많이]] 드세요. | Please eat plenty.
+jogeum | 조금 | a little; a bit | adv | Shortened to 좀, which also softens a request: 좀 주세요.
+= 한국어를 [[조금]] 해요. | I speak a little Korean.
+aju | 아주 | very | adv
+= 이 식당은 [[아주]] 유명해요. | This restaurant is very famous.
+jeongmal | 정말 | really; truly | adv | Also 진짜, more casual.
+= [[정말]] 고마워요. | Thank you so much.
+neomu | 너무 | too; so | adv
+= 이 가방은 [[너무]] 비싸요. | This bag is too expensive.
+
+# syoping | Shopping and clothes
+
+## syoping-1 | In the shop
+don | 돈 | money | n
+= [[돈]]이 별로 없어요. | I don't have much money.
+gagyeok | 가격 | price | n
+= [[가격]]이 어떻게 돼요? | What's the price?
+kadeu | 카드 | card (credit card) | n
+= [[카드]]로 계산해도 돼요? | Can I pay by card?
+hyeongeum | 현금 | cash | n
+= [[현금]]으로 낼게요. | I'll pay in cash.
+jigap | 지갑 | wallet; purse | n
+= [[지갑]]을 집에 두고 왔어요. | I left my wallet at home.
+gabang | 가방 | bag | n
+= 이 [[가방]]은 얼마예요? | How much is this bag?
+mulgeon | 물건 | thing; goods | n
+= 이 가게는 [[물건]]이 좋아요. | This shop has good stuff.
+sonnim | 손님 | customer; guest | n
+= [[손님]], 뭘 찾으세요? | What are you looking for, sir?
+jeomwon | 점원 | shop assistant | n
+= [[점원]]에게 물어보세요. | Ask the shop assistant.
+pojang | 포장 | wrapping; takeaway | n | 포장해 주세요 = please wrap it / to take away.
+= 선물이에요. [[포장]]해 주세요. | It's a present. Please wrap it.
+hwanbul | 환불 | refund | n
+= 이거 [[환불]]할 수 있어요? | Can I get a refund on this?
+saijeu | 사이즈 | size | n | Also 크기.
+= 더 큰 [[사이즈]] 있어요? | Do you have a bigger size?
+
+## syoping-2 | Clothes
+ot | 옷 | clothes | n
+= 백화점에서 [[옷]]을 샀어요. | I bought clothes at the department store.
+baji | 바지 | trousers; pants | n
+= 이 [[바지]]는 너무 길어요. | These trousers are too long.
+chima | 치마 | skirt | n
+= 언니는 [[치마]]를 자주 입어요. | My older sister often wears skirts.
+syeocheu | 셔츠 | shirt | n
+= 하얀 [[셔츠]]를 입었어요. | I'm wearing a white shirt.
+tisyeocheu | 티셔츠 | T-shirt | n
+= 여름에는 [[티셔츠]]를 입어요. | I wear T-shirts in summer.
+koteu | 코트 | coat | n
+= 추워서 [[코트]]를 입었어요. | It was cold, so I put on a coat.
+sinbal | 신발 | shoes | n | Shoes, socks: 신다 (to put on). 신발을 신어요.
+= 집에 들어갈 때 [[신발]]을 벗으세요. | Take your shoes off when you go in the house.
+yangmal | 양말 | socks | n
+= [[양말]]을 신어요. | I'm putting on socks.
+moja | 모자 | hat; cap | n | Hats, glasses: 쓰다. 모자를 써요.
+= 햇빛이 강해서 [[모자]]를 썼어요. | The sun was strong, so I wore a hat.
+angyeong | 안경 | glasses | n
+= [[안경]]을 안 쓰면 잘 안 보여요. | I can't see well without glasses.
+usan | 우산 | umbrella | n
+= 비가 와요. [[우산]] 있어요? | It's raining. Do you have an umbrella?
+sinda | 신다 | to put on (shoes, socks) | v
+= 운동화를 [[신었어요]]. | I put on my trainers.
+beotda | 벗다 | to take off (clothes, shoes) | v
+= 코트를 [[벗으세요]]. | Please take your coat off.
+
+## syoping-3 | Colours
+saek | 색 | colour | n | Also 색깔.
+= 무슨 [[색]]을 좋아해요? | What colour do you like?
+ppalgansaek | 빨간색 | red | n | As a describing word: 빨갛다 → 빨간 사과.
+= [[빨간색]] 가방을 샀어요. | I bought a red bag.
+paransaek | 파란색 | blue | n
+= 하늘이 [[파란색]]이에요. | The sky is blue.
+noransaek | 노란색 | yellow | n
+= [[노란색]] 꽃이 예뻐요. | The yellow flowers are pretty.
+hayansaek | 하얀색 | white | n | Also 흰색.
+= [[하얀색]] 셔츠가 있어요? | Do you have a white shirt?
+geomeunsaek | 검은색 | black | n | Also 까만색.
+= [[검은색]] 바지를 입었어요. | I'm wearing black trousers.
+choroksaek | 초록색 | green | n
+= [[초록색]]을 좋아해요. | I like green.
+
+# jip | Home and things
+
+## jip-1 | In the house
+bang | 방 | room | n
+= 제 [[방]]은 이 층에 있어요. | My room is on the second floor.
+geosil | 거실 | living room | n
+= 가족이 [[거실]]에서 텔레비전을 봐요. | The family is watching TV in the living room.
+bueok | 부엌 | kitchen | n
+= 엄마는 [[부엌]]에 계세요. | Mum is in the kitchen.
+mun | 문 | door | n
+= [[문]]을 열어 주세요. | Please open the door.
+changmun | 창문 | window | n
+= [[창문]]을 닫을까요? | Shall I close the window?
+chaeksang | 책상 | desk | n
+= [[책상]] 위에 컴퓨터가 있어요. | There's a computer on the desk.
+uija | 의자 | chair | n
+= [[의자]]에 앉으세요. | Please have a seat.
+chimdae | 침대 | bed | n
+= [[침대]]가 편해요. | The bed is comfortable.
+naengjanggo | 냉장고 | refrigerator | n
+= 우유는 [[냉장고]]에 있어요. | The milk is in the fridge.
+tellebijeon | 텔레비전 | television | n | Also 티브이 (TV).
+= 저녁에 [[텔레비전]]을 봐요. | I watch TV in the evening.
+keompyuteo | 컴퓨터 | computer | n
+= [[컴퓨터]]로 일해요. | I work on a computer.
+hyudaepon | 휴대폰 | mobile phone | n | Also 핸드폰.
+= [[휴대폰]]을 잃어버렸어요. | I've lost my phone.
+sigye | 시계 | clock; watch | n
+= 이 [[시계]]는 아버지 선물이에요. | This watch is a present from my father.
+anda | 앉다 | to sit | v | Said 안따.
+= 여기 [[앉으세요]]. | Please sit here.
+seoda | 서다 | to stand | v | Also 서 있다 (to be standing).
+= 버스에서 계속 [[서]] 있었어요. | I was standing the whole time on the bus.
+
+## jip-2 | Things you carry
+chaek | 책 | book | n
+= 이 [[책]]은 재미있어요. | This book is interesting.
+gongchaek | 공책 | notebook | n
+= [[공책]]에 단어를 써요. | I write words in my notebook.
+yeonpil | 연필 | pencil | n
+= [[연필]] 좀 빌려주세요. | Could I borrow a pencil?
+bolpen | 볼펜 | ballpoint pen | n
+= 이 [[볼펜]]은 잘 안 써져요. | This pen doesn't write well.
+jongi | 종이 | paper | n
+= [[종이]] 한 장 주세요. | Give me a sheet of paper, please.
+yeolsoe | 열쇠 | key | n
+= 집 [[열쇠]]가 없어요. | I don't have my house key.
+sajin | 사진 | photo | n
+= 여기에서 [[사진]] 찍어도 돼요? | Can I take photos here?
+pyeonji | 편지 | letter | n
+= 할머니께 [[편지]]를 썼어요. | I wrote a letter to my grandmother.
+igeo | 이거 | this (thing) | pron | Short for 이것. 이게 = 이것이.
+= [[이거]] 뭐예요? | What's this?
+geugeo | 그거 | that (thing near you) | pron | Short for 그것.
+= [[그거]] 저 주세요. | Give me that, please.
+jeogeo | 저거 | that (thing over there) | pron | Short for 저것.
+= [[저거]]는 얼마예요? | How much is that one over there?
+i-this | 이 | this (before a noun) | det | 이 책 = this book.
+= [[이]] 사람은 제 동생이에요. | This is my younger sibling.
+geu | 그 | that; the (before a noun) | det | Something near the listener, or already mentioned.
+= [[그]] 영화 봤어요? | Have you seen that film?
+jeo-that | 저 | that (over there, before a noun) | det | Also the humble I: 저는.
+= [[저]] 건물이 우리 회사예요. | That building over there is our office.
+mwo | 뭐 | what | q | Short for 무엇. 뭐예요? = what is it?
+= 이름이 [[뭐]]예요? | What's your name?
+eoneu | 어느 | which | q
+= [[어느]] 것이 더 좋아요? | Which one is better?
+wae | 왜 | why | q
+= [[왜]] 늦었어요? | Why were you late?
+
+# nalssi | Weather and nature
+
+## nalssi-1 | The weather
+nalssi | 날씨 | weather | n
+= 오늘 [[날씨]]가 어때요? | What's the weather like today?
+bi | 비 | rain | n | 비가 와요 = it's raining.
+= 밖에 [[비]]가 와요. | It's raining outside.
+nun-snow | 눈 | snow | n | Also eye.
+= 어제 [[눈]]이 많이 왔어요. | It snowed a lot yesterday.
+baram | 바람 | wind | n
+= [[바람]]이 많이 불어요. | It's very windy.
+haneul | 하늘 | sky | n
+= 오늘은 [[하늘]]이 맑아요. | The sky is clear today.
+gureum | 구름 | cloud | n
+= [[구름]]이 많아요. | It's very cloudy.
+malkda | 맑다 | to be clear; to be sunny | adj | Said 막따.
+= 내일은 날씨가 [[맑아요]]. | Tomorrow will be sunny.
+heurida | 흐리다 | to be cloudy; to be overcast | adj
+= 하루 종일 [[흐렸어요]]. | It was overcast all day.
+bulda | 불다 | to blow | v
+= 바람이 [[불어요]]. | The wind is blowing.
+san | 산 | mountain | n
+= 주말에 [[산]]에 가요. | I'm going to the mountains at the weekend.
+bada | 바다 | sea; beach | n
+= 여름에 [[바다]]에 갔어요. | I went to the sea in the summer.
+gang | 강 | river | n
+= 한[[강]]에서 자전거를 탔어요. | I rode a bike by the Han River.
+kkot | 꽃 | flower | n
+= 봄에 [[꽃]]이 펴요. | Flowers bloom in spring.
+namu | 나무 | tree; wood | n
+= 공원에 [[나무]]가 많아요. | There are lots of trees in the park.
+
+## nalssi-2 | Animals
+dongmul | 동물 | animal | n
+= 어떤 [[동물]]을 좋아해요? | What animals do you like?
+gae-dog | 개 | dog | n | Also 강아지 (puppy, and any pet dog).
+= 우리 집에 [[개]]가 있어요. | We have a dog.
+gangaji | 강아지 | puppy; doggy | n
+= [[강아지]]가 정말 귀여워요. | The puppy's so cute.
+goyangi | 고양이 | cat | n
+= [[고양이]]가 소파에서 자요. | The cat's sleeping on the sofa.
+sae-bird | 새 | bird | n | Also new: 새 차.
+= 아침에 [[새]] 소리가 들려요. | You can hear birds in the morning.
+mulgogi | 물고기 | fish (alive) | n
+= 강에 [[물고기]]가 많아요. | There are lots of fish in the river.
+gwiyeopda | 귀엽다 | to be cute | adj
+= 아기가 정말 [[귀여워요]]. | The baby's so cute.
+
+# momgeongang | Body and health
+
+## mom-1 | The body
+mom | 몸 | body | n
+= [[몸]]이 안 좋아요. | I'm not feeling well.
+meori | 머리 | head; hair | n
+= [[머리]]가 아파요. | I have a headache.
+eolgul | 얼굴 | face | n
+= [[얼굴]]이 빨개요. | Your face is red.
+nun-eye | 눈 | eye | n | Also snow.
+= 그 사람은 [[눈]]이 커요. | That person has big eyes.
+ko | 코 | nose | n
+= [[코]]가 막혔어요. | My nose is blocked.
+ip | 입 | mouth | n
+= [[입]]을 크게 벌리세요. | Open your mouth wide.
+gwi | 귀 | ear | n
+= [[귀]]가 아파요. | My ear hurts.
+son | 손 | hand | n
+= [[손]]을 씻으세요. | Wash your hands.
+bal | 발 | foot | n
+= 많이 걸어서 [[발]]이 아파요. | My feet hurt from walking so much.
+pal-arm | 팔 | arm | n | Also eight (Sino-Korean).
+= [[팔]]을 다쳤어요. | I hurt my arm.
+dari | 다리 | leg; bridge | n
+= [[다리]]가 길어요. | She has long legs.
+bae | 배 | stomach; boat; pear | n
+= [[배]]가 아파요. | I have a stomachache.
+mok | 목 | throat; neck | n
+= 감기에 걸려서 [[목]]이 아파요. | I've got a cold, so my throat hurts.
+ki | 키 | height | n | 키가 크다 = to be tall.
+= 동생은 [[키]]가 작아요. | My younger sibling is short.
+
+## mom-2 | Feeling ill
+apeuda | 아프다 | to hurt; to be ill | adj
+= 어디가 [[아파요]]? | Where does it hurt?
+gamgi | 감기 | a cold | n | 감기에 걸리다 = to catch a cold.
+= [[감기]]에 걸렸어요. | I've caught a cold.
+yak | 약 | medicine | n | 약을 먹다 = to take medicine.
+= 이 [[약]]을 하루에 세 번 드세요. | Take this medicine three times a day.
+uisa | 의사 | doctor | n
+= [[의사]] 선생님이 쉬라고 했어요. | The doctor told me to rest.
+ganhosa | 간호사 | nurse | n
+= 제 누나는 [[간호사]]예요. | My older sister is a nurse.
+yeol-fever | 열 | fever; heat | n | Also ten (native Korean).
+= [[열]]이 나요. | I have a fever.
+geonganghada | 건강하다 | to be healthy | adj
+= 할머니는 아주 [[건강하세요]]. | My grandmother is very healthy.
+dachida | 다치다 | to be hurt; to injure | v
+= 축구하다가 [[다쳤어요]]. | I got hurt playing football.
+josimhada | 조심하다 | to be careful | v
+= 길이 미끄러워요. [[조심하세요]]. | The road's slippery. Be careful.
+
+# yeoga | Free time
+
+## yeoga-1 | Hobbies
+chwimi | 취미 | hobby | n
+= [[취미]]가 뭐예요? | What are your hobbies?
+undong | 운동 | exercise; sport | n | 운동하다 = to exercise.
+= 매일 아침 [[운동]]해요. | I exercise every morning.
+chukgu | 축구 | football; soccer | n
+= 주말에 친구들하고 [[축구]]를 해요. | I play football with friends at weekends.
+yagu | 야구 | baseball | n
+= 한국 사람들은 [[야구]]를 좋아해요. | Koreans love baseball.
+suyeong | 수영 | swimming | n
+= 여름에 [[수영]]을 배웠어요. | I learned to swim in the summer.
+deungsan | 등산 | hiking; climbing | n
+= 아버지는 [[등산]]을 좋아하세요. | My father likes hiking.
+eumak | 음악 | music | n
+= 무슨 [[음악]]을 들어요? | What music do you listen to?
+norae | 노래 | song | n | 노래하다 = to sing; 노래를 부르다 = to sing a song.
+= 이 [[노래]]를 알아요? | Do you know this song?
+chum | 춤 | dance | n | 춤을 추다 = to dance.
+= 동생은 [[춤]]을 잘 춰요. | My younger sibling is a good dancer.
+yeonghwa | 영화 | film; movie | n
+= 같이 [[영화]] 볼까요? | Shall we watch a film together?
+deurama | 드라마 | TV drama | n
+= 요즘 한국 [[드라마]]를 봐요. | I'm watching a Korean drama these days.
+geim | 게임 | game | n
+= 밤늦게까지 [[게임]]을 했어요. | I played games until late at night.
+yeohaeng | 여행 | travel; trip | n
+= [[여행]]이 어땠어요? | How was your trip?
+sanchaek | 산책 | walk; stroll | n | 산책하다 = to go for a walk.
+= 저녁에 [[산책]]을 해요. | I go for a walk in the evening.
+jjikda | 찍다 | to take (a photo) | v
+= 같이 사진을 [[찍어요]]. | Let's take a photo together.
+jal | 잘 | well | adv | 잘하다 = to be good at; 잘 못하다 = to be bad at.
+= 요리를 [[잘]] 해요. | I'm a good cook.
+mot | 못 | can't | adv | Before a verb: 못 가요 = I can't go.
+= 저는 수영을 [[못]] 해요. | I can't swim.
+
+## yeoga-2 | Plans and meetings
+yaksok | 약속 | appointment; plans; promise | n
+= 오늘 저녁에 [[약속]]이 있어요. | I have plans this evening.
+moim | 모임 | gathering; get-together | n
+= 금요일에 동창 [[모임]]이 있어요. | There's a school reunion on Friday.
+pati | 파티 | party | n
+= 생일 [[파티]]에 와요. | Come to my birthday party.
+hamkke | 함께 | together | adv | Also 같이.
+= 가족과 [[함께]] 여행했어요. | I travelled with my family.
+gachi | 같이 | together | adv | Said 가치.
+= [[같이]] 점심 먹어요. | Let's have lunch together.
+honja | 혼자 | alone; by oneself | adv
+= 저는 [[혼자]] 살아요. | I live alone.
+gyehoek | 계획 | plan | n
+= 방학 [[계획]]이 있어요? | Do you have plans for the holidays?
+banghak | 방학 | school holidays | n
+= [[방학]]에 뭐 할 거예요? | What are you going to do over the holidays?
+hyuga | 휴가 | holiday; vacation (from work) | n
+= 다음 주에 [[휴가]]예요. | I'm on holiday next week.
+jinaeda | 지내다 | to get along; to spend (time) | v | 잘 지내요? = How are you doing?
+= 잘 [[지내요]]? | How have you been?
+
+# hakgyo | School and work
+
+## hakgyo-1 | At school
+gongbu | 공부 | studying | n
+= [[공부]]가 재미있어요. | Studying is fun.
+sueop | 수업 | class; lesson | n
+= [[수업]]이 아홉 시에 시작해요. | Class starts at nine.
+sukje | 숙제 | homework | n
+= [[숙제]]를 다 했어요. | I've finished my homework.
+siheom | 시험 | exam; test | n
+= 내일 [[시험]]이 있어요. | I have an exam tomorrow.
+munje | 문제 | question; problem | n
+= 이 [[문제]]는 어려워요. | This question is difficult.
+jilmun | 질문 | question | n
+= [[질문]] 있어요? | Any questions?
+daneo | 단어 | word | n
+= 이 [[단어]]는 무슨 뜻이에요? | What does this word mean?
+tteut | 뜻 | meaning | n
+= 이 말의 [[뜻]]을 몰라요. | I don't know what this means.
+gyosil | 교실 | classroom | n
+= [[교실]]에 학생이 없어요. | There are no students in the classroom.
+banchinggu | 반 친구 | classmate | n
+= [[반 친구]]하고 같이 공부해요. | I study with a classmate.
+sijakhada | 시작하다 | to start | v
+= 영화가 일곱 시에 [[시작해요]]. | The film starts at seven.
+kkeunnada | 끝나다 | to end; to finish | v
+= 수업이 다섯 시에 [[끝나요]]. | Class finishes at five.
+yeonseuphada | 연습하다 | to practise | v
+= 매일 발음을 [[연습해요]]. | I practise pronunciation every day.
+ihaehada | 이해하다 | to understand | v
+= 선생님 말을 [[이해했어요]]. | I understood what the teacher said.
+
+## hakgyo-2 | At work
+il-work | 일 | work; job; thing to do | n | Also one and day (in dates).
+= 오늘 [[일]]이 많아요. | I have a lot of work today.
+hoeui | 회의 | meeting | n
+= 세 시에 [[회의]]가 있어요. | There's a meeting at three.
+sajangnim | 사장님 | boss; owner | n | Also used to address shop and restaurant owners.
+= [[사장님]], 여기 김밥 하나요. | One gimbap here, please (to the owner).
+dongnyo | 동료 | colleague | n | Said 동뇨.
+= 회사 [[동료]]하고 점심을 먹어요. | I have lunch with a colleague.
+chulgeun | 출근 | going to work | n | 출근하다 = to go to work.
+= 아침 여덟 시에 [[출근]]해요. | I go to work at eight in the morning.
+toegeun | 퇴근 | leaving work | n | 퇴근하다 = to leave work.
+= 여섯 시에 [[퇴근]]해요. | I leave work at six.
+gyeongchal | 경찰 | police; police officer | n
+= [[경찰]]에 전화하세요. | Call the police.
+yorisa | 요리사 | cook; chef | n
+= 우리 삼촌은 [[요리사]]예요. | My uncle is a chef.
+gasu | 가수 | singer | n
+= 그 [[가수]]를 좋아해요. | I like that singer.
+baeu | 배우 | actor; actress | n
+= 유명한 [[배우]]를 봤어요. | I saw a famous actor.
+
+# maeum | Feelings and linking words
+
+## maeum-1 | How do you feel?
+gibun | 기분 | mood; feeling | n
+= 오늘 [[기분]]이 좋아요. | I'm in a good mood today.
+gippeuda | 기쁘다 | to be glad; to be happy | adj
+= 다시 만나서 [[기뻐요]]. | I'm glad to see you again.
+haengbokhada | 행복하다 | to be happy | adj
+= 가족과 함께 있어서 [[행복해요]]. | I'm happy being with my family.
+seulpeuda | 슬프다 | to be sad | adj
+= 그 영화는 너무 [[슬펐어요]]. | That film was so sad.
+hwanada | 화나다 | to get angry | v | 화가 나다, 화가 났어요.
+= 친구가 늦게 와서 [[화났어요]]. | I got angry because my friend was late.
+geokjeonghada | 걱정하다 | to worry | v | 걱정하지 마세요 = don't worry.
+= [[걱정하지]] 마세요. | Don't worry.
+nollada | 놀라다 | to be surprised | v
+= 그 소식을 듣고 [[놀랐어요]]. | I was surprised to hear the news.
+pyeonhada | 편하다 | to be comfortable | adj
+= 이 신발은 아주 [[편해요]]. | These shoes are very comfortable.
+bulpyeonhada | 불편하다 | to be uncomfortable; to be inconvenient | adj
+= 의자가 좀 [[불편해요]]. | The chair is a bit uncomfortable.
+simsimhada | 심심하다 | to be bored | adj
+= 할 일이 없어서 [[심심해요]]. | I'm bored because there's nothing to do.
+
+## maeum-2 | How often and how much
+hangsang | 항상 | always | adv | Also 늘.
+= 아침은 [[항상]] 먹어요. | I always have breakfast.
+jaju | 자주 | often | adv
+= 그 식당에 [[자주]] 가요. | I often go to that restaurant.
+gakkeum | 가끔 | sometimes | adv
+= [[가끔]] 영화를 봐요. | I sometimes watch films.
+jeonhyeo | 전혀 | (not) at all | adv | Comes with a negative: 전혀 몰라요.
+= 일본어를 [[전혀]] 몰라요. | I don't know any Japanese at all.
+byeollo | 별로 | (not) very; (not) much | adv | Comes with a negative: 별로 안 비싸요.
+= 이 영화는 [[별로]] 재미없어요. | This film isn't very good.
+da | 다 | all; everything | adv
+= 숙제를 [[다]] 했어요. | I did all my homework.
+deo | 더 | more | adv
+= 조금 [[더]] 주세요. | A little more, please.
+gajang | 가장 | most | adv | Also 제일.
+= 저는 겨울을 [[가장]] 좋아해요. | I like winter the most.
+jeil | 제일 | most; best | adv
+= 이게 [[제일]] 맛있어요. | This one is the tastiest.
+ppalli | 빨리 | quickly; fast | adv
+= [[빨리]] 오세요! | Come quickly!
+cheoncheonhi | 천천히 | slowly | adv
+= [[천천히]] 드세요. | Take your time eating.
+yojeum | 요즘 | these days; lately | adv
+= [[요즘]] 어떻게 지내요? | How are you doing these days?
+ajik | 아직 | still; (not) yet | adv
+= [[아직]] 안 먹었어요. | I haven't eaten yet.
+beolsseo | 벌써 | already | adv
+= [[벌써]] 열 시예요? | Is it already ten?
+tto | 또 | again; also | adv
+= [[또]] 만나요! | See you again!
+dasi | 다시 | again; once more | adv
+= [[다시]] 한 번 말해 주세요. | Please say that once more.
+geurigo | 그리고 | and; and then | conj | Joins sentences: 밥을 먹었어요. 그리고 ...
+= 빵을 샀어요. [[그리고]] 우유도 샀어요. | I bought bread. And I bought milk too.
+geureonde | 그런데 | but; by the way | conj | Shortened to 근데 in speech.
+= 이 옷이 예뻐요. [[그런데]] 좀 비싸요. | These clothes are pretty. But they're a bit expensive.
+hajiman | 하지만 | but; however | conj
+= 한국어는 어려워요. [[하지만]] 재미있어요. | Korean is difficult. But it's fun.
+geuraeseo | 그래서 | so; that's why | conj
+= 비가 왔어요. [[그래서]] 집에 있었어요. | It rained. So I stayed home.
+geureomyeon | 그러면 | then; in that case | conj | Shortened to 그럼.
+= 시간이 없어요? [[그러면]] 내일 만나요. | You don't have time? Then let's meet tomorrow.

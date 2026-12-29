@@ -1,0 +1,149 @@
+# Spanish (Mexico) A2 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Spanish, as in the DELE; the explanations (!) are in English.
+
+## read-messages-1 | Messages and emails | What happened, and what to do next
+@ msg-viaje | Hola, Sofi: ¡Ya regresamos de Chiapas! Fue un viaje increíble. Primero estuvimos tres días en San Cristóbal; hacía frío en las noches, pero el pueblo es precioso. Después fuimos a Palenque. Las ruinas están en medio de la selva y oímos monos todo el tiempo. El único problema: a Marco le picaron muchísimos moscos. Te traje un recuerdo. ¿Cuándo nos vemos? Besos, Lili
+? ¿Dónde estuvieron primero? | En San Cristóbal. | En Palenque.;En la selva.;En la playa.
+! "Primero estuvimos tres días en San Cristóbal."
+? ¿Cómo era el clima en San Cristóbal? | Frío en las noches. | Muy caliente.;Lluvioso todo el día.;No dice.
+! "Hacía frío en las noches."
+? ¿Qué problema tuvo Marco? | Lo picaron muchos moscos. | Se perdió en la selva.;Se enfermó del estómago.;Perdió su cartera.
+! "A Marco le picaron muchísimos moscos."
+t: Hi, Sofi: We're back from Chiapas! It was an amazing trip. First we spent three days in San Cristóbal; it was cold at night, but the town is lovely. Then we went to Palenque. The ruins are in the middle of the jungle and we heard monkeys the whole time. The only problem: Marco got bitten by loads of mosquitoes. I brought you a souvenir. When shall we meet? Love, Lili
+
+@ msg-junta | Equipo: les aviso que la junta de mañana se cambió al jueves a las diez, porque el gerente tuvo que viajar a Monterrey. Por favor, traigan el reporte de ventas de octubre. Si alguien no puede venir, mándenme un correo hoy. Gracias, Patricia
+? ¿Por qué se cambió la junta? | Porque el gerente está de viaje. | Porque Patricia está enferma.;Porque no hay reporte.;Porque mañana es día festivo.
+! "Porque el gerente tuvo que viajar a Monterrey."
+? ¿Qué tienen que llevar? | El reporte de ventas. | Su computadora.;Un correo impreso.;Nada.
+! "Traigan el reporte de ventas de octubre."
+? Si alguien no puede ir, ¿qué tiene que hacer? | Escribirle a Patricia hoy. | Llamar al gerente.;Ir el viernes.;Mandar el reporte por correo.
+! "Si alguien no puede venir, mándenme un correo hoy."
+t: Team: this is to let you know that tomorrow's meeting has moved to Thursday at ten, because the manager had to travel to Monterrey. Please bring the October sales report. If anyone can't come, email me today. Thanks, Patricia
+
+@ msg-depto | Hola, Javier. Soy Laura, la dueña del departamento. El plomero viene el sábado a las once para arreglar la fuga de la cocina. ¿Puedes estar en casa? Si no, déjale la llave al vecino del 3. Ah, y recuerda que la renta de este mes la tienes que depositar antes del día cinco. Saludos.
+? ¿Para qué viene el plomero? | Para arreglar una fuga. | Para cambiar la llave de la puerta.;Para limpiar la cocina.;Para cobrar la renta.
+! "Para arreglar la fuga de la cocina."
+? Si Javier no está en casa, ¿qué debe hacer? | Dejar la llave con un vecino. | Llamar al plomero.;Cambiar el día.;Dejar la puerta abierta.
+! "Si no, déjale la llave al vecino del 3."
+? ¿Qué tiene que hacer antes del día cinco? | Pagar la renta. | Arreglar la fuga.;Hablar con el vecino.;Cambiarse de departamento.
+! "La renta… la tienes que depositar antes del día cinco."
+t: Hi, Javier. It's Laura, the apartment's owner. The plumber is coming on Saturday at eleven to fix the leak in the kitchen. Can you be at home? If not, leave the key with the neighbour in number 3. Oh, and remember you have to pay this month's rent before the fifth. Regards.
+
+## read-notices-1 | Notices and adverts | Rules, offers and opening times
+@ aviso-edificio | AVISO A LOS VECINOS / Les informamos que el elevador estará descompuesto del lunes 10 al miércoles 12. Durante esos días, por favor usen las escaleras. Las personas mayores o con alguna discapacidad pueden pedir ayuda al portero para subir sus compras. / Recuerden también que la basura se saca solo los martes y viernes, antes de las 8:00. / La administración
+? ¿Cuántos días no va a funcionar el elevador? | Tres. | Dos.;Diez.;Una semana.
+! From Monday the tenth to Wednesday the twelfth: three days.
+? ¿Quién puede ayudar a las personas mayores? | El portero. | La administración.;Los vecinos.;El técnico del elevador.
+! "Pueden pedir ayuda al portero."
+? ¿Cuándo se puede sacar la basura? | Martes y viernes temprano. | Todos los días.;Los lunes y miércoles.;Después de las ocho.
+! "Solo los martes y viernes, antes de las 8:00."
+t: NOTICE TO RESIDENTS. The lift will be out of order from Monday the 10th to Wednesday the 12th. During those days, please use the stairs. Elderly people or those with a disability can ask the porter to help carry their shopping up. Remember too that rubbish goes out only on Tuesdays and Fridays, before 8 a.m. The management.
+
+@ anuncio-curso | ¿QUIERES APRENDER A NADAR? / Clases para adultos en la alberca del Deportivo Benito Juárez. / Grupo de principiantes: lunes y miércoles, 7:00 a 8:00. / Grupo avanzado: martes y jueves, 19:00 a 20:00. / Inscripción: $300. Mensualidad: $600. / Necesitas: traje de baño, gorra, lentes de natación y un certificado médico. / ¡La primera clase es de prueba y no cuesta nada!
+? Una persona que no sabe nadar, ¿cuándo puede ir? | Lunes y miércoles en la mañana. | Martes y jueves en la noche.;Todos los días.;Solo el fin de semana.
+! Beginners: Monday and Wednesday, 7 to 8 a.m.
+? ¿Cuánto se paga el primer mes, con inscripción? | Novecientos pesos. | Seiscientos pesos.;Trescientos pesos.;Nada.
+! Three hundred to enrol plus six hundred for the month. (The free trial is only the first class.)
+? ¿Qué documento necesitan los alumnos? | Un certificado médico. | Una credencial de estudiante.;Su pasaporte.;Una foto.
+! "Necesitas… un certificado médico."
+t: DO YOU WANT TO LEARN TO SWIM? Adult classes at the Benito Juárez Sports Centre pool. Beginners: Monday and Wednesday, 7 to 8 a.m. Advanced: Tuesday and Thursday, 7 to 8 p.m. Enrolment: 300 pesos. Monthly fee: 600 pesos. You need: a swimsuit, a cap, goggles and a medical certificate. The first class is a trial and costs nothing!
+
+@ anuncio-perro | SE BUSCA PERRO PERDIDO / Se llama Canelo. Es café claro, mediano, con una mancha blanca en la cara. Lleva un collar rojo. Se perdió el domingo en la tarde en el parque de la colonia Del Valle. Es muy amigable pero le tiene miedo a los coches. / Si lo ves, llama a Andrea al 55 2468 1357. ¡Ofrecemos recompensa!
+? ¿Cómo es Canelo? | Café, con una mancha blanca. | Blanco, con un collar café.;Negro y grande.;Café, con un collar blanco.
+! "Café claro… con una mancha blanca en la cara. Lleva un collar rojo."
+? ¿Dónde se perdió? | En un parque. | En la calle de Andrea.;En el veterinario.;No se sabe.
+! "Se perdió… en el parque de la colonia Del Valle."
+? ¿Qué le da miedo al perro? | Los carros. | Las personas.;Otros perros.;El parque.
+! "Le tiene miedo a los coches."
+t: LOST DOG. His name is Canelo. He's light brown, medium-sized, with a white patch on his face. He wears a red collar. He went missing on Sunday afternoon in the park in Colonia Del Valle. He's very friendly but scared of cars. If you see him, call Andrea on 55 2468 1357. Reward offered!
+
+## read-stories-1 | Short stories | What happened and what it was like
+@ cuento-temblor | El 19 de septiembre yo estaba en la oficina. Eran como la una de la tarde y todos estábamos trabajando. De repente, el edificio empezó a moverse. Al principio no entendí qué pasaba, pero una compañera gritó "¡Está temblando!" y todos salimos por las escaleras. En la calle había mucha gente; algunos lloraban y otros llamaban por teléfono a sus familias. Yo intenté llamar a mi esposa, pero no había señal. Una hora después, por fin me contestó: ella y los niños estaban bien. Esa noche nadie durmió en mi casa.
+? ¿Qué estaba haciendo el narrador cuando empezó el temblor? | Trabajaba en la oficina. | Comía con su familia.;Dormía en casa.;Caminaba por la calle.
+! "Yo estaba en la oficina… todos estábamos trabajando."
+? ¿Cómo salieron del edificio? | Por las escaleras. | En el elevador.;Por la ventana.;No salieron.
+! "Todos salimos por las escaleras."
+? ¿Por qué no pudo hablar con su esposa al principio? | No había señal. | Ella no tenía celular.;Él no tenía batería.;Ella estaba dormida.
+! "Intenté llamar a mi esposa, pero no había señal."
+? ¿Qué pasó esa noche? | Nadie durmió. | Volvieron a la oficina.;Hubo otro temblor.;Durmieron en la calle.
+! "Esa noche nadie durmió en mi casa."
+t: On 19 September I was at the office. It was about one in the afternoon and we were all working. Suddenly the building started to move. At first I didn't understand what was happening, but a colleague shouted "It's an earthquake!" and we all went out by the stairs. In the street there were lots of people; some were crying and others were phoning their families. I tried to call my wife, but there was no signal. An hour later she finally answered: she and the children were fine. That night nobody in my house slept.
+
+@ cuento-abuela | Cuando yo era niña, pasaba todas las vacaciones de verano en el rancho de mi abuela, en Zacatecas. La casa era vieja y grande, con un patio lleno de plantas y gallinas. No había internet ni tele, pero nunca me aburría. En las mañanas ayudaba a mi abuela a hacer tortillas y en las tardes jugaba con mis primos en el campo. Un verano, mi primo Toño y yo encontramos un burro perdido y lo llevamos al rancho. Mi abuela se rió mucho y nos dejó cuidarlo hasta el final de las vacaciones. Le pusimos "Pancho".
+? ¿Dónde pasaba las vacaciones la narradora? | En el rancho de su abuela. | En la playa.;En casa de sus primos.;En la ciudad.
+! "Pasaba todas las vacaciones de verano en el rancho de mi abuela."
+? ¿Qué hacía en las mañanas? | Hacía tortillas con su abuela. | Jugaba en el campo.;Veía la tele.;Cuidaba las gallinas sola.
+! "En las mañanas ayudaba a mi abuela a hacer tortillas."
+? ¿Qué pasó un verano? | Encontraron un burro. | Se perdió en el campo.;Su abuela compró un burro.;Llegó internet al rancho.
+! "Mi primo Toño y yo encontramos un burro perdido."
+? ¿Cómo reaccionó la abuela? | Se rió y los dejó cuidarlo. | Se enojó mucho.;Lo regresó a su dueño.;Lo vendió.
+! "Mi abuela se rió mucho y nos dejó cuidarlo."
+t: When I was a girl, I spent every summer holiday at my grandmother's ranch in Zacatecas. The house was old and big, with a yard full of plants and hens. There was no internet or TV, but I was never bored. In the mornings I helped my grandmother make tortillas and in the afternoons I played with my cousins in the fields. One summer, my cousin Toño and I found a lost donkey and took it to the ranch. My grandmother laughed a lot and let us look after it until the end of the holidays. We named him "Pancho".
+
+@ cuento-entrevista | El lunes pasado tuve mi primera entrevista de trabajo. Me levanté muy temprano, me puse mi mejor traje y salí de casa a las siete. Pero había un tráfico terrible en Periférico y el camión no avanzaba. Llegué veinte minutos tarde y muy nervioso. Pero la gerente fue muy amable. Me dijo: "No se preocupe, yo también llegué tarde por el tráfico". La entrevista duró una hora. Ayer me llamaron: ¡me dieron el trabajo! Empiezo el próximo lunes, y esta vez voy a salir a las seis.
+? ¿Por qué llegó tarde? | Por el tráfico. | Porque se levantó tarde.;Porque perdió el camión.;Porque se equivocó de dirección.
+! "Había un tráfico terrible en Periférico y el camión no avanzaba."
+? ¿Cómo reaccionó la gerente? | Fue amable. | Se enojó.;Canceló la entrevista.;No dijo nada.
+! "Pero la gerente fue muy amable": she told him not to worry.
+? ¿Qué pasó ayer? | Le ofrecieron el trabajo. | Tuvo otra entrevista.;Empezó a trabajar.;Llegó tarde otra vez.
+! "Ayer me llamaron: ¡me dieron el trabajo!"
+? ¿Qué va a hacer diferente el lunes? | Salir de casa más temprano. | Ir en carro.;Ponerse otro traje.;Llamar a la gerente.
+! "Esta vez voy a salir a las seis", an hour earlier.
+t: Last Monday I had my first job interview. I got up very early, put on my best suit and left home at seven. But there was terrible traffic on the Periférico and the bus wasn't moving. I arrived twenty minutes late and very nervous. But the manager was very kind. She said, "Don't worry, I was late because of the traffic too." The interview lasted an hour. Yesterday they called me: they gave me the job! I start next Monday, and this time I'm going to leave at six.
+
+## read-articles-1 | Short articles | Facts, customs and advice
+@ articulo-posadas | Las posadas / Las posadas son fiestas que se celebran en México del 16 al 24 de diciembre. Recuerdan el viaje de María y José a Belén, cuando buscaban un lugar para dormir. / En una posada tradicional, los invitados se dividen en dos grupos: unos están dentro de la casa y otros afuera, con velas. Los de afuera cantan para "pedir posada" y los de adentro les contestan, también cantando. Al final abren la puerta y todos entran. / Después hay ponche, una bebida caliente de frutas, tamales y, sobre todo, la piñata. Antes las piñatas eran de barro y tenían siete picos; hoy muchas son de cartón y tienen formas de personajes de películas.
+? ¿Cuántos días duran las posadas? | Nueve. | Siete.;Veinticuatro.;Dos.
+! From the 16th to the 24th of December: nine days.
+? ¿Qué hacen los invitados que están afuera? | Cantan para pedir entrar. | Rompen la piñata.;Preparan el ponche.;Esperan en silencio.
+! "Los de afuera cantan para 'pedir posada'."
+? ¿Qué es el ponche? | Una bebida caliente. | Un tipo de tamal.;Un dulce de la piñata.;Una canción.
+! "Ponche, una bebida caliente de frutas."
+? ¿Cómo eran las piñatas antes? | De barro, con siete picos. | De cartón.;Con forma de personajes.;Muy pequeñas.
+! "Antes las piñatas eran de barro y tenían siete picos."
+t: The posadas. Posadas are parties held in Mexico from 16 to 24 December. They remember Mary and Joseph's journey to Bethlehem, when they were looking for a place to sleep. At a traditional posada, the guests split into two groups: some inside the house and others outside with candles. Those outside sing to "ask for shelter" and those inside answer, singing too. At the end they open the door and everyone goes in. Afterwards there's ponche, a hot fruit drink, tamales and, above all, the piñata. Piñatas used to be clay with seven points; today many are cardboard and shaped like film characters.
+
+@ articulo-sueno | ¿Duermes bien? / Muchos mexicanos duermen menos de seis horas al día, según un estudio reciente. Los expertos dicen que un adulto necesita entre siete y nueve horas. / Estos son algunos consejos para dormir mejor: acuéstate y levántate siempre a la misma hora, también los fines de semana; no tomes café después de las cuatro de la tarde; apaga el celular una hora antes de dormir, porque la luz de la pantalla no deja descansar al cerebro; y no hagas ejercicio fuerte en la noche. / Si después de varias semanas sigues durmiendo mal, ve al doctor.
+? ¿Cuántas horas necesita dormir un adulto? | Entre siete y nueve. | Menos de seis.;Exactamente ocho.;Diez o más.
+! "Un adulto necesita entre siete y nueve horas."
+? ¿Qué recomiendan sobre el café? | No tomarlo en la tarde. | No tomarlo nunca.;Tomarlo antes de dormir.;Tomarlo con leche.
+! "No tomes café después de las cuatro de la tarde."
+? ¿Por qué hay que apagar el celular? | Porque la luz no deja descansar. | Porque hace ruido.;Porque gasta batería.;Porque es caro.
+! "La luz de la pantalla no deja descansar al cerebro."
+? ¿Qué hacer si los consejos no funcionan? | Ir al doctor. | Dormir más los fines de semana.;Hacer más ejercicio en la noche.;Tomar más café.
+! "Si… sigues durmiendo mal, ve al doctor."
+t: Do you sleep well? Many Mexicans sleep less than six hours a day, according to a recent study. Experts say an adult needs between seven and nine. Here is some advice for sleeping better: always go to bed and get up at the same time, weekends too; don't drink coffee after four in the afternoon; turn off your phone an hour before bed, because the screen's light keeps the brain from resting; and don't do hard exercise at night. If after several weeks you're still sleeping badly, see a doctor.
+
+@ articulo-metro | El metro de la Ciudad de México / El metro de la Ciudad de México se inauguró en 1969. Hoy tiene doce líneas y casi doscientas estaciones, y lo usan más de cuatro millones de personas cada día. Es uno de los metros más baratos del mundo: un boleto cuesta solo cinco pesos. / Una curiosidad: cada estación tiene un pequeño dibujo, o ícono. Se crearon porque en los años sesenta muchas personas no sabían leer. Por ejemplo, la estación Chapultepec tiene un chapulín, y Zócalo tiene un águila. / Consejo para turistas: eviten las horas pico, de siete a nueve de la mañana y de seis a ocho de la noche. En esas horas los vagones van llenísimos.
+? ¿Cuánto cuesta un boleto? | Cinco pesos. | Cuatro pesos.;Doce pesos.;Doscientos pesos.
+! "Un boleto cuesta solo cinco pesos."
+? ¿Por qué tienen dibujos las estaciones? | Porque muchas personas no sabían leer. | Porque son bonitas.;Para los turistas.;Porque no tenían nombre.
+! "Se crearon porque en los años sesenta muchas personas no sabían leer."
+? ¿Qué dibujo tiene la estación Chapultepec? | Un chapulín. | Un águila.;Un árbol.;Un castillo.
+! "La estación Chapultepec tiene un chapulín" (a grasshopper).
+? ¿Qué recomiendan a los turistas? | No viajar en horas pico. | Comprar boletos para varios días.;Viajar solo de noche.;Usar el metro solo para ir al Zócalo.
+! "Eviten las horas pico."
+t: The Mexico City metro. The Mexico City metro opened in 1969. Today it has twelve lines and almost two hundred stations, and more than four million people use it every day. It's one of the cheapest in the world: a ticket costs only five pesos. A curiosity: each station has a little picture, or icon. They were created because in the sixties many people couldn't read. For example, Chapultepec station has a grasshopper, and Zócalo has an eagle. Advice for tourists: avoid the rush hours, from seven to nine in the morning and six to eight in the evening. At those times the carriages are packed.
+
+## read-interview-1 | An interview | Questions and answers about someone's life
+@ entrevista-chef | Hoy hablamos con Gabriela Ruiz, chef del restaurante Maíz, en Oaxaca. / —Gabriela, ¿cuándo empezaste a cocinar? / —De niña. Mi abuela tenía una fonda y yo la ayudaba después de la escuela. Ahí aprendí a hacer moles y tlayudas. / —¿Estudiaste cocina? / —Sí, estudié gastronomía en Puebla y después trabajé dos años en un restaurante de Barcelona. Fue una experiencia muy buena, pero extrañaba mucho la comida de mi tierra. / —¿Por eso regresaste? / —Exacto. Hace cinco años abrí Maíz. Uso solo ingredientes de productores de la región, y cada mes cambio el menú según la temporada. / —¿Cuál es tu platillo favorito? / —El mole negro de mi abuela. Todavía lo preparo con su receta.
+? ¿Dónde aprendió a cocinar Gabriela? | En la fonda de su abuela. | En Barcelona.;En la escuela.;En Puebla.
+! "Mi abuela tenía una fonda y yo la ayudaba… Ahí aprendí."
+? ¿Qué hizo después de estudiar? | Trabajó en España. | Abrió su restaurante.;Volvió a la fonda.;Estudió en Barcelona.
+! "Después trabajé dos años en un restaurante de Barcelona."
+? ¿Por qué regresó a México? | Extrañaba la comida de su tierra. | Su abuela estaba enferma.;No le gustó Barcelona.;Perdió su trabajo.
+! "Extrañaba mucho la comida de mi tierra. —¿Por eso regresaste? —Exacto."
+? ¿Con qué frecuencia cambia el menú? | Cada mes. | Cada año.;Cada semana.;Nunca.
+! "Cada mes cambio el menú según la temporada."
+t: Today we're talking to Gabriela Ruiz, chef at the restaurant Maíz in Oaxaca. "Gabriela, when did you start cooking?" "As a child. My grandmother had a small restaurant and I helped her after school. That's where I learned to make moles and tlayudas." "Did you study cooking?" "Yes, I studied gastronomy in Puebla and then worked for two years at a restaurant in Barcelona. It was a very good experience, but I really missed the food from home." "Is that why you came back?" "Exactly. Five years ago I opened Maíz. I only use ingredients from local producers, and every month I change the menu with the season." "What's your favourite dish?" "My grandmother's black mole. I still make it with her recipe."
+
+@ entrevista-maestro | Don Ernesto tiene setenta y dos años y fue maestro de primaria durante cuarenta años en un pueblo de Michoacán. / —Don Ernesto, ¿cómo era la escuela cuando usted empezó? / —Muy diferente. Solo había dos salones y yo daba clases a niños de primero a tercero al mismo tiempo. No teníamos luz, así que las clases terminaban a las cinco, antes de la noche. / —¿Qué ha cambiado más? / —Todo. Ahora los niños tienen computadoras y saben cosas que yo nunca aprendí. Pero los niños siguen siendo los mismos: curiosos, traviesos y muy cariñosos. / —¿Extraña dar clases? / —Mucho. Por eso todavía voy a la escuela los viernes a contarles historias a los niños.
+? ¿Cuántos años fue maestro don Ernesto? | Cuarenta. | Setenta y dos.;Tres.;Veinte.
+! "Fue maestro de primaria durante cuarenta años."
+? ¿Cómo era la escuela al principio? | Pequeña y sin luz. | Grande y moderna.;Con computadoras.;Solo para niños de tercero.
+! "Solo había dos salones… No teníamos luz."
+? Según don Ernesto, ¿qué NO ha cambiado? | Cómo son los niños. | La escuela.;Lo que saben los niños.;Las clases.
+! "Los niños siguen siendo los mismos."
+? ¿Qué hace don Ernesto los viernes? | Les cuenta historias a los niños. | Da clases de computación.;Visita a sus exalumnos.;Descansa en casa.
+! "Todavía voy a la escuela los viernes a contarles historias a los niños."
+t: Don Ernesto is seventy-two and was a primary teacher for forty years in a village in Michoacán. "Don Ernesto, what was the school like when you started?" "Very different. There were only two classrooms and I taught children from first to third grade at the same time. We had no electricity, so classes ended at five, before nightfall." "What has changed most?" "Everything. Now the children have computers and know things I never learned. But children are still the same: curious, mischievous and very affectionate." "Do you miss teaching?" "A lot. That's why I still go to the school on Fridays to tell the children stories."

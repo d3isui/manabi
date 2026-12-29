@@ -1,0 +1,64 @@
+# Korean TOPIK 5 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Korean, as in the TOPIK; the explanations (!) are in English.
+# TOPIK II question words: 글의 내용과 같은 것 (what matches), 중심 생각 (main idea),
+# 필자의 태도 (the writer's attitude), 글을 쓴 목적 (purpose), ( )에 들어갈 말 (the gap).
+
+## read-editorial-5 | Editorials | Arguing a public question
+@ editorial-four-day | 최근 주 사 일 근무제를 도입하자는 목소리가 커지고 있다. 일부 기업에서 시범적으로 시행한 결과, 직원들의 만족도가 높아졌을 뿐 아니라 생산성도 떨어지지 않았다고 한다. 그러나 모든 업종에 이 제도를 그대로 적용하기는 어렵다. 공장이나 병원처럼 쉬지 않고 운영되어야 하는 곳에서는 인력을 더 뽑아야 하고, 이는 결국 비용 증가로 이어진다. 따라서 근무 시간을 줄이는 방향은 바람직하지만, 업종의 특성을 고려하여 단계적으로 추진해야 할 것이다.
+? 필자의 태도로 가장 알맞은 것을 고르십시오. | 주 사 일 근무제에 찬성하지만 신중한 도입을 주장하고 있다. | 주 사 일 근무제를 강하게 반대하고 있다.;모든 업종에 바로 도입해야 한다고 주장하고 있다.;주 사 일 근무제에 관심이 없다.
+! The writer supports shorter hours but wants a gradual, sector-by-sector rollout.
+? 이 글의 내용과 같은 것을 고르십시오. | 시범 운영에서 생산성이 떨어지지 않았다. | 시범 운영 결과 직원들의 만족도가 낮아졌다.;병원은 쉽게 제도를 도입할 수 있다.;제도를 도입하면 비용이 줄어든다.
+! "생산성도 떨어지지 않았다고 한다."
+t: Calls for a four-day working week have been growing. In companies that trialled it, staff satisfaction reportedly rose and productivity didn't fall. But applying the system unchanged to every sector is difficult. Places that must operate around the clock, such as factories and hospitals, would need to hire more people, which ultimately means higher costs. Cutting working hours is the right direction, then, but it should be pursued in stages, taking each sector's characteristics into account.
+
+@ editorial-ai | 인공지능이 글을 쓰고 그림을 그리는 시대가 되었다. 이에 대해 사람의 일자리를 빼앗을 것이라는 걱정과, 사람을 단순한 일에서 해방시켜 더 창의적인 일에 집중하게 할 것이라는 기대가 엇갈린다. 중요한 것은 기술 자체가 아니라 그것을 어떻게 사용하느냐이다. 인공지능이 만든 결과물을 그대로 믿기보다 사람이 비판적으로 검토하고 책임을 지는 구조를 만들어야 한다. 기술을 피할 수 없다면, 그 기술을 다루는 사람의 판단력을 기르는 교육이 무엇보다 시급하다.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 인공지능을 올바르게 사용할 수 있는 판단력을 길러야 한다. | 인공지능은 사람의 일자리를 모두 빼앗을 것이다.;인공지능 개발을 멈춰야 한다.;인공지능이 만든 결과는 믿을 만하다.
+! The final sentence: education in judgment is most urgent.
+? 필자가 인공지능에 대해 강조한 것은 무엇입니까? | 사람이 결과물을 검토하고 책임져야 한다. | 인공지능이 사람보다 창의적이다.;인공지능은 그림을 그릴 수 없다.;기술 자체가 가장 중요하다.
+! "사람이 비판적으로 검토하고 책임을 지는 구조를 만들어야 한다."
+t: We now live in an age where artificial intelligence writes and draws. Opinions are split between fears that it will take people's jobs and hopes that it will free them from routine work to focus on more creative tasks. What matters is not the technology itself but how it's used. Rather than trusting AI output as it is, we need a structure in which people review it critically and take responsibility. If the technology can't be avoided, the most urgent need is education that builds the judgment of those who use it.
+
+## read-science-5 | Explaining science | How things work, for the general reader
+@ science-bees | 꿀벌은 꿀을 만드는 것 외에도 중요한 역할을 한다. 꽃가루를 이 꽃에서 저 꽃으로 옮겨 식물이 열매를 맺게 하는 것이다. 우리가 먹는 과일과 채소의 상당수가 꿀벌의 도움으로 자란다. 그런데 최근 기후 변화와 농약 사용 등으로 꿀벌의 개체 수가 크게 줄고 있다. 꿀벌이 사라지면 식량 생산에 큰 차질이 생길 수 있기 때문에 많은 나라가 꿀벌을 보호하기 위한 대책을 마련하고 있다.
+? 이 글의 내용과 같은 것을 고르십시오. | 꿀벌의 감소는 식량 생산에 영향을 줄 수 있다. | 꿀벌은 꿀을 만드는 것 외에 하는 일이 없다.;꿀벌의 개체 수가 늘고 있다.;과일은 꿀벌과 관계없이 자란다.
+! "꿀벌이 사라지면 식량 생산에 큰 차질이 생길 수 있기 때문에".
+? 꿀벌이 줄어든 원인으로 이 글에서 말한 것을 고르십시오. | 기후 변화와 농약 사용 | 꽃의 감소;꿀의 과다 생산;외국 꿀벌의 증가
+! "기후 변화와 농약 사용 등으로".
+t: Besides making honey, bees play an important role: they carry pollen from flower to flower so plants can bear fruit. A large share of the fruit and vegetables we eat grow with bees' help. Recently, however, bee numbers have been falling sharply because of climate change, pesticide use and other factors. If bees disappeared, food production could suffer serious setbacks, so many countries are putting measures in place to protect them.
+
+@ science-memory | 같은 내용을 한꺼번에 오래 공부하는 것보다 시간 간격을 두고 여러 번 나누어 공부하는 것이 기억에 더 효과적이라는 연구 결과가 있다. 이를 '간격 효과'라고 한다. 뇌는 잊어버릴 즈음에 다시 정보를 접할 때 그 정보를 더 중요한 것으로 판단하고 오래 저장한다는 것이다. 따라서 시험 전날 밤을 새워 몰아서 공부하기보다는 며칠에 걸쳐 조금씩 복습하는 것이 바람직하다. 외국어 단어를 외울 때도 이 원리를 활용하면 좋은 효과를 볼 수 있다.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 간격을 두고 나누어 공부하면 더 잘 기억할 수 있다. | 시험 전날 몰아서 공부하는 것이 효과적이다.;뇌는 모든 정보를 오래 저장한다.;외국어 단어는 외울 필요가 없다.
+! The text explains the spacing effect.
+? '간격 효과'에 따르면 뇌가 정보를 오래 저장하는 때는 언제입니까? | 잊어버릴 즈음에 다시 접할 때 | 처음 정보를 접할 때;잠을 자기 전에;밤을 새워 공부할 때
+! "뇌는 잊어버릴 즈음에 다시 정보를 접할 때 … 오래 저장한다".
+t: Research shows that studying the same material several times with gaps in between is more effective for memory than studying it all at once for a long time. This is called the spacing effect. When the brain meets information again just as it's about to forget it, it judges that information more important and stores it longer. So rather than cramming all night before an exam, it's better to review a little over several days. Applying this principle when memorising foreign-language vocabulary works well too.
+
+## read-review-5 | Reviews and commentary | Judging a book, film or exhibition
+@ review-novel | 이 소설은 평범한 시골 마을에서 삼대에 걸쳐 살아온 한 가족의 이야기를 담고 있다. 큰 사건이 일어나지는 않지만, 작가는 가족 구성원 한 사람 한 사람의 마음을 섬세하게 묘사하여 독자로 하여금 깊은 공감을 느끼게 한다. 특히 말없이 가족을 지켜 온 할머니의 모습은 오래도록 여운을 남긴다. 다만 이야기의 속도가 느려 빠른 전개를 좋아하는 독자에게는 다소 지루하게 느껴질 수도 있다.
+? 이 글을 쓴 사람의 태도로 가장 알맞은 것을 고르십시오. | 작품을 높이 평가하면서 아쉬운 점도 지적하고 있다. | 작품을 강하게 비판하고 있다.;작품의 줄거리만 소개하고 있다.;작품에 대해 관심이 없다.
+! Praise for the characterisation, with a caveat about the slow pace.
+? 이 글의 내용과 같은 것을 고르십시오. | 이 소설에는 큰 사건이 일어나지 않는다. | 이 소설은 도시에 사는 가족의 이야기이다.;이 소설은 이야기가 빠르게 전개된다.;할머니는 말이 많은 인물이다.
+! "큰 사건이 일어나지는 않지만".
+t: This novel tells the story of three generations of a family living in an ordinary country village. Nothing dramatic happens, but the author portrays each family member's feelings so delicately that readers are drawn to empathise deeply. The grandmother in particular, who has silently held the family together, lingers in the mind long afterwards. That said, the story moves slowly, so readers who like a fast-paced plot may find it somewhat tedious.
+
+@ review-exhibition | 국립 미술관에서 열리고 있는 '빛과 그림자' 전시는 관람객이 작품을 보기만 하는 것이 아니라 직접 참여할 수 있도록 구성되어 있다. 관람객이 움직이면 벽에 비친 빛의 모양이 바뀌고, 소리를 내면 그림자가 춤을 춘다. 아이들은 물론 어른들도 시간 가는 줄 모르고 즐긴다. 그러나 관람객이 너무 많아 작품을 충분히 경험하기 어렵다는 지적도 있다. 미술관 측은 다음 달부터 시간대별 예약제를 도입할 예정이다.
+? 이 전시의 특징으로 가장 알맞은 것을 고르십시오. | 관람객이 작품에 직접 참여할 수 있다. | 작품을 만질 수 없다.;어린이만 관람할 수 있다.;그림만 전시되어 있다.
+! "관람객이 … 직접 참여할 수 있도록 구성되어 있다."
+? 이 글의 내용과 같은 것을 고르십시오. | 미술관은 시간대별 예약제를 도입할 계획이다. | 전시장에 관람객이 적다.;전시는 이미 끝났다.;예약제는 이미 시행되고 있다.
+! "다음 달부터 시간대별 예약제를 도입할 예정이다."
+t: The "Light and Shadow" exhibition at the National Gallery is designed so that visitors don't just look at the works but take part in them. When visitors move, the shapes of light on the walls change; when they make a sound, the shadows dance. Children, and adults too, lose track of time enjoying it. Some point out, however, that it's so crowded it's hard to experience the works fully. The gallery plans to introduce timed reservations from next month.
+
+## read-essay-5 | Reflective essays | Personal writing with a wider point
+@ essay-failure | 나는 대학 입시에 두 번이나 실패했다. 처음 실패했을 때는 세상이 끝난 것 같았고, 두 번째에는 나 자신이 한없이 초라하게 느껴졌다. 그러나 그 시간 동안 나는 처음으로 내가 진정으로 원하는 것이 무엇인지 고민하게 되었다. 남들이 좋다고 하는 학과가 아니라 내가 하고 싶은 일을 선택했고, 지금은 그 일을 하며 행복하게 살고 있다. 돌이켜 보면 실패는 나를 멈추게 한 것이 아니라 다른 길을 보여 준 것이었다.
+? 이 글의 중심 생각으로 가장 알맞은 것을 고르십시오. | 실패가 새로운 길을 찾는 계기가 될 수 있다. | 입시에 실패하면 행복할 수 없다.;남들이 좋다고 하는 학과를 선택해야 한다.;실패는 빨리 잊어야 한다.
+! The last sentence: failure showed the writer a different path.
+? 이 글에 나타난 '나'의 심정 변화로 알맞은 것을 고르십시오. | 절망했다가 만족하게 되었다 | 기뻤다가 슬퍼졌다;만족했다가 후회하게 되었다;무관심했다가 화가 났다
+! From despair after failing to happiness in the chosen path.
+t: I failed my university entrance exams twice. The first time it felt like the end of the world; the second time I felt utterly worthless. But during that time I thought seriously, for the first time, about what I really wanted. I chose not the department others said was good, but the work I wanted to do, and now I live happily doing it. Looking back, failure didn't stop me; it showed me another path.
+
+@ essay-hands | 어머니의 손은 언제나 거칠었다. 어린 시절 나는 다른 엄마들의 고운 손이 부러웠고, 친구들 앞에서 어머니의 손을 잡는 것이 부끄러웠던 적도 있다. 그 손으로 어머니는 새벽마다 시장에 나가 장사를 하셨고, 밤에는 우리 남매의 옷을 꿰매셨다. 내가 어른이 되어 처음 월급을 받던 날, 어머니께 핸드크림을 선물해 드렸다. 어머니는 웃으시며 "이 손이 너희를 키웠으니 이제 좀 쉬어도 되겠다"고 하셨다. 그날 나는 그 거친 손이 세상에서 가장 아름다운 손이라는 것을 깨달았다.
+? 이 글에 나타난 '나'의 심정으로 가장 알맞은 것을 고르십시오. | 어머니께 감사하고 죄송하다 | 어머니가 원망스럽다;어머니의 손이 여전히 부끄럽다;어머니께 무관심하다
+! The writer, once ashamed, now sees the hands as the most beautiful.
+? 이 글의 내용과 같은 것을 고르십시오. | '나'는 첫 월급을 받고 어머니께 선물을 드렸다. | 어머니는 회사에 다니셨다.;'나'는 어릴 때부터 어머니의 손을 자랑스러워했다.;어머니는 선물을 거절하셨다.
+! "처음 월급을 받던 날, 어머니께 핸드크림을 선물해 드렸다."
+t: My mother's hands were always rough. As a child I envied other mothers' soft hands, and there were times I was embarrassed to hold her hand in front of my friends. With those hands she went to the market at dawn every day to sell her goods, and at night she mended our clothes. The day I got my first pay packet as an adult, I gave her some hand cream. She smiled and said, "These hands raised you, so I suppose they can rest a little now." That day I realised those rough hands were the most beautiful in the world.

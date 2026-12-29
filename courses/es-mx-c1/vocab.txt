@@ -1,0 +1,1482 @@
+# Spanish (Mexico) C1 vocabulary. Format: docs/AUTHORING.md ("Alphabetic languages").
+# Words already taught in A1 to B2 are not repeated. This is the Spanish of the press,
+# work, study and educated conversation; regional words from outside Mexico are for recognition.
+
+# argumentar | Building an argument
+
+## argumentar-1 | Ideas and their parts
+premisa | la premisa | premise | n
+= Parte de una [[premisa]] falsa. | It starts from a false premise.
+matiz | el matiz | nuance; shade | n | Plural: matices.
+= Hay un [[matiz]] importante en lo que dijo. | There's an important nuance in what she said.
+indole | la índole | kind; nature | n | De índole personal: of a personal nature.
+= Son problemas de [[índole]] económica. | They're problems of an economic nature.
+pauta | la pauta | guideline; pattern | n
+= El manual da algunas [[pautas]] para empezar. | The manual gives some guidelines for getting started.
+parametro | el parámetro | parameter; standard | n
+= Dentro de esos [[parámetros]], el resultado es normal. | Within those parameters, the result is normal.
+vertiente | la vertiente | aspect; side | n
+= El problema tiene una [[vertiente]] social y otra económica. | The problem has a social side and an economic one.
+trasfondo | el trasfondo | background; underlying reason | n
+= Detrás de la pelea hay un [[trasfondo]] político. | There's a political background to the fight.
+salvedad | la salvedad | exception; proviso | n | Con la salvedad de: with the exception of.
+= Estoy de acuerdo, con una [[salvedad]]. | I agree, with one proviso.
+hacer-hincapie-en | hacer hincapié en | to stress; to emphasise | exp
+= La doctora [[hizo hincapié en]] la importancia de dormir. | The doctor stressed the importance of sleep.
+recalcar | recalcar | to insist on; to stress | v | Yo recalqué.
+= Quiero [[recalcar]] que nadie resultó herido. | I want to stress that nobody was hurt.
+abordar | abordar | to tackle; to address; to board | v
+= El informe [[aborda]] el problema de la vivienda. | The report addresses the housing problem.
+profundizar | profundizar | to go into depth | v | Yo profundicé.
+= No tenemos tiempo para [[profundizar]] en ese tema. | We don't have time to go into that in depth.
+ahondar | ahondar | to delve into; to deepen | v
+= Prefiero no [[ahondar]] en los detalles. | I'd rather not go into the details.
+sintetizar | sintetizar | to summarise; to synthesise | v | Yo sinteticé.
+= ¿Podrías [[sintetizar]] tu propuesta en una frase? | Could you sum up your proposal in one sentence?
+desglosar | desglosar | to break down (itemise) | v
+= Te [[desgloso]] los gastos en esta tabla. | I'll break down the expenses for you in this table.
+inferir | inferir | to infer | v | e→ie: infiero.
+= De sus palabras se [[infiere]] que no está contento. | From what he says you can infer he isn't happy.
+constatar | constatar | to note; to verify | v
+= Pudimos [[constatar]] que el edificio era seguro. | We were able to verify the building was safe.
+corroborar | corroborar | to corroborate; to confirm | v
+= Los datos [[corroboran]] lo que decía el informe. | The data confirms what the report said.
+rebatir | rebatir | to rebut; to refute | v
+= Nadie supo [[rebatir]] su argumento. | Nobody could rebut his argument.
+objetar | objetar | to object | v | La objeción: objection.
+= ¿Alguien tiene algo que [[objetar]]? | Does anyone have any objection?
+aludir | aludir | to allude to; to refer to | v | Aludir a algo.
+= No mencionó nombres, pero todos sabían a quién [[aludía]]. | He named no names, but everyone knew who he meant.
+contraponer | contraponer | to contrast; to set against | virr | Like poner.
+= El autor [[contrapone]] la vida en el campo y en la ciudad. | The author contrasts life in the country and in the city.
+equiparar | equiparar | to put on a par; to compare | v
+= No se puede [[equiparar]] un error con un delito. | You can't equate a mistake with a crime.
+discernir | discernir | to discern; to tell apart | v | e→ie.
+= Es difícil [[discernir]] lo verdadero de lo falso en internet. | It's hard to tell truth from falsehood online.
+sopesar | sopesar | to weigh up | v
+= Hay que [[sopesar]] los riesgos. | The risks have to be weighed up.
+ponderar | ponderar | to consider carefully; to praise | v
+= Debemos [[ponderar]] todas las opciones. | We must consider all the options carefully.
+priorizar | priorizar | to prioritise | v | Yo prioricé.
+= Hay que [[priorizar]] la seguridad. | Safety has to come first.
+esgrimir | esgrimir | to put forward (an argument) | v | Literally to wield a weapon.
+= [[Esgrimió]] varios argumentos a su favor. | He put forward several arguments in his favour.
+
+## argumentar-2 | Formal linking phrases
+si-bien | si bien | while (conceding); although | conj | Formal: si bien es cierto que…
+= [[Si bien]] el plan es caro, vale la pena. | Although the plan is expensive, it's worth it.
+ahora-bien | ahora bien | now then; however | exp
+= El precio es bueno. [[Ahora bien]], la calidad deja que desear. | The price is good. However, the quality leaves something to be desired.
+con-todo | con todo | nevertheless; even so | exp
+= Hubo problemas; [[con todo]], el evento fue un éxito. | There were problems; even so, the event was a success.
+es-mas | es más | what's more | exp
+= No me gusta; [[es más]], me parece horrible. | I don't like it; what's more, I think it's awful.
+dicho-sea-de-paso | dicho sea de paso | incidentally | exp
+= El hotel, [[dicho sea de paso]], era carísimo. | The hotel, incidentally, was really expensive.
+en-suma | en suma | in sum; all in all | exp
+= [[En suma]], fue un año difícil. | All in all, it was a difficult year.
+a-grandes-rasgos | a grandes rasgos | broadly speaking; in outline | exp
+= Te explico [[a grandes rasgos]] cómo funciona. | I'll explain broadly how it works.
+en-aras-de | en aras de | for the sake of | prep | Formal.
+= Renunció [[en aras de]] la paz familiar. | She gave it up for the sake of family harmony.
+con-miras-a | con miras a | with a view to | prep
+= Ahorran [[con miras a]] comprar una casa. | They're saving with a view to buying a house.
+en-virtud-de | en virtud de | by virtue of; under | prep | Formal and legal.
+= [[En virtud de]] la ley, tiene derecho a una indemnización. | Under the law, he's entitled to compensation.
+habida-cuenta-de | habida cuenta de | bearing in mind | prep | Formal.
+= [[Habida cuenta de]] la situación, se canceló el viaje. | Bearing in mind the situation, the trip was cancelled.
+toda-vez-que | toda vez que | inasmuch as (formal); given that | conj | Formal, common in Mexican official texts.
+= Se rechazó la solicitud, [[toda vez que]] no cumplía los requisitos. | The application was rejected, since it didn't meet the requirements.
+a-la-postre | a la postre | ultimately; in the end | exp
+= Esa decisión, [[a la postre]], fue un acierto. | That decision turned out, in the end, to be a good one.
+de-por-si | de por sí | in itself; already | exp
+= El tráfico [[de por sí]] es malo, y con la lluvia es peor. | The traffic is bad enough already, and with the rain it's worse.
+por-lo-pronto | por lo pronto | for now; for the time being | exp
+= [[Por lo pronto]], vamos a esperar. | For now, we're going to wait.
+en-lo-que-respecta-a | en lo que respecta a | as far as… is concerned | prep
+= [[En lo que respecta a]] los precios, no habrá cambios. | As far as prices are concerned, there will be no changes.
+a-tenor-de | a tenor de | in light of; according to | prep | Formal.
+= [[A tenor de]] los resultados, hay que cambiar de estrategia. | In light of the results, we need to change strategy.
+so-pretexto-de | so pretexto de | on the pretext of | prep
+= Entró [[so pretexto de]] revisar el gas. | He got in on the pretext of checking the gas.
+a-todas-luces | a todas luces | by any standard; clearly | exp
+= Es, [[a todas luces]], una injusticia. | It's clearly an injustice.
+sin-lugar-a-dudas | sin lugar a dudas | beyond any doubt | exp
+= Es, [[sin lugar a dudas]], el mejor de su generación. | He's beyond any doubt the best of his generation.
+a-su-vez | a su vez | in turn | exp
+= El aumento de precios provocó, [[a su vez]], más protestas. | The price rise in turn caused more protests.
+en-todo-caso | en todo caso | in any case; at most | exp
+= [[En todo caso]], llámame antes de salir. | In any case, call me before you leave.
+de-lo-contrario | de lo contrario | otherwise | exp
+= Paga a tiempo; [[de lo contrario]], te cobran intereses. | Pay on time; otherwise they charge you interest.
+
+# poder | Power, politics and the economy
+
+## poder-1 | Government and public life
+coyuntura | la coyuntura | current situation; juncture | n
+= En esta [[coyuntura]], no conviene subir los impuestos. | In the current situation, raising taxes isn't advisable.
+rendicion-de-cuentas | la rendición de cuentas | accountability | n
+= Exigimos [[rendición de cuentas]] a los funcionarios. | We demand accountability from officials.
+polarizacion | la polarización | polarisation | n
+= La [[polarización]] política dificulta el diálogo. | Political polarisation makes dialogue difficult.
+soberania | la soberanía | sovereignty | n
+= El gobierno defendió la [[soberanía]] energética. | The government defended energy sovereignty.
+injerencia | la injerencia | interference | n
+= Rechazaron cualquier [[injerencia]] extranjera. | They rejected any foreign interference.
+mandatario | el mandatario / la mandataria | head of state; leader | n | Press usage: el mandatario, la mandataria.
+= La [[mandataria]] se reunió con empresarios. | The president met with business leaders.
+gabinete | el gabinete | cabinet | n
+= Hubo cambios en el [[gabinete]]. | There were changes in the cabinet.
+legislatura | la legislatura | legislature; term | n
+= La ley se aprobó en la anterior [[legislatura]]. | The law was passed in the previous legislative term.
+comicios | los comicios | elections | n | Press usage for las elecciones.
+= Los [[comicios]] se celebrarán en junio. | The elections will be held in June.
+escrutinio | el escrutinio | vote count; scrutiny | n
+= El [[escrutinio]] terminó de madrugada. | The vote count finished in the early hours.
+padron-electoral | el padrón electoral | electoral roll | n
+= Revisa que estés en el [[padrón electoral]]. | Check that you're on the electoral roll.
+consulta-popular | la consulta popular | referendum; public consultation | n
+= Se hizo una [[consulta popular]] sobre el aeropuerto. | A public vote was held on the airport.
+oposicion | la oposición | opposition | n
+= La [[oposición]] votó en contra. | The opposition voted against.
+oficialismo | el oficialismo | ruling party; government side | n | Latin American press usage.
+= El [[oficialismo]] tiene mayoría en el Congreso. | The ruling party has a majority in Congress.
+militante | el/la militante | party member; activist | n
+= Es [[militante]] del partido desde joven. | She's been a party member since she was young.
+populismo | el populismo | populism | n
+= Los críticos lo acusan de [[populismo]]. | Critics accuse him of populism.
+clientelismo | el clientelismo | patronage politics | n | Trading favours or handouts for votes.
+= El [[clientelismo]] sigue presente en muchas regiones. | Patronage politics is still found in many regions.
+estado-de-derecho | el estado de derecho | rule of law | n
+= Sin [[estado de derecho]] no hay inversión. | Without the rule of law there's no investment.
+vacio-legal | el vacío legal | loophole | n
+= Aprovecharon un [[vacío legal]]. | They exploited a loophole.
+iniciativa-de-ley | la iniciativa de ley | bill (proposed law) | n | Mexican.
+= El senador presentó una [[iniciativa de ley]]. | The senator introduced a bill.
+decreto | el decreto | decree | n
+= El presidente firmó un [[decreto]]. | The president signed a decree.
+veto | el veto | veto | n
+= La ley fue bloqueada por un [[veto]]. | The law was blocked by a veto.
+reformar | reformar | to reform; to amend | v
+= Quieren [[reformar]] la Constitución. | They want to amend the Constitution.
+derogar | derogar | to repeal | v | Yo derogué.
+= Se [[derogó]] la ley anterior. | The previous law was repealed.
+entrar-en-vigor | entrar en vigor | to come into force | exp
+= La norma [[entra en vigor]] el primero de enero. | The rule comes into force on the first of January.
+
+## poder-2 | The economy in the news
+pib | el PIB | GDP | n | Producto interno bruto.
+= El [[PIB]] creció un uno por ciento. | GDP grew by one per cent.
+deficit | el déficit | deficit | n
+= El [[déficit]] fiscal aumentó. | The budget deficit increased.
+superavit | el superávit | surplus | n
+= El país tuvo [[superávit]] comercial. | The country had a trade surplus.
+deuda-publica | la deuda pública | public debt | n
+= La [[deuda pública]] alcanzó un récord. | Public debt reached a record.
+arancel | el arancel | tariff | n
+= Estados Unidos impuso [[aranceles]] al acero. | The United States imposed tariffs on steel.
+tratado | el tratado | treaty; agreement | n | El T-MEC: the US–Mexico–Canada agreement.
+= El [[tratado]] comercial se revisará el próximo año. | The trade agreement will be reviewed next year.
+exportacion | la exportación | export | n
+= Las [[exportaciones]] de autos crecieron. | Car exports grew.
+importacion | la importación | import | n
+= Bajaron las [[importaciones]] de maíz. | Maize imports fell.
+maquiladora | la maquiladora | assembly plant | n | Mexican: export factories, many on the northern border.
+= Trabaja en una [[maquiladora]] en Ciudad Juárez. | She works at an assembly plant in Ciudad Juárez.
+cadena-de-suministro | la cadena de suministro | supply chain | n
+= La pandemia rompió la [[cadena de suministro]]. | The pandemic broke the supply chain.
+relocalizacion | la relocalización | nearshoring | n | Mexicans also say nearshoring.
+= La [[relocalización]] trajo nuevas fábricas al norte. | Nearshoring brought new factories to the north.
+desaceleracion | la desaceleración | slowdown | n
+= Hay señales de [[desaceleración]] económica. | There are signs of an economic slowdown.
+repunte | el repunte | upturn; rebound | n
+= Hubo un [[repunte]] de las ventas en diciembre. | There was an upturn in sales in December.
+desplome | el desplome | collapse; slump | n
+= El [[desplome]] del peso preocupa a los inversionistas. | The peso's collapse worries investors.
+alza | el alza | rise (in prices) | nf | El alza: feminine, but el before a stressed a-.
+= Continúa el [[alza]] en el precio del huevo. | The price of eggs keeps rising.
+volatilidad | la volatilidad | volatility | n
+= La [[volatilidad]] de los mercados asusta a muchos. | Market volatility frightens many people.
+inversionista | el/la inversionista | investor | n | Mexican. Spain says el inversor.
+= Los [[inversionistas]] esperan la decisión del banco central. | Investors are waiting for the central bank's decision.
+especulacion | la especulación | speculation | n
+= La [[especulación]] inmobiliaria encareció las rentas. | Property speculation pushed up rents.
+encarecer | encarecer | to make more expensive | v | Encarecerse: to get more expensive. Yo encarezco.
+= La sequía [[encareció]] el precio del maíz. | The drought made maize more expensive.
+abaratar | abaratar | to make cheaper | v
+= La tecnología ha [[abaratado]] los paneles solares. | Technology has made solar panels cheaper.
+derrama-economica | la derrama económica | economic boost (spending) | n | Mexican press: money an event brings to a place.
+= El festival dejó una [[derrama económica]] de millones de pesos. | The festival brought millions of pesos into the local economy.
+informalidad | la informalidad | informal economy; unreliability | n
+= La [[informalidad]] laboral supera el cincuenta por ciento. | Informal employment is above fifty per cent.
+
+
+# verbos3 | Verbs of the press and the office
+
+## verbos3-1 | Causing and preventing
+desencadenar | desencadenar | to trigger; to unleash | v
+= La noticia [[desencadenó]] una ola de protestas. | The news triggered a wave of protests.
+propiciar | propiciar | to bring about; to favour | v
+= El diálogo [[propició]] un acuerdo. | Dialogue brought about an agreement.
+suscitar | suscitar | to arouse; to give rise to | v
+= La propuesta [[suscitó]] mucha polémica. | The proposal caused a lot of controversy.
+acarrear | acarrear | to bring (consequences); to carry | v
+= Esa decisión puede [[acarrear]] problemas. | That decision could cause problems.
+repercutir | repercutir | to have an effect on | v | Repercutir en algo.
+= El alza del petróleo [[repercute]] en todos los precios. | The rise in oil prices has an effect on all prices.
+incidir | incidir | to have a bearing on; to affect | v | Incidir en.
+= El clima [[incide]] directamente en la cosecha. | The weather has a direct bearing on the harvest.
+contrarrestar | contrarrestar | to counteract; to offset | v
+= Tomamos medidas para [[contrarrestar]] los efectos de la crisis. | We took measures to offset the effects of the crisis.
+mitigar | mitigar | to mitigate; to ease | v | Yo mitigué.
+= Los árboles ayudan a [[mitigar]] el calor. | Trees help ease the heat.
+paliar | paliar | to alleviate | v
+= El programa busca [[paliar]] la pobreza. | The programme seeks to alleviate poverty.
+atenuar | atenuar | to lessen; to tone down | v | Yo atenúo.
+= Las cortinas [[atenúan]] el ruido. | The curtains lessen the noise.
+entorpecer | entorpecer | to hinder; to obstruct | v | Yo entorpezco.
+= La burocracia [[entorpece]] la inversión. | Red tape hinders investment.
+obstaculizar | obstaculizar | to obstruct; to hamper | v | Yo obstaculicé.
+= Los autos mal estacionados [[obstaculizan]] el paso. | Badly parked cars block the way.
+menoscabar | menoscabar | to undermine; to damage | v
+= Los rumores [[menoscabaron]] su reputación. | The rumours damaged his reputation.
+mermar | mermar | to deplete; to reduce | v
+= La sequía [[mermó]] la producción. | The drought reduced production.
+agilizar | agilizar | to speed up | v | Yo agilicé.
+= Quieren [[agilizar]] los trámites en línea. | They want to speed up online procedures.
+potenciar | potenciar | to boost; to strengthen | v
+= El programa [[potencia]] el talento local. | The programme boosts local talent.
+impulsar | impulsar | to promote; to drive | v
+= El gobierno quiere [[impulsar]] el turismo. | The government wants to boost tourism.
+salvaguardar | salvaguardar | to safeguard | v
+= La ley [[salvaguarda]] los datos personales. | The law safeguards personal data.
+subsanar | subsanar | to rectify; to make good | v
+= Hay que [[subsanar]] los errores del documento. | The errors in the document must be corrected.
+zanjar | zanjar | to settle; to resolve (once and for all) | v
+= Con esa reunión [[zanjamos]] el asunto. | With that meeting we settled the matter.
+
+## verbos3-2 | Doing and handling
+desempenar | desempeñar | to hold (a role); to perform | v | Desempeñar un cargo.
+= [[Desempeñó]] el cargo de directora durante diez años. | She held the post of director for ten years.
+fungir-como | fungir como | to serve as | v | Mexican, formal: fungió como secretario.
+= [[Fungió]] como presidente del comité. | He served as chair of the committee.
+acatar | acatar | to comply with; to abide by | v
+= Hay que [[acatar]] las indicaciones de Protección Civil. | You must comply with Civil Protection's instructions.
+encauzar | encauzar | to channel; to steer | v | Yo encaucé.
+= Supo [[encauzar]] la discusión. | She managed to steer the discussion.
+gestarse | gestarse | to be brewing; to take shape | vrefl
+= Se está [[gestando]] una crisis. | A crisis is brewing.
+entablar | entablar | to strike up; to start (a conversation, relationship) | v
+= [[Entablamos]] una conversación en el tren. | We struck up a conversation on the train.
+recabar | recabar | to collect (information); to gather | v
+= Estamos [[recabando]] información. | We're gathering information.
+indagar | indagar | to investigate; to inquire | v | Yo indagué.
+= La policía [[indaga]] las causas del accidente. | The police are investigating the causes of the accident.
+esclarecer | esclarecer | to shed light on; to clarify | v | Yo esclarezco.
+= Piden [[esclarecer]] los hechos. | They're asking for the facts to be cleared up.
+dilucidar | dilucidar | to elucidate; to work out | v
+= Aún no se ha [[dilucidado]] quién es el responsable. | It still hasn't been worked out who's responsible.
+cotejar | cotejar | to check against; to compare | v
+= Hay que [[cotejar]] la copia con el original. | The copy has to be checked against the original.
+cerciorarse | cerciorarse | to make certain; to make sure | vrefl
+= [[Cerciórese]] de que la puerta quede cerrada. | Make sure the door is locked.
+precisar | precisar | to specify; to need | v | Formal: precisamos personal, "we need staff".
+= No [[precisó]] cuándo se pagará. | He didn't specify when it would be paid.
+estipular | estipular | to stipulate | v
+= El contrato [[estipula]] un plazo de seis meses. | The contract stipulates a six-month period.
+prescindir-de | prescindir de | to do without; to dispense with | v
+= No podemos [[prescindir de]] su experiencia. | We can't do without his experience.
+plasmar | plasmar | to capture; to express (in writing, art) | v
+= Supo [[plasmar]] la realidad del campo en su novela. | He managed to capture rural life in his novel.
+esbozar | esbozar | to outline; to sketch | v | Esbozar una sonrisa: to give a faint smile.
+= El ministro [[esbozó]] su plan para el año. | The minister outlined his plan for the year.
+postergar | postergar | to put off; to postpone | v | Yo postergué.
+= Siempre [[posterga]] las decisiones importantes. | He always puts off important decisions.
+escatimar | escatimar | to skimp on | v | No escatimar esfuerzos: to spare no effort.
+= No [[escatimaron]] en gastos para la boda. | They spared no expense for the wedding.
+despilfarrar | despilfarrar | to squander; to waste | v
+= [[Despilfarró]] la herencia en un año. | He squandered the inheritance in a year.
+acaparar | acaparar | to hoard; to monopolise | v
+= La gente [[acaparó]] papel de baño. | People hoarded toilet paper.
+eludir | eludir | to evade; to avoid | v
+= [[Eludió]] las preguntas de los periodistas. | He dodged the journalists' questions.
+incurrir-en | incurrir en | to incur; to commit (an error) | v
+= Si no paga, [[incurrirá en]] una multa. | If you don't pay, you'll incur a fine.
+recaer | recaer | to fall on; to relapse | virr | Like caer. La responsabilidad recae en…
+= La responsabilidad [[recae]] en el director. | The responsibility falls on the director.
+
+## verbos3-3 | Saying and revealing
+desvelar | desvelar | to keep awake; to reveal | v | Desvelarse: to stay up late (Mexican: me desvelé).
+= Anoche me [[desvelé]] viendo una serie. | Last night I stayed up late watching a series.
+tergiversar | tergiversar | to twist; to distort | v
+= Los medios [[tergiversaron]] sus palabras. | The media twisted his words.
+achacar | achacar | to blame; to attribute | v | Yo achaqué.
+= Le [[achacan]] todos los problemas al gobierno anterior. | They blame all the problems on the previous government.
+reprender | reprender | to reprimand | v
+= El juez [[reprendió]] al abogado. | The judge reprimanded the lawyer.
+alentar | alentar | to encourage (cheer on) | v | e→ie: aliento.
+= Sus maestros la [[alentaron]] a estudiar ciencias. | Her teachers encouraged her to study science.
+inculcar | inculcar | to instil | v | Yo inculqué.
+= Mis papás me [[inculcaron]] el amor por la lectura. | My parents instilled a love of reading in me.
+vislumbrar | vislumbrar | to glimpse; to foresee | v
+= Ya se [[vislumbra]] una solución. | A solution is in sight.
+augurar | augurar | to predict; to bode | v
+= Los sondeos [[auguran]] una elección reñida. | The polls predict a close election.
+avalar | avalar | to endorse; to back | v
+= El estudio está [[avalado]] por la universidad. | The study is endorsed by the university.
+ratificar | ratificar | to ratify; to confirm | v | Yo ratifiqué.
+= El Senado [[ratificó]] el tratado. | The Senate ratified the treaty.
+desestimar | desestimar | to dismiss; to reject | v
+= El juez [[desestimó]] la demanda. | The judge dismissed the lawsuit.
+retractarse | retractarse | to retract; to take back | vrefl
+= Se negó a [[retractarse]]. | She refused to take it back.
+pronunciarse | pronunciarse | to give one's opinion (publicly) | vrefl
+= La empresa no se ha [[pronunciado]] sobre el tema. | The company hasn't commented on the matter.
+puntualizar | puntualizar | to specify; to clarify | v | Yo puntualicé.
+= Quiero [[puntualizar]] algo. | I'd like to clarify something.
+acotar | acotar | to narrow down; to point out | v | Latin American: acotar, "to add a remark".
+= Hay que [[acotar]] el tema para la tesis. | You need to narrow the topic down for the thesis.
+
+
+# matizar | Precise describing words
+
+## matizar-1 | Strength and clarity
+contundente | contundente | convincing; forceful | adj
+= Dio una respuesta [[contundente]]. | She gave a forceful answer.
+tajante | tajante | categorical; blunt | adj
+= Fue [[tajante]]: no habrá aumentos. | He was categorical: there will be no rises.
+rotundo | rotundo | resounding; flat (refusal) | adj | Un no rotundo: a flat no.
+= Fue un éxito [[rotundo]]. | It was a resounding success.
+escueto | escueto | terse; brief | adj
+= Recibí un correo muy [[escueto]]. | I got a very terse email.
+somero | somero | cursory; superficial | adj
+= Hizo una descripción [[somera]] del proyecto. | He gave a brief description of the project.
+pertinente | pertinente | pertinent; appropriate | adj
+= Haré los cambios [[pertinentes]]. | I'll make the appropriate changes.
+idoneo | idóneo | ideal; suitable | adj
+= Es la persona [[idónea]] para el puesto. | She's the ideal person for the job.
+oportuno | oportuno | timely; appropriate | adj
+= Fue un comentario muy [[oportuno]]. | It was a very timely comment.
+fehaciente | fehaciente | irrefutable (proof); reliable | adj | Formal: pruebas fehacientes.
+= No hay pruebas [[fehacientes]]. | There's no reliable proof.
+verosimil | verosímil | plausible; believable | adj
+= Su historia no es muy [[verosímil]]. | His story isn't very believable.
+inverosimil | inverosímil | unlikely; far-fetched | adj
+= El final de la película es [[inverosímil]]. | The film's ending is far-fetched.
+latente | latente | latent; underlying | adj
+= El riesgo sigue [[latente]]. | The risk is still there.
+incipiente | incipiente | budding; early-stage | adj
+= Es una industria [[incipiente]]. | It's an emerging industry.
+vertiginoso | vertiginoso | dizzying; rapid | adj
+= El cambio tecnológico es [[vertiginoso]]. | Technological change is dizzyingly fast.
+ingente | ingente | enormous (formal) | adj | Formal.
+= Se necesita una cantidad [[ingente]] de agua. | A huge amount of water is needed.
+nimio | nimio | trivial; insignificant | adj
+= Se pelearon por un detalle [[nimio]]. | They fell out over a trivial detail.
+infimo | ínfimo | tiny; very low | adj
+= La diferencia es [[ínfima]]. | The difference is tiny.
+inherente | inherente | inherent | adj
+= El riesgo es [[inherente]] a cualquier inversión. | Risk is inherent in any investment.
+ineludible | ineludible | unavoidable | adj
+= Es una responsabilidad [[ineludible]]. | It's an unavoidable responsibility.
+acuciante | acuciante | pressing; urgent | adj
+= La falta de agua es un problema [[acuciante]]. | The lack of water is a pressing problem.
+recurrente | recurrente | recurring | adj
+= Es un tema [[recurrente]] en su obra. | It's a recurring theme in her work.
+fortuito | fortuito | fortuitous; accidental | adj
+= Fue un encuentro [[fortuito]]. | It was a chance encounter.
+efimero | efímero | short-lived; fleeting | adj
+= Su fama fue [[efímera]]. | Her fame was short-lived.
+perdurable | perdurable | lasting | adj
+= Dejó una huella [[perdurable]]. | He left a lasting mark.
+imperante | imperante | prevailing | adj
+= La violencia [[imperante]] obligó a muchos a irse. | The prevailing violence forced many to leave.
+en-ciernes | en ciernes | in the making; budding | exp
+= Es una escritora [[en ciernes]]. | She's a writer in the making.
+
+## matizar-2 | Adverbs of nuance
+a-ciencia-cierta | a ciencia cierta | for certain | exp
+= Nadie sabe [[a ciencia cierta]] qué pasó. | Nobody knows for certain what happened.
+de-sobra | de sobra | more than enough; perfectly well | exp | Lo sabes de sobra: you know it perfectly well.
+= Hay comida [[de sobra]]. | There's more than enough food.
+con-creces | con creces | by far; amply | exp
+= Superó las expectativas [[con creces]]. | It far exceeded expectations.
+a-medias | a medias | halfway; half-done | exp | Dejar algo a medias: to leave something half done.
+= Dejó el trabajo [[a medias]]. | He left the job half done.
+de-sopeton | de sopetón | out of the blue; suddenly | exp
+= Me lo dijo [[de sopetón]]. | She told me out of the blue.
+a-la-ligera | a la ligera | lightly; without thinking | exp
+= No tomes esa decisión [[a la ligera]]. | Don't take that decision lightly.
+a-reganadientes | a regañadientes | reluctantly | exp
+= Aceptó [[a regañadientes]]. | He accepted reluctantly.
+al-pie-de-la-letra | al pie de la letra | to the letter; literally | exp
+= Sigue las instrucciones [[al pie de la letra]]. | Follow the instructions to the letter.
+de-cabo-a-rabo | de cabo a rabo | from beginning to end | exp
+= Leí el contrato [[de cabo a rabo]]. | I read the contract from beginning to end.
+sin-ton-ni-son | sin ton ni son | for no reason; haphazardly | exp
+= Habla [[sin ton ni son]]. | He talks without rhyme or reason.
+a-diestra-y-siniestra | a diestra y siniestra | left, right and centre | exp
+= Repartía críticas [[a diestra y siniestra]]. | He criticised everyone left, right and centre.
+a-ojo-de-buen-cubero | a ojo de buen cubero | roughly; at a guess | exp
+= [[A ojo de buen cubero]], habría unas mil personas. | At a rough guess, there were about a thousand people.
+de-golpe | de golpe | all at once; suddenly | exp
+= Se fue la luz [[de golpe]]. | The power went off all at once.
+en-el-acto | en el acto | on the spot; instantly | exp
+= Lo despidieron [[en el acto]]. | They fired him on the spot.
+a-la-par | a la par | side by side; at the same time | exp
+= Trabaja y estudia [[a la par]]. | She works and studies at the same time.
+a-todas-horas | a todas horas | all the time; at all hours | exp
+= Me llama [[a todas horas]]. | He calls me at all hours.
+a-la-sazon | a la sazón | at that time | exp | Literary.
+= El ministro, [[a la sazón]] gobernador, firmó el acuerdo. | The minister, then governor, signed the agreement.
+
+# caracter2 | Character in fine detail
+
+## caracter2-1 | People
+perspicaz | perspicaz | perceptive; sharp | adj
+= Es una lectora muy [[perspicaz]]. | She's a very perceptive reader.
+sagaz | sagaz | shrewd | adj
+= Es un negociador [[sagaz]]. | He's a shrewd negotiator.
+quisquilloso | quisquilloso | touchy; fussy | adj
+= Mi jefe es muy [[quisquilloso]] con la ortografía. | My boss is very fussy about spelling.
+susceptible | susceptible | touchy; susceptible | adj
+= No seas tan [[susceptible]]; era una broma. | Don't be so touchy; it was a joke.
+mezquino | mezquino | mean; petty | adj
+= Fue un comentario [[mezquino]]. | It was a petty remark.
+altruista | altruista | selfless; altruistic | adj
+= Es una persona muy [[altruista]]. | She's a very selfless person.
+ecuanime | ecuánime | even-tempered; fair | adj
+= El juez fue [[ecuánime]]. | The judge was fair.
+temerario | temerario | reckless | adj
+= Fue una decisión [[temeraria]]. | It was a reckless decision.
+empedernido | empedernido | hardened; inveterate | adj | Fumador empedernido: chain smoker.
+= Es un fumador [[empedernido]]. | He's a chain smoker.
+entranable | entrañable | dear; endearing | adj
+= Es un amigo [[entrañable]]. | He's a dear friend.
+descarado | descarado | shameless; cheeky | adj
+= ¡Qué [[descarado]]! Se metió en la fila. | How shameless! He pushed into the queue.
+desfachatez | la desfachatez | cheek; nerve | n
+= Tuvo la [[desfachatez]] de pedirme dinero. | He had the nerve to ask me for money.
+soberbia | la soberbia | arrogance; pride | n
+= Su [[soberbia]] le costó el puesto. | His arrogance cost him his job.
+terquedad | la terquedad | stubbornness | n
+= Su [[terquedad]] no lo deja avanzar. | His stubbornness holds him back.
+ingenio | el ingenio | wit; ingenuity | n
+= Tiene mucho [[ingenio]] para resolver problemas. | She's very resourceful at solving problems.
+picardia | la picardía | mischief; craftiness | n | Mexican humour is full of picardía.
+= Lo dijo con [[picardía]]. | He said it mischievously.
+sensatez | la sensatez | good sense | n
+= Actuó con [[sensatez]]. | She acted sensibly.
+torpe | torpe | clumsy; slow | adj
+= Soy muy [[torpe]] para bailar. | I'm very clumsy at dancing.
+habil | hábil | skilful; clever | adj | Días hábiles: working days.
+= Es muy [[hábil]] con las manos. | He's very good with his hands.
+mojigato | mojigato | prudish; prissy | adj
+= No seas [[mojigato]]. | Don't be such a prude.
+pedante | pedante | pedantic; show-off | adj
+= Habla de una forma muy [[pedante]]. | He talks in a very pedantic way.
+campechano | campechano | down-to-earth; easygoing | adj
+= El presidente tenía un estilo muy [[campechano]]. | The president had a very down-to-earth style.
+apatico | apático | apathetic; listless | adj
+= Desde que perdió el trabajo está muy [[apático]]. | Since losing his job he's been very listless.
+abnegado | abnegado | self-sacrificing | adj | Often said of Mexican mothers.
+= Mi abuela fue una mujer muy [[abnegada]]. | My grandmother was a very self-sacrificing woman.
+recatado | recatado | modest; reserved | adj
+= Llevaba un vestido muy [[recatado]]. | She wore a very modest dress.
+
+
+# modismos | Idioms and sayings
+
+## modismos-1 | Idioms
+ir-al-grano | ir al grano | to get to the point | exp
+= No le des vueltas y [[ve al grano]]. | Stop beating around the bush and get to the point.
+irse-por-las-ramas | irse por las ramas | to beat around the bush | exp
+= Siempre [[se va por las ramas]]. | He always beats around the bush.
+poner-el-dedo-en-la-llaga | poner el dedo en la llaga | to touch a raw nerve | exp
+= Con esa pregunta [[puso el dedo en la llaga]]. | With that question she touched a raw nerve.
+echar-lena-al-fuego | echar leña al fuego | to add fuel to the fire | exp
+= No [[eches leña al fuego]]. | Don't add fuel to the fire.
+tirar-la-toalla | tirar la toalla | to throw in the towel | exp
+= Estuve a punto de [[tirar la toalla]]. | I nearly threw in the towel.
+estar-entre-la-espada-y-la-pared | estar entre la espada y la pared | to be between a rock and a hard place | exp
+= [[Estoy entre la espada y la pared]]. | I'm between a rock and a hard place.
+sacar-de-quicio | sacar de quicio | to drive up the wall | exp
+= Ese ruido me [[saca de quicio]]. | That noise drives me up the wall.
+dar-en-el-clavo | dar en el clavo | to hit the nail on the head | exp
+= [[Diste en el clavo]]. | You hit the nail on the head.
+llevarse-un-chasco | llevarse un chasco | to be disappointed | exp
+= Me [[llevé un chasco]] con el hotel. | The hotel was a big letdown.
+gota-que-derrama-el-vaso | la gota que derrama el vaso | the last straw | exp | Spain: la gota que colma el vaso.
+= Eso fue [[la gota que derrama el vaso]]. | That was the last straw.
+hacerse-de-la-vista-gorda | hacerse de la vista gorda | to turn a blind eye | exp | Spain: hacer la vista gorda.
+= Las autoridades [[se hicieron de la vista gorda]]. | The authorities turned a blind eye.
+dar-gato-por-liebre | dar gato por liebre | to rip someone off | exp
+= Cuidado, que te dan [[gato por liebre]]. | Careful, they'll rip you off.
+buscarle-tres-pies-al-gato | buscarle tres pies al gato | to overcomplicate things | exp
+= No le [[busques tres pies al gato]]. | Don't overcomplicate things.
+ponerse-en-los-zapatos-de | ponerse en los zapatos de | to put oneself in someone's shoes | exp
+= [[Ponte en mis zapatos]]. | Put yourself in my shoes.
+agarrar-al-toro-por-los-cuernos | agarrar al toro por los cuernos | to take the bull by the horns | exp | Spain: coger.
+= Hay que [[agarrar al toro por los cuernos]]. | We have to take the bull by the horns.
+quedarse-de-a-seis | quedarse de a seis | to be stunned | exp | Mexican.
+= Cuando me lo dijo, [[me quedé de a seis]]. | When she told me, I was stunned.
+hacer-de-tripas-corazon | hacer de tripas corazón | to pluck up courage | exp
+= [[Hice de tripas corazón]] y hablé con él. | I plucked up my courage and talked to him.
+no-dar-pie-con-bola | no dar pie con bola | to get everything wrong | exp
+= Hoy [[no doy pie con bola]]. | I can't do anything right today.
+estar-hecho-polvo | estar hecho polvo | to be worn out | exp | Mexicans also say estar molido.
+= Después del viaje [[estoy hecho polvo]]. | I'm worn out after the trip.
+pagar-los-platos-rotos | pagar los platos rotos | to take the blame (for others) | exp
+= Siempre acabo [[pagando los platos rotos]]. | I always end up taking the blame.
+lavarse-las-manos | lavarse las manos | to wash one's hands of something | exp
+= El gerente [[se lavó las manos]]. | The manager washed his hands of it.
+tener-mala-pata | tener mala pata | to be unlucky | exp
+= ¡Qué [[mala pata]]! | What bad luck!
+cortar-por-lo-sano | cortar por lo sano | to take drastic action | exp
+= Decidió [[cortar por lo sano]] y renunciar. | He decided to take drastic action and quit.
+de-pe-a-pa | de pe a pa | from start to finish | exp
+= Se sabe la historia [[de pe a pa]]. | She knows the story inside out.
+hablar-hasta-por-los-codos | hablar hasta por los codos | to talk nineteen to the dozen | exp
+= Mi tía [[habla hasta por los codos]]. | My aunt never stops talking.
+estar-en-las-mismas | estar en las mismas | to be back to square one | exp
+= Después de un año, [[estamos en las mismas]]. | After a year, we're back to square one.
+tener-colmillo | tener colmillo | to be streetwise | exp | Mexican.
+= Mi abuelo [[tiene mucho colmillo]] para los negocios. | My grandfather is very savvy in business.
+darle-el-avion-a-alguien | darle el avión a alguien | to humour someone | exp | Mexican: pretend to agree.
+= No le hagas caso, solo [[dale el avión]]. | Don't take him seriously, just humour him.
+
+## modismos-2 | Sayings
+mas-vale-tarde-que-nunca | más vale tarde que nunca | better late than never | exp
+= Ya llegaste. [[Más vale tarde que nunca]]. | You're here at last. Better late than never.
+no-hay-mal-que-por-bien-no-venga | no hay mal que por bien no venga | every cloud has a silver lining | exp
+= Perdí el vuelo, pero conocí a mi esposa. [[No hay mal que por bien no venga]]. | I missed the flight, but I met my wife. Every cloud has a silver lining.
+a-caballo-regalado-no-se-le-ve-colmillo | a caballo regalado no se le ve colmillo | don't look a gift horse in the mouth | exp | Mexican version; Spain: no le mires el diente.
+= Está usado, pero [[a caballo regalado no se le ve colmillo]]. | It's second-hand, but don't look a gift horse in the mouth.
+camaron-que-se-duerme-se-lo-lleva-la-corriente | camarón que se duerme se lo lleva la corriente | you snooze, you lose | exp
+= Apúrate. [[Camarón que se duerme se lo lleva la corriente]]. | Hurry up. You snooze, you lose.
+del-dicho-al-hecho-hay-mucho-trecho | del dicho al hecho hay mucho trecho | easier said than done | exp
+= Prometió cambiar, pero [[del dicho al hecho hay mucho trecho]]. | He promised to change, but it's easier said than done.
+en-casa-de-herrero-cuchillo-de-palo | en casa de herrero, cuchillo de palo | the cobbler's children have no shoes | exp
+= Es dentista y tiene caries: [[en casa de herrero, cuchillo de palo]]. | He's a dentist with cavities: the cobbler's children have no shoes.
+que-mucho-abarca-poco-aprieta | el que mucho abarca poco aprieta | don't bite off more than you can chew | exp
+= Deja algún proyecto; [[el que mucho abarca poco aprieta]]. | Drop a project; don't bite off more than you can chew.
+dime-con-quien-andas-y-te-dire-quien-eres | dime con quién andas y te diré quién eres | you are the company you keep | exp
+= [[Dime con quién andas y te diré quién eres]]. | You are the company you keep.
+ojos-que-no-ven-corazon-que-no-siente | ojos que no ven, corazón que no siente | what you don't know can't hurt you | exp
+= Mejor no le digas: [[ojos que no ven, corazón que no siente]]. | Better not tell her: what she doesn't know can't hurt her.
+al-mal-tiempo-buena-cara | al mal tiempo, buena cara | keep your chin up | exp
+= Se canceló el viaje, pero [[al mal tiempo, buena cara]]. | The trip was cancelled, but chin up.
+mas-vale-prevenir-que-lamentar | más vale prevenir que lamentar | better safe than sorry | exp
+= Lleva el paraguas; [[más vale prevenir que lamentar]]. | Take the umbrella; better safe than sorry.
+no-por-mucho-madrugar-amanece-mas-temprano | no por mucho madrugar amanece más temprano | you can't hurry things | exp
+= Ten paciencia: [[no por mucho madrugar amanece más temprano]]. | Be patient: you can't hurry things.
+cria-cuervos-y-te-sacaran-los-ojos | cría cuervos y te sacarán los ojos | bite the hand that feeds you | exp
+= Lo ayudé y me traicionó. [[Cría cuervos y te sacarán los ojos]]. | I helped him and he betrayed me. That's what you get for helping.
+perro-que-ladra-no-muerde | perro que ladra no muerde | his bark is worse than his bite | exp
+= No le tengas miedo; [[perro que ladra no muerde]]. | Don't be scared of him; his bark is worse than his bite.
+
+# variedades | Spanish outside Mexico (recognition)
+
+## variedades-1 | Spain
+vale | ¡vale! | OK! (Spain) | int | Spain's everyday OK; Mexicans say ¡va!, ¡sale! or está bien.
+= —Nos vemos a las seis. —¡[[Vale]]! | —See you at six. —OK!
+guay | guay | cool (Spain) | adj | Mexico: padre, chido.
+= ¡Qué [[guay]] tu camiseta! | Your T-shirt's so cool!
+tio-n | el tío / la tía | guy; mate (Spain) | n | In Spain, informal "guy"; also uncle and aunt (A1).
+= ¿Qué pasa, [[tío]]? | What's up, mate?
+currar | currar | to work (Spain, informal) | v | Mexico: chambear.
+= Mañana tengo que [[currar]] temprano. | I have to work early tomorrow.
+pasta | la pasta | money (Spain, informal) | n | Also pasta. Mexico: lana.
+= Ese coche cuesta mucha [[pasta]]. | That car costs a lot of money.
+movil | el móvil | mobile phone (Spain) | n | Mexico: el celular.
+= Llámame al [[móvil]]. | Call me on my mobile.
+ordenador | el ordenador | computer (Spain) | n | Mexico: la computadora.
+= Se me ha roto el [[ordenador]]. | My computer's broken.
+zumo | el zumo | juice (Spain) | n | Mexico: el jugo.
+= Un [[zumo]] de naranja, por favor. | An orange juice, please.
+piso-n | el piso | flat; apartment (Spain) | n | In Mexico el piso is the floor; an apartment is un departamento.
+= Alquilamos un [[piso]] en Madrid. | We rented a flat in Madrid.
+coger | coger | to catch (Spain); to take | v | Everyday in Spain (coger el autobús). In Mexico it's vulgar: use tomar or agarrar.
+= Voy a [[coger]] el autobús. | I'm going to catch the bus.
+conducir | conducir | to drive (Spain) | virr | Mexico: manejar. Yo conduzco; conduje.
+= No sé [[conducir]]. | I can't drive.
+aparcar | aparcar | to park (Spain) | v | Mexico: estacionarse.
+= No hay dónde [[aparcar]]. | There's nowhere to park.
+vosotros | vosotros | you (plural, Spain) | pron | Spain only, informal. Mexico: ustedes.
+= ¿[[Vosotros]] venís a la fiesta? | Are you lot coming to the party?
+mola | mola | it's cool (Spain) | exp | Molar: to be cool. Me mola: I love it.
+= Esta canción me [[mola]]. | I love this song.
+
+## variedades-2 | The Caribbean and the Andes
+guagua | la guagua | bus (Caribbean, Canaries) | n | In Chile it means a baby.
+= Cogimos la [[guagua]] en San Juan. | We took the bus in San Juan.
+chevere | chévere | great (Caribbean) | adj
+= ¡Qué [[chévere]] tu fiesta! | Your party's great!
+vaina | la vaina | thingy; hassle (Caribbean) | n | Very common filler.
+= ¿Qué es esta [[vaina]]? | What's this thing?
+pana | el/la pana | mate (Venezuela) | n
+= Es mi [[pana]] desde el colegio. | He's my mate from school.
+chamo | el chamo / la chama | kid (Venezuela) | n
+= ¿Qué más, [[chamo]]? | How's it going, mate?
+parce | el parce | mate (Colombia) | n | Short for parcero.
+= ¿Qué más, [[parce]]? | How's it going, mate?
+bacano | bacano | great (Colombia) | adj
+= Esa película está muy [[bacana]]. | That film's really great.
+tinto | el tinto | black coffee (Colombia) | n | Elsewhere, red wine.
+= ¿Me regala un [[tinto]]? | Could I have a black coffee?
+parquear | parquear | to park (Caribbean, Colombia) | v
+= [[Parquea]] el carro allá. | Park the car over there.
+plata-n | la plata | money (South America) | n | Also silver (A2).
+= No tengo [[plata]]. | I haven't got any money.
+al-tiro | al tiro | right away (Chile) | exp
+= Voy [[al tiro]]. | I'm coming right away.
+
+## variedades-3 | Argentina and Uruguay
+che | che | hey; mate (Río de la Plata) | int
+= [[Che]], ¿vamos a tomar algo? | Hey, shall we go for a drink?
+vos | vos | you (Argentina, Uruguay, Central America) | pron | Voseo: vos tenés, vos sos, vení.
+= ¿[[Vos]] sos de Buenos Aires? | Are you from Buenos Aires?
+laburo | el laburo | work (Argentina) | n | Laburar: to work.
+= Tengo mucho [[laburo]] esta semana. | I've got a lot of work this week.
+pibe | el pibe / la piba | kid (Argentina) | n
+= Esos [[pibes]] juegan muy bien al fútbol. | Those kids play football really well.
+quilombo | el quilombo | mess (Argentina) | n | Informal.
+= ¡Qué [[quilombo]] hay en el centro! | What chaos there is downtown!
+colectivo-n | el colectivo | bus (Argentina) | n | In Mexico a colectivo is a shared van or taxi.
+= Tomé el [[colectivo]] para ir al trabajo. | I took the bus to work.
+remera | la remera | T-shirt (Argentina) | n | Mexico: la playera.
+= Me compré una [[remera]] nueva. | I bought a new T-shirt.
+pileta | la pileta | swimming pool (Argentina) | n | Mexico: la alberca.
+= Los chicos están en la [[pileta]]. | The kids are in the pool.
+re | re | really (Argentina, informal) | adv | Re lindo: really nice. Mexicans use re- as a prefix.
+= Está [[re]] lindo el día. | It's a really nice day.
+mate | el mate | mate (herbal tea) | n | Shared from a gourd with a metal straw.
+= Tomamos [[mate]] toda la tarde. | We drank mate all afternoon.
+
+
+# legal | Contracts, law and business
+
+## legal-1 | Contracts and property
+arrendamiento | el arrendamiento | lease; renting | n | Contrato de arrendamiento: tenancy agreement.
+= Firmamos un contrato de [[arrendamiento]] por un año. | We signed a one-year lease.
+arrendador | el arrendador / la arrendadora | lessor; landlord | n | Formal; everyday el casero (B1).
+= El [[arrendador]] debe hacer las reparaciones mayores. | The landlord must do major repairs.
+arrendatario | el arrendatario / la arrendataria | lessee; tenant | n | Formal; everyday el inquilino (B1).
+= El [[arrendatario]] se compromete a pagar puntualmente. | The tenant undertakes to pay on time.
+fiador | el fiador / la fiadora | surety; guarantor | n | Mexican landlords also say el aval (B1).
+= Necesito un [[fiador]] para rentar. | I need a guarantor to rent.
+rescindir | rescindir | to terminate; to cancel (a contract) | v
+= Pueden [[rescindir]] el contrato con un mes de aviso. | They can terminate the contract with a month's notice.
+finiquito | el finiquito | final settlement (on leaving a job) | n | Mexican: pay owed when you leave.
+= Todavía no me dan mi [[finiquito]]. | They still haven't given me my final settlement.
+pagare | el pagaré | promissory note; IOU | n
+= Firmé un [[pagaré]] por la deuda. | I signed a promissory note for the debt.
+notario | el notario / la notaria | notary | n | Mexican notarios are lawyers who certify deeds and wills.
+= Fuimos con el [[notario]] para firmar la compraventa. | We went to the notary to sign the sale.
+poder-notarial | el poder notarial | power of attorney | n
+= Le di un [[poder notarial]] a mi hermano. | I gave my brother power of attorney.
+compraventa | la compraventa | sale and purchase | n
+= El contrato de [[compraventa]] está listo. | The sale contract is ready.
+apoderado | el apoderado / la apoderada | legal representative; proxy | n
+= Firmó como [[apoderado]] de la empresa. | He signed as the company's legal representative.
+razon-social | la razón social | company's registered name | n
+= Escribe la [[razón social]] en la factura. | Put the company's registered name on the invoice.
+persona-moral | la persona moral | legal entity (company) | n | Mexican tax term. Persona física: individual.
+= La factura sale a nombre de una [[persona moral]]. | The invoice is in the name of a company.
+deducible | deducible | tax-deductible; excess (insurance) | adj | Mexican: el deducible, the insurance excess.
+= Los gastos médicos son [[deducibles]]. | Medical expenses are tax-deductible.
+regimen | el régimen | regime; system | n | Régimen fiscal: tax status.
+= ¿En qué [[régimen]] fiscal estás dado de alta? | What tax status are you registered under?
+plazo-forzoso | el plazo forzoso | minimum term | n | Mexican rental contracts.
+= El contrato tiene un [[plazo forzoso]] de un año. | The contract has a minimum term of a year.
+incumplimiento | el incumplimiento | breach; non-compliance | n
+= Lo demandaron por [[incumplimiento]] de contrato. | They sued him for breach of contract.
+litigio | el litigio | litigation; lawsuit | n
+= El [[litigio]] duró cinco años. | The litigation lasted five years.
+amparo | el amparo | injunction (constitutional) | n | Mexican legal protection against acts of authority.
+= Los vecinos ganaron un [[amparo]] contra la obra. | The residents won an injunction against the building work.
+jurisprudencia | la jurisprudencia | case law | n
+= La [[jurisprudencia]] le da la razón. | Case law is on her side.
+peritaje | el peritaje | expert report | n | El perito: expert witness; insurance assessor.
+= El [[peritaje]] confirmó que el edificio era inseguro. | The expert report confirmed the building was unsafe.
+siniestro | el siniestro | insurance claim; accident | n | Insurance usage.
+= Reporté el [[siniestro]] a la aseguradora. | I reported the accident to the insurer.
+aseguradora | la aseguradora | insurance company | n
+= La [[aseguradora]] no quiere pagar. | The insurance company won't pay.
+cobertura | la cobertura | coverage; cover | n
+= La póliza tiene [[cobertura]] amplia. | The policy has comprehensive cover.
+poliza | la póliza | (insurance) policy | n
+= Renové la [[póliza]] del carro. | I renewed the car insurance policy.
+
+## legal-2 | The workplace, formally
+organigrama | el organigrama | organisation chart | n
+= Según el [[organigrama]], respondo a la directora. | According to the org chart, I report to the director.
+liderar | liderar | to lead | v
+= [[Lidera]] un equipo de veinte personas. | She leads a team of twenty.
+liderazgo | el liderazgo | leadership | n
+= Le falta [[liderazgo]]. | He lacks leadership.
+toma-de-decisiones | la toma de decisiones | decision-making | n
+= Participa en la [[toma de decisiones]]. | She takes part in decision-making.
+viabilidad | la viabilidad | feasibility | n
+= Hicieron un estudio de [[viabilidad]]. | They did a feasibility study.
+licitacion | la licitación | public tender | n
+= La empresa ganó la [[licitación]] del metro. | The company won the tender for the metro.
+subcontratacion | la subcontratación | outsourcing | n | Mexico restricted outsourcing by law in 2021.
+= La [[subcontratación]] está muy regulada. | Outsourcing is tightly regulated.
+rotacion-de-personal | la rotación de personal | staff turnover | n
+= La [[rotación de personal]] es muy alta. | Staff turnover is very high.
+remuneracion | la remuneración | pay; remuneration | n
+= La [[remuneración]] depende de la experiencia. | Pay depends on experience.
+viaticos | los viáticos | travel allowance; per diem | n | Mexican.
+= La empresa paga los [[viáticos]]. | The company pays travel expenses.
+consejo-de-administracion | el consejo de administración | board of directors | n
+= El [[consejo de administración]] aprobó el plan. | The board approved the plan.
+accionista | el/la accionista | shareholder | n
+= Los [[accionistas]] exigen resultados. | The shareholders are demanding results.
+rendir-cuentas | rendir cuentas | to be accountable; to report | exp
+= Tengo que [[rendir cuentas]] al consejo. | I'm accountable to the board.
+cumplimiento | el cumplimiento | fulfilment; compliance | n
+= Supervisan el [[cumplimiento]] de las normas. | They monitor compliance with the rules.
+desempeno | el desempeño | performance (at work) | n
+= Recibió un bono por buen [[desempeño]]. | He got a bonus for good performance.
+retroalimentacion | la retroalimentación | feedback | n
+= Les damos [[retroalimentación]] cada mes. | We give them feedback every month.
+
+# saber | Science, health and the planet
+
+## saber-1 | Research and evidence
+hallazgo | el hallazgo | finding; discovery | n
+= El [[hallazgo]] fue publicado en una revista científica. | The finding was published in a scientific journal.
+indicio | el indicio | sign; indication | n
+= No hay [[indicios]] de vida en ese planeta. | There are no signs of life on that planet.
+correlacion | la correlación | correlation | n
+= Hay una [[correlación]] entre pobreza y salud. | There's a correlation between poverty and health.
+variable | la variable | variable | n
+= Hay muchas [[variables]] que considerar. | There are many variables to consider.
+sesgo | el sesgo | bias | n
+= El estudio tiene un [[sesgo]] evidente. | The study has an obvious bias.
+replicar | replicar | to replicate; to reply | v
+= Nadie ha podido [[replicar]] el experimento. | Nobody has been able to replicate the experiment.
+revision-por-pares | la revisión por pares | peer review | n
+= El artículo pasó la [[revisión por pares]]. | The article passed peer review.
+empirico | empírico | empirical | adj
+= No hay evidencia [[empírica]]. | There's no empirical evidence.
+fidedigno | fidedigno | trustworthy (source); reliable | adj
+= Busca fuentes [[fidedignas]]. | Look for reliable sources.
+divulgacion | la divulgación | popularisation; dissemination | n | Divulgación científica: popular science.
+= Hace [[divulgación]] científica en YouTube. | She does popular science on YouTube.
+ensayo-clinico | el ensayo clínico | clinical trial | n
+= Participó en un [[ensayo clínico]]. | He took part in a clinical trial.
+pandemia | la pandemia | pandemic | n
+= La [[pandemia]] cambió nuestra forma de trabajar. | The pandemic changed the way we work.
+inmunidad | la inmunidad | immunity | n
+= La vacuna da [[inmunidad]] por varios años. | The vaccine gives immunity for several years.
+padecimiento | el padecimiento | condition (medical); illness | n | Mexican medical usage.
+= Es un [[padecimiento]] crónico. | It's a chronic condition.
+secuela | la secuela | after-effect; sequel | n
+= El accidente le dejó [[secuelas]]. | The accident left him with lasting effects.
+salud-publica | la salud pública | public health | n
+= Es un problema de [[salud pública]]. | It's a public health problem.
+obesidad | la obesidad | obesity | n
+= La [[obesidad]] infantil es un problema grave en México. | Childhood obesity is a serious problem in Mexico.
+sedentarismo | el sedentarismo | sedentary lifestyle | n
+= El [[sedentarismo]] aumenta el riesgo de diabetes. | A sedentary lifestyle increases the risk of diabetes.
+
+## saber-2 | The planet
+deshielo | el deshielo | thaw; melting | n
+= El [[deshielo]] de los glaciares es cada vez más rápido. | The glaciers are melting faster and faster.
+nivel-del-mar | el nivel del mar | sea level | n
+= El [[nivel del mar]] está subiendo. | Sea level is rising.
+ola-de-calor | la ola de calor | heatwave | n
+= La [[ola de calor]] duró dos semanas. | The heatwave lasted two weeks.
+estres-hidrico | el estrés hídrico | water stress | n
+= Monterrey sufre [[estrés hídrico]]. | Monterrey suffers from water stress.
+desertificacion | la desertificación | desertification | n
+= La [[desertificación]] avanza en el norte del país. | Desertification is spreading in the north.
+sargazo | el sargazo | sargassum (seaweed) | n | Mexican Caribbean beaches are hit by it each year.
+= El [[sargazo]] llegó a las playas de Tulum. | The sargassum reached the beaches of Tulum.
+blanqueamiento | el blanqueamiento | bleaching | n | Coral bleaching.
+= El [[blanqueamiento]] del coral es alarmante. | Coral bleaching is alarming.
+transicion-energetica | la transición energética | energy transition | n
+= México necesita acelerar la [[transición energética]]. | Mexico needs to speed up the energy transition.
+mitigacion | la mitigación | mitigation | n
+= Hablaron de [[mitigación]] y adaptación al cambio climático. | They talked about climate change mitigation and adaptation.
+resiliencia | la resiliencia | resilience | n
+= La [[resiliencia]] de la comunidad fue admirable. | The community's resilience was admirable.
+carbono | el carbono | carbon | n | Neutralidad de carbono: carbon neutrality.
+= Quieren reducir las emisiones de [[carbono]]. | They want to cut carbon emissions.
+deforestar | deforestar | to deforest | v
+= Se [[deforestaron]] miles de hectáreas. | Thousands of hectares were deforested.
+hectarea | la hectárea | hectare | n
+= El rancho tiene cien [[hectáreas]]. | The ranch has a hundred hectares.
+agroquimico | el agroquímico | agrochemical; pesticide | n
+= Prohibieron algunos [[agroquímicos]]. | Some agrochemicals were banned.
+transgenico | transgénico | genetically modified | adj
+= México restringe el maíz [[transgénico]]. | Mexico restricts genetically modified maize.
+
+
+# letras | Literature, the arts and the press
+
+## letras-1 | Talking about books and art
+verosimilitud | la verosimilitud | plausibility | n
+= La novela pierde [[verosimilitud]] al final. | The novel loses plausibility at the end.
+metafora | la metáfora | metaphor | n
+= El río es una [[metáfora]] del tiempo. | The river is a metaphor for time.
+ironia | la ironía | irony | n
+= Lo dijo con [[ironía]]. | He said it ironically.
+ironico | irónico | ironic | adj
+= Es [[irónico]] que el bombero perdiera su casa en un incendio. | It's ironic that the firefighter lost his house in a fire.
+satira | la sátira | satire | n
+= La película es una [[sátira]] de la política. | The film is a satire of politics.
+alegoria | la alegoría | allegory | n
+= La obra es una [[alegoría]] de la Revolución. | The work is an allegory of the Revolution.
+verso | el verso | line (of poetry); verse | n
+= Memorizó los primeros [[versos]] del poema. | She memorised the first lines of the poem.
+prosa | la prosa | prose | n
+= Su [[prosa]] es clara y elegante. | His prose is clear and elegant.
+registro | el registro | register; record | n | Registro formal, coloquial.
+= Hay que adaptar el [[registro]] al público. | You have to adapt your register to the audience.
+obra-maestra | la obra maestra | masterpiece | n
+= Pedro Páramo es una [[obra maestra]]. | Pedro Páramo is a masterpiece.
+vanguardia | la vanguardia | avant-garde; forefront | n
+= Estaba a la [[vanguardia]] del arte de su época. | She was at the forefront of the art of her time.
+movimiento | el movimiento | movement | n | El muralismo was a Mexican artistic movement.
+= El muralismo fue un [[movimiento]] artístico mexicano. | Muralism was a Mexican artistic movement.
+critico | el crítico / la crítica | critic | n | La crítica (B1) is also criticism.
+= Los [[críticos]] elogiaron la película. | The critics praised the film.
+galardon | el galardón | award; prize | n | Formal for el premio (B2).
+= Recibió el [[galardón]] más importante de la literatura en español. | She received the most important award in Spanish-language literature.
+galardonado | galardonado | award-winning | adj
+= Es un cineasta [[galardonado]]. | He's an award-winning filmmaker.
+cineasta | el/la cineasta | filmmaker | n
+= Varios [[cineastas]] mexicanos han ganado el Óscar. | Several Mexican filmmakers have won the Oscar.
+largometraje | el largometraje | feature film | n | Cortometraje: short film.
+= Es su primer [[largometraje]]. | It's her first feature film.
+cartelera | la cartelera | listings; what's on | n
+= ¿Qué hay en [[cartelera]] este fin? | What's on this weekend?
+recaudacion | la recaudación | takings; box office | n
+= La película tuvo una [[recaudación]] récord. | The film had record takings.
+
+## letras-2 | The press
+nota | la nota | news item; note; grade | n | Mexican press: una nota is a news story.
+= Leí una [[nota]] sobre el sargazo. | I read a news story about the sargassum.
+cabeza-n | la cabeza | headline (Mexican press) | n | Also the head (A1).
+= La [[cabeza]] de la nota era engañosa. | The story's headline was misleading.
+primicia | la primicia | scoop; exclusive | n
+= El periódico dio la [[primicia]]. | The newspaper got the scoop.
+filtracion | la filtración | leak (of information) | n
+= Una [[filtración]] reveló los documentos. | A leak revealed the documents.
+desinformacion | la desinformación | disinformation | n
+= La [[desinformación]] se difunde más rápido que la verdad. | Disinformation spreads faster than the truth.
+verificar | verificar | to verify; to fact-check | v | Yo verifiqué.
+= Antes de compartir, [[verifica]] la información. | Before sharing, check the information.
+sensacionalista | sensacionalista | sensationalist | adj
+= Es un periódico muy [[sensacionalista]]. | It's a very sensationalist newspaper.
+amarillista | amarillista | tabloid; sensationalist | adj | Latin American: prensa amarillista.
+= La prensa [[amarillista]] publicó las fotos. | The tabloid press published the photos.
+linea-editorial | la línea editorial | editorial line | n
+= Cada periódico tiene su [[línea editorial]]. | Every newspaper has its editorial line.
+cobertura-mediatica | la cobertura mediática | media coverage | n
+= Hubo poca [[cobertura mediática]] de la marcha. | There was little media coverage of the march.
+opinion-publica | la opinión pública | public opinion | n
+= La [[opinión pública]] está dividida. | Public opinion is divided.
+portavoz | el/la portavoz | spokesperson | n | Mexican: also el vocero.
+= El [[portavoz]] del gobierno negó la información. | The government spokesperson denied the report.
+comunicado | el comunicado | press release; statement | n
+= La empresa emitió un [[comunicado]]. | The company issued a statement.
+mananera | la mañanera | morning press conference | n | Mexican: the president's daily press conference.
+= Lo anunciaron en la [[mañanera]]. | They announced it at the morning press conference.
+
+# abstracto | Abstract nouns
+
+## abstracto-1 | States and processes
+auge | el auge | boom; peak | n
+= El turismo está en pleno [[auge]]. | Tourism is booming.
+declive | el declive | decline | n
+= La industria textil está en [[declive]]. | The textile industry is in decline.
+apogeo | el apogeo | peak; height (of power) | n
+= En su [[apogeo]], la ciudad tenía cien mil habitantes. | At its height, the city had a hundred thousand inhabitants.
+estancamiento | el estancamiento | stagnation | n
+= La economía vive un [[estancamiento]]. | The economy is stagnating.
+retroceso | el retroceso | step backwards; setback | n
+= La nueva ley es un [[retroceso]]. | The new law is a step backwards.
+despegue | el despegue | take-off; boom | n
+= Es el momento del [[despegue]] económico de la región. | It's the moment of the region's economic take-off.
+incertidumbre | la incertidumbre | uncertainty | n
+= Hay mucha [[incertidumbre]] sobre el futuro. | There's a lot of uncertainty about the future.
+desconfianza | la desconfianza | distrust | n
+= Hay [[desconfianza]] hacia las instituciones. | There's distrust of the institutions.
+hartazgo | el hartazgo | weariness; being fed up | n | Mexican press: el hartazgo social.
+= El voto reflejó el [[hartazgo]] de la gente. | The vote reflected people's weariness.
+desencanto | el desencanto | disenchantment | n
+= Hay un [[desencanto]] con la política. | There's disenchantment with politics.
+arraigo | el arraigo | roots; attachment | n | Also a Mexican legal measure (pre-charge detention).
+= Tiene mucho [[arraigo]] en su comunidad. | He has deep roots in his community.
+pertenencia | la pertenencia | belonging | n | Sentido de pertenencia.
+= Les falta sentido de [[pertenencia]]. | They lack a sense of belonging.
+cohesion | la cohesión | cohesion | n
+= El deporte fortalece la [[cohesión]] social. | Sport strengthens social cohesion.
+tejido-social | el tejido social | social fabric | n | Common in Mexican public speech.
+= La violencia rompió el [[tejido social]]. | Violence tore the social fabric.
+rezago | el rezago | backlog; lag | n | Mexican: rezago educativo, being behind at school.
+= Hay un gran [[rezago]] educativo en el sur. | There's a big educational lag in the south.
+paradigma | el paradigma | paradigm | n
+= Es un cambio de [[paradigma]]. | It's a paradigm shift.
+idiosincrasia | la idiosincrasia | idiosyncrasy; way of being | n
+= Es parte de la [[idiosincrasia]] mexicana. | It's part of the Mexican character.
+cosmovision | la cosmovisión | worldview | n
+= La [[cosmovisión]] maya es fascinante. | The Mayan worldview is fascinating.
+dicotomia | la dicotomía | dichotomy | n
+= Es una falsa [[dicotomía]]. | It's a false dichotomy.
+disyuntiva | la disyuntiva | either-or choice; dilemma | n
+= Estoy ante una [[disyuntiva]]. | I'm facing a dilemma.
+dilema | el dilema | dilemma (moral) | n | Masculine.
+= Es un [[dilema]] moral. | It's a moral dilemma.
+coherencia | la coherencia | consistency; coherence | n
+= Le falta [[coherencia]] a su discurso. | His speech lacks consistency.
+discurso | el discurso | speech; discourse | n
+= Dio un [[discurso]] muy emotivo. | She gave a very moving speech.
+trayectoria | la trayectoria | career; track record | n
+= Tiene una larga [[trayectoria]] en el periodismo. | She has a long career in journalism.
+legado | el legado | legacy | n
+= Su [[legado]] sigue vivo. | His legacy lives on.
+vigencia | la vigencia | validity; relevance | n
+= Sus ideas mantienen su [[vigencia]]. | His ideas are still relevant.
+alcance | el alcance | scope; reach | n
+= No conocemos el [[alcance]] del problema. | We don't know the scope of the problem.
+magnitud | la magnitud | magnitude; size | n
+= No imaginábamos la [[magnitud]] del desastre. | We hadn't imagined the scale of the disaster.
+
+
+# locuciones | Verb phrases educated speakers use
+
+## locuciones-1 | Phrases with dar, poner, sacar, llevar
+dar-a-conocer | dar a conocer | to make known; to announce | exp
+= La empresa [[dio a conocer]] sus resultados. | The company announced its results.
+poner-en-marcha | poner en marcha | to launch; to start up | exp
+= El gobierno [[puso en marcha]] un nuevo programa. | The government launched a new programme.
+poner-en-tela-de-juicio | poner en tela de juicio | to call into question | exp
+= El estudio [[pone en tela de juicio]] la eficacia del tratamiento. | The study calls the treatment's effectiveness into question.
+hacer-frente-a | hacer frente a | to tackle; to face | exp
+= Tuvimos que [[hacer frente a]] muchos gastos. | We had to deal with a lot of expenses.
+sacar-a-la-luz | sacar a la luz | to bring to light | exp
+= La investigación [[sacó a la luz]] varios fraudes. | The investigation brought several frauds to light.
+salir-a-la-luz | salir a la luz | to come to light | exp
+= Con el tiempo, la verdad [[salió a la luz]]. | In time, the truth came to light.
+sacar-provecho-de | sacar provecho de | to benefit from; to make the most of | exp
+= Hay que [[sacar provecho de]] esta oportunidad. | We must make the most of this opportunity.
+llevar-a-la-practica | llevar a la práctica | to put into practice | exp
+= Es una buena idea, pero difícil de [[llevar a la práctica]]. | It's a good idea, but hard to put into practice.
+llevar-la-contraria | llevar la contraria | to contradict; to be contrary | exp
+= Siempre me [[lleva la contraria]]. | He always contradicts me.
+salirse-con-la-suya | salirse con la suya | to get one's own way | exp
+= Al final [[se salió con la suya]]. | In the end she got her own way.
+darse-por-vencido | darse por vencido | to admit defeat; to give up | exp
+= No me [[doy por vencido]]. | I'm not giving up.
+dar-por-sentado | dar por sentado | to assume; to take for granted | exp | Like dar por hecho (B2).
+= No [[des por sentado]] que te van a ayudar. | Don't take it for granted that they'll help you.
+venir-al-caso | venir al caso | to be relevant | exp | Eso no viene al caso: that's beside the point.
+= Eso no [[viene al caso]]. | That's beside the point.
+quedarse-corto | quedarse corto | to fall short; to understate | exp
+= Dije que era caro, pero [[me quedé corto]]. | I said it was expensive, but that was an understatement.
+pasarse-de-la-raya | pasarse de la raya | to go too far | exp
+= Esta vez [[te pasaste de la raya]]. | This time you went too far.
+meterse-con | meterse con | to pick on; to mess with | exp
+= No [[te metas con]] mi hermano. | Don't mess with my brother.
+salir-adelante | salir adelante | to get by; to pull through | exp
+= Con mucho esfuerzo, [[salimos adelante]]. | With a lot of effort, we pulled through.
+echar-en-cara | echar en cara | to throw (something) in someone's face | exp
+= Siempre me [[echa en cara]] que llegué tarde a su boda. | She always throws it in my face that I was late for her wedding.
+tomar-a-mal | tomar a mal | to take badly; to take offence | exp
+= No lo [[tomes a mal]]. | Don't take it the wrong way.
+hacer-caso | hacer caso | to listen to; to pay attention | exp | No me hace caso: he ignores me.
+= Mi hijo no me [[hace caso]]. | My son doesn't listen to me.
+dar-con | dar con | to come across; to find | exp
+= Por fin [[di con]] la solución. | I finally hit on the solution.
+estar-al-tanto | estar al tanto | to be up to date; to be aware | exp
+= Te mantengo [[al tanto]]. | I'll keep you posted.
+tener-que-ver-con | tener que ver con | to have to do with | exp
+= Eso no [[tiene nada que ver con]] el problema. | That has nothing to do with the problem.
+caer-en-la-trampa | caer en la trampa | to fall into the trap | exp
+= No [[caigas en la trampa]]. | Don't fall into the trap.
+llevar-las-de-perder | llevar las de perder | to be at a disadvantage | exp
+= En ese juicio, [[llevamos las de perder]]. | In that trial we're at a disadvantage.
+dar-a-entender | dar a entender | to imply; to hint | exp
+= [[Dio a entender]] que iba a renunciar. | She hinted that she was going to resign.
+hacerse-cargo-de | hacerse cargo de | to take charge of; to take care of | exp
+= Yo [[me hago cargo de]] la cuenta. | I'll take care of the bill.
+
+## locuciones-2 | Verbs for nuance
+albergar | albergar | to house; to hold (hopes, doubts) | v | Albergar esperanzas: to hold out hope.
+= El estadio puede [[albergar]] a ochenta mil personas. | The stadium can hold eighty thousand people.
+arraigar | arraigar | to take root | v | Yo arraigué.
+= Es una costumbre muy [[arraigada]]. | It's a deeply rooted custom.
+perdurar | perdurar | to last; to endure | v
+= Su recuerdo [[perdurará]]. | His memory will endure.
+sobrellevar | sobrellevar | to cope with; to bear | v
+= Le ayudó a [[sobrellevar]] la pérdida. | It helped her cope with the loss.
+sucumbir | sucumbir | to succumb; to give in | v
+= No [[sucumbas]] a la tentación. | Don't give in to temptation.
+apaciguar | apaciguar | to calm; to appease | v | Yo apacigüé.
+= Intentó [[apaciguar]] los ánimos. | He tried to calm people down.
+apremiar | apremiar | to press; to be urgent | v | El tiempo apremia: time is short.
+= El tiempo [[apremia]]. | Time is short.
+colmar | colmar | to fill to the brim; to exhaust (patience) | v | Colmar la paciencia.
+= Esto [[colma]] mi paciencia. | This is the last straw for my patience.
+forjar | forjar | to forge; to build | v
+= [[Forjó]] su carrera desde abajo. | She built her career from the bottom up.
+erigirse | erigirse | to set oneself up as; to become | vrefl | Yo me erijo.
+= Se [[erigió]] como líder del movimiento. | He established himself as leader of the movement.
+hostigar | hostigar | to harass | v | Yo hostigué. El hostigamiento: harassment.
+= Lo [[hostigaban]] en redes sociales. | They harassed him on social media.
+acechar | acechar | to lie in wait; to stalk | v | El acecho.
+= Los peligros [[acechan]] en la carretera. | Dangers lurk on the road.
+desatar | desatar | to unleash; to untie | v
+= La decisión [[desató]] la polémica. | The decision unleashed controversy.
+enmendar | enmendar | to amend; to put right | v | e→ie.
+= Quiso [[enmendar]] su error. | He wanted to put his mistake right.
+restablecer | restablecer | to re-establish; to restore | v | Yo restablezco.
+= Ya se [[restableció]] el servicio de luz. | The power supply has been restored.
+resaltar | resaltar | to make stand out; to highlight | v
+= El informe [[resalta]] los avances. | The report highlights the progress.
+rentabilizar | rentabilizar | to make profitable; to get the most from | v | Yo rentabilicé.
+= Quieren [[rentabilizar]] la inversión. | They want to make the investment pay off.
+ceder | ceder | to give way; to hand over | v | Ceda el paso: give way.
+= El gobierno no [[cedió]] a la presión. | The government didn't give in to pressure.
+claudicar | claudicar | to give up (principles) | v
+= No vamos a [[claudicar]]. | We're not going to give in.
+ataner | atañer | to concern (to be relevant to) | v | Only third person: en lo que atañe a…
+= Es un asunto que nos [[atañe]] a todos. | It's a matter that concerns us all.
+cundir | cundir | to spread (panic, rumours); to go a long way | v | Mexican: no me cunde el tiempo, "I'm getting nothing done".
+= [[Cundió]] el pánico en el estadio. | Panic spread in the stadium.
+
+
+# cultos | Frequent words of educated Spanish
+
+## cultos-1 | Ideas and qualities
+comprender | comprender | to comprehend; to understand | v | A little more formal than entender (A1).
+= No [[comprendo]] por qué se enojó. | I don't understand why he got angry.
+esencia | la esencia | essence | n
+= Esa es la [[esencia]] del problema. | That's the essence of the problem.
+finalidad | la finalidad | aim; purpose | n
+= ¿Cuál es la [[finalidad]] de esta reunión? | What's the purpose of this meeting?
+percepcion | la percepción | perception | n
+= La [[percepción]] de inseguridad aumentó. | The perception of insecurity increased.
+certeza | la certeza | certainty | n
+= No tengo la [[certeza]] de que venga. | I'm not certain he'll come.
+claridad | la claridad | clarity; clearness | n
+= Explicó todo con mucha [[claridad]]. | She explained everything very clearly.
+precision | la precisión | precision; accuracy | n
+= Lo calculó con [[precisión]]. | He calculated it precisely.
+enfasis | el énfasis | emphasis | n | Poner énfasis en: to emphasise.
+= Puso [[énfasis]] en la seguridad. | She put the emphasis on safety.
+mencion | la mención | mention | n | Mención honorífica: honourable mention.
+= Recibió una [[mención]] honorífica. | She got an honourable mention.
+merito | el mérito | merit; credit | n | Tiene mérito: it's an achievement.
+= Todo el [[mérito]] es de mi equipo. | All the credit goes to my team.
+prestigio | el prestigio | prestige; reputation | n
+= Es una universidad de mucho [[prestigio]]. | It's a very prestigious university.
+privilegio | el privilegio | privilege | n
+= Es un [[privilegio]] trabajar con ella. | It's a privilege to work with her.
+integridad | la integridad | integrity; safety | n | Integridad física: physical safety.
+= Es un hombre de gran [[integridad]]. | He's a man of great integrity.
+sabiduria | la sabiduría | wisdom | n
+= Mi abuela tenía mucha [[sabiduría]]. | My grandmother was very wise.
+ignorancia | la ignorancia | ignorance | n
+= Lo dijo por [[ignorancia]]. | He said it out of ignorance.
+creatividad | la creatividad | creativity | n
+= El trabajo exige mucha [[creatividad]]. | The job requires a lot of creativity.
+motivacion | la motivación | motivation | n
+= Le falta [[motivación]]. | He lacks motivation.
+determinacion | la determinación | determination | n
+= Lo logró con [[determinación]]. | She achieved it through determination.
+constancia | la constancia | perseverance; certificate | n | Mexican: una constancia is an official certificate.
+= Con [[constancia]] se aprende cualquier idioma. | With perseverance you can learn any language.
+tolerancia | la tolerancia | tolerance | n
+= Hay que fomentar la [[tolerancia]]. | Tolerance should be encouraged.
+armonia | la armonía | harmony | n
+= Viven en [[armonía]] con la naturaleza. | They live in harmony with nature.
+tranquilidad | la tranquilidad | calm; peace | n
+= Busco [[tranquilidad]]. | I'm looking for peace and quiet.
+satisfaccion | la satisfacción | satisfaction | n
+= Es una gran [[satisfacción]] ver a mis alumnos titularse. | It's very satisfying to see my students graduate.
+sufrimiento | el sufrimiento | suffering | n
+= La guerra causó mucho [[sufrimiento]]. | The war caused a lot of suffering.
+debilidad | la debilidad | weakness | n | Tener debilidad por: to have a soft spot for.
+= Tengo [[debilidad]] por los tamales. | I have a soft spot for tamales.
+fortaleza | la fortaleza | strength; fortress | n
+= Su mayor [[fortaleza]] es la paciencia. | Her greatest strength is patience.
+mentalidad | la mentalidad | mindset; mentality | n
+= Hay que cambiar de [[mentalidad]]. | We need to change our mindset.
+vinculo | el vínculo | bond; link | n
+= Tienen un [[vínculo]] muy fuerte. | They have a very strong bond.
+simbolo | el símbolo | symbol | n
+= El águila es un [[símbolo]] nacional. | The eagle is a national symbol.
+apariencia | la apariencia | outward appearance | n | Las apariencias engañan: appearances are deceptive.
+= Las [[apariencias]] engañan. | Appearances can be deceptive.
+
+## cultos-2 | Events and problems
+incidente | el incidente | incident | n
+= El vuelo aterrizó sin [[incidentes]]. | The flight landed without incident.
+suceso | el suceso | incident; event | n | Nota de sucesos: crime story.
+= El [[suceso]] ocurrió de madrugada. | The incident happened in the early hours.
+tragedia | la tragedia | tragedy | n
+= Fue una [[tragedia]] para el pueblo. | It was a tragedy for the town.
+escandalo | el escándalo | scandal; racket (noise) | n | Mexican: hacer un escándalo, to make a scene.
+= El [[escándalo]] obligó al ministro a renunciar. | The scandal forced the minister to resign.
+enfrentamiento | el enfrentamiento | clash; confrontation | n
+= Hubo un [[enfrentamiento]] entre la policía y los manifestantes. | There was a clash between police and protesters.
+agresion | la agresión | assault; aggression | n
+= Denunció una [[agresión]] en la calle. | He reported an assault in the street.
+detencion | la detención | arrest; detention | n
+= La [[detención]] se realizó sin violencia. | The arrest was carried out without violence.
+condena | la condena | prison term; condemnation | n
+= Cumple una [[condena]] de diez años. | He's serving a ten-year sentence.
+sancion | la sanción | sanction; penalty | n
+= La empresa recibió una [[sanción]]. | The company was fined.
+prohibicion | la prohibición | ban; prohibition | n
+= La [[prohibición]] de bolsas de plástico ya está vigente. | The plastic bag ban is already in force.
+advertencia | la advertencia | warning | n
+= Ignoraron todas las [[advertencias]]. | They ignored all the warnings.
+urgencia | la urgencia | urgency; emergency | n | Las urgencias (A2): A&E.
+= Necesito hablar contigo con [[urgencia]]. | I need to talk to you urgently.
+gravedad | la gravedad | seriousness; gravity | n
+= No entienden la [[gravedad]] del asunto. | They don't understand how serious the matter is.
+rescate | el rescate | rescue; ransom | n
+= El [[rescate]] duró toda la noche. | The rescue went on all night.
+reconstruccion | la reconstrucción | rebuilding | n
+= La [[reconstrucción]] tardó años. | The rebuilding took years.
+abandono | el abandono | abandonment; neglect | n
+= La casa está en total [[abandono]]. | The house is completely neglected.
+miseria | la miseria | pittance; poverty | n | Ganar una miseria: to earn a pittance.
+= Gana una [[miseria]]. | He earns a pittance.
+sacrificio | el sacrificio | sacrifice | n
+= Mis padres hicieron muchos [[sacrificios]] por nosotros. | My parents made many sacrifices for us.
+obstaculo | el obstáculo | obstacle | n
+= Superó todos los [[obstáculos]]. | She overcame every obstacle.
+barrera | la barrera | barrier | n
+= El idioma no es una [[barrera]]. | Language isn't a barrier.
+confusion | la confusión | confusion | n
+= Hubo una [[confusión]] con las fechas. | There was a mix-up over the dates.
+engano | el engaño | deception; trick | n
+= Todo fue un [[engaño]]. | It was all a trick.
+venganza | la venganza | revenge | n
+= No busco [[venganza]]. | I'm not looking for revenge.
+remedio | el remedio | remedy; option | n | No hay más remedio: there's no other way.
+= No hay más [[remedio]]: hay que esperar. | There's no other option: we have to wait.
+novedad | la novedad | news; novelty | n | Sin novedad: nothing new.
+= ¿Alguna [[novedad]] sobre tu solicitud? | Any news on your application?
+impulso | el impulso | impulse; boost | n
+= Lo compré por [[impulso]]. | I bought it on impulse.
+apuesta | la apuesta | bet; commitment | n | La apuesta por: the commitment to.
+= Es una [[apuesta]] por la educación. | It's a commitment to education.
+convocatoria | la convocatoria | call (for applications); notice | n
+= Salió la [[convocatoria]] para las becas. | The call for scholarship applications is out.
+peticion | la petición | request; petition | n
+= Firmé una [[petición]] en línea. | I signed an online petition.
+testimonio | el testimonio | testimony; account | n
+= Su [[testimonio]] fue clave en el juicio. | Her testimony was key in the trial.
+
+
+## cultos-3 | Systems and structures
+regulacion | la regulación | regulation | n
+= Falta [[regulación]] en el sector. | The sector lacks regulation.
+protocolo | el protocolo | protocol; procedure | n
+= Se activó el [[protocolo]] de emergencia. | The emergency protocol was activated.
+planificacion | la planificación | planning | n
+= Con buena [[planificación]], todo sale mejor. | With good planning, everything goes better.
+disciplina | la disciplina | discipline; subject | n
+= El deporte enseña [[disciplina]]. | Sport teaches discipline.
+documentacion | la documentación | documents; paperwork | n
+= Revise que su [[documentación]] esté completa. | Check your paperwork is complete.
+convenio | el convenio | accord (formal agreement) | n
+= La universidad firmó un [[convenio]] con la empresa. | The university signed an agreement with the company.
+instancia | la instancia | instance (level of authority) | n | En última instancia: as a last resort.
+= Lo resolvieron en primera [[instancia]]. | It was resolved in the first instance.
+despacho | el despacho | firm (law, accounting); office | n | Despacho de abogados: law firm.
+= Trabaja en un [[despacho]] de contadores. | She works at an accounting firm.
+nucleo | el núcleo | core; nucleus | n | Núcleo familiar: immediate family.
+= Su [[núcleo]] familiar es muy pequeño. | His immediate family is very small.
+dimension | la dimensión | dimension; size | n
+= No entendimos la [[dimensión]] del problema. | We didn't grasp the size of the problem.
+panorama | el panorama | outlook; picture | n | Masculine.
+= El [[panorama]] económico no es alentador. | The economic outlook isn't encouraging.
+cronica | la crónica | chronicle; report | n
+= Escribió una [[crónica]] del viaje. | He wrote an account of the trip.
+ficcion | la ficción | fiction | n
+= Prefiero la [[ficción]] a la no ficción. | I prefer fiction to non-fiction.
+escritura | la escritura | writing; deed | n | Las escrituras (B2): title deeds.
+= La [[escritura]] maya es muy compleja. | Mayan writing is very complex.
+propaganda | la propaganda | propaganda; advertising | n | Mexican: also leaflets and campaign posters.
+= Las calles se llenaron de [[propaganda]] electoral. | The streets filled with election posters.
+autonomia | la autonomía | autonomy; independence | n
+= La universidad tiene [[autonomía]]. | The university is autonomous.
+patron | el patrón / la patrona | pattern; boss (Mexican) | n | Mexican: el patrón, the boss.
+= Hay un [[patrón]] en los datos. | There's a pattern in the data.
+propietario | el propietario / la propietaria | proprietor; owner | n | Formal; everyday el dueño (A2).
+= El [[propietario]] del terreno no quiere vender. | The owner of the plot doesn't want to sell.
+ocupacion | la ocupación | occupation; occupancy | n
+= El hotel tiene una [[ocupación]] del noventa por ciento. | The hotel is ninety per cent full.
+separacion | la separación | separation | n
+= Después de la [[separación]], se mudó a Monterrey. | After the separation, she moved to Monterrey.
+composicion | la composición | composition; make-up | n
+= Analizaron la [[composición]] del suelo. | They analysed the composition of the soil.
+totalidad | la totalidad | entirety; whole | n | En su totalidad: in full.
+= Se pagó la deuda en su [[totalidad]]. | The debt was paid in full.
+equivalente | equivalente | equivalent | adj
+= Es [[equivalente]] a un mes de sueldo. | It's equivalent to a month's pay.
+semejante | semejante | such; similar | adj | Before a noun: such (semejante tontería).
+= Nunca había oído [[semejante]] tontería. | I'd never heard such nonsense.
+autentico | auténtico | authentic; genuine | adj
+= Es un mole [[auténtico]] de Puebla. | It's a genuine Puebla mole.
+absurdo | absurdo | absurd | adj
+= Es [[absurdo]] esperar tanto. | It's absurd to wait so long.
+incapaz | incapaz | incapable; unable | adj
+= Es [[incapaz]] de mentir. | She's incapable of lying.
+pendiente | pendiente | pending; outstanding | adj | Mexican: estar al pendiente, to keep an eye on; ¡pendiente! "don't worry".
+= Tengo varios asuntos [[pendientes]]. | I have several matters pending.
+
+## cultos-4 | Useful verbs
+adquirir | adquirir | to acquire; to buy | v | i→ie: adquiero.
+= [[Adquirió]] la empresa por mil millones. | He acquired the company for a billion.
+contribuir | contribuir | to contribute (help cause) | v | Yo contribuyo.
+= Todos [[contribuimos]] al cambio climático. | We all contribute to climate change.
+fortalecer | fortalecer | to strengthen | v | Yo fortalezco.
+= El ejercicio [[fortalece]] los huesos. | Exercise strengthens the bones.
+justificar | justificar | to justify | v | Yo justifiqué.
+= Nada [[justifica]] la violencia. | Nothing justifies violence.
+ocultar | ocultar | to conceal; to hide | v
+= [[Ocultó]] la verdad durante años. | He concealed the truth for years.
+recurrir-a | recurrir a | to turn to; to resort to | v
+= No tuvo más remedio que [[recurrir a]] un préstamo. | He had no choice but to resort to a loan.
+atraer | atraer | to attract | virr | Like traer: atraigo, atrajo.
+= La playa [[atrae]] a miles de turistas. | The beach attracts thousands of tourists.
+facilitar | facilitar | to make easier; to provide | v
+= La aplicación [[facilita]] los pagos. | The app makes payments easier.
+imponer | imponer | to impose | virr | Like poner.
+= Les [[impusieron]] una multa. | They were fined.
+satisfacer | satisfacer | to satisfy; to meet (a need) | virr | Like hacer: satisfago, satisfice.
+= No es fácil [[satisfacer]] a todos los clientes. | It isn't easy to satisfy every customer.
+averiguar | averiguar | to find out (by asking) | v | Yo averigüé.
+= Voy a [[averiguar]] a qué hora abren. | I'll find out what time they open.
+aclarar | aclarar | to clarify; to clear up | v
+= Quiero [[aclarar]] un malentendido. | I want to clear up a misunderstanding.
+colocar | colocar | to place; to put | v | Yo coloqué.
+= [[Coloque]] el equipaje en el compartimento superior. | Place your luggage in the overhead compartment.
+conservar | conservar | to preserve; to keep | v
+= [[Conserva]] el ticket por si quieres hacer un cambio. | Keep the receipt in case you want to exchange it.
+competir | competir | to compete | v | e→i: compito.
+= Es difícil [[competir]] con las grandes cadenas. | It's hard to compete with the big chains.
+reunir | reunir | to gather together; to meet (requirements) | v | Yo reúno.
+= No [[reúne]] los requisitos. | He doesn't meet the requirements.
+ingresar | ingresar | to enter; to be admitted; to deposit | v
+= [[Ingresó]] a la universidad el año pasado. | She got into university last year.
+introducir | introducir | to insert; to introduce | virr | Like reducir. Introduzca su tarjeta.
+= [[Introduzca]] su contraseña. | Enter your password.
+quemar | quemar | to burn | v | Quemarse (B1): to burn oneself.
+= Prohibido [[quemar]] basura. | Burning rubbish is prohibited.
+cometer | cometer | to commit; to make (a mistake) | v
+= Todos [[cometemos]] errores. | We all make mistakes.
+proporcionar | proporcionar | to provide | v
+= Le [[proporcionaremos]] toda la información. | We'll provide you with all the information.
+completar | completar | to complete; to fill in | v
+= [[Complete]] el formulario. | Fill in the form.
+limitarse-a | limitarse a | to limit oneself to; to just | vrefl
+= Se [[limitó a]] sonreír. | He just smiled.
+enseguida | enseguida | straight away; right away | adv | Also en seguida.
+= [[Enseguida]] lo atiendo. | I'll be with you right away.
+afortunadamente | afortunadamente | fortunately | adv
+= [[Afortunadamente]], nadie resultó herido. | Fortunately, nobody was hurt.
+lamentablemente | lamentablemente | unfortunately; sadly | adv
+= [[Lamentablemente]], no podemos aceptar su solicitud. | Unfortunately, we can't accept your application.
+sinceramente | sinceramente | sincerely; honestly | adv
+= [[Sinceramente]], no sé qué hacer. | Honestly, I don't know what to do.
+acorde | acorde | in keeping with | adj | Acorde con: in line with.
+= Es un sueldo [[acorde]] con su experiencia. | It's a salary in line with his experience.
+
+
+# vidaplena | Life, people and feelings
+
+## vidaplena-1 | Relationships in depth
+afinidad | la afinidad | affinity; rapport | n
+= Desde el principio sentimos mucha [[afinidad]]. | We felt a strong rapport from the start.
+complicidad | la complicidad | closeness; complicity | n | Positive between friends: a shared understanding.
+= Hay mucha [[complicidad]] entre las hermanas. | There's a real closeness between the sisters.
+distanciarse | distanciarse | to drift apart | vrefl | Yo me distancié.
+= Con los años nos [[distanciamos]]. | Over the years we drifted apart.
+desencuentro | el desencuentro | disagreement; falling-out | n
+= Tuvieron varios [[desencuentros]] en el trabajo. | They had several disagreements at work.
+rencilla | la rencilla | quarrel; feud | n
+= Son [[rencillas]] familiares de hace años. | They're family feuds going back years.
+resentimiento | el resentimiento | resentment (lasting) | n
+= No guardo [[resentimiento]]. | I bear no resentment.
+reconciliacion | la reconciliación | reconciliation | n
+= Hubo una [[reconciliación]] en la boda. | There was a reconciliation at the wedding.
+duelo | el duelo | grief; mourning; duel | n | Estar en duelo: to be grieving.
+= Cada persona vive el [[duelo]] a su manera. | Everyone grieves in their own way.
+consuelo | el consuelo | comfort; consolation | n
+= Sus palabras fueron un gran [[consuelo]]. | Her words were a great comfort.
+consolar | consolar | to console; to comfort | v | o→ue: consuelo.
+= Intenté [[consolarla]]. | I tried to comfort her.
+desamor | el desamor | heartbreak; lack of love | n
+= Escribe canciones de [[desamor]]. | He writes heartbreak songs.
+enamoramiento | el enamoramiento | infatuation; falling in love | n
+= El [[enamoramiento]] dura poco; el amor es otra cosa. | Infatuation doesn't last; love is something else.
+apego | el apego | attachment | n
+= Le tiene mucho [[apego]] a su casa. | He's very attached to his house.
+anhelo | el anhelo | yearning; longing | n
+= Su mayor [[anhelo]] es volver a su tierra. | His greatest longing is to return to his homeland.
+anhelar | anhelar | to long for | v
+= [[Anhelo]] un poco de paz. | I long for a bit of peace.
+anoranza | la añoranza | nostalgia; longing | n
+= Habla de su infancia con [[añoranza]]. | He speaks of his childhood with nostalgia.
+remordimiento | el remordimiento | remorse | n
+= Siente [[remordimiento]] por lo que hizo. | He feels remorse for what he did.
+desazon | la desazón | unease; disquiet | n
+= Me quedé con una [[desazón]] extraña. | I was left with a strange feeling of unease.
+euforia | la euforia | euphoria; elation | n
+= Hubo [[euforia]] tras el gol. | There was elation after the goal.
+desaliento | el desaliento | discouragement | n
+= No te dejes llevar por el [[desaliento]]. | Don't let discouragement get the better of you.
+pudor | el pudor | modesty; embarrassment | n
+= Le da [[pudor]] hablar de su vida privada. | He's shy about discussing his private life.
+recelo | el recelo | wariness; suspicion | n
+= Miran a los nuevos vecinos con [[recelo]]. | They look at the new neighbours warily.
+estima | la estima | esteem; regard | n | Tener en estima: to hold in esteem.
+= Le tengo mucha [[estima]]. | I hold him in high regard.
+admiracion | la admiración | admiration | n
+= Siento [[admiración]] por su trabajo. | I admire her work.
+desprecio | el desprecio | contempt; scorn | n
+= Lo trató con [[desprecio]]. | She treated him with contempt.
+despreciar | despreciar | to look down on; to scorn | v
+= No [[desprecies]] su ayuda. | Don't scorn his help.
+
+## vidaplena-2 | Life's turns
+encrucijada | la encrucijada | crossroads; dilemma | n
+= Estoy en una [[encrucijada]]. | I'm at a crossroads.
+punto-de-inflexion | el punto de inflexión | turning point | n
+= Ese viaje fue un [[punto de inflexión]] en mi vida. | That trip was a turning point in my life.
+altibajos | los altibajos | ups and downs | n
+= Toda relación tiene [[altibajos]]. | Every relationship has its ups and downs.
+contratiempo | el contratiempo | setback; mishap | n
+= Tuvimos un [[contratiempo]] y llegamos tarde. | We had a mishap and arrived late.
+percance | el percance | mishap | n
+= El viaje fue sin [[percances]]. | The trip went without a hitch.
+imprevisto | el imprevisto | unforeseen event | n | Also an adjective.
+= Surgió un [[imprevisto]] y no pude ir. | Something came up and I couldn't go.
+azar | el azar | chance (randomness) | n | Al azar: at random.
+= Elegimos al ganador al [[azar]]. | We picked the winner at random.
+porvenir | el porvenir | the future (literary) | n | Literary.
+= Le espera un gran [[porvenir]]. | A great future awaits her.
+madurar | madurar | to mature; to ripen | v
+= Ha [[madurado]] mucho este año. | He's matured a lot this year.
+emanciparse | emanciparse | to emancipate oneself; to become independent | vrefl | Formal; everyday independizarse (B2).
+= Muchos jóvenes no pueden [[emanciparse]] por los precios de la vivienda. | Many young people can't leave home because of housing prices.
+retiro | el retiro | retirement (Mexican) | n | Mexican usage; also jubilación (B1).
+= Está ahorrando para su [[retiro]]. | He's saving for his retirement.
+trayecto | el trayecto | journey; route | n
+= El [[trayecto]] al trabajo me toma una hora. | My journey to work takes an hour.
+rumbo | el rumbo | direction; course | n | Rumbo a: heading for.
+= El barco iba [[rumbo]] a Veracruz. | The ship was heading for Veracruz.
+
+
+# cotidiano | Everyday words at a higher level
+
+## cotidiano-1 | Verbs for daily situations
+empenarse-en | empeñarse en | to insist on; to be set on | vrefl
+= Se [[empeñó en]] pagar la cuenta. | He insisted on paying the bill.
+desquitarse | desquitarse | to get even; to make up for | vrefl
+= Perdimos la ida, pero nos [[desquitamos]] en la vuelta. | We lost the first leg, but got even in the second.
+encapricharse-con | encapricharse con | to set one's heart on | vrefl
+= Se [[encaprichó con]] un perro de raza. | She set her heart on a pedigree dog.
+arreglarselas | arreglárselas | to get by; to manage | exp
+= No sé cómo, pero me las [[arreglé]]. | I don't know how, but I managed.
+ingeniarselas | ingeniárselas | to find a way | exp
+= Siempre [[se las ingenia]] para llegar a tiempo. | She always finds a way to arrive on time.
+toparse-con | toparse con | to come across; to run into | vrefl
+= Me [[topé con]] un viejo amigo en el aeropuerto. | I ran into an old friend at the airport.
+tardarse | tardarse | to take a long time (Mexican) | vrefl | Mexican: ¿por qué te tardaste tanto?
+= ¿Por qué te [[tardaste]] tanto? | Why did you take so long?
+atorarse | atorarse | to get stuck | vrefl | Mexican.
+= Se [[atoró]] la puerta del elevador. | The lift door got stuck.
+descomponerse | descomponerse | to break down; to go off | vrefl | Mexican: se descompuso la tele.
+= Se [[descompuso]] el refrigerador. | The fridge broke down.
+desvivirse-por | desvivirse por | to bend over backwards for | vrefl
+= Mi madre se [[desvive por]] sus nietos. | My mother bends over backwards for her grandchildren.
+rebasar | rebasar | to overtake; to exceed | v | Mexican for overtaking a car.
+= Prohibido [[rebasar]] en curva. | No overtaking on bends.
+sobrepasar | sobrepasar | to exceed; to surpass | v
+= Las ventas [[sobrepasaron]] lo esperado. | Sales exceeded expectations.
+desembolsar | desembolsar | to pay out | v
+= Tuvimos que [[desembolsar]] cien mil pesos. | We had to pay out a hundred thousand pesos.
+apartar | apartar | to set aside; to reserve | v | Mexican shops: ¿me lo aparta? "Can you put it aside for me?"
+= ¿Me [[aparta]] la chamarra hasta el viernes? | Could you put the jacket aside for me till Friday?
+surtir | surtir | to stock; to fill (a prescription) | v | Mexican: surtir una receta, surtir la despensa.
+= La farmacia no pudo [[surtir]] mi receta. | The pharmacy couldn't fill my prescription.
+despensa | la despensa | groceries; pantry | n | Mexican: hacer la despensa, to do the grocery shopping.
+= Los sábados hacemos la [[despensa]]. | On Saturdays we do the grocery shopping.
+agendar | agendar | to schedule; to book | v | Mexican usage: agendar una cita.
+= Quiero [[agendar]] una cita con el dentista. | I'd like to book a dentist's appointment.
+reagendar | reagendar | to reschedule | v | Mexican.
+= Tuvimos que [[reagendar]] la junta. | We had to reschedule the meeting.
+
+## cotidiano-2 | The modern workplace
+teletrabajo | el teletrabajo | remote work | n | Formal; everyday home office (B1).
+= La ley regula el [[teletrabajo]]. | The law regulates remote work.
+conciliacion | la conciliación | work-life balance; settlement | n
+= La [[conciliación]] entre trabajo y familia es difícil. | Balancing work and family is hard.
+horario-escalonado | el horario escalonado | staggered hours | n
+= Tenemos [[horario escalonado]] para evitar el tráfico. | We have staggered hours to avoid the traffic.
+productivo | productivo | productive | adj
+= Hoy fue un día muy [[productivo]]. | Today was a very productive day.
+proactivo | proactivo | proactive | adj
+= Buscamos a alguien [[proactivo]]. | We're looking for someone proactive.
+multitarea | multitarea | multitasking | adj
+= No soy muy bueno para ser [[multitarea]]. | I'm not great at multitasking.
+entregable | el entregable | deliverable | n | Mexican office jargon.
+= El [[entregable]] es para el lunes. | The deliverable is due on Monday.
+lluvia-de-ideas | la lluvia de ideas | brainstorming | n
+= Hicimos una [[lluvia de ideas]]. | We had a brainstorming session.
+emprendimiento | el emprendimiento | entrepreneurship; start-up | n
+= Su [[emprendimiento]] vende café orgánico. | Her start-up sells organic coffee.
+capital-semilla | el capital semilla | seed capital | n
+= Consiguieron [[capital semilla]] de un fondo. | They got seed capital from a fund.
+ciberacoso | el ciberacoso | cyberbullying | n
+= El [[ciberacoso]] afecta a muchos adolescentes. | Cyberbullying affects many teenagers.
+sesgo-algoritmico | el sesgo algorítmico | algorithmic bias | n
+= Los expertos alertan del [[sesgo algorítmico]]. | Experts are warning about algorithmic bias.
+automatizacion | la automatización | automation | n
+= La [[automatización]] eliminará algunos empleos. | Automation will eliminate some jobs.
+obsolescencia-programada | la obsolescencia programada | planned obsolescence | n
+= La [[obsolescencia programada]] genera mucha basura. | Planned obsolescence creates a lot of waste.
+
+## cotidiano-3 | Mexican life and culture
+compadrazgo | el compadrazgo | godparenthood; network of compadres | n | A key Mexican social bond.
+= El [[compadrazgo]] une a muchas familias. | Godparenthood binds many families together.
+tequio | el tequio | community work | n | Indigenous Oaxacan tradition of unpaid work for the community.
+= Los vecinos arreglaron el camino con [[tequio]]. | The villagers repaired the road through community work.
+guelaguetza | la Guelaguetza | Guelaguetza festival | n | Oaxaca's July festival of regional dances.
+= Fuimos a la [[Guelaguetza]] en julio. | We went to the Guelaguetza in July.
+mayordomia | la mayordomía | festival sponsorship | n | Hosting a village saint's festival, a great honour and expense.
+= Este año a mi tío le toca la [[mayordomía]]. | This year it's my uncle's turn to sponsor the festival.
+sobremesa | la sobremesa | after-meal chat | n | Staying at the table talking after eating.
+= La [[sobremesa]] duró tres horas. | We sat chatting at the table for three hours.
+ambulantaje | el ambulantaje | street vending | n | Mexican press usage.
+= El gobierno quiere regular el [[ambulantaje]]. | The government wants to regulate street vending.
+viene-viene | el viene viene | parking helper (Mexican) | n | Mexican: someone who guides you into a space for a tip.
+= Le di diez pesos al [[viene viene]]. | I gave ten pesos to the parking guy.
+franelero | el franelero | parking helper with a cloth (Mexico City) | n | Mexico City: with a cloth (franela).
+= El [[franelero]] te aparta el lugar. | The parking guy saves you a spot.
+moche | el moche | kickback | n | Mexican slang for a bribe or illegal cut.
+= Le pidieron un [[moche]] para aprobar el contrato. | They asked him for a kickback to approve the contract.
+huachicol | el huachicol | stolen fuel | n | Mexican: fuel siphoned from pipelines.
+= Detuvieron una red de [[huachicol]]. | A stolen-fuel ring was broken up.
+chilango | chilango | from Mexico City | adj | Informal, sometimes teasing.
+= Mi esposa es [[chilanga]]. | My wife is from Mexico City.
+regio | regio | from Monterrey | adj | Informal: regiomontano.
+= Los [[regios]] son muy directos. | People from Monterrey are very direct.
+tapatio | tapatío | from Guadalajara | adj
+= El mariachi es una tradición [[tapatía]]. | Mariachi is a Guadalajara tradition.
+macropuente | el macropuente | extra-long weekend | n | Mexican: a holiday that joins up with a weekend for four days or more.
+= Nos vamos a la playa en el [[macropuente]]. | We're going to the beach for the extra-long weekend.
+

@@ -1,0 +1,152 @@
+{
+  "id": "ko-topik1",
+  "language": "ko",
+  "language_name": "Korean",
+  "level": "TOPIK 1",
+  "title": "Korean TOPIK 1",
+  "description": "Chapter 1 of 6: Hangul and everything TOPIK level 1 asks for, about 560 words, 35 grammar lessons, reading and listening, and a mock exam in the shape of TOPIK I.",
+  "version": "0.2.0",
+  "requires": [],
+  "kana": false,
+  "hangul": true,
+  "tracks": [
+    {
+      "id": "hangul",
+      "title": "Hangul",
+      "description": "The Korean alphabet: vowels, consonants and the blocks they build."
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "description": "The words TOPIK level 1 expects you to know."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "Particles, verb endings and sentence patterns."
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "description": "Notes, signs and short texts."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "description": "Short conversations and announcements."
+    }
+  ],
+  "credits": [
+    "Speech: MeloTTS by MyShell.ai, MIT licence (Korean voice), with g2pkk (Apache-2.0) for pronunciation."
+  ],
+  "exam": {
+    "title": "Korean TOPIK 1 mock exam (TOPIK I style)",
+    "real": "TOPIK I",
+    "intro": "The real TOPIK I is the same two papers: listening (듣기) and reading (읽기), all multiple choice. Level 1 needs 80 of 200; level 2 needs 140.",
+    "sections": [
+      {
+        "id": "listening",
+        "title": "Listening (듣기)",
+        "minutes": 40,
+        "parts": [
+          {
+            "id": "reply",
+            "source": "listening:reply",
+            "take": 6,
+            "title": "Answers and replies",
+            "instructions": "Listen and choose the answer or reply that fits. The audio plays once."
+          },
+          {
+            "id": "point",
+            "source": "listening:point",
+            "take": 18,
+            "title": "Short conversations",
+            "instructions": "Read the question, then listen. Choose the answer. The audio plays once."
+          },
+          {
+            "id": "task",
+            "source": "listening:task",
+            "take": 6,
+            "title": "Longer conversations",
+            "instructions": "Listen and choose what fits. The audio plays once."
+          }
+        ]
+      },
+      {
+        "id": "reading",
+        "title": "Reading (읽기)",
+        "minutes": 60,
+        "parts": [
+          {
+            "id": "reading-topic",
+            "source": "file",
+            "take": 3,
+            "title": "What is it about?",
+            "instructions": "무엇에 대한 내용입니까? Choose the topic."
+          },
+          {
+            "id": "reading-blank",
+            "source": "generated:grammar",
+            "pool": 40,
+            "take": 6,
+            "title": "Fill the blank",
+            "instructions": "Choose what fits the blank."
+          },
+          {
+            "id": "reading-notice",
+            "source": "file",
+            "take": 3,
+            "notice": true,
+            "title": "Notices",
+            "instructions": "Read the notice. Choose the statement that is NOT true."
+          },
+          {
+            "id": "reading-match",
+            "source": "file",
+            "take": 3,
+            "title": "Short texts",
+            "instructions": "Read the text. Choose the statement that matches it."
+          },
+          {
+            "id": "reading-main",
+            "source": "file",
+            "take": 3,
+            "title": "The main idea",
+            "instructions": "Read the text. Choose its main idea."
+          },
+          {
+            "id": "reading-long",
+            "source": "file",
+            "take": 22,
+            "title": "Longer texts",
+            "instructions": "Read the text and answer both questions."
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pass_total": 80,
+      "sections": [
+        {
+          "id": "listening",
+          "title": "Listening",
+          "from": [
+            "listening"
+          ],
+          "max": 100,
+          "pass": 0
+        },
+        {
+          "id": "reading",
+          "title": "Reading",
+          "from": [
+            "reading"
+          ],
+          "max": 100,
+          "pass": 0
+        }
+      ]
+    },
+    "note": "Times and question counts follow the paper TOPIK I: listening 40 min, 30 questions; reading 60 min, 40 questions; 100 points each. There is no minimum per paper: 80 of 200 is level 1, 140 is level 2. Scores here are scaled to the same 100-point papers."
+  }
+}

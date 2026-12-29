@@ -1,0 +1,112 @@
+# Spanish (Mexico) B1 mock exam questions. Format: docs/AUTHORING.md ("exam.txt").
+# Reading parts follow the five DELE B1 reading tasks; questions are in Spanish, as in the real exam.
+# Two papers' worth of every part: no text or question is shared between sittings.
+
+# part: context
+? Mi jefe me dio un ＿＿ porque vendí más que nadie. | ascenso | aguinaldo de;despido;sindicato
+? No tengo ＿＿ para pagar la renta este mes; me falta la mitad. | lana | lata;chamba;feria de
+? Hubo una ＿＿ en la avenida y no pudimos pasar. | marcha | huelga de;encuesta;campaña de
+? Para rentar el departamento me piden un ＿＿ con casa propia. | aval | inquilino;casero;depósito de
+? Se me ＿＿ la llanta en la carretera y tuve que cambiarla. | ponchó | atropelló;frenó;rompió de
+? Estoy muy ＿＿; tengo tres exámenes y dos trabajos esta semana. | estresado | aliviado;agradecido;relajado
+? El doctor me ＿＿ unas pastillas para la infección. | recetó | operó;contagió;curó de
+? No ＿＿ en las noticias que comparten en las redes sin revisar la fuente. | confíes | dudes;cuides;importes
+? Mi abuelo es muy ＿＿: nunca cambia de opinión. | terco | sensible;comprensivo;humilde
+? Hay ＿＿ ambiental y hoy no puedo usar el carro. | contingencia | sequía;deforestación;extinción
+? Ya ＿＿ mi pasaporte; tengo que renovarlo antes del viaje. | venció | caducó de;terminó de;acabó de
+? En la ＿＿ del banco había como cincuenta personas. | fila | ventanilla de;caseta;glorieta
+? El ＿＿ de la película es muy complicado; no entendí nada. | argumento | escenario;estreno;personaje
+? Necesito una ＿＿ para que la empresa me pague el gasto. | factura | ganga;quincena;mensualidad
+? Me da mucha ＿＿ hablar en público; siempre me pongo rojo. | pena | ilusión;confianza;esperanza
+? Los vecinos ＿＿ el robo a la policía. | denunciaron | detuvieron;asaltaron;amenazaron
+? Si compras en línea, revisa que el ＿＿ sea gratis. | envío | reembolso de;pedido de;repartidor
+? No ＿＿ el agua; cierra la llave mientras te lavas los dientes. | desperdicies | ahorres;reutilices;contamines de
+? Se me ＿＿ unos tacos al pastor; ¿vamos? | antojaron | apetecieron de;gustaron de;hambrearon
+? Llevo dos horas ＿＿ en el tráfico. | atorado | ponchado;estacionado;frenado
+? Pásame el ＿＿ para apretar este tornillo. | desarmador | martillo;clavo;trapeador
+? ¿Me das un ＿＿ a la estación? Es que ya no hay camiones. | aventón | boleto de;pesero de;atajo
+
+# part: reading-match
+@ A. Clases de salsa y cumbia para principiantes. Martes y jueves de 8 a 9 de la noche. No necesitas pareja. / B. Taller de fotografía con celular. Aprende a tomar mejores fotos en un solo sábado. Trae tu teléfono con batería llena. / C. Club de lectura en la biblioteca municipal. Nos reunimos el primer domingo de cada mes para platicar sobre una novela. Gratis. / D. Curso intensivo de inglés para el trabajo: entrevistas, correos y juntas. Lunes a viernes de 7 a 8 de la mañana. / E. Yoga para adultos mayores. Clases suaves, en silla, para mejorar el equilibrio. Miércoles a las 10 de la mañana. / F. Cocina vegetariana mexicana: aprende a preparar mole, tamales y pozole sin carne. Cuatro sábados. / G. Grupo de caminata: cada domingo recorremos un cerro diferente cerca de la ciudad. Trae agua y zapatos cómodos. / H. Asesorías de matemáticas para estudiantes de secundaria y prepa. En línea, en el horario que elijas.
+? Doña Carmen tiene setenta y tres años y su doctor le dijo que necesita hacer ejercicio, pero sin esfuerzo. | E | G;A;F
+? Luis es vegetariano y extraña la comida de su abuela, que siempre llevaba carne. | F | C;E;B
+? Sofía tiene una entrevista de trabajo en una empresa estadounidense dentro de un mes. | D | H;B;C
+? Mateo quiere conocer gente y salir a la naturaleza los fines de semana. | G | A;C;F
+? A Paola le encanta leer, pero le gustaría comentar los libros con otras personas. | C | H;D;B
+? Raúl quiere aprender a bailar para la boda de su hermana, pero no tiene con quién practicar. | A | E;G;F
+
+@ A. Departamento amueblado en renta por semanas, ideal para estudiantes de intercambio. Cerca de la universidad. / B. Guardería con horario extendido, de 7 de la mañana a 8 de la noche. Aceptamos bebés desde los cuarenta y cinco días. / C. Mudanzas Express: hacemos tu mudanza en un día, con cajas y empaque incluidos. / D. Clínica veterinaria abierta las veinticuatro horas. Urgencias, vacunas y estética canina. / E. Plomería y electricidad a domicilio. Presupuesto sin costo. Atendemos el mismo día. / F. Escuela de manejo: aprende a manejar en diez clases y te ayudamos a tramitar tu licencia. / G. Lavandería con servicio a domicilio: recogemos tu ropa y te la regresamos limpia y doblada en veinticuatro horas. / H. Taller de computadoras: reparamos laptops y celulares. Recuperamos archivos borrados.
+? A Jimena se le cayó el celular al agua y tiene ahí todas las fotos de su hija. | H | E;G;D
+? Marcos cambió de trabajo y no tiene tiempo para lavar su ropa. | G | C;B;A
+? Ana y Pedro trabajan hasta tarde y buscan a alguien que cuide a su bebé de cuatro meses. | B | D;A;F
+? Una estudiante francesa va a vivir tres meses en Puebla. | A | C;G;B
+? En casa de Rubén hay una fuga de agua en la cocina. | E | H;C;D
+? El perro de Silvia se enfermó a las dos de la mañana. | D | B;E;G
+
+# part: reading-long
+@ Mi vida en un pueblo de la sierra / Cuando terminé la carrera de Medicina, me tocó hacer mi servicio social en un pueblo de la Sierra Norte de Puebla. Yo nunca había vivido fuera de la ciudad y, la verdad, al principio tenía miedo. El pueblo tenía unos mil quinientos habitantes, no había señal de celular y el camión a la ciudad pasaba solo dos veces al día. / El centro de salud era una casa pequeña con dos cuartos. Yo era la única doctora, y una enfermera del pueblo, doña Rosa, me ayudaba. Ella hablaba náhuatl y español, y sin ella no habría podido entender a muchos de mis pacientes, sobre todo a las personas mayores. / Lo más difícil fueron las emergencias. Una noche llegó un niño con una herida grave en la pierna. No teníamos ambulancia, así que un vecino nos llevó en su camioneta al hospital más cercano, a dos horas de camino. El niño se salvó, y su familia me regaló una gallina como agradecimiento. / Con el tiempo, aprendí mucho más que medicina. Aprendí a escuchar, a tener paciencia y a pedir ayuda. Los vecinos me invitaban a sus fiestas y me enseñaron a hacer tortillas a mano. / Cuando terminó mi año de servicio, lloré al despedirme. Hoy trabajo en un hospital de la Ciudad de México, pero cada diciembre regreso al pueblo a visitar a doña Rosa.
+? ¿Cómo se sentía la autora al llegar al pueblo? | Tenía miedo porque nunca había vivido en el campo. | Estaba feliz porque conocía el pueblo.;Estaba aburrida porque no había trabajo.;Estaba enojada porque no quería ir.
+? ¿Por qué era importante doña Rosa? | Porque le ayudaba a comunicarse con los pacientes. | Porque era la directora del centro de salud.;Porque manejaba la ambulancia.;Porque era doctora también.
+? ¿Cómo llevaron al niño al hospital? | En la camioneta de un vecino. | En ambulancia.;En el camión.;En helicóptero.
+? ¿Qué recibió la doctora de la familia del niño? | Una gallina. | Dinero.;Una carta.;Tortillas hechas a mano.
+? Según el texto, ¿qué aprendió la autora en el pueblo? | A escuchar y a ser paciente. | A hablar náhuatl perfectamente.;A manejar en la sierra.;A operar sin ayuda.
+? ¿Qué hace la autora ahora? | Trabaja en la capital y visita el pueblo cada año. | Vive en el pueblo con doña Rosa.;Es enfermera en Puebla.;Dejó la medicina.
+
+@ Los mercados de México, mucho más que un lugar para comprar / En casi todas las ciudades de México hay un mercado público: un edificio grande, lleno de puestos donde se vende de todo, desde frutas y verduras hasta ropa, juguetes y flores. Aunque cada vez más gente compra en supermercados o en internet, los mercados siguen siendo el corazón de muchos barrios. / Una de sus ventajas es el precio: la fruta y la verdura suelen ser más baratas y más frescas que en el súper, porque muchas veces vienen directamente del campo. Pero lo que más valoran los clientes es el trato. "Aquí la marchanta ya sabe lo que me gusta y me aparta los mejores aguacates", cuenta Leticia, que compra en el mercado de Coyoacán desde hace veinte años. / Los mercados también son lugares para comer. En las fondas se puede desayunar un plato de chilaquiles o comer una comida corrida, con sopa, guisado y agua de sabor, por mucho menos dinero que en un restaurante. / Sin embargo, los mercados tienen problemas. Muchos edificios son viejos y necesitan reparaciones, y algunos locatarios dicen que venden la mitad que hace diez años. Por eso, varios mercados han empezado a vender por WhatsApp y a ofrecer entregas a domicilio. / "El mercado no va a desaparecer", dice don Ernesto, que vende quesos desde hace cuarenta años. "Pero tenemos que cambiar con los tiempos".
+? Según el texto, ¿qué se vende en los mercados? | Muchas cosas diferentes, no solo comida. | Solo frutas y verduras.;Solo comida preparada.;Productos importados.
+? ¿Por qué la fruta es más barata en el mercado? | Porque muchas veces llega directo del campo. | Porque es de menor calidad.;Porque el gobierno paga una parte.;Porque se vende por internet.
+? ¿Qué es lo que más le gusta a Leticia del mercado? | Que la conocen y la atienden bien. | Que está cerca de su casa.;Que puede pagar con tarjeta.;Que hay estacionamiento.
+? ¿Qué es una comida corrida, según el texto? | Un menú barato con varios platos. | Comida para llevar.;Un plato de chilaquiles.;Una comida en un restaurante caro.
+? ¿Qué problema tienen algunos locatarios? | Venden menos que antes. | No tienen clientes jóvenes.;No pueden vender quesos.;Pagan rentas muy altas.
+? ¿Qué están haciendo algunos mercados para mejorar? | Vender por mensaje y entregar a domicilio. | Cerrar los fines de semana.;Construir supermercados.;Bajar todos los precios.
+
+# part: reading-four
+@ A. Valeria: Yo trabajo en una oficina y llevo seis meses yendo en bicicleta. Al principio me daba miedo el tráfico, pero ahora hay ciclovía en casi todo mi camino. Llego en veinte minutos y ya no gasto en gasolina. Lo único malo es que en temporada de lluvias a veces llego empapada. / B. Gerardo: Yo intenté ir al trabajo en bici, pero vivo muy lejos, a casi veinte kilómetros. Llegaba tan cansado que no podía concentrarme. Ahora uso el metro y la bici solo los domingos, para pasear con mis hijos en el Paseo de la Reforma. / C. Itzel: Yo no sé andar en bicicleta. De niña nunca aprendí, y ahora me da pena. Uso el camión para todo. Tengo una amiga que quiere enseñarme este verano; a lo mejor me animo. / D. Héctor: Tengo una tienda de bicicletas desde hace quince años. Desde que construyeron las ciclovías, vendo el doble. Lo que más me piden ahora son bicis eléctricas, sobre todo personas mayores que quieren moverse sin cansarse.
+? ¿Quién dice que la lluvia es un problema? | Valeria | Gerardo;Itzel;Héctor
+? ¿Quién usa la bicicleta para divertirse con su familia? | Gerardo | Valeria;Itzel;Héctor
+? ¿Quién siente vergüenza? | Itzel | Valeria;Gerardo;Héctor
+? ¿Quién habla de lo que prefieren las personas mayores? | Héctor | Valeria;Gerardo;Itzel
+? ¿Quién dice que ahorra dinero? | Valeria | Gerardo;Itzel;Héctor
+? ¿Quién dejó de ir en bicicleta al trabajo? | Gerardo | Valeria;Itzel;Héctor
+
+@ A. Natalia: Mi mejor experiencia fue un intercambio en Canadá cuando tenía diecisiete años. Viví con una familia que no hablaba nada de español, así que tuve que aprender inglés a la fuerza. Todavía hablo con ellos cada mes. / B. Emilio: Yo nunca he salido de México y no me hace falta. Hay tantos lugares increíbles aquí que no me alcanzaría la vida para conocerlos. Este año fui a Chiapas y a Sonora, y el próximo quiero ir a Baja California. / C. Daniela: Viajar sola me cambió la vida. Hace dos años me fui un mes a Sudamérica con una mochila. Mi mamá estaba preocupadísima, pero todo salió bien. Aprendí a confiar en mí misma. / D. Joaquín: A mí no me gusta viajar. Me mareo en los aviones y en los camiones, y extraño mi casa desde el primer día. Prefiero que mis amigos me cuenten sus viajes y me enseñen las fotos.
+? ¿Quién aprendió otro idioma viviendo con una familia? | Natalia | Emilio;Daniela;Joaquín
+? ¿Quién prefiere viajar por su propio país? | Emilio | Natalia;Daniela;Joaquín
+? ¿Quién se siente mal cuando viaja? | Joaquín | Natalia;Emilio;Daniela
+? ¿Quién dice que alguien de su familia estaba preocupado? | Daniela | Natalia;Emilio;Joaquín
+? ¿Quién todavía tiene contacto con las personas que conoció? | Natalia | Emilio;Daniela;Joaquín
+? ¿Quién ganó confianza en sí mismo gracias a un viaje? | Daniela | Natalia;Emilio;Joaquín
+
+# part: reading-fragments
+@ Querida Sofía: / ¡Por fin tengo tiempo de escribirte! 【1】 Como sabes, el mes pasado empecé a trabajar en una agencia de publicidad en Guadalajara. Al principio estaba muy nerviosa, 【2】 Mis compañeros son muy amables y mi jefa me explica todo con paciencia. / Lo más difícil ha sido encontrar dónde vivir. 【3】 Al final encontré un cuarto en la casa de una señora muy simpática, doña Tere, que cocina delicioso. 【4】 / Los fines de semana salgo a conocer la ciudad. El domingo pasado fui a Tlaquepaque 【5】 ¡Te encantaría! / ¿Cuándo vienes a visitarme? 【6】 Escríbeme pronto. / Un abrazo, / Carla
+? 【1】 | Estas semanas han sido una locura. | Nunca me ha gustado escribir cartas.;Ya no tengo trabajo.;Te escribo desde Monterrey.
+? 【2】 | pero ahora ya me siento como en casa. | porque no conocía a nadie en el trabajo y nunca me hablaron.;así que renuncié a la semana.;y por eso me regresé a mi ciudad.
+? 【3】 | Los departamentos cerca del trabajo son carísimos. | Mi jefa me prestó su casa.;Vivo en un hotel de cinco estrellas.;Ya tenía casa antes de llegar.
+? 【4】 | Ya subí como dos kilos, ¡ja, ja! | Nunca come en casa.;No me deja usar la cocina.;Por eso como siempre en la calle.
+? 【5】 | y compré unas artesanías preciosas. | y nunca encontré el lugar.;pero estaba todo cerrado.;y me perdí toda la tarde sin ver nada.
+? 【6】 | Doña Tere dice que puedes quedarte con nosotras. | No tengo lugar para ti.;No me gusta recibir visitas.;Yo voy a México el lunes.
+
+@ ¿Por qué cada vez más jóvenes mexicanos crían gallinas? / En los últimos años, muchas familias de las ciudades han empezado a tener gallinas en el patio o en la azotea. 【1】 Para algunos, es una forma de comer de manera más sana; para otros, una manera de ahorrar. / Tener gallinas no es tan difícil como parece. 【2】 Además, comen restos de verduras, cáscaras de fruta y tortillas duras, 【3】 / Sin embargo, hay que tomar en cuenta algunas cosas. 【4】 Por eso, antes de comprarlas, conviene hablar con los vecinos. También es importante revisar las reglas del municipio, 【5】 / Los que ya tienen gallinas dicen que vale la pena. "Mis hijos aprendieron de dónde viene la comida", cuenta Mariana, que vive en Toluca. 【6】
+? 【1】 | La razón principal es tener huevos frescos todos los días. | Las gallinas son mascotas muy caras.;Nadie sabe por qué lo hacen.;Las venden en el súper.
+? 【2】 | Solo necesitan un espacio pequeño, agua y comida. | Necesitan un veterinario cada semana.;Hay que tener un rancho grande.;Comen solo comida importada.
+? 【3】 | así que también ayudan a reducir la basura. | por eso hay que comprarles comida especial.;y por eso se enferman mucho.;lo que las hace muy caras.
+? 【4】 | Las gallinas pueden hacer ruido y oler mal si no se limpia su espacio. | Las gallinas no ponen huevos en la ciudad.;Es ilegal tener animales en México.;Las gallinas viven solo un mes.
+? 【5】 | porque en algunas ciudades no está permitido tener animales de granja. | porque el municipio regala gallinas.;que siempre obligan a tener diez gallinas.;aunque no hay ninguna regla.
+? 【6】 | "Y los huevos saben mucho mejor que los del súper". | "Pero ya no queremos más gallinas".;"Los vecinos se quejan todos los días".;"Por eso las vendimos".
+
+# part: reading-gaps
+@ Hola, Andrés: / Te escribo para contarte que ya 【1】 el examen de manejo. ¡Por fin tengo licencia! La verdad, estaba muy nervioso, porque la primera vez reprobé. Esta vez practiqué mucho con mi papá, 【2】 tiene mucha paciencia. / El día del examen, el instructor me pidió que 【3】 en reversa, y lo hice perfecto. Cuando me dijo que había aprobado, casi me pongo a llorar. / Ahora quiero que 【4】 un viaje juntos en carretera. ¿Qué te parece si vamos a Valle de Bravo el próximo puente? Si tú 【5】 la comida, yo pongo la gasolina. / Avísame en 【6】 puedas. / Saludos, / Toño
+? 【1】 | aprobé | aprobaba;apruebe;aprobara
+? 【2】 | que | quien de;cual;lo que
+? 【3】 | me estacionara | me estaciono;me estacioné;estacionándome
+? 【4】 | hagamos | hacemos;haremos;hicimos
+? 【5】 | llevas | lleves;llevaras;llevarías
+? 【6】 | cuanto | cuando que;como;tanto
+
+@ Estimados vecinos: / Les escribimos para informarles que la junta de vecinos del próximo sábado 【1】 en el patio del edificio a las diez de la mañana. Es muy importante que 【2】 al menos una persona de cada departamento, ya que vamos a decidir cómo pagar la reparación del elevador. / Como ustedes saben, el elevador lleva un mes descompuesto, 【3】 afecta sobre todo a las personas mayores. El técnico nos dio un presupuesto de cuarenta mil pesos. 【4】 dividimos el costo entre los veinte departamentos, cada uno tendría que pagar dos mil pesos. / Si no puede asistir, le pedimos que nos 【5】 un correo con su opinión antes del viernes. / Agradecemos 【6】 su atención. / La administración
+? 【1】 | será | estará;sea;haya
+? 【2】 | asista | asiste;asistir;asistió
+? 【3】 | lo que | que lo;el que;cual
+? 【4】 | Si | Cuando que;Aunque si;Como si
+? 【5】 | mande | manda;mandar;mandó
+? 【6】 | de antemano | por antes;en antemano;de anterior

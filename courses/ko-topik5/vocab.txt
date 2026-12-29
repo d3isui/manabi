@@ -1,0 +1,1087 @@
+# Korean TOPIK 5 vocabulary. Format: docs/AUTHORING.md ("Alphabetic languages") and docs/KOREAN.md.
+# id | word | meaning; meaning | pos | note (optional)
+# = example sentence with the [[word]] marked | English
+# Words from chapters 1 to 4 are not repeated. Examples use the polite 해요 style
+# (news items the formal style) and the grammar of chapters 1 to 5.
+
+# gongjeok | Public life
+
+## gongjeok-1 | Elections and government
+seongeo | 선거 | election | n
+= 다음 달에 지방 [[선거]]가 열린다. | Local elections will be held next month.
+tupyo | 투표 | vote; voting | n | 투표하다: to vote.
+= 만 십팔 세 이상이면 누구나 [[투표]]할 수 있다. | Anyone aged eighteen or over can vote.
+tupyoyul | 투표율 | turnout | n
+= 이번 선거는 [[투표율]]이 높았다. | Turnout was high in this election.
+hubo | 후보 | candidate | n
+= 두 [[후보]]가 텔레비전 토론에 나왔다. | The two candidates appeared in a TV debate.
+dangseondoeda | 당선되다 | to be elected | v
+= 그는 시장으로 [[당선되었다]]. | He was elected mayor.
+gongyak | 공약 | (election) pledge | n
+= 후보들은 다양한 [[공약]]을 내놓았다. | The candidates put forward various pledges.
+gukhoe | 국회 | the National Assembly | n
+= 그 법안은 [[국회]]를 통과했다. | The bill passed the National Assembly.
+beopan | 법안 | bill (proposed law) | n
+= 새 [[법안]]에 대한 논의가 계속되고 있다. | Debate on the new bill continues.
+beopryul | 법률 | legislation; law | n
+= 이 문제는 [[법률]]로 정해져 있다. | This matter is set down in law.
+gaejeonghada | 개정하다 | to amend; to revise (a law) | v
+= 정부는 교통 법규를 [[개정했다]]. | The government revised the traffic regulations.
+haengjeong | 행정 | administration | n
+= 주민센터에서는 다양한 [[행정]] 서비스를 제공한다. | Community centres provide various administrative services.
+yesan | 예산 | budget | n
+= 올해 교육 [[예산]]이 늘었다. | This year's education budget has grown.
+jaejeong | 재정 | finances (public) | n
+= 시의 [[재정]] 상황이 어렵다. | The city's finances are in a difficult state.
+gonggong-gigwan | 공공 기관 | public institution | n
+= [[공공 기관]]은 주말에 문을 닫는다. | Public institutions close at weekends.
+jibang-jachi | 지방 자치 | local self-government | n
+= [[지방 자치]] 제도로 지역의 일은 지역에서 결정한다. | Under local self-government, regions decide their own affairs.
+jijache | 지자체 | local government | n | Short for 지방 자치 단체.
+= 많은 [[지자체]]가 출산 지원금을 주고 있다. | Many local governments give childbirth grants.
+gukga | 국가 | nation; state | n
+= 교육은 [[국가]]의 미래를 좌우한다. | Education shapes the future of a nation.
+gukje | 국제 | international | n
+= [[국제]] 사회가 함께 기후 문제를 해결해야 한다. | The international community must tackle climate change together.
+oegyo | 외교 | diplomacy | n
+= 두 나라는 [[외교]] 관계를 맺었다. | The two countries established diplomatic relations.
+hyeopjeong | 협정 | accord; agreement | n
+= 두 나라가 무역 [[협정]]을 맺었다. | The two countries signed a trade agreement.
+daepyo | 대표 | representative | n | 대표하다: to represent.
+= 그는 회사를 [[대표]]해서 회의에 참석했다. | He attended the meeting on behalf of the company.
+jidoja | 지도자 | leader | n
+= 좋은 [[지도자]]는 다른 사람의 의견을 잘 듣는다. | A good leader listens well to others.
+gwonhan | 권한 | authority; power | n
+= 그 일은 제 [[권한]] 밖이에요. | That's outside my authority.
+gongjeonghada | 공정하다 | to be fair | adj
+= 시험은 [[공정하게]] 진행되어야 한다. | Exams must be run fairly.
+tumyeonghada | 투명하다 | to be transparent | adj
+= 예산 사용을 [[투명하게]] 공개해야 한다. | Budget spending should be disclosed transparently.
+simin-danche | 시민 단체 | civic group; NGO | n
+= [[시민 단체]]들이 환경 보호 운동을 벌였다. | Civic groups ran an environmental campaign.
+kaempein | 캠페인 | campaign | n
+= 학교에서 금연 [[캠페인]]을 했다. | The school ran an anti-smoking campaign.
+seomyeong-undong | 서명 운동 | petition drive | n
+= 주민들이 공원을 지키기 위해 [[서명 운동]]을 했다. | Residents gathered signatures to save the park.
+minwon | 민원 | (citizen's) complaint; petition | n
+= 소음 때문에 구청에 [[민원]]을 넣었다. | I filed a complaint with the district office about the noise.
+
+# gyeongje5 | The economy
+
+## gyeongje5-1 | Markets and work
+sijang-gyeongje | 시장 경제 | market economy | n
+= [[시장 경제]]에서는 수요와 공급이 가격을 결정한다. | In a market economy, supply and demand set prices.
+suyo | 수요 | demand | n
+= 여름에는 에어컨 [[수요]]가 늘어난다. | Demand for air conditioners rises in summer.
+gonggeup | 공급 | supply | n
+= 채소 [[공급]]이 줄어서 값이 올랐다. | Vegetable prices rose because supply fell.
+muyeok | 무역 | trade | n
+= 한국은 [[무역]]에 의존하는 나라이다. | Korea is a trade-dependent country.
+suchul | 수출 | export | n | 수출하다.
+= 반도체 [[수출]]이 크게 늘었다. | Semiconductor exports rose sharply.
+suippum | 수입품 | imported goods | n
+= [[수입품]]은 국내 제품보다 비싼 편이다. | Imports tend to be more expensive than domestic products.
+seongjangryul | 성장률 | growth rate | n
+= 올해 경제 [[성장률]]은 이 퍼센트로 예상된다. | This year's growth rate is forecast at two per cent.
+chimche | 침체 | slump; stagnation | n | 경기 침체: recession.
+= 경기 [[침체]]로 소비가 줄었다. | Spending fell because of the economic slump.
+hoebok | 회복 | recovery | n
+= 경제가 [[회복]]되려면 시간이 걸린다. | It will take time for the economy to recover.
+gieop | 기업 | enterprise; company | n
+= 이 [[기업]]은 직원 복지가 좋기로 유명하다. | This company is known for good staff benefits.
+daegieop | 대기업 | large corporation | n
+= 많은 청년들이 [[대기업]]에 취업하고 싶어 한다. | Many young people want to work for a large company.
+jungsogieop | 중소기업 | small and medium-sized business | n
+= [[중소기업]]은 인재를 구하기가 어렵다. | Small businesses find it hard to recruit talent.
+goyong | 고용 | employment | n | 고용하다: to employ.
+= 정부는 청년 [[고용]]을 늘리기 위해 노력하고 있다. | The government is working to increase youth employment.
+haego | 해고 | dismissal; layoff | n | 해고하다 / 해고되다.
+= 회사가 어려워져서 직원들이 [[해고]]됐다. | The company got into trouble and staff were laid off.
+imgeum | 임금 | wages | n
+= [[임금]]이 물가를 따라가지 못하고 있다. | Wages aren't keeping up with prices.
+choejeoimgeum | 최저임금 | minimum wage | n
+= 내년 [[최저임금]]이 결정되었다. | Next year's minimum wage has been set.
+nodong | 노동 | labour; work | n | 노동자: worker.
+= 장시간 [[노동]]은 건강에 해롭다. | Long working hours are bad for your health.
+geunroja | 근로자 | worker; employee | n
+= 모든 [[근로자]]는 휴가를 쓸 권리가 있다. | All workers have the right to take leave.
+bijeonggyujik | 비정규직 | non-regular (temporary) worker | n | 정규직: permanent staff.
+= [[비정규직]]을 정규직으로 바꾸는 회사가 늘었다. | More companies are converting temporary staff to permanent.
+jeonggyujik | 정규직 | permanent position | n
+= 드디어 [[정규직]]이 되었어요. | I've finally got a permanent position.
+nohu-daebi | 노후 대비 | preparing for retirement | n
+= [[노후 대비]]를 위해 연금에 가입했다. | I joined a pension scheme to prepare for retirement.
+yeongeum | 연금 | pension | n
+= 할아버지는 [[연금]]을 받으며 생활하신다. | Grandfather lives on his pension.
+sobija-mulga | 소비자 물가 | consumer prices | n
+= [[소비자 물가]]가 작년보다 삼 퍼센트 올랐다. | Consumer prices are up three per cent on last year.
+gagye | 가계 | household finances | n | 가계 부채: household debt.
+= 금리가 오르면서 [[가계]] 부담이 커졌다. | Household burdens have grown as interest rates rose.
+buchae | 부채 | debt (formal) | n
+= 국가 [[부채]]가 늘고 있다. | National debt is growing.
+jasan | 자산 | assets | n
+= 집은 많은 사람들의 가장 큰 [[자산]]이다. | A home is most people's largest asset.
+gyeongjejeok-yeoyu | 경제적 여유 | financial breathing room | n
+= [[경제적 여유]]가 생기면 여행을 가고 싶다. | When I have some money to spare, I want to travel.
+sosanggongin | 소상공인 | small business owner | n
+= 정부가 [[소상공인]]에게 지원금을 주기로 했다. | The government decided to give grants to small business owners.
+yutong | 유통 | distribution | n
+= 온라인 [[유통]]이 크게 성장했다. | Online distribution has grown enormously.
+dokjeom | 독점 | monopoly | n
+= 한 회사가 시장을 [[독점]]하면 가격이 오르기 쉽다. | When one company monopolises a market, prices tend to rise.
+
+# sahoe5 | Social issues
+
+## sahoe5-1 | Gaps and change
+yanggeukhwa | 양극화 | polarisation | n
+= 소득 [[양극화]]가 심해지고 있다. | Income polarisation is getting worse.
+bulpyeongdeung | 불평등 | inequality | n
+= 교육 [[불평등]]을 줄이기 위한 정책이 필요하다. | We need policies to reduce educational inequality.
+gyeokcha | 격차 | gap; disparity | n
+= 도시와 농촌의 소득 [[격차]]가 크다. | There's a big income gap between town and country.
+bingon | 빈곤 | poverty | n
+= 노인 [[빈곤]] 문제가 심각하다. | Poverty among the elderly is a serious problem.
+jugeo | 주거 | housing; residence | n
+= 청년들의 [[주거]] 문제를 해결해야 한다. | Young people's housing problems need solving.
+chulsanyul | 출산율 | birth rate | n
+= 한국의 [[출산율]]은 세계에서 가장 낮은 수준이다. | Korea's birth rate is among the lowest in the world.
+ingu-jeolbyeok | 인구 절벽 | population cliff | n
+= 많은 전문가들이 [[인구 절벽]]을 걱정한다. | Many experts worry about a population cliff.
+ijumin | 이주민 | migrant | n
+= [[이주민]]이 늘면서 사회가 다양해지고 있다. | Society is becoming more diverse as migrants increase.
+oegukin-geunroja | 외국인 근로자 | foreign worker | n
+= 농촌에서는 [[외국인 근로자]]가 큰 역할을 한다. | Foreign workers play a big role in rural areas.
+sahoe-anjeonmang | 사회 안전망 | social safety net | n
+= 실업자를 위한 [[사회 안전망]]을 강화해야 한다. | The safety net for the unemployed must be strengthened.
+gorip | 고립 | isolation | n
+= 혼자 사는 노인들의 사회적 [[고립]]이 문제가 되고 있다. | The social isolation of older people living alone is becoming a problem.
+sedae-galdeung | 세대 갈등 | generational conflict | n
+= [[세대 갈등]]을 줄이려면 서로 이해하려는 노력이 필요하다. | Reducing generational conflict takes efforts to understand each other.
+insik | 인식 | awareness; perception | n
+= 환경에 대한 사람들의 [[인식]]이 바뀌었다. | People's awareness of the environment has changed.
+gachigwan | 가치관 | values | n
+= 세대마다 [[가치관]]이 다르다. | Each generation has different values.
+dayangseong | 다양성 | diversity | n
+= 사회의 [[다양성]]을 존중해야 한다. | We must respect diversity in society.
+poyong | 포용 | inclusion; tolerance | n
+= 다문화 사회에는 [[포용]]의 자세가 필요하다. | A multicultural society needs an inclusive attitude.
+pyeonui | 편의 | amenities; convenience | n | 편의 시설.
+= 장애인을 위한 [[편의]] 시설이 부족하다. | There aren't enough facilities for disabled people.
+jangaein | 장애인 | disabled person | n
+= 모든 건물에 [[장애인]]을 위한 엘리베이터가 있어야 한다. | Every building should have a lift for disabled people.
+sagakjidae | 사각지대 | blind spot; gap (in coverage) | n
+= 복지의 [[사각지대]]에 있는 사람들을 찾아야 한다. | We must find people who fall through the gaps in welfare.
+gongjeongseong | 공정성 | fairness | n
+= 입시의 [[공정성]]이 논란이 되었다. | The fairness of university admissions became controversial.
+gihoeui-pyeongdeung | 기회의 평등 | equal opportunity | n
+= [[기회의 평등]]은 모든 사회의 기본이다. | Equal opportunity is the basis of every society.
+goryeong-sahoe | 고령 사회 | aged society | n
+= 한국은 이미 [[고령 사회]]에 들어섰다. | Korea has already become an aged society.
+jeosodeukcheung | 저소득층 | low-income group | n
+= 정부는 [[저소득층]]에 생활비를 지원한다. | The government provides living support to low-income households.
+chwiyak-gyecheung | 취약 계층 | vulnerable groups | n
+= 폭염은 [[취약 계층]]에게 더 큰 피해를 준다. | Heatwaves hit vulnerable groups hardest.
+gongdong-yuka | 공동 육아 | shared childcare | n
+= 이웃끼리 [[공동 육아]]를 하는 마을이 생겼다. | There are now villages where neighbours share childcare.
+dolbom | 돌봄 | care | n
+= 아이와 노인을 위한 [[돌봄]] 서비스가 늘고 있다. | Care services for children and the elderly are expanding.
+jawon-bongsa | 자원 봉사 | volunteer work | n
+= [[자원 봉사]]를 통해 보람을 느낀다. | I find volunteer work rewarding.
+giyeo | 기여 | contribution | n
+= 그는 지역 사회에 큰 [[기여]]를 했다. | He made a big contribution to the local community.
+yeondae | 연대 | solidarity | n
+= 어려울 때일수록 사회적 [[연대]]가 필요하다. | Social solidarity matters most in hard times.
+gongik | 공익 | public interest | n
+= 이 광고는 [[공익]]을 위해 만들어졌다. | This advert was made in the public interest.
+
+# gwahak5 | Science
+
+## gwahak5-1 | Life and matter
+saengmyeong | 생명 | life (being alive) | n
+= 물은 [[생명]]에 꼭 필요하다. | Water is essential to life.
+saengmul | 생물 | living thing; biology | n
+= 바다에는 수많은 [[생물]]이 산다. | Countless living things live in the sea.
+sepo | 세포 | cell | n
+= 우리 몸은 수많은 [[세포]]로 이루어져 있다. | Our bodies are made up of countless cells.
+yujeonja | 유전자 | gene | n
+= 키는 [[유전자]]의 영향을 많이 받는다. | Height is strongly influenced by genes.
+yujeon | 유전 | heredity; inheritance | n | 유전되다.
+= 이 병은 [[유전]]이 될 수 있다. | This illness can be inherited.
+jinhwa | 진화 | evolution | n
+= 인간은 오랜 시간 동안 [[진화]]해 왔다. | Humans have evolved over a long time.
+muljil | 물질 | substance; matter | n
+= 이 [[물질]]은 몸에 해롭다. | This substance is harmful to the body.
+seongbun | 성분 | ingredient; component | n
+= 화장품을 살 때 [[성분]]을 확인하세요. | Check the ingredients when you buy cosmetics.
+hwahak | 화학 | chemistry | n
+= [[화학]] 제품은 조심해서 사용해야 한다. | Chemical products must be used with care.
+mulri | 물리 | physics | n
+= 형은 대학에서 [[물리]]를 전공했다. | My brother studied physics at university.
+iron | 이론 | theory | n
+= [[이론]]과 실제는 다를 때가 많다. | Theory and practice often differ.
+gaseol | 가설 | hypothesis | n
+= 실험을 통해 [[가설]]을 확인했다. | The hypothesis was confirmed by experiment.
+wonri | 원리 | principle | n
+= 비행기가 나는 [[원리]]를 설명해 주세요. | Please explain the principle of how planes fly.
+gwanchal | 관찰 | observation | n | 관찰하다.
+= 아이들은 곤충을 [[관찰]]하는 것을 좋아한다. | Children love watching insects.
+cheukjeonghada | 측정하다 | to measure (scientifically) | v
+= 미세먼지 농도를 매시간 [[측정한다]]. | Fine dust levels are measured every hour.
+nongdo | 농도 | concentration (of a substance) | n
+= 오늘은 미세먼지 [[농도]]가 높다. | Fine dust levels are high today.
+balgyeon | 발견 | discovery | n | 발견하다.
+= 새로운 별의 [[발견]]이 화제가 되었다. | The discovery of a new star made headlines.
+gaebal | 개발 | development (of something new) | n
+= 새로운 약의 [[개발]]에는 오랜 시간이 걸린다. | Developing a new drug takes a long time.
+seonggwareul-geoduda | 성과를 거두다 | to achieve results | exp
+= 연구팀은 큰 [[성과를 거두었다]]. | The research team achieved great results.
+gwahakja | 과학자 | scientist | n
+= 어렸을 때 꿈은 [[과학자]]였어요. | My childhood dream was to be a scientist.
+hakja | 학자 | scholar | n
+= 많은 [[학자]]들이 이 문제를 연구하고 있다. | Many scholars are researching this problem.
+bunseok | 분석 | analysis | n
+= 자료 [[분석]] 결과가 나왔다. | The results of the data analysis are out.
+tonggyejeok | 통계적 | statistical | n
+= [[통계적]]으로 의미 있는 차이가 있었다. | There was a statistically significant difference.
+pyobon | 표본 | sample | n
+= 이번 조사의 [[표본]]은 천 명이었다. | The survey sample was a thousand people.
+hyoneung | 효능 | efficacy; effect | n
+= 이 차는 감기에 [[효능]]이 있다고 한다. | This tea is said to be effective against colds.
+myeonyeok | 면역 | immunity (the immune system) | n
+= [[면역]] 체계가 약해지면 병에 걸리기 쉽다. | When the immune system weakens, you get ill easily.
+noe | 뇌 | brain | n
+= 잠은 [[뇌]] 건강에 중요하다. | Sleep is important for brain health.
+singyeong | 신경 | nerve | n
+= 손가락 [[신경]]을 다쳤다. | I injured a nerve in my finger.
+horeumon | 호르몬 | hormone | n
+= 스트레스를 받으면 몸에서 [[호르몬]]이 나온다. | Stress makes the body release hormones.
+sumyeong | 수명 | lifespan | n
+= 평균 [[수명]]이 계속 늘고 있다. | Average life expectancy keeps rising.
+
+# jisokganeung | Sustainability
+
+## jisokganeung-1 | A sustainable future
+jisok-ganeunghada | 지속 가능하다 | to be sustainable | adj
+= [[지속 가능한]] 발전을 위해 모두가 노력해야 한다. | Everyone must work towards sustainable development.
+tanso-jungrip | 탄소 중립 | carbon neutrality | n
+= 정부는 이천오십 년까지 [[탄소 중립]]을 목표로 하고 있다. | The government is aiming for carbon neutrality by 2050.
+jaesaeng-eneoji | 재생 에너지 | renewable energy | n
+= 바람과 햇빛 같은 [[재생 에너지]]를 늘려야 한다. | We need more renewable energy, such as wind and solar.
+hwaseok-yeonryo | 화석 연료 | fossil fuel | n
+= [[화석 연료]]를 태우면 온실가스가 나온다. | Burning fossil fuels releases greenhouse gases.
+onsilgaseu | 온실가스 | greenhouse gas | n
+= [[온실가스]]를 줄이는 것이 시급하다. | Cutting greenhouse gases is urgent.
+saengmul-dayangseong | 생물 다양성 | biodiversity | n
+= 숲이 사라지면서 [[생물 다양성]]이 줄어들고 있다. | Biodiversity is shrinking as forests disappear.
+seosikji | 서식지 | habitat | n
+= 개발로 많은 동물들이 [[서식지]]를 잃었다. | Many animals lost their habitats to development.
+gaeche-su | 개체 수 | population (of a species) | n
+= 꿀벌의 [[개체 수]]가 크게 줄었다. | The bee population has fallen sharply.
+sunhwan | 순환 | cycle; circulation | n
+= 자원 [[순환]]을 위해 재활용이 중요하다. | Recycling is important for resource circulation.
+sobiryang | 소비량 | amount consumed | n
+= 여름철 전기 [[소비량]]이 크게 늘었다. | Electricity use rose sharply in summer.
+baechulryang | 배출량 | emissions | n
+= 탄소 [[배출량]]을 줄이기 위한 정책이 시행된다. | Policies to cut carbon emissions are being introduced.
+gyuje | 규제 | regulation | n | 규제하다.
+= 일회용품 사용을 [[규제]]하는 법이 생겼다. | A law restricting disposable items has been passed.
+uimuhwa | 의무화 | making compulsory | n | 의무화하다.
+= 자전거 헬멧 착용이 [[의무화]]되었다. | Wearing bike helmets has been made compulsory.
+chinhwangyeongjeok | 친환경적 | environmentally friendly | n
+= [[친환경적]]인 생활 습관을 기르자. | Let's develop eco-friendly habits.
+jeolgamhada | 절감하다 | to cut; to reduce (costs, energy) | v
+= 이 제품을 쓰면 전기 요금을 [[절감할]] 수 있다. | This product can cut your electricity bill.
+sseuregi-daeran | 쓰레기 대란 | waste crisis | n
+= 재활용 업체가 수거를 멈추면서 [[쓰레기 대란]]이 일어났다. | A waste crisis broke out when recycling firms stopped collecting.
+eopsaikeulring | 업사이클링 | upcycling | n
+= 버려진 옷으로 가방을 만드는 [[업사이클링]]이 인기다. | Upcycling, like making bags from discarded clothes, is popular.
+jero-weiseuteu | 제로 웨이스트 | zero waste | n
+= [[제로 웨이스트]]를 실천하는 가게가 늘고 있다. | More shops are practising zero waste.
+mirae-sedae | 미래 세대 | future generations | n
+= 깨끗한 환경을 [[미래 세대]]에게 물려줘야 한다. | We must hand down a clean environment to future generations.
+mulryeojuda | 물려주다 | to hand down; to pass on | v
+= 할머니가 반지를 [[물려주셨어요]]. | My grandmother passed her ring down to me.
+
+# munhak | Literature and culture
+
+## munhak-1 | Books, arts and identity
+munhak | 문학 | literature | n
+= 한국 [[문학]]이 세계적으로 주목받고 있다. | Korean literature is attracting attention worldwide.
+soseolga | 소설가 | novelist | n
+= 그 [[소설가]]의 새 작품이 나왔다. | That novelist's new book is out.
+siin | 시인 | poet | n
+= 그는 학교 선생님이자 [[시인]]이다. | He's a schoolteacher and a poet.
+si-poem | 시 | poem; poetry | n | Also 시 "o'clock" (chapter 1).
+= 이 [[시]]는 고향에 대한 그리움을 표현했다. | This poem expresses longing for home.
+supil | 수필 | essay (personal) | n
+= 짧은 [[수필]]을 매일 한 편씩 읽어요. | I read one short essay every day.
+gojeon | 고전 | classic | n
+= [[고전]]은 시대가 바뀌어도 사랑받는다. | Classics are loved whatever the age.
+bipyeong | 비평 | critique; criticism | n | 비평가: critic.
+= 그 영화는 [[비평]]가들에게 좋은 평가를 받았다. | The film was well reviewed by critics.
+chulpan | 출판 | publication | n | 출판하다 / 출판사.
+= 그의 첫 소설이 [[출판]]되었다. | His first novel has been published.
+dokja | 독자 | reader | n
+= 이 책은 많은 [[독자]]들의 사랑을 받았다. | This book was loved by many readers.
+deungjanginmul | 등장인물 | character (in a story) | n
+= 이 소설의 [[등장인물]]은 모두 평범한 사람들이다. | The characters in this novel are all ordinary people.
+baegyeong | 배경 | background; setting | n
+= 이 영화의 [[배경]]은 조선 시대이다. | The film is set in the Joseon era.
+myosahada | 묘사하다 | to depict; to describe | v
+= 작가는 시골 풍경을 아름답게 [[묘사했다]]. | The author depicted the countryside beautifully.
+sangjinghada | 상징하다 | to symbolise | v
+= 비둘기는 평화를 [[상징한다]]. | The dove symbolises peace.
+eunyu | 은유 | metaphor | n
+= 이 시에는 [[은유]]가 많이 쓰였다. | This poem is full of metaphors.
+munhwayusan | 문화유산 | cultural heritage | n
+= 우리의 [[문화유산]]을 잘 보존해야 한다. | We must look after our cultural heritage.
+daejungmunhwa | 대중문화 | popular culture | n
+= 한국 [[대중문화]]가 세계로 퍼지고 있다. | Korean pop culture is spreading around the world.
+jeongcheseong | 정체성 | identity | n
+= 해외에서 자란 아이들은 [[정체성]] 문제로 고민하기도 한다. | Children raised abroad sometimes struggle with questions of identity.
+jeontongeul-itda | 전통을 잇다 | to carry on a tradition | exp
+= 젊은 장인들이 [[전통을 잇고]] 있다. | Young artisans are carrying on the tradition.
+jangin | 장인 | master craftsman; artisan | n
+= 이 그릇은 [[장인]]이 손으로 만든 것이다. | This bowl was handmade by a master craftsman.
+gongye | 공예 | craft | n
+= 전통 [[공예]] 체험 프로그램에 참여했다. | I took part in a traditional crafts programme.
+gukak | 국악 | traditional Korean music | n
+= [[국악]] 공연을 처음 봤는데 정말 좋았다. | I saw a traditional music performance for the first time and loved it.
+pansori | 판소리 | pansori (Korean narrative song) | n
+= [[판소리]]는 한 사람이 노래와 이야기로 공연한다. | In pansori, one performer tells a story through song.
+talchum | 탈춤 | mask dance | n
+= [[탈춤]]에는 서민들의 삶이 담겨 있다. | Mask dance captures the lives of ordinary people.
+yeonghyangeul-batda | 영향을 받다 | to be influenced | exp
+= 그 작가는 어머니의 [[영향을 받아]] 글을 쓰기 시작했다. | Influenced by her mother, the writer began to write.
+yeonggam | 영감 | inspiration | n
+= 그는 여행에서 작품의 [[영감]]을 얻었다. | He got inspiration for his work from travelling.
+changuijeok | 창의적 | creative | n
+= [[창의적]]인 생각이 새로운 기술을 만든다. | Creative thinking produces new technology.
+dokchangjeok | 독창적 | original | n
+= 그 디자인은 아주 [[독창적]]이다. | That design is highly original.
+haeseok | 해석 | interpretation | n | 해석하다.
+= 이 시는 여러 가지로 [[해석]]할 수 있다. | This poem can be interpreted in many ways.
+gonggamdae | 공감대 | common ground; shared feeling | n
+= 그 드라마는 젊은 세대의 [[공감대]]를 얻었다. | The drama struck a chord with the young generation.
+yeoun | 여운 | lingering feeling; afterglow | n
+= 영화가 끝나고도 [[여운]]이 오래 남았다. | The film's mood stayed with me long after it ended.
+
+# simni | The mind
+
+## simni-1 | Psychology and emotions
+simri | 심리 | psychology; mentality | n
+= 소비자 [[심리]]를 잘 이해해야 물건이 팔린다. | You have to understand consumer psychology to sell things.
+jeongseo | 정서 | emotional life; emotion | n
+= 음악은 아이들의 [[정서]] 발달에 도움이 된다. | Music helps children's emotional development.
+bulangam | 불안감 | anxiety; unease | n
+= 미래에 대한 [[불안감]] 때문에 잠을 못 잤다. | I couldn't sleep for anxiety about the future.
+seongchwigam | 성취감 | sense of achievement | n
+= 산 정상에 올라가니 [[성취감]]이 컸다. | I felt a great sense of achievement reaching the summit.
+jwajeol | 좌절 | frustration; setback | n | 좌절하다.
+= 실패해도 [[좌절]]하지 마세요. | Don't lose heart even if you fail.
+yeoldeunggam | 열등감 | inferiority complex | n
+= 형과 비교되면서 [[열등감]]이 생겼다. | Being compared with my brother gave me an inferiority complex.
+donggi-buyeo | 동기 부여 | motivation | n
+= 목표가 있으면 [[동기 부여]]가 된다. | Having a goal motivates you.
+jipjungryeok | 집중력 | concentration | n
+= 아침에 [[집중력]]이 가장 좋다. | My concentration is best in the morning.
+gieokryeok | 기억력 | memory (ability) | n
+= 나이가 들면서 [[기억력]]이 떨어졌다. | My memory has got worse with age.
+muuisik | 무의식 | the unconscious | n
+= [[무의식]] 중에 같은 말을 반복했다. | I repeated the same words without realising.
+seupgwanjeok | 습관적 | habitual | n
+= [[습관적]]으로 휴대폰을 확인한다. | I check my phone out of habit.
+oeroum | 외로움 | loneliness | n
+= 혼자 살면서 [[외로움]]을 느낄 때가 있다. | Living alone, I sometimes feel lonely.
+geurium | 그리움 | longing; yearning | n
+= 고향에 대한 [[그리움]]이 커졌다. | My longing for home has grown.
+duryeoum | 두려움 | dread; fear | n
+= 실패에 대한 [[두려움]]을 이겨 내야 한다. | You have to overcome the fear of failure.
+seolrem | 설렘 | excitement; flutter | n
+= 새 학기를 시작하는 [[설렘]]이 있다. | There's a thrill to starting a new term.
+bureoum | 부러움 | envy | n
+= 친구의 성공에 [[부러움]]을 느꼈다. | I felt envious of my friend's success.
+huhoe | 후회 | regret | n
+= 해 보지도 않고 포기하면 [[후회]]가 남는다. | If you give up without trying, you'll be left with regrets.
+wiro | 위로 | comfort; consolation | n | 위로하다.
+= 친구의 말이 큰 [[위로]]가 되었다. | My friend's words were a great comfort.
+gonggam-neungryeok | 공감 능력 | empathy (ability) | n
+= 좋은 의사는 [[공감 능력]]이 뛰어나다. | Good doctors have excellent empathy.
+gamjeong-jojeol | 감정 조절 | controlling one's emotions | n
+= 화가 날 때 [[감정 조절]]이 어렵다. | It's hard to control my emotions when I'm angry.
+maeumgajim | 마음가짐 | mindset; attitude | n
+= 긍정적인 [[마음가짐]]이 중요하다. | A positive mindset matters.
+jaa | 자아 | self; ego | n
+= 청소년기에는 [[자아]]를 찾는 고민을 많이 한다. | Teenagers spend a lot of time trying to find themselves.
+beonaut | 번아웃 | burnout | n
+= 일이 너무 많아서 [[번아웃]]이 왔다. | I burned out from too much work.
+mugiryeokhada | 무기력하다 | to be lethargic; to feel helpless | adj
+= 요즘 아무것도 하기 싫고 [[무기력해요]]. | Lately I don't feel like doing anything — I'm listless.
+hoebokryeok | 회복력 | resilience | n
+= 아이들은 어른보다 [[회복력]]이 강하다. | Children are more resilient than adults.
+simrijeok | 심리적 | psychological | n
+= 이사는 [[심리적]]으로도 큰 부담이 된다. | Moving house is a big psychological strain too.
+anjeonggam | 안정감 | sense of stability; security | n
+= 가족과 함께 있으면 [[안정감]]을 느낀다. | I feel secure when I'm with my family.
+manjokgam | 만족감 | sense of satisfaction | n
+= 직접 만든 음식을 먹으니 [[만족감]]이 크다. | There's real satisfaction in eating food you made yourself.
+baktalgam | 박탈감 | sense of deprivation | n
+= 다른 사람과 비교하면 상대적 [[박탈감]]을 느끼기 쉽다. | Comparing yourself with others easily leaves you feeling deprived.
+sosokgam | 소속감 | sense of belonging | n
+= 동아리 활동을 하면서 [[소속감]]을 느꼈다. | I felt a sense of belonging through club activities.
+
+# eoneo | Language
+
+## eoneo-1 | Words and how we use them
+eoneo | 언어 | language | n
+= [[언어]]는 그 나라의 문화를 담고 있다. | A language carries the culture of its country.
+eohwi | 어휘 | vocabulary | n
+= 책을 많이 읽으면 [[어휘]]가 풍부해진다. | Reading a lot enriches your vocabulary.
+munjang | 문장 | sentence | n
+= 이 [[문장]]의 뜻을 잘 모르겠어요. | I'm not sure what this sentence means.
+munmaek | 문맥 | context | n
+= 모르는 단어는 [[문맥]]으로 뜻을 짐작해 보세요. | Guess unknown words from context.
+nopimmal | 높임말 | honorific speech | n
+= 어른께는 [[높임말]]을 써야 한다. | You should use honorifics with elders.
+jondaetmal | 존댓말 | polite speech | n
+= 처음 만난 사람에게는 [[존댓말]]을 쓰세요. | Use polite speech with people you've just met.
+saturi | 사투리 | dialect | n
+= 할머니는 부산 [[사투리]]를 쓰신다. | Grandma speaks Busan dialect.
+pyojuneo | 표준어 | standard language | n
+= 방송에서는 주로 [[표준어]]를 사용한다. | Broadcasts mostly use the standard language.
+oeraeeo | 외래어 | loanword | n
+= '컴퓨터'는 영어에서 온 [[외래어]]이다. | "Keompyuteo" is a loanword from English.
+sinjoeo | 신조어 | newly coined word | n
+= 젊은이들 사이에서 [[신조어]]가 많이 생긴다. | Lots of new words appear among young people.
+julimmal | 줄임말 | abbreviation; shortened word | n
+= 요즘 아이들의 [[줄임말]]은 이해하기 어렵다. | Kids' abbreviations these days are hard to understand.
+matchumbeop | 맞춤법 | spelling (rules) | n
+= 보고서를 내기 전에 [[맞춤법]]을 확인하세요. | Check the spelling before handing in the report.
+ttuieosseugi | 띄어쓰기 | word spacing | n
+= 한국어는 [[띄어쓰기]]가 어렵다. | Spacing in Korean is tricky.
+uisa-pyohyeon | 의사 표현 | expressing one's views | n
+= 자신의 생각을 분명하게 [[의사 표현]]하는 것이 중요하다. | It's important to express your views clearly.
+maltu | 말투 | way of speaking; tone | n
+= 그 사람은 [[말투]]가 부드럽다. | He has a gentle way of speaking.
+eojo | 어조 | tone (of voice, of writing) | n
+= 기사는 객관적인 [[어조]]로 써야 한다. | Articles should be written in an objective tone.
+eokyang | 억양 | intonation; accent | n
+= 그는 경상도 [[억양]]이 있다. | He has a Gyeongsang accent.
+daneojang | 단어장 | vocabulary notebook | n
+= [[단어장]]을 만들어서 매일 복습해요. | I made a vocabulary notebook and review it every day.
+mogukeo | 모국어 | mother tongue | n
+= 제 [[모국어]]는 영어예요. | My mother tongue is English.
+uisasotong-neungryeok | 의사소통 능력 | communication skills | n
+= 외국어는 [[의사소통 능력]]이 가장 중요하다. | With foreign languages, communication skills matter most.
+sotonghada | 소통하다 | to communicate | v
+= 손짓으로도 충분히 [[소통할]] 수 있었다. | We could communicate just fine with gestures.
+tonghada | 통하다 | to get through; to be understood | v | 말이 통하다: to understand each other.
+= 그 친구와는 말이 잘 [[통해요]]. | That friend and I really understand each other.
+ohaereul-pulda | 오해를 풀다 | to clear up a misunderstanding | exp
+= 대화를 통해 [[오해를 풀었어요]]. | We cleared up the misunderstanding by talking.
+maleul-dolrida | 말을 돌리다 | to beat about the bush | exp
+= [[말을 돌리지]] 말고 솔직하게 얘기해요. | Stop beating about the bush and tell me straight.
+maleul-akkida | 말을 아끼다 | to choose one's words carefully; to say little | exp
+= 그는 그 일에 대해 [[말을 아꼈다]]. | He said little about the matter.
+
+# yeoksa | History
+
+## yeoksa-1 | The past and its traces
+yeoksajeok | 역사적 | historical | n
+= 이곳은 [[역사적]]으로 중요한 장소이다. | This is a historically important place.
+joseon-sidae | 조선 시대 | the Joseon era | n
+= 경복궁은 [[조선 시대]]에 지어졌다. | Gyeongbokgung was built in the Joseon era.
+wang | 왕 | king | n
+= 세종대왕은 백성을 사랑한 [[왕]]이었다. | King Sejong was a king who loved his people.
+baekseong | 백성 | the common people (historical) | n
+= 한글은 [[백성]]을 위해 만들어졌다. | Hangul was created for the common people.
+yumul | 유물 | relic; artefact | n
+= 박물관에는 오래된 [[유물]]이 많다. | The museum has many old relics.
+girok | 기록 | record | n | 기록하다 / 기록되다.
+= 그 일은 역사책에 [[기록]]되어 있다. | That event is recorded in history books.
+jeonhaejida | 전해지다 | to be handed down; to be passed on | v
+= 이 이야기는 오래전부터 [[전해져]] 온다. | This story has been handed down from long ago.
+yurae | 유래 | origin (of a custom, word) | n | 유래하다.
+= 이 명절의 [[유래]]를 아세요? | Do you know the origins of this holiday?
+giwon | 기원 | origin; beginning | n
+= 김치의 [[기원]]에 대해서는 여러 가지 설이 있다. | There are several theories about the origins of kimchi.
+sigi | 시기 | period; time | n
+= 그 [[시기]]에는 먹을 것이 부족했다. | Food was scarce in that period.
+dokrip | 독립 | independence | n
+= 그 나라는 오랜 노력 끝에 [[독립]]을 이루었다. | The country achieved independence after long struggle.
+geundae | 근대 | the modern era | n
+= [[근대]]에 들어서면서 생활 방식이 크게 바뀌었다. | Ways of life changed greatly with the arrival of the modern era.
+josang | 조상 | ancestors | n
+= 추석에는 [[조상]]께 차례를 지낸다. | At Chuseok families hold rites for their ancestors.
+huson | 후손 | descendants | n
+= 우리의 문화를 [[후손]]에게 물려줘야 한다. | We must pass our culture on to our descendants.
+sejongdaewang | 세종대왕 | King Sejong the Great | prop
+= [[세종대왕]]은 한글을 만들었다. | King Sejong the Great created Hangul.
+hangeulnal | 한글날 | Hangul Day | n
+= 시월 구 일은 [[한글날]]이다. | The ninth of October is Hangul Day.
+balmyeongpum | 발명품 | an invention (the object) | n
+= 측우기는 조선 시대의 중요한 [[발명품]]이다. | The rain gauge is an important Joseon-era invention.
+munheon | 문헌 | (historical) document; literature | n
+= 옛 [[문헌]]을 보면 당시의 생활을 알 수 있다. | Old documents show what life was like back then.
+bokwonhada | 복원하다 | to restore | v
+= 불에 탄 문을 원래 모습대로 [[복원했다]]. | The burnt gate was restored to its original form.
+
+# beop | Law and rules
+
+## beop-1 | Rights and disputes
+sosong | 소송 | lawsuit | n | 소송을 걸다: to sue.
+= 회사를 상대로 [[소송]]을 걸었다. | He sued the company.
+jaepan | 재판 | trial | n
+= [[재판]]은 다음 달에 열린다. | The trial will be held next month.
+pangyeol | 판결 | ruling; judgement | n
+= 법원이 그에게 유리한 [[판결]]을 내렸다. | The court ruled in his favour.
+beopwon | 법원 | court | n
+= [[법원]]에서 서류를 발급받았다. | I got the document issued at the court.
+jeunggeo | 증거 | evidence | n
+= [[증거]]가 없어서 아무것도 할 수 없었다. | There was no evidence, so nothing could be done.
+hapbeop | 합법 | legal; lawful | n | 불법 (chapter 4): illegal.
+= 그 일은 [[합법]]이지만 도덕적으로 문제가 있다. | It's legal, but morally questionable.
+wibeop | 위법 | unlawful; illegal | n
+= 허가 없이 건물을 짓는 것은 [[위법]]이다. | Building without permission is unlawful.
+heoga | 허가 | permission; permit | n | 허가를 받다.
+= 이곳에서 촬영하려면 [[허가]]를 받아야 한다. | You need a permit to film here.
+chaekimeul-jida | 책임을 지다 | to take responsibility | exp
+= 잘못한 사람이 [[책임을 져야]] 한다. | Whoever is at fault should take responsibility.
+baesang | 배상 | compensation (for damages) | n
+= 피해자에게 [[배상]]을 해야 한다. | The victim must be compensated.
+sonhae-baesang | 손해 배상 | damages | n
+= 회사는 고객에게 [[손해 배상]]을 했다. | The company paid damages to the customer.
+gyeyak-wiban | 계약 위반 | breach of contract | n
+= 갑자기 일을 그만두는 것은 [[계약 위반]]이다. | Suddenly quitting is a breach of contract.
+johang | 조항 | clause; article | n
+= 계약서의 모든 [[조항]]을 꼼꼼히 읽으세요. | Read every clause of the contract carefully.
+gwonik | 권익 | rights and interests | n
+= 소비자의 [[권익]]을 보호해야 한다. | Consumers' rights and interests must be protected.
+chimhae | 침해 | infringement; violation | n | 침해하다.
+= 사생활 [[침해]]는 큰 문제가 될 수 있다. | Invasion of privacy can be a serious problem.
+bojanghada | 보장하다 | to guarantee; to ensure | v
+= 모든 국민의 교육받을 권리를 [[보장해야]] 한다. | Every citizen's right to education must be guaranteed.
+jejae | 제재 | sanction; penalty | n
+= 규칙을 어기면 [[제재]]를 받는다. | Breaking the rules brings sanctions.
+dansok | 단속 | crackdown; enforcement | n | 단속하다.
+= 경찰이 음주 운전을 [[단속]]하고 있다. | The police are cracking down on drink-driving.
+singo | 신고 | report (to the authorities) | n
+= 화재가 나면 즉시 [[신고]]해야 한다. | Report a fire immediately.
+
+# dongsa5 | Verbs for formal writing
+
+## dongsa5-1 | Causes and effects
+ganjuhada | 간주하다 | to regard as; to consider | v
+= 연락 없이 결석하면 포기한 것으로 [[간주합니다]]. | Absence without notice will be treated as withdrawal.
+gyujeonghada | 규정하다 | to stipulate; to define | v
+= 법은 이것을 범죄로 [[규정하고]] 있다. | The law defines this as a crime.
+bugakdoeda | 부각되다 | to be highlighted; to come to the fore | v
+= 최근 정신 건강의 중요성이 [[부각되고]] 있다. | The importance of mental health has been highlighted recently.
+daedudoeda | 대두되다 | to emerge (as an issue) | v
+= 인공지능 시대에 새로운 문제들이 [[대두되었다]]. | New issues have emerged in the age of AI.
+yagihada | 야기하다 | to bring about; to cause | v
+= 작은 실수가 큰 문제를 [[야기했다]]. | A small mistake caused a big problem.
+subanhada | 수반하다 | to accompany; to involve | v
+= 변화에는 늘 어려움이 [[수반된다]]. | Change always comes with difficulties.
+jeohaehada | 저해하다 | to hinder; to impede | v
+= 지나친 규제는 경제 성장을 [[저해할]] 수 있다. | Excessive regulation can hinder economic growth.
+chokjinhada | 촉진하다 | to promote; to stimulate | v
+= 운동은 혈액 순환을 [[촉진한다]]. | Exercise stimulates blood circulation.
+domohada | 도모하다 | to seek; to promote | v
+= 두 나라는 교류 확대를 [[도모하기로]] 했다. | The two countries agreed to seek wider exchange.
+mosaekhada | 모색하다 | to look for (a way); to seek | v
+= 문제를 해결할 방법을 [[모색하고]] 있다. | We're looking for ways to solve the problem.
+gamanhada | 감안하다 | to take into account | v
+= 나이를 [[감안하면]] 아주 건강하신 편이다. | Considering his age, he's very healthy.
+jikmyeonhada | 직면하다 | to face; to confront | v
+= 회사는 큰 위기에 [[직면했다]]. | The company faced a major crisis.
+cheohada | 처하다 | to be placed (in a situation) | v
+= 어려운 상황에 [[처한]] 이웃을 도와야 한다. | We should help neighbours in difficulty.
+birotdoeda | 비롯되다 | to originate; to stem from | v
+= 이 문제는 작은 오해에서 [[비롯되었다]]. | This problem stemmed from a small misunderstanding.
+giinhada | 기인하다 | to be due to; to result from | v
+= 사고는 운전자의 부주의에 [[기인한]] 것으로 보인다. | The accident appears to have resulted from driver carelessness.
+jwauhada | 좌우하다 | to determine; to sway | v
+= 첫인상이 면접 결과를 [[좌우하기도]] 한다. | First impressions can decide the outcome of an interview.
+dwitbatchimhada | 뒷받침하다 | to support; to back up | v
+= 이 주장을 [[뒷받침할]] 자료가 필요하다. | We need data to back up this claim.
+sisahada | 시사하다 | to suggest; to imply | v
+= 이번 조사 결과는 많은 것을 [[시사한다]]. | This survey's findings suggest a great deal.
+ipjeunghada | 입증하다 | to demonstrate; to prove | v
+= 그는 자신의 능력을 [[입증했다]]. | He proved his ability.
+banyeongdoeda | 반영되다 | to be reflected | v
+= 학생들의 의견이 새 규칙에 [[반영되었다]]. | The students' opinions were reflected in the new rules.
+chojeomeul-matchuda | 초점을 맞추다 | to focus on | exp
+= 이번 연구는 노인의 건강에 [[초점을 맞췄다]]. | This study focused on the health of older people.
+jumokhada | 주목하다 | to watch closely; to pay attention to | v
+= 전문가들은 이 변화에 [[주목하고]] 있다. | Experts are paying close attention to this change.
+jumokbatda | 주목받다 | to attract attention | v
+= 그 신인 배우가 [[주목받고]] 있다. | That new actor is attracting attention.
+uryeohada | 우려하다 | to be concerned | v
+= 많은 사람들이 물가 상승을 [[우려하고]] 있다. | Many people are worried about rising prices.
+gidaehada | 기대하다 | to look forward to; to expect | v
+= 이번 정책으로 일자리가 늘어날 것으로 [[기대된다]]. | This policy is expected to create jobs.
+jeonmanghada | 전망하다 | to forecast; to predict | v
+= 전문가들은 경기가 회복될 것으로 [[전망했다]]. | Experts forecast an economic recovery.
+chujeonghada | 추정하다 | to estimate | v
+= 피해액은 약 백억 원으로 [[추정된다]]. | The damage is estimated at about ten billion won.
+balhyeonaeda | 밝혀내다 | to uncover; to find out | v
+= 연구팀이 병의 원인을 [[밝혀냈다]]. | The research team uncovered the cause of the disease.
+haesohada | 해소하다 | to resolve; to relieve | v
+= 운동은 스트레스를 [[해소하는]] 데 좋다. | Exercise is good for relieving stress.
+wanhwadoeda | 완화되다 | to be eased; to be relaxed | v
+= 규제가 [[완화되면서]] 창업이 쉬워졌다. | Starting a business got easier as regulations were eased.
+ganghwahada | 강화하다 | to strengthen | v
+= 정부는 안전 기준을 [[강화했다]]. | The government tightened safety standards.
+akhwadoeda | 악화되다 | to deteriorate; to get worse | v
+= 환자의 상태가 갑자기 [[악화되었다]]. | The patient's condition suddenly deteriorated.
+gaeseondoeda | 개선되다 | to be improved | v
+= 근무 환경이 많이 [[개선되었다]]. | Working conditions have improved a lot.
+hoebokdoeda | 회복되다 | to be restored; to recover | v
+= 경기가 조금씩 [[회복되고]] 있다. | The economy is slowly recovering.
+byeonmohada | 변모하다 | to be transformed | v
+= 작은 어촌이 관광 도시로 [[변모했다]]. | A small fishing village was transformed into a tourist town.
+jari-japda | 자리 잡다 | to settle; to take root | v
+= 이 문화는 한국 사회에 완전히 [[자리 잡았다]]. | This culture has taken firm root in Korean society.
+hwaksandoeda | 확산되다 | to spread (widely) | v
+= 재택근무 문화가 빠르게 [[확산되었다]]. | Working from home spread rapidly.
+chadanhada | 차단하다 | to block; to cut off | v
+= 이 앱은 광고를 [[차단해]] 준다. | This app blocks adverts.
+jehanhada | 제한하다 | to limit; to restrict | v
+= 이 공원은 입장 인원을 [[제한한다]]. | This park limits the number of visitors.
+heoyonghada | 허용하다 | to allow; to permit | v
+= 이 건물에서는 반려동물 출입을 [[허용한다]]. | Pets are allowed in this building.
+geumhada | 금하다 | to prohibit | v
+= 관람 중 사진 촬영을 [[금합니다]]. | Photography is prohibited during the performance.
+gwonjanghada | 권장하다 | to advise; to recommend (officially) | v
+= 하루 물 섭취량은 이 리터 정도가 [[권장된다]]. | About two litres of water a day is recommended.
+jangryeohada | 장려하다 | to promote; to encourage | v
+= 정부는 자전거 이용을 [[장려하고]] 있다. | The government is encouraging cycling.
+jihyanghada | 지향하다 | to aim for; to pursue | v
+= 우리 회사는 사람 중심의 경영을 [[지향한다]]. | Our company aims for people-centred management.
+chuguhada | 추구하다 | to pursue; to seek | v
+= 사람들은 저마다 행복을 [[추구한다]]. | Everyone pursues happiness in their own way.
+naeseuda | 내세우다 | to put forward; to promote | v
+= 그 회사는 품질을 [[내세워]] 광고했다. | The company advertised on the strength of its quality.
+ibajihada | 이바지하다 | to devote oneself to; to contribute | v
+= 그는 평생 교육 발전에 [[이바지했다]]. | He devoted his life to advancing education.
+geodeuphada | 거듭하다 | to repeat; to do again and again | v
+= 실패를 [[거듭한]] 끝에 성공했다. | After failing again and again, he succeeded.
+irueojida | 이루어지다 | to be achieved; to be made up of | v
+= 오랜 꿈이 드디어 [[이루어졌다]]. | My long-held dream has finally come true.
+guseongdoeda | 구성되다 | to be composed of | v
+= 이 책은 다섯 개의 장으로 [[구성되어]] 있다. | This book is made up of five chapters.
+galrida | 갈리다 | to be divided (opinions) | v
+= 이 문제에 대해서는 의견이 [[갈린다]]. | Opinions are divided on this issue.
+eotgalrida | 엇갈리다 | to be mixed; to diverge | v
+= 새 영화에 대한 평가가 [[엇갈리고]] 있다. | Reviews of the new film are mixed.
+itttareuda | 잇따르다 | to follow one after another | v | 르-irregular: 잇따라.
+= 비슷한 사고가 [[잇따라]] 발생했다. | Similar accidents happened one after another.
+dwittareuda | 뒤따르다 | to come after; to follow | v
+= 성공에는 노력이 [[뒤따라야]] 한다. | Success must be backed by effort.
+matseoda | 맞서다 | to stand up to; to face | v
+= 그는 어려움에 당당하게 [[맞섰다]]. | He faced his difficulties with courage.
+gyeonjuda | 견주다 | to match up to; to compare | v
+= 그의 실력은 전문가와 [[견주어도]] 뒤지지 않는다. | His skill stands comparison with a professional's.
+dwicheojida | 뒤처지다 | to fall behind | v
+= 공부에 [[뒤처지지]] 않으려고 노력했다. | I worked hard not to fall behind in my studies.
+apjangseoda | 앞장서다 | to take the lead | v
+= 그 회사는 환경 보호에 [[앞장서고]] 있다. | That company is taking the lead in protecting the environment.
+
+# pyeongga5 | Judging and describing
+
+## pyeongga5-1 | Advanced adjectives
+bulgapihada | 불가피하다 | to be unavoidable | adj
+= 비용 증가는 [[불가피하다]]. | A rise in costs is unavoidable.
+sigeuphada | 시급하다 | to be pressing; to be urgent | adj
+= 이 문제는 [[시급하게]] 해결해야 한다. | This problem needs to be solved urgently.
+makyeonhada | 막연하다 | to be uncertain; to be vague | adj
+= 미래가 [[막연하게]] 느껴져서 불안하다. | The future feels vague, and that makes me anxious.
+miheuphada | 미흡하다 | to be insufficient; to fall short | adj
+= 준비가 [[미흡해서]] 행사가 잘 진행되지 않았다. | Preparation fell short, so the event didn't go well.
+dagakjeok | 다각적 | multifaceted; from various angles | n
+= 문제를 [[다각적]]으로 검토해야 한다. | The problem should be examined from various angles.
+hoekgijeok | 획기적 | groundbreaking | n
+= 그것은 [[획기적]]인 발명이었다. | It was a groundbreaking invention.
+bopyeonjeok | 보편적 | universal; general | n
+= 사랑은 [[보편적]]인 감정이다. | Love is a universal emotion.
+jabaljeok | 자발적 | voluntary | n
+= 학생들이 [[자발적]]으로 봉사 활동에 참여했다. | The students volunteered of their own accord.
+mubunbyeolhada | 무분별하다 | to be reckless; to be indiscriminate | adj
+= [[무분별한]] 개발이 자연을 파괴한다. | Reckless development destroys nature.
+sinjunghada | 신중하다 | to be prudent; to be careful | adj
+= 중요한 결정은 [[신중하게]] 해야 한다. | Important decisions should be made carefully.
+chiyeolhada | 치열하다 | to be fierce; to be intense | adj
+= 취업 경쟁이 [[치열하다]]. | Competition for jobs is fierce.
+mimihada | 미미하다 | to be slight; to be insignificant | adj
+= 효과가 [[미미해서]] 실망했다. | I was disappointed the effect was so slight.
+hyeonjeohada | 현저하다 | to be marked; to be striking | adj
+= 출산율이 [[현저하게]] 낮아졌다. | The birth rate has fallen markedly.
+tturyeoti | 뚜렷이 | clearly; distinctly | adv
+= 두 사람의 차이가 [[뚜렷이]] 보인다. | The difference between the two is clear to see.
+wonhwalhada | 원활하다 | to be smooth (running) | adj
+= 회의가 [[원활하게]] 진행되었다. | The meeting ran smoothly.
+haprijeok | 합리적 | rational; reasonable | n
+= [[합리적]]인 가격에 좋은 물건을 샀다. | I bought something good at a reasonable price.
+bihaprijeok | 비합리적 | irrational | n
+= 그 결정은 [[비합리적]]이었다. | That decision was irrational.
+neungdongjeok | 능동적 | proactive; active | n
+= [[능동적]]으로 일하는 사람이 인정받는다. | People who work proactively get recognised.
+sudongjeok | 수동적 | passive (not acting) | n
+= 시키는 일만 하는 [[수동적]]인 태도는 좋지 않다. | A passive attitude of only doing what you're told isn't good.
+pyeswaejeok | 폐쇄적 | closed; insular | n
+= 그 회사는 [[폐쇄적]]인 분위기가 있다. | That company has a closed atmosphere.
+gaebangjeok | 개방적 | open; open-minded | n
+= 젊은 세대는 더 [[개방적]]이다. | The younger generation is more open-minded.
+ilbangjeok | 일방적 | one-sided; unilateral | n
+= [[일방적]]인 결정에 직원들이 반발했다. | Staff pushed back against the one-sided decision.
+mugwansimhada | 무관심하다 | to be indifferent | adj
+= 정치에 [[무관심한]] 젊은이들이 많다. | Many young people are indifferent to politics.
+bultumyeonghada | 불투명하다 | to be uncertain; to be unclear | adj
+= 회사의 미래가 [[불투명하다]]. | The company's future is uncertain.
+manmanhada | 만만하다 | to be easy (to handle) | adj | 만만치 않다: to be no easy matter.
+= 외국 생활은 생각보다 [[만만치]] 않았다. | Living abroad was no easy matter.
+suwolhada | 수월하다 | to go smoothly; to be easy | adj
+= 경험이 있으니까 일이 [[수월했어요]]. | It went easily because I had experience.
+beongeoropda | 번거롭다 | to be a hassle; to be cumbersome | adj | ㅂ-irregular.
+= 서류를 여러 번 내야 해서 [[번거로워요]]. | It's a hassle having to hand in documents several times.
+goyuhada | 고유하다 | to be inherent; to be unique | adj
+= 각 나라에는 [[고유한]] 문화가 있다. | Every country has its own unique culture.
+dokjajeok | 독자적 | independent; one's own | n
+= 그 회사는 [[독자적]]인 기술을 개발했다. | The company developed its own technology.
+gaekgwanseong | 객관성 | objectivity | n
+= 기사는 [[객관성]]을 유지해야 한다. | Articles must remain objective.
+tadanghada | 타당하다 | to be valid; to be reasonable | adj
+= 그의 주장은 [[타당하다]]. | His argument is valid.
+geureutdoeda | 그릇되다 | to be mistaken; to be wrong | adj
+= [[그릇된]] 정보가 퍼지고 있다. | Wrong information is spreading.
+eommilhada | 엄밀하다 | to be rigorous; to be precise; to be strict | adj
+= [[엄밀하게]] 말하면 그건 사실이 아니다. | Strictly speaking, that's not true.
+namdareuda | 남다르다 | to be unusual; to be exceptional | adj | 르-irregular: 남달라요.
+= 그는 음악에 대한 열정이 [[남다르다]]. | His passion for music is exceptional.
+
+## pyeongga5-2 | Linking and qualifying
+aulreo | 아울러 | in addition; at the same time | adv | Formal.
+= 건강에 유의하시기 바라며, [[아울러]] 즐거운 연휴 보내시기 바랍니다. | Take care of your health, and also have a pleasant holiday.
+deouki | 더욱이 | moreover; what's more | adv
+= 비가 왔다. [[더욱이]] 바람까지 심하게 불었다. | It rained. What's more, a strong wind blew.
+yokeondae | 요컨대 | in short | adv
+= [[요컨대]] 우리에게 필요한 것은 시간이다. | In short, what we need is time.
+garyeong | 가령 | supposing; for example | adv
+= [[가령]] 내일 비가 온다면 어떻게 할 거예요? | Say it rains tomorrow — what will you do?
+seolryeong | 설령 | even if | adv | With ~더라도/~(으)ㄹ지라도.
+= [[설령]] 실패하더라도 후회는 없다. | Even if I fail, I'll have no regrets.
+hamulmyeo | 하물며 | let alone; much less | adv
+= 어른도 힘든데 [[하물며]] 아이는 어떻겠어요? | It's hard even for adults — let alone children.
+ireunba | 이른바 | so-called | adv
+= [[이른바]] '혼밥' 문화가 퍼지고 있다. | The so-called "eating alone" culture is spreading.
+iljjiki | 일찍이 | early on; long ago | adv
+= 그는 [[일찍이]] 음악에 재능을 보였다. | He showed a talent for music from early on.
+bidan | 비단 | not only (with negative) | adv | 비단 ~만의 문제가 아니다.
+= 이것은 [[비단]] 한국만의 문제가 아니다. | This is not just Korea's problem.
+oroji | 오로지 | only and wholly; solely | adv
+= 그는 [[오로지]] 가족을 위해 일했다. | He worked solely for his family.
+mattanghi | 마땅히 | rightly; as a matter of course | adv
+= 잘못을 했으면 [[마땅히]] 사과해야 한다. | If you did wrong, you should rightly apologise.
+iwang | 이왕 | since (it's already so) | adv | 이왕이면: if we're going to anyway.
+= [[이왕]] 시작했으니 끝까지 해 봅시다. | Since we've started, let's see it through.
+iwangimyeon | 이왕이면 | if we're going to anyway; preferably | adv
+= [[이왕이면]] 좋은 걸로 사세요. | If you're buying anyway, get a good one.
+chacheum | 차츰 | little by little | adv
+= 새 생활에 [[차츰]] 적응하고 있다. | I'm gradually adjusting to my new life.
+biroso | 비로소 | only then (for the first time) | adv
+= 부모가 되고 나서 [[비로소]] 부모님의 마음을 알게 되었다. | Only after becoming a parent did I understand my parents.
+seotbulri | 섣불리 | rashly; hastily | adv
+= [[섣불리]] 판단하지 마세요. | Don't judge hastily.
+gojak | 고작 | merely; only | adv
+= 하루 종일 일하고 [[고작]] 만 원을 벌었다. | I worked all day and earned a mere ten thousand won.
+muryeo | 무려 | as many as; no fewer than | adv
+= 그 영화는 관객이 [[무려]] 천만 명이었다. | That film drew no fewer than ten million viewers.
+bulgwa | 불과 | merely; only (with numbers) | adv | ~에 불과하다: to be no more than.
+= 회사를 연 지 [[불과]] 일 년 만에 성공했다. | They succeeded only a year after starting the company.
+daeryak | 대략 | approximately; roughly | adv
+= [[대략]] 백 명 정도가 참석했다. | Roughly a hundred people attended.
+iljehi | 일제히 | in unison; all at once | adv
+= 사람들이 [[일제히]] 박수를 쳤다. | Everyone applauded at once.
+itdala | 잇달아 | one after another | adv
+= 사고가 [[잇달아]] 일어났다. | Accidents happened one after another.
+kkeutnae | 끝내 | ultimately; in the end | adv
+= 그는 [[끝내]] 꿈을 이루지 못했다. | In the end he never realised his dream.
+gikkeot | 기껏 | with great effort (only to) | adv
+= [[기껏]] 만들었는데 아무도 안 먹었다. | I went to all that trouble making it and no one ate it.
+aechoe | 애초에 | in the first place | adv
+= [[애초에]] 그 계획은 무리였다. | That plan was unrealistic in the first place.
+
+# sajaseongeo | Four-character expressions
+
+## sajaseongeo-1 | 사자성어 in everyday use
+sajaseongeo | 사자성어 | four-character idiom | n
+= 신문 기사에는 [[사자성어]]가 자주 나온다. | Four-character idioms often appear in newspaper articles.
+ilseokijo | 일석이조 | two birds with one stone | exp
+= 운동도 하고 돈도 아끼니까 [[일석이조]]예요. | It keeps me fit and saves money — two birds with one stone.
+jaksimsamil | 작심삼일 | resolutions that last three days | exp
+= 다이어트 계획이 또 [[작심삼일]]로 끝났다. | My diet plan fizzled out after three days again.
+isimjeonsim | 이심전심 | understanding without words | exp
+= 우리는 [[이심전심]]으로 같은 생각을 했다. | We were thinking the same thing without a word.
+uwangjwawang | 우왕좌왕 | running around in confusion | exp
+= 갑자기 불이 꺼지자 사람들이 [[우왕좌왕]]했다. | When the lights suddenly went out, people milled around in confusion.
+dongmunseodap | 동문서답 | an irrelevant answer | exp
+= 질문을 잘 안 들어서 [[동문서답]]을 했다. | I didn't listen to the question properly and gave a completely off-topic answer.
+daegimanseong | 대기만성 | great talents mature late | exp
+= 그는 [[대기만성]]형이라서 마흔에 성공했다. | He was a late bloomer and succeeded at forty.
+yubimuhwan | 유비무환 | being prepared means no worries | exp
+= [[유비무환]]이라고 미리 보험에 가입해 두었다. | Better safe than sorry, so I took out insurance in advance.
+jaeopjadeuk | 자업자득 | you reap what you sow | exp
+= 공부를 안 하고 시험에 떨어진 건 [[자업자득]]이다. | Failing after not studying is your own doing.
+geumsichomun | 금시초문 | the first I've heard of it | exp
+= 회사가 이사한다고요? [[금시초문]]이에요. | The company's moving? That's the first I've heard of it.
+sipjungpalgu | 십중팔구 | in all likelihood (eight or nine out of ten) | exp
+= 이렇게 막히면 [[십중팔구]] 늦을 거예요. | With traffic like this, we'll almost certainly be late.
+cheonchamanbyeol | 천차만별 | widely varied | exp
+= 같은 물건도 가게마다 가격이 [[천차만별]]이다. | The same item varies hugely in price from shop to shop.
+gojingamrae | 고진감래 | sweet after bitter; after hardship comes happiness | exp
+= [[고진감래]]라더니 드디어 합격했어요. | They say sweetness follows bitterness — I finally passed.
+dadaikseon | 다다익선 | the more the better | exp
+= 친구는 [[다다익선]]이라고 생각해요. | When it comes to friends, I think the more the better.
+gamjideokji | 감지덕지 | grateful for small mercies | exp
+= 이 정도 월급이면 [[감지덕지]]죠. | With pay like this I'm just grateful.
+sotamdaesil | 소탐대실 | penny wise, pound foolish | exp
+= 작은 돈을 아끼려다 [[소탐대실]]했어요. | I tried to save a little and lost a lot.
+yeokjisaji | 역지사지 | putting yourself in another's shoes | exp
+= [[역지사지]]로 생각하면 그 사람을 이해할 수 있다. | Put yourself in his shoes and you can understand him.
+ilchwiwoljang | 일취월장 | rapid progress | exp
+= 그의 한국어 실력이 [[일취월장]]했다. | His Korean has come on by leaps and bounds.
+uyubudan | 우유부단 | indecisive | exp
+= 저는 [[우유부단]]해서 메뉴를 잘 못 골라요. | I'm so indecisive I can never choose from a menu.
+hoengseolsuseol | 횡설수설 | rambling; talking nonsense | exp
+= 너무 긴장해서 [[횡설수설]]했다. | I was so nervous I rambled.
+aejijungji | 애지중지 | treasuring; doting on | exp
+= 할머니는 손녀를 [[애지중지]] 키우셨다. | Grandma doted on her granddaughter.
+biilbijae | 비일비재 | very common; happening all the time | exp
+= 이런 일은 [[비일비재]]하다. | This sort of thing happens all the time.
+uyeogokjeol | 우여곡절 | twists and turns; ups and downs | exp
+= [[우여곡절]] 끝에 결혼에 성공했다. | After many ups and downs, they finally married.
+chiljeonpalgi | 칠전팔기 | never giving up (falling seven times, rising eight) | exp
+= 그는 [[칠전팔기]] 끝에 시험에 합격했다. | He never gave up and finally passed the exam.
+omaebulmang | 오매불망 | longing day and night | exp
+= 어머니는 아들이 돌아오기를 [[오매불망]] 기다렸다. | The mother waited day and night for her son to return.
+
+# gwanyong5 | More idioms
+
+## gwanyong5-1 | Idioms in news and conversation
+bal-beotgo-naseoda | 발 벗고 나서다 | to pitch in wholeheartedly | exp
+= 마을 사람들이 [[발 벗고 나서서]] 축제를 준비했다. | The villagers threw themselves into preparing the festival.
+nune-ttuida | 눈에 띄다 | to stand out; to be noticeable | exp
+= 그는 키가 커서 어디서나 [[눈에 띈다]]. | He's tall, so he stands out anywhere.
+gwireul-giulida | 귀를 기울이다 | to listen closely | exp
+= 고객의 목소리에 [[귀를 기울여야]] 한다. | We must listen carefully to customers.
+ipeul-moeuda | 입을 모으다 | to say with one voice | exp
+= 전문가들은 운동이 중요하다고 [[입을 모은다]]. | Experts agree that exercise is important.
+meorireul-sikhida | 머리를 식히다 | to clear one's head | exp
+= 잠깐 산책하면서 [[머리를 식혔어요]]. | I cleared my head with a short walk.
+gogaereul-kkeudeokida | 고개를 끄덕이다 | to nod | exp
+= 학생들이 설명을 듣고 [[고개를 끄덕였다]]. | The students nodded as they listened to the explanation.
+deungeul-dolrida | 등을 돌리다 | to turn one's back on | exp
+= 실망한 팬들이 [[등을 돌렸다]]. | Disappointed fans turned their backs on him.
+gaseumi-mungkeulhada | 가슴이 뭉클하다 | to be touched; to have a lump in one's throat | exp
+= 아이의 편지를 읽고 [[가슴이 뭉클했다]]. | Reading the child's letter brought a lump to my throat.
+piburo-neukkida | 피부로 느끼다 | to feel first-hand | exp
+= 물가가 오른 것을 [[피부로 느낀다]]. | I can feel the rising prices first-hand.
+bagajireul-sseuda | 바가지를 쓰다 | to be overcharged; to be ripped off | exp
+= 관광지에서 택시를 타다가 [[바가지를 썼다]]. | I got ripped off taking a taxi at a tourist spot.
+miyeokgukeul-meokda | 미역국을 먹다 | to fail (an exam) | exp
+= 이번 시험에서 또 [[미역국을 먹었다]]. | I flunked the exam again.
+soneul-notda | 손을 놓다 | to stop working on; to give up | exp
+= 너무 지쳐서 일에서 [[손을 놓고]] 싶다. | I'm so worn out I want to drop everything.
+soni-mojarada | 손이 모자라다 | to be short-handed | exp
+= 주말에는 [[손이 모자라서]] 아르바이트생을 구했다. | We were short-handed at weekends, so we hired a part-timer.
+nunsaleul-jjipurida | 눈살을 찌푸리다 | to frown (in disapproval) | exp
+= 공공장소에서 큰 소리로 통화하는 사람 때문에 [[눈살을 찌푸렸다]]. | People frowned at someone talking loudly on the phone in public.
+hyeoreul-naedureuda | 혀를 내두르다 | to be astonished; to marvel | exp
+= 그의 실력에 모두가 [[혀를 내둘렀다]]. | Everyone marvelled at his skill.
+balmokeul-japda | 발목을 잡다 | to hold back; to be a drag on | exp
+= 높은 집값이 결혼의 [[발목을 잡고]] 있다. | High house prices are holding back marriage.
+nalgae-dotchin-deut | 날개 돋친 듯 팔리다 | to sell like hot cakes | exp
+= 새 제품이 [[날개 돋친 듯 팔렸다]]. | The new product sold like hot cakes.
+haneulgwa-ttang-chai | 하늘과 땅 차이 | a world of difference | exp
+= 직접 해 보는 것과 보는 것은 [[하늘과 땅 차이]]이다. | Doing it yourself and watching are worlds apart.
+mulgeopumi-doeda | 물거품이 되다 | to come to nothing | exp
+= 비 때문에 준비한 행사가 [[물거품이 되었다]]. | The rain meant all our preparation for the event came to nothing.
+tteungureum-japda | 뜬구름 잡다 | to chase rainbows; to be unrealistic | exp
+= 그런 [[뜬구름 잡는]] 계획은 그만두세요. | Stop making such pie-in-the-sky plans.
+cheotbaleul-naeditda | 첫발을 내딛다 | to take the first step | exp
+= 그는 가수로서 [[첫발을 내디뎠다]]. | He took his first step as a singer.
+jinttameul-ppaeda | 진땀을 빼다 | to sweat blood; to have a hard time | exp
+= 갑작스러운 질문에 [[진땀을 뺐다]]. | I really sweated over the sudden question.
+hansul-deo-tteuda | 한술 더 뜨다 | to go one better (worse) | exp
+= 동생은 [[한술 더 떠서]] 학교까지 빠졌다. | My brother went one worse and even skipped school.
+nun-kkamjjakhal-sai | 눈 깜짝할 사이 | in the blink of an eye | exp
+= 방학이 [[눈 깜짝할 사이]]에 끝났다. | The holidays were over in the blink of an eye.
+sichimireul-tteda | 시치미를 떼다 | to play dumb | exp
+= 동생은 케이크를 먹고도 [[시치미를 뗐다]]. | My brother ate the cake and then played dumb.
+sonkkopa-gidarida | 손꼽아 기다리다 | to count the days | exp
+= 아이들은 방학을 [[손꼽아 기다린다]]. | The children are counting the days to the holidays.
+gal-gili-meolda | 갈 길이 멀다 | to have a long way to go | exp
+= 한국어를 잘하려면 아직 [[갈 길이 멀어요]]. | I still have a long way to go before I'm good at Korean.
+kkorie-kkorireul-mulda | 꼬리에 꼬리를 물다 | to come one after another | exp
+= 걱정이 [[꼬리에 꼬리를 물고]] 이어졌다. | One worry followed another.
+eopchin-de-deopchin | 엎친 데 덮친 격 | to make matters worse | exp
+= 감기에 걸렸는데 [[엎친 데 덮친 격]]으로 지갑까지 잃어버렸다. | I had a cold, and to make matters worse I lost my wallet.
+san-neomeo-san | 산 넘어 산 | one trouble after another | exp
+= 이사를 하고 나니 [[산 넘어 산]]이다. | Since the move it's been one thing after another.
+
+# jigeop5 | Careers and organisations
+
+## jigeop5-1 | Working in an organisation
+jojik | 조직 | organisation | n
+= 그는 [[조직]]을 이끄는 능력이 뛰어나다. | He's very good at leading an organisation.
+gyeongyeong | 경영 | management (of a business) | n | 경영하다 / 경영자.
+= 아버지는 작은 회사를 [[경영]]하신다. | My father runs a small company.
+injae | 인재 | talented person; talent | n
+= 회사는 좋은 [[인재]]를 찾고 있다. | The company is looking for talented people.
+yeokryang | 역량 | competence; capability | n
+= 직원들의 [[역량]]을 키우기 위해 교육을 실시한다. | Training is provided to build staff capabilities.
+jagi-gyebal | 자기 계발 | self-improvement | n
+= 퇴근 후에는 [[자기 계발]]을 위해 공부한다. | After work I study for self-improvement.
+gyeongryeok-gwanri | 경력 관리 | career management | n
+= 젊을 때부터 [[경력 관리]]를 하는 것이 좋다. | It's good to manage your career from a young age.
+eopmu-neungryeok | 업무 능력 | work skills | n
+= 그는 [[업무 능력]]을 인정받아 승진했다. | He was promoted in recognition of his work skills.
+seonggwageup | 성과급 | performance bonus | n
+= 연말에 [[성과급]]을 받았다. | I got a performance bonus at the end of the year.
+bokri-husaeng | 복리 후생 | employee benefits | n
+= 이 회사는 [[복리 후생]]이 좋다. | This company has good employee benefits.
+geunmu-sigan | 근무 시간 | working hours | n
+= 주 사십 시간 [[근무 시간]]을 지켜야 한다. | The forty-hour working week must be observed.
+yuyeon-geunmuje | 유연 근무제 | flexible working | n
+= [[유연 근무제]] 덕분에 아이를 학교에 데려다줄 수 있다. | Flexible working means I can take my child to school.
+ilgwa-salui-gyunhyeong | 일과 삶의 균형 | work-life balance | n
+= 요즘 젊은 사람들은 [[일과 삶의 균형]]을 중요하게 생각한다. | Young people today value work-life balance.
+jikmu | 직무 | role (job duties); duties | n
+= 새 [[직무]]에 적응하는 데 시간이 걸렸다. | It took time to adjust to my new role.
+jikgeup | 직급 | rank; position | n
+= 한국 회사에서는 [[직급]]에 따라 호칭이 다르다. | In Korean companies, titles vary by rank.
+jojik-munhwa | 조직 문화 | organisational culture | n
+= 수평적인 [[조직 문화]]를 만들려고 노력한다. | We're trying to build a less hierarchical culture.
+supyeongjeok | 수평적 | horizontal; non-hierarchical | n | 수직적: vertical, hierarchical.
+= [[수평적]]인 회사에서는 누구나 자유롭게 의견을 말한다. | In a flat company, anyone can speak their mind.
+sujikjeok | 수직적 | vertical; hierarchical | n
+= [[수직적]]인 문화에서는 윗사람의 의견을 따르는 경우가 많다. | In a hierarchical culture, people often follow their seniors.
+hyeopeop | 협업 | collaboration | n
+= 여러 부서가 [[협업]]해서 프로젝트를 끝냈다. | Several departments collaborated to finish the project.
+gihoek | 기획 | planning | n | 기획하다.
+= 새 상품 [[기획]]을 맡았다. | I'm in charge of planning a new product.
+silhaenghada | 실행하다 | to execute; to carry out | v
+= 계획을 세웠으면 바로 [[실행해야]] 한다. | Once you've made a plan, act on it straight away.
+seongsadoeda | 성사되다 | to be realised; to be concluded (a deal) | v
+= 오랜 협상 끝에 계약이 [[성사되었다]]. | The contract was concluded after long negotiations.
+chajil | 차질 | setback; hitch | n | 차질이 생기다.
+= 날씨 때문에 공사 일정에 [[차질]]이 생겼다. | The weather has put the construction schedule behind.
+seonggongjeok | 성공적 | successful | n
+= 행사가 [[성공적]]으로 끝났다. | The event finished successfully.
+insuingye | 인수인계 | handover | n
+= 휴가 가기 전에 업무 [[인수인계]]를 했다. | I did a handover before going on holiday.
+jeonmunseong | 전문성 | expertise | n
+= 이 일에는 높은 [[전문성]]이 필요하다. | This job requires a high level of expertise.
+
+# ilsang5 | Modern life
+
+## ilsang5-1 | How we live now
+saenghwal-bangsik | 생활 방식 | lifestyle | n
+= 코로나 이후 사람들의 [[생활 방식]]이 많이 바뀌었다. | People's lifestyles changed a lot after COVID.
+honbap | 혼밥 | eating alone | n | From 혼자 밥 먹기.
+= 요즘은 [[혼밥]]이 전혀 이상하지 않다. | Eating alone is nothing unusual these days.
+bihon | 비혼 | choosing not to marry | n
+= [[비혼]]을 선택하는 사람이 늘고 있다. | More people are choosing not to marry.
+sohwakhaeng | 소확행 | small but certain happiness | n
+= 퇴근 후 맥주 한 잔이 나의 [[소확행]]이다. | A beer after work is my little pleasure.
+yeoga-saenghwal | 여가 생활 | leisure activities | n
+= [[여가 생활]]을 즐기는 사람이 많아졌다. | More people are enjoying leisure activities.
+chwimi-saenghwal | 취미 생활 | hobbies | n
+= [[취미 생활]]을 하면 스트레스가 풀린다. | Hobbies relieve stress.
+geongang-gwanri | 건강 관리 | health care (looking after one's health) | n
+= 나이가 들수록 [[건강 관리]]가 중요하다. | Looking after your health matters more as you age.
+siksaenghwal | 식생활 | diet (way of eating); eating habits | n
+= 바쁜 직장인들의 [[식생활]]이 걱정된다. | The diets of busy office workers are a concern.
+ganpyeonsik | 간편식 | convenience food | n
+= 혼자 사는 사람들이 [[간편식]]을 많이 찾는다. | People living alone buy a lot of convenience food.
+baedal-aep | 배달 앱 | delivery app | n
+= [[배달 앱]]으로 저녁을 시켰다. | I ordered dinner through a delivery app.
+gudok-gyeongje | 구독 경제 | subscription economy | n
+= 영화부터 반찬까지 [[구독 경제]]가 커지고 있다. | The subscription economy is growing, from films to side dishes.
+junggo-georae | 중고 거래 | second-hand trading | n
+= [[중고 거래]]로 안 쓰는 물건을 팔았다. | I sold things I don't use second-hand.
+gongyu-gyeongje | 공유 경제 | sharing economy | n
+= 자동차를 함께 쓰는 [[공유 경제]]가 확산되고 있다. | The sharing economy, like car sharing, is spreading.
+dijiteol-gigi | 디지털 기기 | digital device | n
+= 노인들은 [[디지털 기기]] 사용에 어려움을 느낀다. | Older people find digital devices hard to use.
+seumateu-gigi | 스마트 기기 | smart device | n
+= 집 안의 [[스마트 기기]]를 휴대폰으로 조종한다. | I control the smart devices at home with my phone.
+pyeonriseong | 편리성 | convenience (quality); usability | n
+= 온라인 쇼핑의 가장 큰 장점은 [[편리성]]이다. | Online shopping's biggest advantage is convenience.
+gwasobi | 과소비 | overspending | n
+= 신용카드를 쓰면 [[과소비]]를 하기 쉽다. | It's easy to overspend with a credit card.
+jeoljehada | 절제하다 | to restrain oneself; to moderate | v
+= 술은 [[절제해서]] 마시는 것이 좋다. | It's best to drink in moderation.
+minimeol-raipeu | 미니멀 라이프 | minimalist living | n
+= [[미니멀 라이프]]를 실천하면서 물건을 많이 버렸다. | I threw out lots of things when I took up minimalist living.
+jageupjajok | 자급자족 | self-sufficiency | n
+= 시골에서 채소를 [[자급자족]]하며 산다. | I live in the countryside, growing my own vegetables.
+gwinong | 귀농 | returning to farming | n
+= 도시 생활을 정리하고 [[귀농]]하는 사람이 늘고 있다. | More people are leaving city life to farm.
+teotbat | 텃밭 | vegetable patch | n
+= 아파트 옥상에 [[텃밭]]을 만들었다. | We made a vegetable patch on the apartment roof.
+banryeo-sikmul | 반려 식물 | companion plant | n
+= 혼자 사는 사람들이 [[반려 식물]]을 많이 키운다. | Many people living alone keep companion plants.
+iut-gwangye | 이웃 관계 | relations with neighbours | n
+= 아파트에서는 [[이웃 관계]]가 점점 멀어지고 있다. | Relations between neighbours in apartment blocks are growing distant.
+gaeinjuui | 개인주의 | individualism | n
+= [[개인주의]]가 강해지면서 공동체 의식이 약해졌다. | As individualism has grown, community spirit has weakened.
+gongdongche-uisik | 공동체 의식 | community spirit | n
+= 마을 축제는 [[공동체 의식]]을 높여 준다. | Village festivals strengthen community spirit.
+sahoesaenghwal | 사회생활 | social life; working life | n
+= [[사회생활]]을 하면서 인간관계의 중요성을 알게 되었다. | Working life taught me the importance of relationships.
+jagimanjok | 자기만족 | self-satisfaction | n
+= 남의 시선보다 [[자기만족]]이 중요하다. | Your own satisfaction matters more than what others think.
+
+# geulssugi | Words for essays and reports
+
+## geulssugi-1 | Structuring an argument
+seoron | 서론 | introduction | n | 본론: main body; 결론: conclusion.
+= 글의 [[서론]]에서는 주제를 소개한다. | The introduction presents the topic.
+bonron | 본론 | main body | n
+= [[본론]]에서 자신의 주장을 자세히 설명한다. | In the main body you explain your argument in detail.
+gyeolron | 결론 | conclusion | n
+= 오랜 회의 끝에 [[결론]]을 내렸다. | We came to a conclusion after a long meeting.
+yoyakhada | 요약하다 | to summarise | v
+= 이 글의 내용을 세 줄로 [[요약하세요]]. | Summarise this text in three lines.
+nonrijeok | 논리적 | logical | n
+= 그의 설명은 아주 [[논리적]]이다. | His explanation is very logical.
+seoldeukryeok | 설득력 | persuasiveness | n
+= 그 주장은 [[설득력]]이 있다. | That argument is persuasive.
+geungeoreul-deulda | 근거를 들다 | to give grounds; to cite evidence | exp
+= 주장할 때는 [[근거를 들어]] 설명해야 한다. | When you make a claim, back it up with evidence.
+banron | 반론 | counterargument | n
+= 그의 주장에 대한 [[반론]]도 만만치 않다. | The counterarguments to his claim are just as strong.
+nongeo | 논거 | grounds (for an argument) | n
+= 이 글은 [[논거]]가 부족하다. | This piece lacks supporting arguments.
+gyeonhae | 견해 | view; opinion | n
+= 전문가들의 [[견해]]가 엇갈린다. | Expert views are divided.
+sisajeom | 시사점 | implication | n
+= 이 연구 결과는 중요한 [[시사점]]을 준다. | These research findings have important implications.
+hangyejeom | 한계점 | limitation | n
+= 이 연구에도 몇 가지 [[한계점]]이 있다. | This study has some limitations too.
+daejojeok | 대조적 | contrasting | n
+= 두 사람의 성격은 [[대조적]]이다. | The two have contrasting personalities.
+sangbandoeda | 상반되다 | to be contrary; to conflict | v
+= 두 연구 결과가 서로 [[상반된다]]. | The two studies' findings contradict each other.
+ilchihada | 일치하다 | to coincide; to agree; to match | v
+= 두 사람의 의견이 [[일치했다]]. | The two people's views were in agreement.
+maekrak | 맥락 | context (wider situation) | n
+= 그 말은 [[맥락]]에 따라 다르게 이해될 수 있다. | That remark can be understood differently depending on context.
+jeonje | 전제 | premise | n
+= 그 계획은 예산이 충분하다는 것을 [[전제]]로 한다. | The plan rests on the premise that there's enough budget.
+haeksim | 핵심 | core; key point | n
+= 이 문제의 [[핵심]]은 소통 부족이다. | The core of this problem is a lack of communication.
+yoji | 요지 | gist; main point | n
+= 강연의 [[요지]]를 정리해 보세요. | Try to summarise the gist of the lecture.

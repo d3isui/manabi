@@ -1,0 +1,12 @@
+# Words that mean nearly the same. They are never offered as wrong answers for
+# each other, and on a type-the-word card any of them counts (the taught word is shown).
+correo correo-electronico
+junta reunion
+quizas tal-vez
+de-nuevo otra-vez
+festejar celebrar
+cerdo puerco
+intentar tratar-de
+quedarse hospedarse
+fuego incendio
+recibo ticket

@@ -1,0 +1,147 @@
+# Spanish (Mexico) A1 reading. Format: docs/AUTHORING.md ("reading.txt").
+# Questions are in Spanish, as in the DELE; the explanations (!) are in English.
+
+## read-messages-1 | Messages 1 | Short texts between friends and family
+@ msg-mama | Hola, Diego. Estoy en el mercado. ¿Necesitas algo? Voy a comprar tortillas, aguacates y queso. Llego a casa a las dos para la comida. Besos, mamá.
+? ¿Dónde está la mamá de Diego? | En el mercado. | En casa.;En la tortillería.;En el trabajo.
+! "Estoy en el mercado": she's at the market right now.
+? ¿A qué hora llega a casa? | A las dos. | A las doce.;A las tres.;A la una.
+! "Llego a casa a las dos para la comida": at two, for lunch.
+? ¿Qué NO va a comprar? | Pan. | Tortillas.;Queso.;Aguacates.
+! The list is tortillas, avocados and cheese. Bread isn't on it.
+t: Hi, Diego. I'm at the market. Do you need anything? I'm going to buy tortillas, avocados and cheese. I'll get home at two for lunch. Love, Mom.
+
+@ msg-sofia | Ana, ¿vamos al cine el viernes? Hay una película mexicana nueva a las 7:30. Después podemos cenar tacos en el centro. Mi hermano Pablo también quiere ir. ¡Contéstame! Sofía
+? ¿Qué día quiere ir Sofía al cine? | El viernes. | El sábado.;Hoy.;El domingo.
+! "¿Vamos al cine el viernes?"
+? ¿Qué van a hacer después de la película? | Cenar en el centro. | Ir a casa de Pablo.;Ver otra película.;Comer en casa.
+! "Después podemos cenar tacos en el centro."
+? ¿Quién es Pablo? | El hermano de Sofía. | El novio de Ana.;Un amigo de Ana.;El papá de Sofía.
+! "Mi hermano Pablo": Sofía writes it, so he's her brother.
+t: Ana, shall we go to the movies on Friday? There's a new Mexican film at 7:30. Afterwards we can have tacos downtown. My brother Pablo wants to come too. Answer me! Sofía
+
+@ msg-jefe | Buenos días, Carlos. Hoy no voy a la oficina porque estoy enfermo. La reunión con los clientes es mañana a las diez, no hoy. Por favor, ¿puede llamar a la señora Ruiz? Su número está en mi escritorio. Gracias. Javier
+? ¿Por qué no va Javier a la oficina? | Porque está enfermo. | Porque tiene una reunión.;Porque está de vacaciones.;Porque trabaja en casa.
+! "Porque estoy enfermo": because he's ill.
+? ¿Cuándo es la reunión? | Mañana a las diez. | Hoy a las diez.;Hoy en la tarde.;Mañana a las dos.
+! "La reunión… es mañana a las diez, no hoy."
+? ¿Qué tiene que hacer Carlos? | Llamar a una persona. | Ir a casa de Javier.;Comprar medicina.;Escribir un correo.
+! Javier asks him to call Mrs. Ruiz.
+t: Good morning, Carlos. I'm not going to the office today because I'm ill. The meeting with the clients is tomorrow at ten, not today. Could you please call Mrs. Ruiz? Her number is on my desk. Thanks. Javier
+
+## read-signs-1 | Signs and notices | Short public texts
+@ sign-farmacia | FARMACIA SAN JUAN / Abierto todos los días de 8:00 a 22:00 / Domingos de 9:00 a 15:00 / Servicio a domicilio: 55 1234 5678
+? ¿Cuándo cierra la farmacia el domingo? | A las tres de la tarde. | A las diez de la noche.;A las nueve de la mañana.;No abre el domingo.
+! Domingos de 9:00 a 15:00: on Sundays it closes at 15:00, three in the afternoon.
+? ¿Para qué es el número de teléfono? | Para pedir medicinas a casa. | Para hablar con el doctor.;Para buscar trabajo.;Para saber el precio.
+! "Servicio a domicilio" is home delivery.
+t: SAN JUAN PHARMACY. Open every day from 8 a.m. to 10 p.m. Sundays from 9 a.m. to 3 p.m. Home delivery: 55 1234 5678.
+
+@ sign-alberca | ALBERCA MUNICIPAL / Horario: martes a domingo, 7:00 a 19:00. Lunes cerrado. / Niños menores de 10 años: con un adulto. / Es obligatorio usar gorra de natación.
+? ¿Qué día está cerrada la alberca? | El lunes. | El domingo.;El martes.;El sábado.
+! "Lunes cerrado."
+? ¿Qué es obligatorio? | Usar gorra para nadar. | Llevar a un niño.;Pagar con tarjeta.;Llegar a las siete.
+! "Es obligatorio usar gorra de natación": a swimming cap is required.
+? Un niño de 8 años… | tiene que ir con un adulto. | no puede entrar.;entra gratis.;nada solo.
+! Children under 10 must come with an adult.
+t: MUNICIPAL POOL. Hours: Tuesday to Sunday, 7 a.m. to 7 p.m. Closed Monday. Children under 10: with an adult. Swimming caps must be worn.
+
+@ sign-depto | SE RENTA DEPARTAMENTO / Colonia Roma, cerca del metro. 2 recámaras, 1 baño, cocina y sala. Sin muebles. / $12,000 al mes. No se aceptan mascotas. / Informes: Sra. Gómez, 55 8765 4321.
+? ¿Cuántas recámaras tiene el departamento? | Dos. | Una.;Tres.;Doce.
+! "2 recámaras."
+? ¿Qué NO hay en el departamento? | Muebles. | Cocina.;Baño.;Sala.
+! "Sin muebles": unfurnished.
+? Juan tiene un perro. ¿Puede rentar el departamento? | No, porque no aceptan mascotas. | Sí, porque está cerca del metro.;Sí, porque es grande.;No, porque es caro.
+! "No se aceptan mascotas": no pets.
+t: APARTMENT FOR RENT. Colonia Roma, near the metro. 2 bedrooms, 1 bathroom, kitchen and living room. Unfurnished. 12,000 pesos a month. No pets. Information: Mrs. Gómez, 55 8765 4321.
+
+## read-email-1 | An email | A longer personal message, DELE task 1 style
+@ email-lupita | Hola, Kate: / ¿Cómo estás? Yo estoy muy bien en Guadalajara. Vivo con una familia mexicana: la señora Elena, su esposo Raúl y sus dos hijos, Mateo y Daniela. La casa es grande y tiene un jardín con muchas flores. / Estudio español en una escuela del centro. Las clases son de lunes a jueves, de nueve a una. Mi maestra se llama Patricia y es muy simpática. Los viernes no tengo clase y voy con mis compañeros a conocer la ciudad. / Me encanta la comida de aquí, especialmente las tortas ahogadas, pero ¡pican mucho! / ¿Cuándo vienes a visitarme? / Un abrazo, / Lupita
+? ¿Con quién vive Lupita? | Con una familia mexicana. | Con su maestra.;Con sus compañeros.;Sola.
+! "Vivo con una familia mexicana."
+? ¿Cuántos hijos tiene la señora Elena? | Dos. | Uno.;Tres.;Cuatro.
+! "Sus dos hijos, Mateo y Daniela."
+? ¿Qué días tiene clase Lupita? | De lunes a jueves. | De lunes a viernes.;Solo los viernes.;Los fines de semana.
+! "Las clases son de lunes a jueves."
+? ¿Qué hace los viernes? | Visita la ciudad con sus compañeros. | Estudia en casa.;Trabaja en el jardín.;Va a la escuela.
+! "Los viernes no tengo clase y voy con mis compañeros a conocer la ciudad."
+? ¿Qué dice de las tortas ahogadas? | Que son muy picantes. | Que no le gustan.;Que son caras.;Que no hay en Guadalajara.
+! "Me encanta… pero ¡pican mucho!" She loves them, but they're very spicy.
+t: Hi, Kate: How are you? I'm very well in Guadalajara. I live with a Mexican family: Mrs. Elena, her husband Raúl and their two children, Mateo and Daniela. The house is big and has a garden with lots of flowers. I study Spanish at a school downtown. Classes are Monday to Thursday, from nine to one. My teacher is called Patricia and she's very nice. On Fridays I don't have class and I go with my classmates to see the city. I love the food here, especially tortas ahogadas, but they're so spicy! When are you coming to visit me? A hug, Lupita
+
+@ email-trabajo | Estimado señor Pérez: / Me llamo Andrea Torres y soy de Monterrey. Tengo veinticuatro años y soy enfermera. Busco trabajo en Mérida porque mi familia vive allí. / Hablo español e inglés. Trabajo en el Hospital del Norte desde hace dos años, en el turno de noche. Soy muy responsable y me gusta ayudar a las personas. / Puede llamarme al 81 2233 4455. / Atentamente, / Andrea Torres
+? ¿Para qué escribe Andrea? | Para buscar trabajo. | Para pedir una cita con el doctor.;Para invitar al señor Pérez.;Para comprar un boleto.
+! "Busco trabajo en Mérida."
+? ¿Por qué quiere trabajar en Mérida? | Porque su familia vive allí. | Porque no le gusta Monterrey.;Porque habla inglés.;Porque trabaja de noche.
+! "Porque mi familia vive allí."
+? ¿Qué es Andrea? | Enfermera. | Doctora.;Maestra.;Estudiante.
+! "Soy enfermera."
+t: Dear Mr. Pérez: My name is Andrea Torres and I'm from Monterrey. I'm twenty-four and I'm a nurse. I'm looking for work in Mérida because my family lives there. I speak Spanish and English. I've worked at the Hospital del Norte for two years, on the night shift. I'm very responsible and I like helping people. You can call me on 81 2233 4455. Yours sincerely, Andrea Torres
+
+## read-menus-1 | Menus and ads | Prices, times and choices
+@ menu-fonda | FONDA DOÑA LUPE / Comida corrida: $95 / Lunes a sábado de 13:00 a 17:00 / Incluye: sopa del día, arroz, plato fuerte, agua fresca y postre. / Platos fuertes de hoy: pollo en mole, enchiladas verdes, chiles rellenos. / Café: $20 extra.
+? ¿Qué incluye la comida corrida? | Sopa, arroz, plato fuerte, agua y postre. | Solo sopa y arroz.;Plato fuerte y café.;Sopa, café y postre.
+! The menu lists soup, rice, main dish, fruit water and dessert. Coffee is extra.
+? ¿Cuánto cuesta la comida corrida con café? | $115. | $95.;$20.;$75.
+! 95 for the set lunch plus 20 for the coffee.
+? ¿Cuándo NO hay comida corrida? | El domingo. | El lunes.;A las dos.;El sábado.
+! "Lunes a sábado": not on Sundays.
+t: DOÑA LUPE'S. Set lunch: 95 pesos. Monday to Saturday from 1 to 5 p.m. Includes: soup of the day, rice, main dish, fruit water and dessert. Today's mains: chicken in mole, green enchiladas, stuffed chillies. Coffee: 20 pesos extra.
+
+@ ad-clases | ¡APRENDE A BAILAR! / Clases de salsa y cumbia para adultos. / Martes y jueves de 19:00 a 20:30. / Primera clase gratis. / Centro Cultural Hidalgo, Av. Juárez 45. / No necesitas pareja.
+? ¿Qué días son las clases? | Martes y jueves. | Lunes y miércoles.;Todos los días.;Los fines de semana.
+! "Martes y jueves de 19:00 a 20:30."
+? ¿Cuánto cuesta la primera clase? | Nada. | Cuarenta y cinco pesos.;Veinte pesos.;No dice.
+! "Primera clase gratis": free.
+? Rosa no tiene pareja. ¿Puede ir? | Sí. | No.;Solo los jueves.;Solo con un amigo.
+! "No necesitas pareja": you don't need a partner.
+t: LEARN TO DANCE! Salsa and cumbia classes for adults. Tuesdays and Thursdays, 7 to 8:30 p.m. First class free. Hidalgo Cultural Centre, 45 Juárez Avenue. You don't need a partner.
+
+@ ad-bici | VENDO BICICLETA / Bicicleta de montaña, color azul, casi nueva. Uso: seis meses. / Precio: $3,500 (antes $5,000). / Me voy a vivir a otra ciudad y no puedo llevarla. / Escríbeme por WhatsApp: Ricardo, 33 9988 7766.
+? ¿Por qué vende Ricardo la bicicleta? | Porque se va a vivir a otra ciudad. | Porque es vieja.;Porque es muy cara.;Porque no le gusta.
+! "Me voy a vivir a otra ciudad y no puedo llevarla."
+? ¿Cómo es la bicicleta? | Azul y casi nueva. | Azul y vieja.;Roja y nueva.;Grande y barata.
+! "Color azul, casi nueva."
+t: BIKE FOR SALE. Mountain bike, blue, almost new. Used for six months. Price: 3,500 pesos (was 5,000). I'm moving to another city and can't take it. Message me on WhatsApp: Ricardo, 33 9988 7766.
+
+## read-people-1 | People and their days | Short texts about someone's life
+@ dia-rodrigo | Me llamo Rodrigo y soy chofer de camión en la Ciudad de México. Me levanto a las cuatro y media de la mañana, porque empiezo a trabajar a las cinco y media. Desayuno un café y pan dulce. Trabajo ocho horas. En la tarde regreso a casa, como con mi esposa y duermo una siesta. En la noche juego fútbol con mis amigos o vemos la tele en familia.
+? ¿A qué hora se levanta Rodrigo? | A las cuatro y media. | A las cinco y media.;A las cuatro.;A las ocho.
+! "Me levanto a las cuatro y media de la mañana."
+? ¿Qué desayuna? | Café y pan dulce. | Huevos y frijoles.;Tacos.;Nada.
+! "Desayuno un café y pan dulce."
+? ¿Qué hace después de comer? | Duerme un poco. | Juega fútbol.;Va al trabajo.;Ve la tele.
+! "Como con mi esposa y duermo una siesta": a nap after lunch. Football and TV come in the evening.
+t: My name is Rodrigo and I'm a bus driver in Mexico City. I get up at half past four in the morning, because I start work at half past five. For breakfast I have a coffee and sweet bread. I work eight hours. In the afternoon I go back home, have lunch with my wife and take a nap. In the evening I play football with my friends or we watch TV as a family.
+
+@ familia-ximena | Ximena tiene treinta y dos años y vive en Puebla. Es maestra de inglés en una secundaria. Está casada con Martín, que es ingeniero. Tienen una hija de cuatro años, Valentina, y un perro que se llama Chocolate. Los domingos van a comer a casa de los papás de Ximena. Su mamá siempre cocina mole poblano, la comida favorita de toda la familia.
+? ¿Qué trabajo tiene Ximena? | Es maestra. | Es ingeniera.;Es cocinera.;Es estudiante.
+! "Es maestra de inglés en una secundaria."
+? ¿Quién es Chocolate? | El perro. | La hija.;El esposo.;El papá de Ximena.
+! "Un perro que se llama Chocolate."
+? ¿Qué hacen los domingos? | Comen con los papás de Ximena. | Cocinan mole en casa.;Van a la escuela.;Pasean al perro en el parque.
+! "Los domingos van a comer a casa de los papás de Ximena."
+t: Ximena is thirty-two and lives in Puebla. She's an English teacher at a secondary school. She's married to Martín, who is an engineer. They have a four-year-old daughter, Valentina, and a dog called Chocolate. On Sundays they go for lunch at Ximena's parents' house. Her mother always cooks mole poblano, the whole family's favourite food.
+
+## read-long-1 | A longer text | A short article to read for details
+@ texto-mercado | Los mercados de México / En todas las ciudades y pueblos de México hay mercados. Son lugares grandes, con muchos puestos pequeños. En un mercado puedes comprar fruta, verdura, carne, pescado, flores, ropa y muchas cosas más. También hay fondas, pequeños restaurantes donde la comida es rica y barata. / Mucha gente prefiere el mercado al supermercado porque la fruta y la verdura son más frescas y los precios son más bajos. Además, los vendedores conocen a sus clientes y platican con ellos. / Casi todos los mercados abren temprano, a las siete u ocho de la mañana, y cierran a las seis de la tarde. Muchos vendedores solo aceptan efectivo. / En algunos pueblos hay también un tianguis: es un mercado en la calle, solo un día a la semana.
+? ¿Qué es una fonda? | Un restaurante pequeño. | Un puesto de flores.;Un supermercado.;Un mercado en la calle.
+! "Fondas, pequeños restaurantes donde la comida es rica y barata."
+? ¿Por qué mucha gente prefiere el mercado? | La fruta es más fresca y más barata. | Abre todo el día.;Aceptan tarjeta.;Es más grande que el supermercado.
+! "Más frescas y los precios son más bajos."
+? ¿Cómo se paga normalmente en el mercado? | En efectivo. | Con tarjeta.;Por internet.;Con dólares.
+! "Muchos vendedores solo aceptan efectivo."
+? ¿Qué es un tianguis? | Un mercado en la calle, un día a la semana. | Un mercado muy grande.;Un tipo de comida.;Un restaurante en el pueblo.
+! "Es un mercado en la calle, solo un día a la semana."
+t: The markets of Mexico. Every city and town in Mexico has markets. They are big places with lots of small stalls. At a market you can buy fruit, vegetables, meat, fish, flowers, clothes and much more. There are also fondas, small restaurants where the food is tasty and cheap. Many people prefer the market to the supermarket because the fruit and vegetables are fresher and the prices lower. And the sellers know their customers and chat with them. Almost all markets open early, at seven or eight in the morning, and close at six in the evening. Many sellers only take cash. In some towns there is also a tianguis: a street market held only one day a week.
+
+@ texto-muertos | El Día de Muertos / El Día de Muertos es una fiesta muy importante en México. Es el 1 y el 2 de noviembre. No es un día triste: las familias recuerdan a sus muertos con alegría. / En las casas, la gente pone un altar con fotos de la familia, flores amarillas de cempasúchil, velas, pan de muerto y la comida favorita de las personas que ya no están. / Muchas familias van al cementerio. Limpian las tumbas, ponen flores y pasan la noche allí. Hay música, comida y a veces mariachis. Los niños comen calaveras de azúcar con su nombre.
+? ¿Cuándo es el Día de Muertos? | El 1 y el 2 de noviembre. | El 31 de octubre.;El 2 de octubre.;El 16 de septiembre.
+! "Es el 1 y el 2 de noviembre."
+? ¿Cómo es la fiesta? | Alegre. | Muy triste.;Solo para niños.;Muy seria.
+! "No es un día triste: las familias recuerdan a sus muertos con alegría."
+? ¿De qué color son las flores del altar? | Amarillas. | Rojas.;Blancas.;Moradas.
+! "Flores amarillas de cempasúchil": yellow marigolds.
+? ¿Qué hacen las familias en el cementerio? | Limpian las tumbas y pasan la noche. | Compran flores.;Bailan con los niños.;Escriben nombres.
+! "Limpian las tumbas, ponen flores y pasan la noche allí."
+t: The Day of the Dead. The Day of the Dead is a very important celebration in Mexico. It's on 1 and 2 November. It isn't a sad day: families remember their dead with joy. At home, people set up an altar with family photos, yellow cempasúchil flowers, candles, pan de muerto and the favourite food of those who are gone. Many families go to the cemetery. They clean the graves, put out flowers and spend the night there. There's music, food and sometimes mariachis. Children eat sugar skulls with their name on them.

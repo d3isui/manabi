@@ -1,0 +1,119 @@
+# Spanish (Mexico) B2 mock exam questions. Format: docs/AUTHORING.md ("exam.txt").
+# Reading parts follow the four DELE B2 reading tasks; questions are in Spanish, as in the real exam.
+# Two papers' worth of every part: no text or question is shared between sittings.
+
+# part: context
+? El gobierno anunció un ＿＿ a la gasolina para que no suba el precio. | subsidio | sondeo;soborno de;sustento de
+? Después de tres años sin ganancias, la empresa se declaró en ＿＿. | quiebra | huelga;fusión;rebaja
+? El juez lo declaró ＿＿ por falta de pruebas. | inocente | culpable;acusado;sospechoso
+? Me dieron tres días de ＿＿ porque tenía fiebre. | incapacidad | jornada;plantilla;quincena
+? Antes de firmar, lee la ＿＿ chica del contrato. | letra | firma;cláusula;hoja
+? La nueva carretera tuvo un fuerte ＿＿ ambiental. | impacto | aporte;alcance;indicio
+? Los vecinos ＿＿ más alumbrado en la calle. | exigen | renuncian;rinden;reprochan de
+? Hay ＿＿ de agua en el norte por la falta de lluvias. | escasez | abundancia;sobra;exceso de
+? Mi abuelo ＿＿ diabetes desde hace veinte años. | padece | sufre de que;contagia;recae
+? No guardo ＿＿; ya lo perdoné. | rencor | lealtad;cariño;orgullo
+? Es una persona muy ＿＿: siempre cumple su palabra. | formal | informal;chafa;ingenua
+? Se ＿＿ la reunión hasta nuevo aviso. | pospuso | propuso;supuso;impuso
+? El ＿＿ de la novela es inesperado; nadie adivina quién es el culpable. | desenlace | enfoque;planteamiento;reparto
+? Esta medicina tiene que tomarse en la ＿＿ indicada. | dosis | receta de;muestra;consulta
+? Con la inflación, el ＿＿ adquisitivo de las familias bajó. | poder | nivel;tipo;saldo
+? Hace falta más ＿＿ en el uso del dinero público. | transparencia | burocracia;impunidad;abstención
+? Los ＿＿ de la UNAM descubrieron una especie nueva. | investigadores | aspirantes;egresados;inquilinos
+? Me ＿＿ el pelo cuando me dijo que se iba a vivir a Japón. | tomó | echó;dio;metió
+? No ＿＿ la pata: no le digas nada de la fiesta sorpresa. | metas | eches;tomes;des
+? Se necesita mucha fuerza de ＿＿ para dejar de fumar. | voluntad | volumen;voluntariado;valor de
+? La ＿＿ de vida en México es de unos setenta y cinco años. | esperanza | expectativa de;edad;duración de
+? El proyecto se ＿＿ a cabo con fondos privados. | llevó | hizo;tomó;puso
+
+# part: reading-long
+@ ¿Vale la pena estudiar una carrera universitaria? / Durante generaciones, en México se repitió una idea casi como un dogma: estudia una carrera y tendrás un buen trabajo. Para nuestros padres y abuelos, el título universitario era la llave que abría las puertas de la clase media. Pero hoy muchos jóvenes se preguntan si sigue siendo así. / Los datos ofrecen una respuesta matizada. Según cifras oficiales, un profesionista gana, en promedio, casi el doble que alguien que solo terminó la preparatoria. Sin embargo, el promedio esconde grandes diferencias. Mientras que los egresados de ingeniería, medicina o finanzas suelen encontrar empleo bien pagado, los de otras carreras, como comunicación o diseño, compiten por pocos puestos y muchas veces acaban trabajando en algo que no tiene nada que ver con lo que estudiaron. / A esto se suma el costo. Aunque las universidades públicas son prácticamente gratuitas, estudiar implica cuatro o cinco años sin ingresos, transporte, materiales y, para quienes vienen de otros estados, renta. Para muchas familias, ese esfuerzo es enorme. / Por otro lado, han surgido alternativas: cursos técnicos de un año, certificaciones en línea y programas de formación dentro de las empresas. Algunos de estos caminos llevan a sueldos comparables a los de un profesionista, en menos tiempo y con menos gastos. / Los especialistas coinciden en algo: la pregunta ya no es si estudiar o no, sino qué estudiar y cómo. Elegir una carrera solo por tradición familiar o por el prestigio del título puede salir caro. Informarse sobre el mercado laboral, hacer prácticas desde el principio y seguir aprendiendo después de titularse parecen ser, hoy, las claves del éxito.
+? Según el texto, ¿qué pensaban las generaciones anteriores? | Que un título garantizaba un buen empleo. | Que la universidad era demasiado cara.;Que era mejor trabajar desde joven.;Que las carreras técnicas eran mejores.
+? ¿Qué muestran los datos oficiales? | Que los profesionistas ganan más en promedio, con grandes diferencias entre carreras. | Que todos los profesionistas ganan el doble.;Que estudiar no cambia el sueldo.;Que los de diseño ganan más que los ingenieros.
+? ¿Qué dice el autor sobre los egresados de comunicación o diseño? | Que a menudo trabajan en algo distinto a lo que estudiaron. | Que son los mejor pagados.;Que encuentran trabajo de inmediato.;Que no necesitan título.
+? ¿Por qué estudiar puede ser difícil para muchas familias? | Por los gastos y los años sin ingresos. | Porque las universidades públicas son muy caras.;Porque no hay universidades en los estados.;Porque los exámenes son muy difíciles.
+? ¿Qué se dice sobre las alternativas a la universidad? | Algunas permiten ganar bien en menos tiempo. | Son siempre peores que una carrera.;No existen en México.;Solo sirven para trabajar en el extranjero.
+? ¿Cuál es la conclusión del texto? | Lo importante es elegir bien qué y cómo estudiar. | Ya no vale la pena estudiar.;Hay que estudiar lo que estudiaron los padres.;Todos deberían estudiar ingeniería.
+
+@ El regreso de los mercados de trueque / En varias ciudades de México han resurgido en los últimos años los mercados de trueque, donde la gente intercambia productos sin usar dinero. El más conocido es el Mercado de Trueque de la Ciudad de México, organizado por el gobierno de la capital: una vez al mes, los ciudadanos llevan sus residuos reciclables, como botellas, latas o papel, y a cambio reciben "puntos verdes" que pueden cambiar por frutas, verduras y plantas de productores locales. / La idea tiene dos objetivos. Por un lado, reducir la cantidad de basura que termina en los rellenos sanitarios, que en la capital están prácticamente saturados. Por otro, apoyar a los pequeños agricultores de la periferia de la ciudad, que encuentran ahí un lugar para vender sin intermediarios. / Los resultados han sido positivos: cada edición recibe miles de visitantes y se recolectan varias toneladas de residuos. Para muchas familias, además, es una forma de conseguir alimentos frescos sin gastar. "Antes tiraba todo junto; ahora separo la basura en casa porque sé que vale algo", cuenta Rosa María, que asiste desde hace cuatro años. / No todo son elogios. Algunos críticos señalan que el mercado es más simbólico que efectivo: comparado con las miles de toneladas de basura que la ciudad genera cada día, lo que se recolecta es mínimo. Otros se quejan de las largas filas y de que los productos se acaban en las primeras horas. / Aun así, los organizadores defienden el proyecto. Su principal logro, dicen, no se mide en toneladas, sino en hábitos: miles de personas han aprendido a ver la basura de otra manera.
+? ¿Cómo funciona el mercado de trueque de la capital? | Se cambian residuos reciclables por productos del campo. | Se venden productos usados.;Se intercambia ropa por comida.;Se compran plantas a precios bajos.
+? ¿Cuál es uno de los objetivos del mercado? | Apoyar a los agricultores locales. | Vender productos importados.;Construir nuevos rellenos sanitarios.;Cobrar impuestos a los productores.
+? Según el texto, ¿cómo están los rellenos sanitarios de la capital? | Casi llenos. | Vacíos.;Cerrados.;Recién construidos.
+? ¿Qué cambió en la vida de Rosa María? | Ahora separa la basura en casa. | Ahora vende verduras.;Ahora trabaja en el mercado.;Ya no compra en el súper.
+? ¿Qué critican algunas personas? | Que la cantidad recolectada es muy pequeña. | Que el mercado es muy caro.;Que los productos son de mala calidad.;Que el mercado abre todos los días.
+? Según los organizadores, ¿cuál es el principal logro del proyecto? | Cambiar la forma en que la gente ve la basura. | Recolectar más basura que nadie.;Acabar con las filas.;Vender más productos.
+
+# part: reading-four
+@ A. Mariana, enfermera: Trabajo en un hospital público desde hace quince años. Lo más difícil no son los turnos de noche, a los que ya me acostumbré, sino la falta de material: muchas veces los pacientes tienen que comprar sus propias medicinas. Aun así, no cambiaría mi trabajo por nada; cuando un paciente sale bien, todo vale la pena. / B. Roberto, chofer de aplicación: Empecé a manejar para una aplicación cuando me quedé sin trabajo en la fábrica. Lo bueno es que yo decido mis horarios; lo malo es que no tengo seguro social ni vacaciones pagadas. Si me enfermo, no gano. Me gustaría que las empresas nos reconocieran como trabajadores. / C. Lucía, maestra de primaria: Mis alumnos son lo mejor de mi día. Lo que me desgasta es la cantidad de papeles que tenemos que llenar: formatos, reportes, evaluaciones. Siento que paso más tiempo frente a la computadora que enseñando. Y el sueldo, la verdad, no alcanza; por eso doy clases particulares en las tardes. / D. Andrés, diseñador independiente: Trabajo desde casa para clientes de varios países. Gano bien y nadie me dice a qué hora levantarme. Pero a veces me siento muy solo, y nunca sé cuánto voy a ganar el mes siguiente. He aprendido a ahorrar en los meses buenos para sobrevivir a los malos.
+? ¿Quién tiene un segundo trabajo para completar sus ingresos? | Lucía | Mariana;Roberto;Andrés
+? ¿Quién se queja de no tener prestaciones? | Roberto | Mariana;Lucía;Andrés
+? ¿Quién dice que se ha adaptado a trabajar de noche? | Mariana | Roberto;Lucía;Andrés
+? ¿Quién trabaja con personas de otros países? | Andrés | Mariana;Roberto;Lucía
+? ¿Quién siente que la burocracia le quita tiempo? | Lucía | Mariana;Roberto;Andrés
+? ¿Quién empezó en su trabajo actual después de perder otro? | Roberto | Mariana;Lucía;Andrés
+? ¿Quién menciona la soledad como un problema? | Andrés | Mariana;Roberto;Lucía
+? ¿Quién dice que los usuarios a veces pagan sus propios medicamentos? | Mariana | Roberto;Lucía;Andrés
+? ¿Quién ahorra porque sus ingresos son irregulares? | Andrés | Mariana;Roberto;Lucía
+? ¿Quién quiere que cambie su situación legal como trabajador? | Roberto | Mariana;Lucía;Andrés
+
+@ A. Sofía, 28 años: Me mudé a Mérida desde la Ciudad de México hace dos años. Lo que más me sorprendió fue lo tranquila que es la vida: la gente te saluda en la calle y puedo caminar de noche sin miedo. Lo único que extraño es la oferta cultural de la capital: aquí hay menos conciertos y exposiciones. / B. Ernesto, 45 años: Viví veinte años en Estados Unidos y regresé a mi pueblo en Zacatecas para cuidar a mi mamá. Con lo que ahorré allá puse una tienda. No me arrepiento de haber vuelto, aunque mis hijos, que crecieron allá, todavía no se acostumbran y quieren regresar. / C. Valeria, 33 años: Soy de Monterrey y me fui a Guadalajara por trabajo. Al principio me costó mucho: no conocía a nadie y la comida me parecía muy distinta. Ahora tengo un grupo de amigos y no me imagino vivir en otro lado. Eso sí, el calor de Monterrey no lo extraño para nada. / D. Tomás, 60 años: Después de jubilarme, mi esposa y yo nos fuimos a vivir a un pueblo de Oaxaca. Pensábamos que nos íbamos a aburrir, pero hacemos de todo: tenemos un huerto, damos clases de computación a los vecinos y aprendimos algo de zapoteco. Lo más difícil es estar lejos de nuestros nietos.
+? ¿Quién echa de menos las actividades culturales? | Sofía | Ernesto;Valeria;Tomás
+? ¿Quién abrió un negocio? | Ernesto | Sofía;Valeria;Tomás
+? ¿Quién dice que al principio se sentía sola? | Valeria | Sofía;Ernesto;Tomás
+? ¿Quién está aprendiendo una lengua indígena? | Tomás | Sofía;Ernesto;Valeria
+? ¿Quién se mudó para cuidar a un familiar? | Ernesto | Sofía;Valeria;Tomás
+? ¿Quién valora sentirse segura en la calle? | Sofía | Ernesto;Valeria;Tomás
+? ¿Quién enseña algo a la gente del lugar? | Tomás | Sofía;Ernesto;Valeria
+? ¿Quién habla del clima de su ciudad de origen? | Valeria | Sofía;Ernesto;Tomás
+? ¿Quién menciona que sus hijos no están contentos con el cambio? | Ernesto | Sofía;Valeria;Tomás
+? ¿Quién extraña a su familia más joven? | Tomás | Sofía;Ernesto;Valeria
+
+# part: reading-fragments
+@ El auge del café mexicano / Durante décadas, México exportó café de excelente calidad, pero los mexicanos tomaban sobre todo café soluble. 【1】 Hoy, en cualquier ciudad del país, hay cafeterías que ofrecen granos de Chiapas, Veracruz u Oaxaca, preparados con métodos que antes solo se conocían en el extranjero. / Este cambio ha beneficiado a muchos productores. 【2】 Algunas cooperativas han empezado a tostar y vender su propio café, lo que les permite quedarse con una parte mayor de las ganancias. / Sin embargo, el sector enfrenta problemas serios. 【3】 Además, la roya, una plaga que ataca a las plantas, destruyó miles de hectáreas en la última década. / Muchos jóvenes de las zonas cafetaleras prefieren migrar a las ciudades o a Estados Unidos. 【4】 Por eso, algunas organizaciones han creado programas de formación para que los jóvenes vean en el café una oportunidad de negocio. / 【5】 Si se logra un pago justo para quienes lo cultivan, el café podría convertirse en uno de los mejores ejemplos de desarrollo rural del país. 【6】
+? 【1】 | Esa situación ha cambiado mucho en los últimos años. | Por eso el café mexicano nunca se exportó.;Hoy nadie toma café en México.;El café soluble es el mejor del mundo.
+? 【2】 | Antes vendían su cosecha a intermediarios que pagaban muy poco. | Antes ganaban mucho más que ahora.;Ninguno ha notado la diferencia.;Todos se han mudado a la ciudad.
+? 【3】 | El cambio climático afecta las lluvias y las temperaturas de las zonas de cultivo. | El café ya no se vende en México.;Las cafeterías están cerrando todas.;Los consumidores prefieren el té.
+? 【4】 | El trabajo en el campo es duro y, durante años, pagó muy poco. | En las ciudades no hay trabajo para ellos.;A los jóvenes no les gusta el café.;Las cooperativas no aceptan jóvenes.
+? 【5】 | El futuro del café mexicano dependerá de muchos factores. | El café mexicano no tiene futuro.;Nadie sabe dónde se cultiva el café.;El café solo se cultiva en Chiapas.
+? 【6】 | Y cada taza que tomamos sería parte de ese cambio. | Por eso hay que dejar de tomar café.;Pero eso nunca va a pasar.;Y los intermediarios ganarían más.
+
+@ Cómo sobrevivir a la primera semana en un trabajo nuevo / Empezar en un trabajo nuevo provoca emoción y nervios a partes iguales. 【1】 Aquí van algunos consejos para que esa primera semana sea más fácil. / Lo primero es escuchar más de lo que hablas. 【2】 Observa cómo se comunican tus compañeros, a qué hora llegan, cómo se visten y qué temas evitan. / No tengas miedo de hacer preguntas. 【3】 Eso sí, anota las respuestas, para no tener que preguntar lo mismo dos veces. / También es importante conocer a la gente. 【4】 Acepta las invitaciones a comer y aprende los nombres de tus compañeros lo antes posible. / Por último, no intentes cambiarlo todo desde el primer día. 【5】 Primero gánate la confianza del equipo; después habrá tiempo para proponer mejoras. / 【6】 Con paciencia y buena actitud, en unas semanas te sentirás parte del equipo.
+? 【1】 | Es normal sentirse un poco perdido al principio. | Por eso es mejor no cambiar nunca de trabajo.;Nadie siente nervios en su primer día.;Lo mejor es renunciar si te sientes nervioso.
+? 【2】 | Cada empresa tiene sus propias reglas, muchas de ellas no escritas. | Hablar mucho demuestra que eres inteligente.;Nadie se fija en los empleados nuevos.;Las reglas son iguales en todas las empresas.
+? 【3】 | Es mucho mejor preguntar que equivocarse por no saber. | Los jefes odian las preguntas.;Preguntar demuestra que no sabes nada.;Nunca hay que preguntar nada.
+? 【4】 | Las relaciones con los compañeros pueden facilitar mucho tu trabajo. | Los compañeros no son importantes.;Es mejor comer solo.;No hace falta aprender nombres.
+? 【5】 | Aunque tengas buenas ideas, al principio puede parecer arrogante. | Cambiar todo es lo que espera tu jefe.;Las buenas ideas no sirven para nada.;Todos los cambios son bienvenidos.
+? 【6】 | Recuerda que todos fueron nuevos alguna vez. | Si no te adaptas en una semana, renuncia.;Nadie se acuerda de su primer día.;La primera semana es la más fácil.
+
+# part: reading-gaps
+@ Querida Ana: / Te escribo desde Oaxaca, 【1】 llegué hace ya tres semanas. Todavía no puedo creer lo 【2】 que es esta ciudad. Cada mañana camino por el centro y descubro algo nuevo: un mercado, una iglesia, un taller de artesanos. / Como sabes, vine a hacer un curso de cocina tradicional. Las clases son con doña Carmen, una cocinera 【3】 recetas aprendió de su abuela. Me ha enseñado a preparar siete tipos de mole, aunque confieso que todavía no me 【4】 ninguno como a ella. Dice que el secreto no está en los ingredientes, 【5】 en la paciencia. / Vivo con una familia muy amable. La señora insiste en que 【6】 con ellos todos los días, y sus hijos me están enseñando algunas palabras en zapoteco. Si 【7】 más tiempo, me quedaría a vivir aquí. / El fin de semana pasado fuimos a Hierve el Agua. 【8】 visto fotos, pero nada se compara con verlo en persona. 【9】 llegamos, había mucha neblina, pero poco a poco se 【10】 y pudimos ver todo el valle. / Me gustaría que 【11】 a visitarme antes de que termine el curso. Avísame en 【12】 compres los boletos y te espero en la terminal. Te 【13】 que no te vas a arrepentir. / Un abrazo muy 【14】, / Lucía
+? 【1】 | adonde | donde que;cuando;cuya
+? 【2】 | bonita | bonito;bonitas;bonitamente
+? 【3】 | cuyas | cuya;que sus;quien sus
+? 【4】 | sale | salga;saliera;saldría
+? 【5】 | sino | pero;si no;sino que
+? 【6】 | coma | comer;comiera;comería
+? 【7】 | tuviera | tendría;tengo;tenga
+? 【8】 | Había | Habría;Hubiera de;He de
+? 【9】 | Cuando | Mientras;Hasta que;Como si
+? 【10】 | despejó | despeje;despejaba de;despejara
+? 【11】 | vinieras | vengas;vienes;vendrías
+? 【12】 | cuanto | cuando que;tanto;cuánto
+? 【13】 | aseguro | asegure;aseguraría;asegurara
+? 【14】 | fuerte | fuertes;fuertemente;forzado
+
+@ Estimado señor Rodríguez: / Me dirijo a usted 【1】 relación con el anuncio publicado en su página web, en el 【2】 se solicita un coordinador de proyectos. Me gustaría presentar mi candidatura al puesto. / Soy licenciada en Administración y 【3】 seis años trabajando en el sector turístico. En mi empleo actual coordino un equipo de diez personas y me encargo de 【4】 los presupuestos de los eventos. / Considero que mi experiencia encaja con el perfil que buscan. 【5】 hablar inglés y francés, estoy acostumbrada 【6】 trabajar bajo presión y a cumplir con plazos muy ajustados. / Me interesa especialmente su empresa 【7】 su compromiso con el turismo sostenible, un tema 【8】 el que he participado como voluntaria. Si me 【9】 la oportunidad, estoy segura de que podría aportar mucho a su equipo. / 【10】 una entrevista, estaré disponible cualquier día de la próxima semana. Le envío 【11】 mi currículum, en el que encontrará más información sobre mi formación. / Sin otro 【12】 por el momento, quedo a la espera de su respuesta y le agradezco de 【13】 su atención. / 【14】, / Laura Méndez
+? 【1】 | en | por;de;a
+? 【2】 | que | cual que;quien;donde que
+? 【3】 | llevo | tengo de;estoy;hago
+? 【4】 | gestionar | gestione;gestionando;gestionado
+? 【5】 | Además de | Aparte que;A pesar de;En lugar de
+? 【6】 | a | de;en;por
+? 【7】 | por | para;de;a
+? 【8】 | en | de;a;con quien
+? 【9】 | dieran | darán;den;darían
+? 【10】 | En caso de que deseen | Si desearían;Cuando desean;Aunque desearan
+? 【11】 | adjunto | adjunta;adjuntado;adjuntando
+? 【12】 | particular | asunto de;motivo de;tema de
+? 【13】 | antemano | ante mano;anterior;antes
+? 【14】 | Atentamente | Atentos;Atendiendo;Atención

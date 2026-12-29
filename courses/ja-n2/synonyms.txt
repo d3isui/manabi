@@ -1,0 +1,27 @@
+# Words that mean nearly the same thing, one group per line, by id.
+# A word is never offered as a wrong answer for another word in its group.
+# Only N2 words can be listed; where an N2 word overlaps an earlier word,
+# its meaning in vocab.txt says how it differs.
+sawagashii souzoushii yakamashii
+achirakochira tokorodokoro
+kyokusen kaabu
+kessaku meisaku
+jougi monosashi
+mihon sanpuru
+jakuten tansho
+nejiru hineru
+shuuji shodou
+kiso kiban
+gyouji moyooshi
+kiyoi junsui
+sukaafu mafuraa
+chousei chousetsu
+arai ranbou
+tsumaru fusagaru
+uragaesu hikkurikaesu
+kakuji onoono
+gendo kagiri
+motomoto honrai
+nikui nikurashii
+kanchou yakusho
+issei dotto

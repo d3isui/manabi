@@ -1,0 +1,39 @@
+# Words that mean nearly the same thing, one group per line, by id.
+# A word is never offered as a wrong answer for another word in its group.
+# Only N4 words can be listed; where an N4 word overlaps an N5 word, its
+# meaning in vocab.txt says how it differs.
+
+akachan akanbou
+tsuma kanai
+kuukou hikoujou
+youji you-business
+keikaku yotei
+junbi youi shitaku
+shiraberu chekkusuru
+narubeku dekirudake
+zenzen chittomo kesshite
+sorehodo sonnani
+yatto toutou
+hen-strange okashii
+shinsetsu yasashii-kind
+riyuu wake genin
+omiyage okurimono purezento
+sugoi subarashii
+pasokon konpyuutaa
+mori hayashi
+kowareru wareru oreru
+kowasu oru
+daitai taitei hotondo
+zuibun daibu hijouni
+kitto kanarazu
+irassharu oideninaru
+mairu ukagau
+itadaku morau
+kudasaru kureru-give
+mousu moushiageru
+shiai kyousou
+omou kangaeru
+tazuneru-ask ukagau
+tazuneru-visit ukagau
+odoru odori
+sorede dakara
